@@ -1,0 +1,56 @@
+{
+  "train_seed": 9100,
+  "g_psi_allfam": {
+    "tag": "OutcomeES_AllFam",
+    "train_seed": 9100,
+    "n_worlds": 18,
+    "generations": 55,
+    "pop_size": 40,
+    "exclude_families": [],
+    "world_family_counts": {
+      "nominal": 3,
+      "motor": 3,
+      "rot_mix": 3,
+      "load": 3,
+      "fragile": 4,
+      "heavy": 2
+    },
+    "world_specs_sha256": "2c0bf41f7fcbf4a358907ce442a87adcdfb550a3edde7444e061525e506f454c",
+    "param_count": 245,
+    "uses_w_star": false,
+    "uses_class_labels": false,
+    "uses_env_waypoint": false,
+    "init_outcome_score": -2.1115,
+    "best_outcome_score": 0.4657,
+    "train_time_sec": 210.82,
+    "torch_version": "2.11.0+cu130",
+    "timestamp_utc": "2026-12-07T03:35:53.701211+00:00"
+  },
+  "g_psi_heldout_load": {
+    "tag": "OutcomeES_Excl[load,comp]",
+    "train_seed": 9100,
+    "n_worlds": 18,
+    "generations": 55,
+    "pop_size": 40,
+    "exclude_families": [
+      "load"
+    ],
+    "world_family_counts": {
+      "nominal": 3,
+      "motor": 3,
+      "rot_mix": 3,
+      "fragile": 6,
+      "heavy": 3
+    },
+    "world_specs_sha256": "da06870d537cdac5c979513a8db38e91193b8894e4d4a04e2c78b8418e05eb24",
+    "param_count": 245,
+    "uses_w_star": false,
+    "uses_class_labels": false,
+    "uses_env_waypoint": false,
+    "init_outcome_score": -2.9559,
+    "best_outcome_score": 0.2509,
+    "train_time_sec": 208.67,
+    "torch_version": "2.11.0+cu130",
+    "timestamp_utc": "2026-12-07T03:39:20.032099+00:00"
+  }
+}

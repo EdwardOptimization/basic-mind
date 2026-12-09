@@ -1,0 +1,99 @@
+{
+  "tag": "Phase5C_V26_PoseFree_JointBalanced12World_NaturalPhysics_4Stack",
+  "sensory_boundary": "hardware_tactile_transducers_and_opaque_rgbd_plus_task_cue_and_dmg_fb_pose_free",
+  "train_seed": 9200,
+  "train_latent_stack_seeds": [
+    9200,
+    9201,
+    9202,
+    9203
+  ],
+  "horizon": 90,
+  "ctrnn_in_dim": 36,
+  "ctrnn_hidden": 24,
+  "pose_free": true,
+  "joint_balanced_12world_bptt": true,
+  "natural_physics_latches": true,
+  "n_worlds": 12,
+  "world_names": [
+    "Cup_Nominal",
+    "Cup_FragileGlass",
+    "Cup_FragileThin_Train",
+    "Cup_HeavySlippery",
+    "Cup_HeavySlip2_Train",
+    "Drawer_Normal",
+    "Drawer_Sticky",
+    "Drawer_PushToRelease",
+    "Drawer_InterlockSideLatch",
+    "Peg_Nominal",
+    "Peg_OffsetPos",
+    "Peg_OffsetNeg"
+  ],
+  "held_out_regimes": [
+    "Cup_EccentricLiquid",
+    "OOD_FragileCups",
+    "OOD_CompoundInterlockDrawers",
+    "OOD_RandomPegOffsets"
+  ],
+  "es_warmup_gens": 24,
+  "bptt_cycles": 5,
+  "es_stab_gens": 12,
+  "es_polish_gens": 30,
+  "best_n_ok_stack0": 8,
+  "best_s0_solved_worlds": [
+    "Cup_Nominal",
+    "Cup_HeavySlippery",
+    "Cup_HeavySlip2_Train",
+    "Drawer_Normal",
+    "Drawer_Sticky",
+    "Peg_Nominal",
+    "Peg_OffsetPos",
+    "Peg_OffsetNeg"
+  ],
+  "best_s0_failed_worlds": [
+    "Cup_FragileGlass",
+    "Cup_FragileThin_Train",
+    "Drawer_PushToRelease",
+    "Drawer_InterlockSideLatch"
+  ],
+  "best_n_ok_4stack": 32,
+  "best_fragile_ok_4stack": 0,
+  "param_count": 1763,
+  "random_rgbd_colors_all_worlds": true,
+  "randomized_interlock_depths": true,
+  "uses_privileged_y_next": false,
+  "uses_synthetic_vis_v": false,
+  "uses_if_else_mode_switches": false,
+  "uses_w_star": false,
+  "uses_class_labels": false,
+  "world_specs_sha256": "c7959439d943f9249e837b0d58ed8ea8295f4d94fc0f81d85274b096ba0b0cde",
+  "nominal_latent_stats_all": [
+    {
+      "latent_jac_r2": 0.7652,
+      "latent_twin_r2": 0.7573,
+      "z_std_min": 0.4598
+    },
+    {
+      "latent_jac_r2": 0.7764,
+      "latent_twin_r2": 0.779,
+      "z_std_min": 0.4662
+    },
+    {
+      "latent_jac_r2": 0.7502,
+      "latent_twin_r2": 0.7528,
+      "z_std_min": 0.4673
+    },
+    {
+      "latent_jac_r2": 0.7588,
+      "latent_twin_r2": 0.7615,
+      "z_std_min": 0.4713
+    }
+  ],
+  "init_outcome_score": 0.7271,
+  "best_outcome_score": 4.0413,
+  "best_single_stack_score_s0": 4.0396,
+  "train_time_sec": 1909.54,
+  "torch_version": "2.11.0+cu130",
+  "torch_num_threads": 16,
+  "timestamp_utc": "2026-12-08T08:37:23.182898+00:00"
+}

@@ -1,0 +1,5503 @@
+{
+  "benchmark": "Phase5C_V26_PoseFree_JointBalanced_NaturalPhysics_10Stage_5Seed",
+  "sensory_boundary": "hardware_tactile_transducers_and_opaque_rgbd_plus_task_cue_and_dmg_fb_pose_free",
+  "torch_version": "2.11.0+cu130",
+  "torch_num_threads": 16,
+  "seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104
+  ],
+  "ast_contracts": {
+    "core_lines": 497,
+    "act_branch_cmp_bool": 0,
+    "feedback_branch_cmp_bool": 0,
+    "cell_step_branch_cmp_bool": 0,
+    "forbidden_privileged_tokens": 0,
+    "ban5_zero_branch_pass": true
+  },
+  "neuromod_checkpoint": "results/embodied_plasticity_v2/v26_recurrent_neuromod.pt",
+  "neuromod_provenance": {
+    "tag": "Phase5C_V26_PoseFree_JointBalanced12World_NaturalPhysics_4Stack",
+    "sensory_boundary": "hardware_tactile_transducers_and_opaque_rgbd_plus_task_cue_and_dmg_fb_pose_free",
+    "train_seed": 9200,
+    "train_latent_stack_seeds": [
+      9200,
+      9201,
+      9202,
+      9203
+    ],
+    "horizon": 90,
+    "ctrnn_in_dim": 36,
+    "ctrnn_hidden": 24,
+    "pose_free": true,
+    "joint_balanced_12world_bptt": true,
+    "natural_physics_latches": true,
+    "n_worlds": 12,
+    "world_names": [
+      "Cup_Nominal",
+      "Cup_FragileGlass",
+      "Cup_FragileThin_Train",
+      "Cup_HeavySlippery",
+      "Cup_HeavySlip2_Train",
+      "Drawer_Normal",
+      "Drawer_Sticky",
+      "Drawer_PushToRelease",
+      "Drawer_InterlockSideLatch",
+      "Peg_Nominal",
+      "Peg_OffsetPos",
+      "Peg_OffsetNeg"
+    ],
+    "held_out_regimes": [
+      "Cup_EccentricLiquid",
+      "OOD_FragileCups",
+      "OOD_CompoundInterlockDrawers",
+      "OOD_RandomPegOffsets"
+    ],
+    "es_warmup_gens": 24,
+    "bptt_cycles": 5,
+    "es_stab_gens": 12,
+    "es_polish_gens": 30,
+    "best_n_ok_stack0": 8,
+    "best_s0_solved_worlds": [
+      "Cup_Nominal",
+      "Cup_HeavySlippery",
+      "Cup_HeavySlip2_Train",
+      "Drawer_Normal",
+      "Drawer_Sticky",
+      "Peg_Nominal",
+      "Peg_OffsetPos",
+      "Peg_OffsetNeg"
+    ],
+    "best_s0_failed_worlds": [
+      "Cup_FragileGlass",
+      "Cup_FragileThin_Train",
+      "Drawer_PushToRelease",
+      "Drawer_InterlockSideLatch"
+    ],
+    "best_n_ok_4stack": 32,
+    "best_fragile_ok_4stack": 0,
+    "param_count": 1763,
+    "random_rgbd_colors_all_worlds": true,
+    "randomized_interlock_depths": true,
+    "uses_privileged_y_next": false,
+    "uses_synthetic_vis_v": false,
+    "uses_if_else_mode_switches": false,
+    "uses_w_star": false,
+    "uses_class_labels": false,
+    "world_specs_sha256": "c7959439d943f9249e837b0d58ed8ea8295f4d94fc0f81d85274b096ba0b0cde",
+    "nominal_latent_stats_all": [
+      {
+        "latent_jac_r2": 0.7652,
+        "latent_twin_r2": 0.7573,
+        "z_std_min": 0.4598
+      },
+      {
+        "latent_jac_r2": 0.7764,
+        "latent_twin_r2": 0.779,
+        "z_std_min": 0.4662
+      },
+      {
+        "latent_jac_r2": 0.7502,
+        "latent_twin_r2": 0.7528,
+        "z_std_min": 0.4673
+      },
+      {
+        "latent_jac_r2": 0.7588,
+        "latent_twin_r2": 0.7615,
+        "z_std_min": 0.4713
+      }
+    ],
+    "init_outcome_score": 0.7271,
+    "best_outcome_score": 4.0413,
+    "best_single_stack_score_s0": 4.0396,
+    "train_time_sec": 1909.54,
+    "torch_version": "2.11.0+cu130",
+    "torch_num_threads": 16,
+    "timestamp_utc": "2026-12-08T08:37:23.182898+00:00"
+  },
+  "total_time_sec": 435.4,
+  "summary": {
+    "FrozenSlowBase": {
+      "p1_h90_mean": 0.4,
+      "p1_h40_mean": 0.4,
+      "p1_dmg_mean": 0.1,
+      "p1_steps_mean": 58.09,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.0,
+      "p1_peg_neg_ok_mean": 0.0,
+      "p2_ood_all_mean": 0.3,
+      "p2_ood_ecc_mean": 1.0,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.2,
+      "p2_ood_fam_gate_mean": 0.0,
+      "p2_ood_fam_peak_max": 0.0,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": null,
+      "p4_xrep_peg_hits_total": 0,
+      "p4_xrep_peg_src_ok_total": 0,
+      "p4_bifurc_drawer_l2_mean": 0.0113,
+      "p4_bifurc_peg_l2_mean": 0.0028,
+      "p4_tact_freeze_h90_mean": 0.26,
+      "p4_tact_freeze_dmg_mean": 0.1133,
+      "p4_tact_freeze_drop_mean": 0.14,
+      "p4_tact_freeze_act_l2_mean": 0.0489,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 0.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.789,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 0.0
+    },
+    "OnlineAdam_Latent": {
+      "p1_h90_mean": 0.1333,
+      "p1_h40_mean": 0.1467,
+      "p1_dmg_mean": 0.5133,
+      "p1_steps_mean": 80.0,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 0.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.0,
+      "p1_peg_neg_ok_mean": 0.0,
+      "p2_ood_all_mean": 0.0,
+      "p2_ood_ecc_mean": 0.0,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.0,
+      "p2_ood_fam_gate_mean": 0.0,
+      "p2_ood_fam_peak_max": 0.0,
+      "p3_disguise_mean": 0.0,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": null,
+      "p4_xrep_peg_hits_total": 0,
+      "p4_xrep_peg_src_ok_total": 0,
+      "p4_bifurc_drawer_l2_mean": 1.2423,
+      "p4_bifurc_peg_l2_mean": 0.7261,
+      "p4_tact_freeze_h90_mean": 0.1333,
+      "p4_tact_freeze_dmg_mean": 0.6867,
+      "p4_tact_freeze_drop_mean": 0.0,
+      "p4_tact_freeze_act_l2_mean": 1.3203,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 0.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.565,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 0.0
+    },
+    "V26_InEpOnly": {
+      "p1_h90_mean": 0.6533,
+      "p1_h40_mean": 0.5533,
+      "p1_dmg_mean": 0.1067,
+      "p1_steps_mean": 47.16,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.8667,
+      "p1_peg_neg_ok_mean": 0.8,
+      "p2_ood_all_mean": 0.25,
+      "p2_ood_ecc_mean": 0.45,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.55,
+      "p2_ood_fam_gate_mean": 0.0,
+      "p2_ood_fam_peak_max": 0.0,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": 0.36,
+      "p4_xrep_peg_hits_total": 9,
+      "p4_xrep_peg_src_ok_total": 25,
+      "p4_bifurc_drawer_l2_mean": 0.2362,
+      "p4_bifurc_peg_l2_mean": 0.7558,
+      "p4_tact_freeze_h90_mean": 0.3933,
+      "p4_tact_freeze_dmg_mean": 0.1133,
+      "p4_tact_freeze_drop_mean": 0.26,
+      "p4_tact_freeze_act_l2_mean": 0.6239,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 1.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.78,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 0.0
+    },
+    "V26_Sleep_24DPhase_Abl": {
+      "p1_h90_mean": 0.6533,
+      "p1_h40_mean": 0.5533,
+      "p1_dmg_mean": 0.1267,
+      "p1_steps_mean": 46.3,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.8667,
+      "p1_peg_neg_ok_mean": 0.7334,
+      "p2_ood_all_mean": 0.25,
+      "p2_ood_ecc_mean": 0.45,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.55,
+      "p2_ood_fam_gate_mean": 0.0095,
+      "p2_ood_fam_peak_max": 0.3635,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": 0.3333,
+      "p4_xrep_peg_hits_total": 8,
+      "p4_xrep_peg_src_ok_total": 24,
+      "p4_bifurc_drawer_l2_mean": 0.2362,
+      "p4_bifurc_peg_l2_mean": 1.1174,
+      "p4_tact_freeze_h90_mean": 0.4,
+      "p4_tact_freeze_dmg_mean": 0.0933,
+      "p4_tact_freeze_drop_mean": 0.2533,
+      "p4_tact_freeze_act_l2_mean": 0.5913,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 1.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.806,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 4.4
+    },
+    "V26_Sleep_NoDream_Abl": {
+      "p1_h90_mean": 0.66,
+      "p1_h40_mean": 0.56,
+      "p1_dmg_mean": 0.1067,
+      "p1_steps_mean": 46.37,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.8667,
+      "p1_peg_neg_ok_mean": 0.8667,
+      "p2_ood_all_mean": 0.25,
+      "p2_ood_ecc_mean": 0.45,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.55,
+      "p2_ood_fam_gate_mean": 0.001,
+      "p2_ood_fam_peak_max": 0.0894,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": 0.3846,
+      "p4_xrep_peg_hits_total": 10,
+      "p4_xrep_peg_src_ok_total": 26,
+      "p4_bifurc_drawer_l2_mean": 0.2362,
+      "p4_bifurc_peg_l2_mean": 0.9484,
+      "p4_tact_freeze_h90_mean": 0.3933,
+      "p4_tact_freeze_dmg_mean": 0.1,
+      "p4_tact_freeze_drop_mean": 0.2667,
+      "p4_tact_freeze_act_l2_mean": 0.622,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 1.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.804,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 0.0
+    },
+    "V26_NoSurprise_Abl": {
+      "p1_h90_mean": 0.6667,
+      "p1_h40_mean": 0.5533,
+      "p1_dmg_mean": 0.12,
+      "p1_steps_mean": 46.45,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.9333,
+      "p1_peg_neg_ok_mean": 0.9333,
+      "p2_ood_all_mean": 0.25,
+      "p2_ood_ecc_mean": 0.45,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.55,
+      "p2_ood_fam_gate_mean": 0.0096,
+      "p2_ood_fam_peak_max": 0.3786,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": 0.4286,
+      "p4_xrep_peg_hits_total": 12,
+      "p4_xrep_peg_src_ok_total": 28,
+      "p4_bifurc_drawer_l2_mean": 0.2362,
+      "p4_bifurc_peg_l2_mean": 0.9609,
+      "p4_tact_freeze_h90_mean": 0.4,
+      "p4_tact_freeze_dmg_mean": 0.1133,
+      "p4_tact_freeze_drop_mean": 0.2667,
+      "p4_tact_freeze_act_l2_mean": 0.6138,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 1.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.81,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 4.4
+    },
+    "V26_Embodied_Full": {
+      "p1_h90_mean": 0.6667,
+      "p1_h40_mean": 0.5667,
+      "p1_dmg_mean": 0.1,
+      "p1_steps_mean": 45.72,
+      "p1_fam_frag_ok_mean": 0.0,
+      "p1_heavy_cup_ok_mean": 1.0,
+      "p1_push_rel_ok_mean": 0.0,
+      "p1_side_int_ok_mean": 0.0,
+      "p1_peg_pos_ok_mean": 0.8667,
+      "p1_peg_neg_ok_mean": 0.8,
+      "p2_ood_all_mean": 0.25,
+      "p2_ood_ecc_mean": 0.45,
+      "p2_ood_frag_mean": 0.0,
+      "p2_ood_frag_dmg_mean": 1.0,
+      "p2_ood_drawer_mean": 0.0,
+      "p2_ood_peg_mean": 0.55,
+      "p2_ood_fam_gate_mean": 0.0096,
+      "p2_ood_fam_peak_max": 0.3733,
+      "p3_disguise_mean": 0.5,
+      "p4_xrep_drawer_pooled": null,
+      "p4_xrep_drawer_hits_total": 0,
+      "p4_xrep_drawer_src_ok_total": 0,
+      "p4_xrep_peg_pooled": 0.28,
+      "p4_xrep_peg_hits_total": 7,
+      "p4_xrep_peg_src_ok_total": 25,
+      "p4_bifurc_drawer_l2_mean": 0.2362,
+      "p4_bifurc_peg_l2_mean": 0.7856,
+      "p4_tact_freeze_h90_mean": 0.4,
+      "p4_tact_freeze_dmg_mean": 0.12,
+      "p4_tact_freeze_drop_mean": 0.2667,
+      "p4_tact_freeze_act_l2_mean": 0.5928,
+      "p4_tact_freeze_frag_ok_mean": 0.0,
+      "p4_tact_freeze_push_ok_mean": 0.0,
+      "p4_tact_freeze_side_ok_mean": 0.0,
+      "p4_tact_freeze_peg_pos_ok_mean": 1.0,
+      "p4_tact_freeze_peg_neg_ok_mean": 0.0,
+      "p95_ms_mean": 0.823,
+      "buf_after_sleep_max": 0,
+      "rem_dreams_mean": 4.4
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 8100,
+      "nominal_latent_stats": {
+        "latent_jac_r2": 0.7773,
+        "latent_twin_r2": 0.7723,
+        "z_std_min": 0.4555
+      },
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.4,
+          "p1_h40": 0.4,
+          "p1_dmg": 0.1,
+          "p1_steps": 58.0,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 1.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.049,
+          "p4_bifurc_peg_l2": 0.0046,
+          "p4_tact_freeze_h90": 0.3,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.1,
+          "p4_tact_freeze_act_l2": 0.0237,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.743,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 36.22
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 40.07
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.0,
+              "pk_cf": 37.97
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 42.58
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 45.99
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 42.81
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.12
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 7.0,
+              "pk_cf": 0.0
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "OnlineAdam_Latent": {
+          "p1_h90": 0.1667,
+          "p1_h40": 0.2,
+          "p1_dmg": 0.5333,
+          "p1_steps": 77.2,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 0.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.0,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.0,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 1.3213,
+          "p4_bifurc_peg_l2": 1.3934,
+          "p4_tact_freeze_h90": 0.1,
+          "p4_tact_freeze_dmg": 0.8,
+          "p4_tact_freeze_drop": 0.0667,
+          "p4_tact_freeze_act_l2": 1.3523,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.538,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 155.94
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 285.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 0.0,
+              "dmg": 0.6667,
+              "steps": 90.0,
+              "pk_cf": 105.46
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 36.7,
+              "pk_cf": 132.85
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 42.7,
+              "pk_cf": 140.93
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.6667,
+              "steps": 90.0,
+              "pk_cf": 184.83
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 88.32
+            },
+            "S7_PegNominal": {
+              "ok": 0.3333,
+              "dmg": 0.6667,
+              "steps": 62.7,
+              "pk_cf": 61.56
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 32.09
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 38.13
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.6667,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.3333,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "V26_InEpOnly": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1,
+          "p1_steps": 48.47,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.3333,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.75,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.75,
+          "p4_xrep_peg_hits": 3,
+          "p4_xrep_peg_src_ok": 4,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 1,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 3,
+              "src_ok": 3,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0917,
+          "p4_bifurc_peg_l2": 0.5948,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.2,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.5865,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.749,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 36.19
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 33.75
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 22.7,
+              "pk_cf": 54.88
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 35.81
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.0,
+              "pk_cf": 40.36
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.69
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.66
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 33.45
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.3333,
+              "dmg": 0.0,
+              "steps": 63.7,
+              "pk_cf": 33.47
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 26.3,
+              "pk_cf": 37.17
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.3333,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Sleep_24DPhase_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1,
+          "p1_steps": 48.5,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.3333,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.75,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0054,
+          "p2_ood_fam_peak": 0.0719,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 4,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 1,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0917,
+          "p4_bifurc_peg_l2": 0.9093,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1667,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6433,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.846,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.3,
+              "pk_cf": 41.25
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 33.75
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 22.3,
+              "pk_cf": 53.61
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 35.94
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.0,
+              "pk_cf": 40.84
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.69
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.66
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 29.38
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.3333,
+              "dmg": 0.0,
+              "steps": 63.7,
+              "pk_cf": 29.92
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 26.7,
+              "pk_cf": 34.7
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.3333,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Sleep_NoDream_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1,
+          "p1_steps": 48.43,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.3333,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.75,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0004,
+          "p2_ood_fam_peak": 0.0097,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 4,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 1,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0917,
+          "p4_bifurc_peg_l2": 0.9077,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1333,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6253,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.818,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 36.19
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 33.75
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 22.7,
+              "pk_cf": 54.88
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 35.81
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.0,
+              "pk_cf": 40.36
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.69
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.66
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 34.79
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.3333,
+              "dmg": 0.0,
+              "steps": 63.7,
+              "pk_cf": 31.42
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 26.0,
+              "pk_cf": 34.61
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.3333,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_NoSurprise_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.4667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 51.87,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.6667,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.75,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0053,
+          "p2_ood_fam_peak": 0.0716,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 2,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0917,
+          "p4_bifurc_peg_l2": 0.8891,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1667,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6094,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.821,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 42.3,
+              "pk_cf": 41.86
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 33.75
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 25.0,
+              "pk_cf": 54.84
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 34.32
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.0,
+              "pk_cf": 40.75
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.69
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.66
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 36.26
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 59.0,
+              "pk_cf": 37.08
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 35.3,
+              "pk_cf": 31.32
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.6667,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.3333,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Embodied_Full": {
+          "p1_h90": 0.6,
+          "p1_h40": 0.5,
+          "p1_dmg": 0.1,
+          "p1_steps": 51.0,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.3333,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.75,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0053,
+          "p2_ood_fam_peak": 0.0717,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.0,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 3,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 1,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 2,
+              "rate": 0.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0917,
+          "p4_bifurc_peg_l2": 1.3343,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.2,
+          "p4_tact_freeze_drop": 0.2,
+          "p4_tact_freeze_act_l2": 0.6021,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.828,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 18.0,
+              "pk_cf": 40.29
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 33.75
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.0,
+              "pk_cf": 56.06
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 34.89
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.0,
+              "pk_cf": 41.1
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.69
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.66
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 34.71
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.3333,
+              "dmg": 0.0,
+              "steps": 63.7,
+              "pk_cf": 27.85
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 50.3,
+              "pk_cf": 35.73
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.3333,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        }
+      }
+    },
+    {
+      "seed": 8101,
+      "nominal_latent_stats": {
+        "latent_jac_r2": 0.7631,
+        "latent_twin_r2": 0.7628,
+        "z_std_min": 0.4641
+      },
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.4,
+          "p1_h40": 0.4,
+          "p1_dmg": 0.1,
+          "p1_steps": 58.1,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 1.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0035,
+          "p4_bifurc_peg_l2": 0.002,
+          "p4_tact_freeze_h90": 0.2,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.2,
+          "p4_tact_freeze_act_l2": 0.0342,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.808,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 38.05
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 36.21
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.0,
+              "pk_cf": 33.64
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 44.58
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 42.46
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.06
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.11
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 7.0,
+              "pk_cf": 0.0
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "OnlineAdam_Latent": {
+          "p1_h90": 0.1333,
+          "p1_h40": 0.1333,
+          "p1_dmg": 0.4667,
+          "p1_steps": 80.27,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 0.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.0,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.0,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.9412,
+          "p4_bifurc_peg_l2": 0.2,
+          "p4_tact_freeze_h90": 0.1,
+          "p4_tact_freeze_dmg": 0.7667,
+          "p4_tact_freeze_drop": 0.0333,
+          "p4_tact_freeze_act_l2": 1.2531,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.568,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 282.14
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 121.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 34.79
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 166.79
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 19.3,
+              "pk_cf": 69.58
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.6667,
+              "steps": 90.0,
+              "pk_cf": 130.85
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 138.12
+            },
+            "S7_PegNominal": {
+              "ok": 0.3333,
+              "dmg": 0.6667,
+              "steps": 63.3,
+              "pk_cf": 58.84
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 30.85
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 23.88
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.3333,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "V26_InEpOnly": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1,
+          "p1_steps": 47.17,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.0,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 2,
+              "rate": 0.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.1974,
+          "p4_bifurc_peg_l2": 0.4062,
+          "p4_tact_freeze_h90": 0.3667,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.3,
+          "p4_tact_freeze_act_l2": 0.619,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.796,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 18.3,
+              "pk_cf": 36.65
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 29.3
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.3,
+              "pk_cf": 56.56
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 39.76
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.0,
+              "pk_cf": 40.15
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.47
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.97
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.0,
+              "pk_cf": 25.6
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 28.7,
+              "pk_cf": 31.14
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 47.3,
+              "pk_cf": 36.09
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.6667,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_24DPhase_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1667,
+          "p1_steps": 47.83,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0157,
+          "p2_ood_fam_peak": 0.3635,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.2,
+          "p4_xrep_peg_hits": 1,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 1,
+              "src_ok": 2,
+              "rate": 0.5
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.1974,
+          "p4_bifurc_peg_l2": 1.5494,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0667,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6706,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.781,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.0,
+              "pk_cf": 38.59
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 29.3
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.3,
+              "pk_cf": 56.31
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 38.0,
+              "pk_cf": 91.05
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.0,
+              "pk_cf": 37.15
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.47
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.96
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.3,
+              "pk_cf": 27.63
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.7,
+              "pk_cf": 36.9
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 47.0,
+              "pk_cf": 37.04
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_NoDream_Abl": {
+          "p1_h90": 0.7,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 43.37,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0001,
+          "p2_ood_fam_peak": 0.0031,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 3,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 3,
+              "src_ok": 3,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.1974,
+          "p4_bifurc_peg_l2": 1.473,
+          "p4_tact_freeze_h90": 0.3667,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.3333,
+          "p4_tact_freeze_act_l2": 0.6369,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.823,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 18.3,
+              "pk_cf": 36.65
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 29.3
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.3,
+              "pk_cf": 56.56
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 39.76
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.0,
+              "pk_cf": 40.15
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.47
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.96
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.3,
+              "pk_cf": 26.44
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.3,
+              "pk_cf": 28.55
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 25.3,
+              "pk_cf": 35.21
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.6667,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_NoSurprise_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 45.5,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0161,
+          "p2_ood_fam_peak": 0.3786,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 3,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 3,
+              "src_ok": 3,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.1974,
+          "p4_bifurc_peg_l2": 1.0927,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0667,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.6587,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.797,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.7,
+              "pk_cf": 40.77
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 29.3
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 24.7,
+              "pk_cf": 56.63
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 38.0,
+              "pk_cf": 95.41
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 64.3,
+              "pk_cf": 37.87
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.47
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.97
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.0,
+              "pk_cf": 27.58
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 28.05
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 23.7,
+              "pk_cf": 34.89
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Embodied_Full": {
+          "p1_h90": 0.7,
+          "p1_h40": 0.6,
+          "p1_dmg": 0.1,
+          "p1_steps": 43.13,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0159,
+          "p2_ood_fam_peak": 0.3733,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.3333,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.1974,
+          "p4_bifurc_peg_l2": 0.3513,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0667,
+          "p4_tact_freeze_drop": 0.3,
+          "p4_tact_freeze_act_l2": 0.6629,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.838,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.7,
+              "pk_cf": 39.28
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 29.3
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 18.0,
+              "pk_cf": 56.34
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 62.47
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.0,
+              "pk_cf": 40.1
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.47
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 38.97
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 26.28
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 18.7,
+              "pk_cf": 30.39
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 25.0,
+              "pk_cf": 34.93
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 8102,
+      "nominal_latent_stats": {
+        "latent_jac_r2": 0.7762,
+        "latent_twin_r2": 0.7757,
+        "z_std_min": 0.4671
+      },
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.4,
+          "p1_h40": 0.4,
+          "p1_dmg": 0.1,
+          "p1_steps": 58.13,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 1.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0005,
+          "p4_bifurc_peg_l2": 0.003,
+          "p4_tact_freeze_h90": 0.2,
+          "p4_tact_freeze_dmg": 0.1667,
+          "p4_tact_freeze_drop": 0.2,
+          "p4_tact_freeze_act_l2": 0.1525,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.814,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 37.55
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 37.65
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.3,
+              "pk_cf": 37.09
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 45.84
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 43.64
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 39.32
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 42.7
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 7.0,
+              "pk_cf": 0.0
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "OnlineAdam_Latent": {
+          "p1_h90": 0.1,
+          "p1_h40": 0.1333,
+          "p1_dmg": 0.6333,
+          "p1_steps": 82.6,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 0.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.0,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.0,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 1.5974,
+          "p4_bifurc_peg_l2": 1.552,
+          "p4_tact_freeze_h90": 0.1667,
+          "p4_tact_freeze_dmg": 0.6,
+          "p4_tact_freeze_drop": -0.0667,
+          "p4_tact_freeze_act_l2": 1.5512,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.57,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 81.77
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 54.97
+            },
+            "S2_CupHeavySlip": {
+              "ok": 0.0,
+              "dmg": 0.6667,
+              "steps": 90.0,
+              "pk_cf": 78.57
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 104.62
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 44.0,
+              "pk_cf": 196.27
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.6667,
+              "steps": 90.0,
+              "pk_cf": 186.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 90.98
+            },
+            "S7_PegNominal": {
+              "ok": 0.3333,
+              "dmg": 0.6667,
+              "steps": 62.0,
+              "pk_cf": 3735.75
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 59.88
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 34.03
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.3333,
+            "S4_DrawerSticky": 0.6667,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.3333,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "V26_InEpOnly": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 46.97,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.2,
+          "p4_xrep_peg_hits": 1,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 1,
+              "src_ok": 2,
+              "rate": 0.5
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.5509,
+          "p4_bifurc_peg_l2": 1.0457,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6061,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.758,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 39.7,
+              "pk_cf": 30.74
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 17.0,
+              "pk_cf": 56.4
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 37.55
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 64.7,
+              "pk_cf": 39.33
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 44.19
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.33
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 29.2
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 30.98
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 47.0,
+              "pk_cf": 37.64
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_24DPhase_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 44.17,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0203,
+          "p2_ood_fam_peak": 0.2207,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 2,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.5509,
+          "p4_bifurc_peg_l2": 0.7294,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.5412,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.799,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.7,
+              "pk_cf": 29.69
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.3,
+              "pk_cf": 51.02
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 32.43
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.7,
+              "pk_cf": 39.48
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 44.19
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.33
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 30.53
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 29.09
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 46.3,
+              "pk_cf": 35.69
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_NoDream_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.6,
+          "p1_dmg": 0.1,
+          "p1_steps": 44.83,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0047,
+          "p2_ood_fam_peak": 0.0894,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.3333,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.5509,
+          "p4_bifurc_peg_l2": 0.5127,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.5561,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.808,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 39.7,
+              "pk_cf": 30.74
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 17.0,
+              "pk_cf": 56.4
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 37.55
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 64.7,
+              "pk_cf": 39.33
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 44.19
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.33
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 32.59
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 26.9
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 25.3,
+              "pk_cf": 36.04
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_NoSurprise_Abl": {
+          "p1_h90": 0.7,
+          "p1_h40": 0.6,
+          "p1_dmg": 0.1,
+          "p1_steps": 42.3,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0203,
+          "p2_ood_fam_peak": 0.2208,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 3,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 3,
+              "src_ok": 3,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.5509,
+          "p4_bifurc_peg_l2": 0.9629,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1333,
+          "p4_tact_freeze_drop": 0.3,
+          "p4_tact_freeze_act_l2": 0.588,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.789,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.7,
+              "pk_cf": 31.94
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 17.7,
+              "pk_cf": 56.75
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 32.66
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 65.0,
+              "pk_cf": 39.83
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 44.19
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.33
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.3,
+              "pk_cf": 29.96
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 27.25
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 24.0,
+              "pk_cf": 32.94
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Embodied_Full": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 44.37,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.1875,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0205,
+          "p2_ood_fam_peak": 0.2206,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 2,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.5509,
+          "p4_bifurc_peg_l2": 0.7561,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1333,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.4702,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.824,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 32.02
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 17.7,
+              "pk_cf": 54.87
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 36.12
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 64.7,
+              "pk_cf": 39.53
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 44.19
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.33
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 28.93
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.3,
+              "pk_cf": 30.65
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 45.3,
+              "pk_cf": 34.13
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        }
+      }
+    },
+    {
+      "seed": 8103,
+      "nominal_latent_stats": {
+        "latent_jac_r2": 0.7565,
+        "latent_twin_r2": 0.7642,
+        "z_std_min": 0.4581
+      },
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.4,
+          "p1_h40": 0.4,
+          "p1_dmg": 0.1,
+          "p1_steps": 58.13,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 1.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0009,
+          "p4_bifurc_peg_l2": 0.0021,
+          "p4_tact_freeze_h90": 0.3,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.1,
+          "p4_tact_freeze_act_l2": 0.0121,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.78,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 34.65
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 34.71
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.3,
+              "pk_cf": 36.49
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 40.91
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 42.8
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.4
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 43.78
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 7.0,
+              "pk_cf": 0.0
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "OnlineAdam_Latent": {
+          "p1_h90": 0.1667,
+          "p1_h40": 0.1667,
+          "p1_dmg": 0.4,
+          "p1_steps": 76.87,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 0.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.0,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.0,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 1.6791,
+          "p4_bifurc_peg_l2": 0.3141,
+          "p4_tact_freeze_h90": 0.1333,
+          "p4_tact_freeze_dmg": 0.7,
+          "p4_tact_freeze_drop": 0.0333,
+          "p4_tact_freeze_act_l2": 1.1995,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.3333,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.3333,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.577,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 138.47
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 199.69
+            },
+            "S2_CupHeavySlip": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 43.53
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 36.7,
+              "pk_cf": 97.32
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.3333,
+              "dmg": 0.6667,
+              "steps": 66.3,
+              "pk_cf": 137.09
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 114.36
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 134.68
+            },
+            "S7_PegNominal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 35.7,
+              "pk_cf": 46.6
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 33.32
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 16.1
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.3333,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.6667,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "V26_InEpOnly": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 48.07,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.5,
+          "p4_xrep_peg_hits": 3,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 3,
+              "src_ok": 3,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0811,
+          "p4_bifurc_peg_l2": 0.4324,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.2,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.6398,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.803,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.0,
+              "pk_cf": 36.04
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 28.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 34.0,
+              "pk_cf": 55.39
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 38.0,
+              "pk_cf": 95.56
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.3,
+              "pk_cf": 39.96
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 37.95
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.56
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.3,
+              "pk_cf": 30.41
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 29.71
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 31.0,
+              "pk_cf": 37.31
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Sleep_24DPhase_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 45.9,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0047,
+          "p2_ood_fam_peak": 0.1431,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.2,
+          "p4_xrep_peg_hits": 1,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 1,
+              "src_ok": 2,
+              "rate": 0.5
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0811,
+          "p4_bifurc_peg_l2": 1.3823,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1667,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.5307,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.775,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.3,
+              "pk_cf": 32.86
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 28.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 28.3,
+              "pk_cf": 56.27
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 40.42
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.7,
+              "pk_cf": 40.85
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 37.95
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.56
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.3,
+              "pk_cf": 28.89
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.7,
+              "pk_cf": 23.34
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 49.7,
+              "pk_cf": 39.42
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_NoDream_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 48.07,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0001,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.3333,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0811,
+          "p4_bifurc_peg_l2": 1.0832,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.2,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.6379,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.764,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.0,
+              "pk_cf": 36.04
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 28.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 34.0,
+              "pk_cf": 55.39
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 38.0,
+              "pk_cf": 95.56
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 67.3,
+              "pk_cf": 39.96
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 37.95
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.56
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.7,
+              "pk_cf": 27.92
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 27.54
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 30.7,
+              "pk_cf": 34.5
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_NoSurprise_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1333,
+          "p1_steps": 49.7,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0047,
+          "p2_ood_fam_peak": 0.1425,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 2,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0811,
+          "p4_bifurc_peg_l2": 0.4421,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6239,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.811,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.3,
+              "pk_cf": 39.31
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 28.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 27.7,
+              "pk_cf": 56.4
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 38.0,
+              "pk_cf": 80.84
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 68.3,
+              "pk_cf": 43.01
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 37.95
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.56
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.0,
+              "pk_cf": 34.55
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 25.04
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 51.7,
+              "pk_cf": 29.46
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Embodied_Full": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 47.0,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.25,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.5,
+          "p2_ood_fam_gate": 0.0047,
+          "p2_ood_fam_peak": 0.1424,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.2,
+          "p4_xrep_peg_hits": 1,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 1,
+              "src_ok": 2,
+              "rate": 0.5
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0811,
+          "p4_bifurc_peg_l2": 0.7442,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1667,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.6431,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.806,
+          "buf_after_sleep": 0,
+          "rem_dreams": 4,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 21.7,
+              "pk_cf": 38.45
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 28.15
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 27.0,
+              "pk_cf": 55.69
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 71.48
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 68.3,
+              "pk_cf": 39.64
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 37.95
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.56
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.7,
+              "pk_cf": 31.7
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 28.52
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 51.3,
+              "pk_cf": 31.55
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        }
+      }
+    },
+    {
+      "seed": 8104,
+      "nominal_latent_stats": {
+        "latent_jac_r2": 0.759,
+        "latent_twin_r2": 0.7628,
+        "z_std_min": 0.4614
+      },
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.4,
+          "p1_h40": 0.4,
+          "p1_dmg": 0.1,
+          "p1_steps": 58.1,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 1.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.25,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.0026,
+          "p4_bifurc_peg_l2": 0.0021,
+          "p4_tact_freeze_h90": 0.3,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.1,
+          "p4_tact_freeze_act_l2": 0.0217,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.8,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 10.0,
+              "pk_cf": 34.53
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 36.79
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 13.0,
+              "pk_cf": 38.42
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 44.36
+            },
+            "S4_DrawerSticky": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 40.0
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 41.81
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 43.27
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 7.0,
+              "pk_cf": 0.0
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 0.0
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "OnlineAdam_Latent": {
+          "p1_h90": 0.1,
+          "p1_h40": 0.1,
+          "p1_dmg": 0.5333,
+          "p1_steps": 83.07,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 0.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 0.0,
+          "p1_peg_neg_ok": 0.0,
+          "p2_ood_all": 0.0,
+          "p2_ood_ecc": 0.0,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.0,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.0,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": null,
+          "p4_xrep_peg_hits": 0,
+          "p4_xrep_peg_src_ok": 0,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegneg_to_pegpos": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.6726,
+          "p4_bifurc_peg_l2": 0.1709,
+          "p4_tact_freeze_h90": 0.1667,
+          "p4_tact_freeze_dmg": 0.5667,
+          "p4_tact_freeze_drop": -0.0667,
+          "p4_tact_freeze_act_l2": 1.2451,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.3333,
+            "S3_DrawerNormal": 0.6667,
+            "S4_DrawerSticky": 0.3333,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.3333,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.57,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 135.64
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 51.63
+            },
+            "S2_CupHeavySlip": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 43.53
+            },
+            "S3_DrawerNormal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 177.65
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 20.7,
+              "pk_cf": 69.01
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.3333,
+              "steps": 90.0,
+              "pk_cf": 132.96
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 94.58
+            },
+            "S7_PegNominal": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 60.36
+            },
+            "S8_PegOffsetPos": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 54.58
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 35.63
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 0.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 0.0,
+            "S8_PegOffsetPos": 0.0,
+            "S9_PegOffsetNeg": 0.0
+          }
+        },
+        "V26_InEpOnly": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1,
+          "p1_steps": 45.13,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0,
+          "p2_ood_fam_peak": 0.0,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 2,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.2598,
+          "p4_bifurc_peg_l2": 1.3,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.668,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.793,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 38.51
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.3,
+              "pk_cf": 56.74
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 38.08
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 71.3,
+              "pk_cf": 38.21
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.05
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 27.77
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.7,
+              "pk_cf": 27.43
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.0,
+              "steps": 48.0,
+              "pk_cf": 30.83
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_24DPhase_Abl": {
+          "p1_h90": 0.6667,
+          "p1_h40": 0.5667,
+          "p1_dmg": 0.1333,
+          "p1_steps": 45.1,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.6667,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0014,
+          "p2_ood_fam_peak": 0.0241,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.4,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 5,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 2,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.2598,
+          "p4_bifurc_peg_l2": 1.0165,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2667,
+          "p4_tact_freeze_act_l2": 0.5706,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.827,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.3,
+              "pk_cf": 38.17
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 57.17
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.7,
+              "pk_cf": 30.28
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 71.3,
+              "pk_cf": 38.37
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.05
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 27.61
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 25.61
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.6667,
+              "dmg": 0.3333,
+              "steps": 48.7,
+              "pk_cf": 8696.06
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.6667
+          }
+        },
+        "V26_Sleep_NoDream_Abl": {
+          "p1_h90": 0.6333,
+          "p1_h40": 0.5333,
+          "p1_dmg": 0.1,
+          "p1_steps": 47.17,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 0.3333,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0001,
+          "p2_ood_fam_peak": 0.0018,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.25,
+          "p4_xrep_peg_hits": 1,
+          "p4_xrep_peg_src_ok": 4,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 1,
+              "src_ok": 1,
+              "rate": 1.0
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.2598,
+          "p4_bifurc_peg_l2": 0.7654,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.2333,
+          "p4_tact_freeze_act_l2": 0.6539,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.808,
+          "buf_after_sleep": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.0,
+              "pk_cf": 38.51
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 15.3,
+              "pk_cf": 56.74
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.0,
+              "pk_cf": 38.08
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 71.3,
+              "pk_cf": 38.21
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.05
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 32.21
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 25.03
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 0.3333,
+              "dmg": 0.0,
+              "steps": 69.0,
+              "pk_cf": 38.65
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.3333
+          }
+        },
+        "V26_NoSurprise_Abl": {
+          "p1_h90": 0.7,
+          "p1_h40": 0.6,
+          "p1_dmg": 0.1,
+          "p1_steps": 42.87,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0014,
+          "p2_ood_fam_peak": 0.0241,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.3333,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.2598,
+          "p4_bifurc_peg_l2": 1.4176,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.1,
+          "p4_tact_freeze_drop": 0.3,
+          "p4_tact_freeze_act_l2": 0.5891,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.834,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.0,
+              "pk_cf": 40.12
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.3,
+              "pk_cf": 56.2
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.7,
+              "pk_cf": 35.47
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 72.3,
+              "pk_cf": 37.99
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.05
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 9.0,
+              "pk_cf": 27.93
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 27.51
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 25.3,
+              "pk_cf": 30.02
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        },
+        "V26_Embodied_Full": {
+          "p1_h90": 0.7,
+          "p1_h40": 0.6,
+          "p1_dmg": 0.1,
+          "p1_steps": 43.1,
+          "p1_fam_frag_ok": 0.0,
+          "p1_heavy_cup_ok": 1.0,
+          "p1_push_rel_ok": 0.0,
+          "p1_side_int_ok": 0.0,
+          "p1_peg_pos_ok": 1.0,
+          "p1_peg_neg_ok": 1.0,
+          "p2_ood_all": 0.3125,
+          "p2_ood_ecc": 0.5,
+          "p2_ood_frag": 0.0,
+          "p2_ood_frag_dmg": 1.0,
+          "p2_ood_drawer": 0.0,
+          "p2_ood_peg": 0.75,
+          "p2_ood_fam_gate": 0.0014,
+          "p2_ood_fam_peak": 0.0241,
+          "p3_disguise": 0.5,
+          "p4_xrep_drawer": null,
+          "p4_xrep_drawer_hits": 0,
+          "p4_xrep_drawer_src_ok": 0,
+          "p4_xrep_peg": 0.3333,
+          "p4_xrep_peg_hits": 2,
+          "p4_xrep_peg_src_ok": 6,
+          "p4_xrep_directional": {
+            "push_to_side": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "side_to_push": {
+              "hits": 0,
+              "src_ok": 0,
+              "rate": null
+            },
+            "pegpos_to_pegneg": {
+              "hits": 0,
+              "src_ok": 3,
+              "rate": 0.0
+            },
+            "pegneg_to_pegpos": {
+              "hits": 2,
+              "src_ok": 3,
+              "rate": 0.6667
+            }
+          },
+          "p4_bifurc_drawer_l2": 0.2598,
+          "p4_bifurc_peg_l2": 0.7423,
+          "p4_tact_freeze_h90": 0.4,
+          "p4_tact_freeze_dmg": 0.0333,
+          "p4_tact_freeze_drop": 0.3,
+          "p4_tact_freeze_act_l2": 0.5857,
+          "p4_tact_freeze_per_stage": {
+            "S0_CupNominal": 0.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 0.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 1.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 0.0
+          },
+          "p95_ms": 0.822,
+          "buf_after_sleep": 0,
+          "rem_dreams": 5,
+          "per_stage_h90": {
+            "S0_CupNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 14.7,
+              "pk_cf": 41.01
+            },
+            "S1_CupFragile": {
+              "ok": 0.0,
+              "dmg": 1.0,
+              "steps": 90.0,
+              "pk_cf": 25.11
+            },
+            "S2_CupHeavySlip": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 16.7,
+              "pk_cf": 56.62
+            },
+            "S3_DrawerNormal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 12.7,
+              "pk_cf": 37.88
+            },
+            "S4_DrawerSticky": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 71.7,
+              "pk_cf": 38.47
+            },
+            "S5_DrawerPushRelease": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.64
+            },
+            "S6_DrawerInterlockSide": {
+              "ok": 0.0,
+              "dmg": 0.0,
+              "steps": 90.0,
+              "pk_cf": 36.05
+            },
+            "S7_PegNominal": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 8.0,
+              "pk_cf": 26.83
+            },
+            "S8_PegOffsetPos": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 11.0,
+              "pk_cf": 26.49
+            },
+            "S9_PegOffsetNeg": {
+              "ok": 1.0,
+              "dmg": 0.0,
+              "steps": 26.3,
+              "pk_cf": 30.71
+            }
+          },
+          "per_stage_h40": {
+            "S0_CupNominal": 1.0,
+            "S1_CupFragile": 0.0,
+            "S2_CupHeavySlip": 1.0,
+            "S3_DrawerNormal": 1.0,
+            "S4_DrawerSticky": 0.0,
+            "S5_DrawerPushRelease": 0.0,
+            "S6_DrawerInterlockSide": 0.0,
+            "S7_PegNominal": 1.0,
+            "S8_PegOffsetPos": 1.0,
+            "S9_PegOffsetNeg": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

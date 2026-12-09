@@ -1,0 +1,223 @@
+{
+  "format": "sha256-manifest-v1",
+  "checkpoint_count": 46,
+  "json_count": 8,
+  "files": {
+    "results/developmental_v3/phase6a_bis/v3b_benchmark_results.json": {
+      "sha256": "bec012f746952c413d8b84ac0a9901e07b62861c4ffd6d61d4c176d3e8deaf41",
+      "bytes": 193543
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_DevGrow_DepthStack.pt": {
+      "sha256": "866fb3de2fd932491a345cc01e68f92917a0fa8badc2aec97e2a4f3d233eaa45",
+      "bytes": 14813
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_DevGrow_Hybrid.pt": {
+      "sha256": "317d8c5b1e9902b12311de51cfc509395d6777b708151e5f8d87e85c7ca091b5",
+      "bytes": 14861
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_DevGrow_Hybrid_NoStiff.pt": {
+      "sha256": "bb022169ab1f8aff1c2897012513bf225dd10131ce524749085c5b9e49153457",
+      "bytes": 15021
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_DevGrow_WidthMitosis.pt": {
+      "sha256": "6a1b656ab483b40a5a0f27523688bb6ee57aba8310acfadfbad05ebdb68f31d9",
+      "bytes": 14917
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_Fixed_Dense_Day0.pt": {
+      "sha256": "99401e03954c5b0921a10500ca5e1635ebf514f7f3dcd3fa72f679157c074461",
+      "bytes": 14133
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_Fixed_Expanded_Day0.pt": {
+      "sha256": "86a623ba5298d701232619765b232311705f4336f90c32a385d36586cdb71547",
+      "bytes": 14257
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9200_Fixed_Infant.pt": {
+      "sha256": "d067f957484fcb29e9c29d79bc28edb3c5226910ae8e929352a7c17e681cbefa",
+      "bytes": 8293
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_DevGrow_DepthStack.pt": {
+      "sha256": "cd45453d41fb37a9776278344dbf501da0a2d650133a5cb31a2006db434a33c5",
+      "bytes": 14813
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_DevGrow_Hybrid.pt": {
+      "sha256": "7785c1982b3236274b6a21e35fa12de41874e760021a7daa049e2851d4dcaaa3",
+      "bytes": 14861
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_DevGrow_Hybrid_NoStiff.pt": {
+      "sha256": "4de4a0ac4d1197d81396c2d6e90ef900ed7faa6fb53001d17766cc86fcc478f4",
+      "bytes": 15021
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_DevGrow_WidthMitosis.pt": {
+      "sha256": "581d6e6ed0cd8bdf3533da188dec9119183d0f4e64d52a9e30b770429e6c2da2",
+      "bytes": 14917
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_Fixed_Dense_Day0.pt": {
+      "sha256": "9b93e284d854bcd8c2a3a3af13b584de1fd3b750f5d821def11ab91858ef1c53",
+      "bytes": 14133
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_Fixed_Expanded_Day0.pt": {
+      "sha256": "51dd55c7e971a9f457973310d07b28993657e3523fc7287679da7fc68a3b51c7",
+      "bytes": 14257
+    },
+    "results/developmental_v3/phase6a_bis/v3b_s9300_Fixed_Infant.pt": {
+      "sha256": "88e9a06ecd6fc5526cbb68fd4dfa69a1d72f210b3206981877b89f8384f4a244",
+      "bytes": 8293
+    },
+    "results/developmental_v3/phase6a_bis/v3b_training_provenance.json": {
+      "sha256": "3673050559476c8d025d1d7b2d367ec75282f04074ffccd0e602150d6bc3a3ac",
+      "bytes": 74167
+    },
+    "results/developmental_v3/phase6d/v3_6d1_benchmark_results.json": {
+      "sha256": "d7ea073c75a69f90b2632d8943209e18c593da63c2c0ba64c9091e7bd127a646",
+      "bytes": 348292
+    },
+    "results/developmental_v3/phase6d/v3_6d1_world_model.pt": {
+      "sha256": "9f4983f988e07fa14e296308e83935c664c510f5d2ffcb98f5b3b25687a7e29a",
+      "bytes": 131333
+    },
+    "results/developmental_v3/phase6d/v3_6d2_benchmark_results.json": {
+      "sha256": "b1d68deb4f3c2a2c5f6f6f798d1d4eec255e6c416725dba4c9368e7646e5aefc",
+      "bytes": 252146
+    },
+    "results/developmental_v3/phase6d/v3_6d2_training_provenance.json": {
+      "sha256": "7a7ada3a364cadcbc7992cbb466c00607586bf6ff7a30040c386307baf04d20a",
+      "bytes": 27040
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Fixed_Expanded_Day0_seed9600.pt": {
+      "sha256": "eba30cc2d19b0e8308e35af1c3a94ece6b574fa6ca400ca655dc2493a4cc560f",
+      "bytes": 13181
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Fixed_Expanded_Day0_seed9700.pt": {
+      "sha256": "14299ee6765706bbd55c4a139a19b73f03d462d9e3471513d13266c6949f92a3",
+      "bytes": 13181
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_postprune_seed9600.pt": {
+      "sha256": "d8640d962b65cca993135c1f8ce8680e49dd1963392cfff3b760be53e1b35231",
+      "bytes": 14289
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_postprune_seed9700.pt": {
+      "sha256": "b5a6239ef844764ddb2a93e84e4efe041a8a0effcf634b73a630b21a21ad42b2",
+      "bytes": 14289
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_preprune_seed9600.pt": {
+      "sha256": "81c092c797b6deb7cd89b93cb02fa354705887617d5aac9ab333dec0ccb365e3",
+      "bytes": 15997
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_preprune_seed9700.pt": {
+      "sha256": "2b02869a05c301474430f4510278edcbe56f250b303f668c44e084759143bdd5",
+      "bytes": 15997
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_seed9600.pt": {
+      "sha256": "993d5832ad5baaf56203d23140852b46a65e879bdafbd8d0b5203aaaf8d05c3d",
+      "bytes": 14281
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_seed9700.pt": {
+      "sha256": "32c8630b163233e03f67e2891daed5537a37a672298da81cb5d0bb2f2dcf432e",
+      "bytes": 14281
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_postprune_seed9600.pt": {
+      "sha256": "28af32feaae36942c0871f97b0ef8d6018f65d43b37e36302674a927eaa406d7",
+      "bytes": 13977
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_postprune_seed9700.pt": {
+      "sha256": "e3521afd876dcdd0731be6731158ae8d9d2773448b306a22be3cbf514dc98fb2",
+      "bytes": 13977
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_preprune_seed9600.pt": {
+      "sha256": "6aaed2c488b18fb1cf19ef8375e3a96cebaad013a17c729a8f49af139dd4dd57",
+      "bytes": 15813
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_preprune_seed9700.pt": {
+      "sha256": "6ab9a1266fe3ecf2ee1f3a63e09cf347750a43fd6df8b3db4f5111475bdab7d3",
+      "bytes": 15813
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_seed9600.pt": {
+      "sha256": "4dc8300268b4a71f1ddbf14085471729b7105810151e88a759c8a2fff64faf0e",
+      "bytes": 13905
+    },
+    "results/developmental_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_seed9700.pt": {
+      "sha256": "24cc34ae31e2ba128840b1d722c553ec79e922a33a3cca3fbe434a4b6d14bc1c",
+      "bytes": 13905
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NaiveRandomGraft_day1_seed9600.pt": {
+      "sha256": "c06fb1abcdbf10d4e20a1ca1a1685fcb8816d887552385ed8a5f2d0ceb96bcac",
+      "bytes": 14309
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NaiveRandomGraft_day1_seed9700.pt": {
+      "sha256": "d36330c53c2d1fcdc9022907d9951aa63fe372b4cad6d573a6e1162ac6dad196",
+      "bytes": 14309
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NaiveRandomGraft_seed9600.pt": {
+      "sha256": "24d08c4023f515d83083ff5b8fd01b51a25427be802d02ab3dfe1fec76bd8323",
+      "bytes": 14273
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NaiveRandomGraft_seed9700.pt": {
+      "sha256": "0eb50e0404849d5f1f0d9a25cb659838e357fa228dc751202da23816b2cd74f4",
+      "bytes": 14273
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_day1_seed9600.pt": {
+      "sha256": "c1df3cd3cd9cc49cc0decfb5246d958aad02a6f4dbeaa71876848d235ffbdcd3",
+      "bytes": 13389
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_day1_seed9700.pt": {
+      "sha256": "ea117470b4584a4f7e29e4478d969d09c44eb56e060793f5b446396c951b920e",
+      "bytes": 13389
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_seed9600.pt": {
+      "sha256": "83fe2d579c12227c674dd2ae5705cb69e905ff1e664bed613731689fc72f1bb0",
+      "bytes": 13097
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_seed9700.pt": {
+      "sha256": "89a2d37d9b346a5bdaed8482968db1754114f1eaa642a63e7214fe165453886f",
+      "bytes": 13097
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_day1_seed9600.pt": {
+      "sha256": "bc568fd2af122752ccb3914e1c0a5344e3dbf86515f1c73b3712e10dace6aa0c",
+      "bytes": 14641
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_day1_seed9700.pt": {
+      "sha256": "ee6b46ebf878f8a5f7f82caaf801363c12c7a8d5f5ee5330ab91ce2b4fa0396c",
+      "bytes": 14641
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_seed9600.pt": {
+      "sha256": "6b6c0d2105ce14e95e913ed7e2fbf33720e0187d379b4e324ab7068e53fb1b98",
+      "bytes": 14605
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_seed9700.pt": {
+      "sha256": "3860d70c18887949da7f9407067cb22f6b466398bc3768d27a5c68d9e9d10071",
+      "bytes": 14605
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_SleepGraft_Reg_day1_seed9600.pt": {
+      "sha256": "920843e1eb3188ce73579e11b819d1d080b0f888629d0ea2f8abb5cfa0b78e04",
+      "bytes": 14269
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_SleepGraft_Reg_day1_seed9700.pt": {
+      "sha256": "5d26c0e7c8f93ccb260ff1514022f2d2bdb3f8c70835844786920a043bfc7c5f",
+      "bytes": 14269
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_SleepGraft_Reg_seed9600.pt": {
+      "sha256": "1b8b6508bdf68a0a02d245e7cbf9f0711ee3b60bf1eb2827829e7fb0a9447645",
+      "bytes": 14233
+    },
+    "results/developmental_v3/phase6d/v3_6d2b_SleepGraft_Reg_seed9700.pt": {
+      "sha256": "6cbc728a95fe336bcad0e5fd5637c9bc362c6c0e01976d5f76e39495c0c7d5d9",
+      "bytes": 14233
+    },
+    "results/embodied_v2/v23_dexterous_benchmark_results.json": {
+      "sha256": "98298ab81a79d868661ffeffc1c3d33365f6a2ff42b65c23b7682225c60daf59",
+      "bytes": 93764
+    },
+    "results/embodied_v2/v26_dexterous_benchmark_results.json": {
+      "sha256": "d3c26937fcfff777d70132f69e09723eb770374b28ab0725acc6c60c592ffcba",
+      "bytes": 160141
+    },
+    "results/embodied_v2/v26_recurrent_neuromod.pt": {
+      "sha256": "acf3078faf22ff35cac2a5cb32043b29965931fb84880aa405c1a6687cb7eaef",
+      "bytes": 12436
+    },
+    "results/embodied_v2/v26_recurrent_neuromod_provenance.json": {
+      "sha256": "e0ec2c6652493b7431f3996ca994e9bd60e50ddb45962eec5c8760159eef13c8",
+      "bytes": 2485
+    }
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lifelong-plasticity-adapt"
+version = "0.1.0"
+description = "Coordinate-equivariant fast-weight plasticity, self-supervised local Jacobians, mechanical impedance surprise, and zero-cache parametric Wake-Sleep REM consolidation in coupled 3-DoF MuJoCo contact"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "mujoco>=4.0.0",
+    "numpy>=2.0.0",
+    "scipy>=1.11.0",
+    "torch>=2.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "matplotlib>=3.8.0",
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,817 @@
+{
+  "train_seeds": [
+    9600,
+    9700
+  ],
+  "nominal_fit_threads": 1,
+  "exp_6d2a_arms": [
+    "Fixed_Expanded_Day0",
+    "Homeostasis_RawPrune",
+    "Homeostasis_DistilledPrune"
+  ],
+  "exp_6d2b_arms": [
+    "NoGraft_LegacyBody",
+    "Retrain_Scratch_NewBody",
+    "NaiveRandomGraft",
+    "SleepGraft_Reg"
+  ],
+  "per_seed": {
+    "9600": {
+      "nominal_fit_ledger": {
+        "nominal_fit_episodes": 102,
+        "nominal_fit_steps": 9180,
+        "wm_pretrain_episodes": 0,
+        "wm_pretrain_steps": 0,
+        "real_train_episodes": 0,
+        "real_train_steps": 0,
+        "real_eval_episodes": 0,
+        "real_eval_steps": 0,
+        "empty_hand_shadow_episodes": 0,
+        "empty_hand_shadow_steps": 0,
+        "shadow_max_external_contact_force_N": 0.0,
+        "uncounted_probe_episodes": 0,
+        "total_real_object_episodes": 102,
+        "total_all_sim_episodes": 102
+      },
+      "nominal_stats": {
+        "latent_jac_r2": 0.7613,
+        "latent_twin_r2": 0.7301,
+        "z_std_min": 0.4608
+      },
+      "exp_6d2a": {
+        "Fixed_Expanded_Day0": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 1.2238,
+            "succ": 4,
+            "dmg": 1
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 1832,
+              "best_fit": 1.4817,
+              "best_succ": 5,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1832,
+              "best_fit": 1.2058,
+              "best_succ": 4,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 1832,
+              "best_fit": 2.0412,
+              "best_succ": 7,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7647,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 52.19,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Fixed_Expanded_Day0_seed9600.pt"
+        },
+        "Homeostasis_RawPrune": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 0.8292,
+            "succ": 3,
+            "dmg": 2
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 440,
+              "best_fit": 1.453,
+              "best_succ": 5,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1252,
+              "best_fit": 1.7482,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 2420,
+              "best_fit": 1.7586,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7622,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [
+            {
+              "event": "sleep_grow_1",
+              "to": "(2,7,6)",
+              "params": 1252,
+              "open_loop_max_delta": 0.0,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_grow_2",
+              "to": "(4,7,10)",
+              "params": 2420,
+              "open_loop_max_delta": 1.1920928955078125e-07,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_prune_3",
+              "to": "(3,7,8)",
+              "params": 1832,
+              "raw_prune_open_loop_max_delta": 0.465276,
+              "raw_prune_action_max_delta": 0.45475,
+              "raw_prune_action_p99_delta": 0.431761,
+              "raw_prune_action_mean_delta": 0.07851,
+              "post_distill_open_loop_max_delta": 0.465276,
+              "post_distill_action_max_delta": 0.45475,
+              "post_distill_action_p99_delta": 0.431761,
+              "post_distill_action_mean_delta": 0.07851,
+              "merged_branches": "(0,2)",
+              "kept_slow_units": 8,
+              "extra_probe_episodes": 0
+            }
+          ],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 51.72,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_seed9600.pt"
+        },
+        "Homeostasis_DistilledPrune": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 0.8292,
+            "succ": 3,
+            "dmg": 2
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 440,
+              "best_fit": 1.453,
+              "best_succ": 5,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1252,
+              "best_fit": 1.7482,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 2420,
+              "best_fit": 1.7586,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7587,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [
+            {
+              "event": "sleep_grow_1",
+              "to": "(2,7,6)",
+              "params": 1252,
+              "open_loop_max_delta": 0.0,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_grow_2",
+              "to": "(4,7,10)",
+              "params": 2420,
+              "open_loop_max_delta": 1.1920928955078125e-07,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_prune_3",
+              "to": "(3,7,8)",
+              "params": 1832,
+              "raw_prune_open_loop_max_delta": 0.465276,
+              "raw_prune_action_max_delta": 0.45475,
+              "raw_prune_action_p99_delta": 0.431761,
+              "raw_prune_action_mean_delta": 0.07851,
+              "post_distill_open_loop_max_delta": 0.023347,
+              "post_distill_action_max_delta": 0.014419,
+              "post_distill_action_p99_delta": 0.013661,
+              "post_distill_action_mean_delta": 0.005316,
+              "merged_branches": "(0,2)",
+              "kept_slow_units": 8,
+              "extra_probe_episodes": 0
+            }
+          ],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 84.65,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_seed9600.pt"
+        }
+      },
+      "exp_6d2b": {
+        "NoGraft_LegacyBody": {
+          "final_params": 1832,
+          "day1_open_loop_delta": 0.0,
+          "init_eval": {
+            "fit": 1.4758,
+            "succ": 5,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 1.7547,
+            "best_succ": 6,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.0,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 47.97,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_day1_seed9600.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_seed9600.pt"
+        },
+        "Retrain_Scratch_NewBody": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 0.61438549,
+          "init_eval": {
+            "fit": 0.2682,
+            "succ": 2,
+            "dmg": 3
+          },
+          "era2_final": {
+            "best_fit": 1.5274,
+            "best_succ": 5,
+            "best_dmg": 0
+          },
+          "graft_reg_penalty_final": 0.03013,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 45.13,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_day1_seed9600.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_seed9600.pt"
+        },
+        "NaiveRandomGraft": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 1e-08,
+          "init_eval": {
+            "fit": 1.1592,
+            "succ": 4,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 1.7246,
+            "best_succ": 6,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.06512,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 43.71,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NaiveRandomGraft_day1_seed9600.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NaiveRandomGraft_seed9600.pt"
+        },
+        "SleepGraft_Reg": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 1e-08,
+          "init_eval": {
+            "fit": 1.7493,
+            "succ": 6,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 1.753,
+            "best_succ": 6,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.02865,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 49.71,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_SleepGraft_Reg_day1_seed9600.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_SleepGraft_Reg_seed9600.pt"
+        }
+      },
+      "seed_elapsed_s": 382.18
+    },
+    "9700": {
+      "nominal_fit_ledger": {
+        "nominal_fit_episodes": 102,
+        "nominal_fit_steps": 9180,
+        "wm_pretrain_episodes": 0,
+        "wm_pretrain_steps": 0,
+        "real_train_episodes": 0,
+        "real_train_steps": 0,
+        "real_eval_episodes": 0,
+        "real_eval_steps": 0,
+        "empty_hand_shadow_episodes": 0,
+        "empty_hand_shadow_steps": 0,
+        "shadow_max_external_contact_force_N": 0.0,
+        "uncounted_probe_episodes": 0,
+        "total_real_object_episodes": 102,
+        "total_all_sim_episodes": 102
+      },
+      "nominal_stats": {
+        "latent_jac_r2": 0.7598,
+        "latent_twin_r2": 0.7456,
+        "z_std_min": 0.4587
+      },
+      "exp_6d2a": {
+        "Fixed_Expanded_Day0": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 0.8654,
+            "succ": 3,
+            "dmg": 2
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 1832,
+              "best_fit": 1.748,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1832,
+              "best_fit": 1.7491,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 1832,
+              "best_fit": 1.7579,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7583,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 48.1,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Fixed_Expanded_Day0_seed9700.pt"
+        },
+        "Homeostasis_RawPrune": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 1.009,
+            "succ": 3,
+            "dmg": 1
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 440,
+              "best_fit": 1.4553,
+              "best_succ": 5,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1252,
+              "best_fit": 1.7568,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 2420,
+              "best_fit": 1.7648,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7566,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [
+            {
+              "event": "sleep_grow_1",
+              "to": "(2,7,6)",
+              "params": 1252,
+              "open_loop_max_delta": 0.0,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_grow_2",
+              "to": "(4,7,10)",
+              "params": 2420,
+              "open_loop_max_delta": 1.1920928955078125e-07,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_prune_3",
+              "to": "(3,7,8)",
+              "params": 1832,
+              "raw_prune_open_loop_max_delta": 0.247602,
+              "raw_prune_action_max_delta": 0.248492,
+              "raw_prune_action_p99_delta": 0.230573,
+              "raw_prune_action_mean_delta": 0.055956,
+              "post_distill_open_loop_max_delta": 0.247602,
+              "post_distill_action_max_delta": 0.248492,
+              "post_distill_action_p99_delta": 0.230573,
+              "post_distill_action_mean_delta": 0.055956,
+              "merged_branches": "(0,1)",
+              "kept_slow_units": 8,
+              "extra_probe_episodes": 0
+            }
+          ],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 51.22,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Homeostasis_RawPrune_seed9700.pt"
+        },
+        "Homeostasis_DistilledPrune": {
+          "final_params": 1832,
+          "init_eval": {
+            "fit": 1.009,
+            "succ": 3,
+            "dmg": 1
+          },
+          "stage_logs": [
+            {
+              "stage": 0,
+              "params": 440,
+              "best_fit": 1.4553,
+              "best_succ": 5,
+              "best_dmg": 1
+            },
+            {
+              "stage": 1,
+              "params": 1252,
+              "best_fit": 1.7568,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 2,
+              "params": 2420,
+              "best_fit": 1.7648,
+              "best_succ": 6,
+              "best_dmg": 1
+            },
+            {
+              "stage": 3,
+              "params": 1832,
+              "best_fit": 1.7571,
+              "best_succ": 6,
+              "best_dmg": 1
+            }
+          ],
+          "events": [
+            {
+              "event": "sleep_grow_1",
+              "to": "(2,7,6)",
+              "params": 1252,
+              "open_loop_max_delta": 0.0,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_grow_2",
+              "to": "(4,7,10)",
+              "params": 2420,
+              "open_loop_max_delta": 1.1920928955078125e-07,
+              "extra_probe_episodes": 0
+            },
+            {
+              "event": "sleep_prune_3",
+              "to": "(3,7,8)",
+              "params": 1832,
+              "raw_prune_open_loop_max_delta": 0.247602,
+              "raw_prune_action_max_delta": 0.248492,
+              "raw_prune_action_p99_delta": 0.230573,
+              "raw_prune_action_mean_delta": 0.055956,
+              "post_distill_open_loop_max_delta": 0.012551,
+              "post_distill_action_max_delta": 0.009706,
+              "post_distill_action_p99_delta": 0.009083,
+              "post_distill_action_mean_delta": 0.003035,
+              "merged_branches": "(0,1)",
+              "kept_slow_units": 8,
+              "extra_probe_episodes": 0
+            }
+          ],
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 3130,
+            "real_train_steps": 281700,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 3130,
+            "total_all_sim_episodes": 3130
+          },
+          "elapsed_s": 89.05,
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2a_Homeostasis_DistilledPrune_seed9700.pt"
+        }
+      },
+      "exp_6d2b": {
+        "NoGraft_LegacyBody": {
+          "final_params": 1832,
+          "day1_open_loop_delta": 0.0,
+          "init_eval": {
+            "fit": 1.1422,
+            "succ": 4,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 1.748,
+            "best_succ": 6,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.0,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 44.74,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_day1_seed9700.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NoGraft_LegacyBody_seed9700.pt"
+        },
+        "Retrain_Scratch_NewBody": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 0.44531339,
+          "init_eval": {
+            "fit": 0.5979,
+            "succ": 2,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 1.7537,
+            "best_succ": 6,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.04802,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 46.74,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_day1_seed9700.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_Retrain_Scratch_NewBody_seed9700.pt"
+        },
+        "NaiveRandomGraft": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 0.0,
+          "init_eval": {
+            "fit": 0.8683,
+            "succ": 3,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 2.3663,
+            "best_succ": 8,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.07113,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 44.95,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NaiveRandomGraft_day1_seed9700.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_NaiveRandomGraft_seed9700.pt"
+        },
+        "SleepGraft_Reg": {
+          "final_params": 2120,
+          "day1_open_loop_delta": 0.0,
+          "init_eval": {
+            "fit": 1.159,
+            "succ": 4,
+            "dmg": 1
+          },
+          "era2_final": {
+            "best_fit": 2.3228,
+            "best_succ": 8,
+            "best_dmg": 1
+          },
+          "graft_reg_penalty_final": 0.02518,
+          "ledger": {
+            "nominal_fit_episodes": 0,
+            "nominal_fit_steps": 0,
+            "wm_pretrain_episodes": 0,
+            "wm_pretrain_steps": 0,
+            "real_train_episodes": 2870,
+            "real_train_steps": 258300,
+            "real_eval_episodes": 0,
+            "real_eval_steps": 0,
+            "empty_hand_shadow_episodes": 0,
+            "empty_hand_shadow_steps": 0,
+            "shadow_max_external_contact_force_N": 0.0,
+            "uncounted_probe_episodes": 0,
+            "total_real_object_episodes": 2870,
+            "total_all_sim_episodes": 2870
+          },
+          "elapsed_s": 49.02,
+          "day1_checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_SleepGraft_Reg_day1_seed9700.pt",
+          "checkpoint": "results/developmental_plasticity_v3/phase6d/v3_6d2b_SleepGraft_Reg_seed9700.pt"
+        }
+      },
+      "seed_elapsed_s": 381.08
+    }
+  },
+  "global_cpu_rng_preserved": true,
+  "global_cuda_rng_preserved": true,
+  "total_elapsed_s": 763.26
+}

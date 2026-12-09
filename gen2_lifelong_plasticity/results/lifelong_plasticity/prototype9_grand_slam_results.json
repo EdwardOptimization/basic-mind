@@ -1,0 +1,4160 @@
+{
+  "benchmark": "Prototype9_SingleCheckpoint_GrandSlam_5Seed",
+  "seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104
+  ],
+  "init_clearance": 0.088,
+  "modulator_checkpoint": "results/lifelong_plasticity/prototype9_meta_modulator.pt",
+  "modulator_provenance": {
+    "tag": "Proto9_UniformVis_OutcomeES_Excl[load,comp]",
+    "train_seed": 9100,
+    "init_clearance": 0.088,
+    "n_worlds": 18,
+    "generations": 55,
+    "pop_size": 40,
+    "exclude_families": [
+      "load"
+    ],
+    "world_family_counts": {
+      "nominal": 3,
+      "motor": 3,
+      "rot_mix": 3,
+      "fragile": 6,
+      "heavy": 3
+    },
+    "world_specs_sha256": "da06870d537cdac5c979513a8db38e91193b8894e4d4a04e2c78b8418e05eb24",
+    "uniform_random_visuals_all_worlds": true,
+    "param_count": 351,
+    "uses_w_star": false,
+    "uses_class_labels": false,
+    "uses_env_waypoint": false,
+    "init_outcome_score": -0.6614,
+    "best_outcome_score": 0.3588,
+    "train_time_sec": 240.54,
+    "torch_version": "2.11.0+cu130",
+    "timestamp_utc": "2026-12-07T06:56:33.733468+00:00"
+  },
+  "total_time_sec": 446.03,
+  "summary": {
+    "FrozenSlowBase": {
+      "p1_h90_mean": 0.1,
+      "p1_h60_mean": 0.105,
+      "p2_frag_ok_mean": 0.0,
+      "p2_frag_cr_mean": 0.95,
+      "p2_frag_cf_mean": 9.621,
+      "p2_frag_imp5ms_mean": 0.254,
+      "p4_oof_all_mean": 0.0,
+      "p4_oof_lc_mean": 0.0,
+      "p4_oof_trig_mean": 0.0,
+      "p4_oof_rerr_min": 1.0,
+      "p4_ufr_ok_mean": 0.05,
+      "p4_ufr_cr_mean": 0.925,
+      "p4_ufr_cf_mean": 9.853,
+      "p4_ufr_imp5ms_mean": 0.3087,
+      "p5_disguise_mean": 0.0,
+      "p95_ms_mean": 0.07,
+      "fam_rerr_mean": 1.0,
+      "buf_after_sleep_max": 0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0
+    },
+    "OnlineAdam_LastLayer": {
+      "p1_h90_mean": 0.0,
+      "p1_h60_mean": 0.005,
+      "p2_frag_ok_mean": 0.0,
+      "p2_frag_cr_mean": 1.0,
+      "p2_frag_cf_mean": 18.822,
+      "p2_frag_imp5ms_mean": 0.4929,
+      "p4_oof_all_mean": 0.0083,
+      "p4_oof_lc_mean": 0.0167,
+      "p4_oof_trig_mean": 0.0,
+      "p4_oof_rerr_min": 1.0,
+      "p4_ufr_ok_mean": 0.0,
+      "p4_ufr_cr_mean": 1.0,
+      "p4_ufr_cf_mean": 18.135,
+      "p4_ufr_imp5ms_mean": 0.5969,
+      "p5_disguise_mean": 0.025,
+      "p95_ms_mean": 0.433,
+      "fam_rerr_mean": 1.0,
+      "buf_after_sleep_max": 0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0
+    },
+    "Proto9_InEpOnly": {
+      "p1_h90_mean": 0.89,
+      "p1_h60_mean": 0.005,
+      "p2_frag_ok_mean": 0.975,
+      "p2_frag_cr_mean": 0.025,
+      "p2_frag_cf_mean": 3.043,
+      "p2_frag_imp5ms_mean": 0.4159,
+      "p4_oof_all_mean": 0.8,
+      "p4_oof_lc_mean": 0.9167,
+      "p4_oof_trig_mean": 0.0,
+      "p4_oof_rerr_min": 1.0,
+      "p4_ufr_ok_mean": 0.925,
+      "p4_ufr_cr_mean": 0.025,
+      "p4_ufr_cf_mean": 2.969,
+      "p4_ufr_imp5ms_mean": 0.4858,
+      "p5_disguise_mean": 0.8,
+      "p95_ms_mean": 0.604,
+      "fam_rerr_mean": 1.0,
+      "buf_after_sleep_max": 0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0,
+      "p3a_h90_rot_mean": 0.89,
+      "p3a_h90_mean_drift_pp": 0.0,
+      "p3a_h90_paired_drift_pp": 0.0,
+      "p3a_h60_paired_drift_pp": 0.0,
+      "p3a_max_act_err_max": 0.05658,
+      "p3b_h90_rot_mean": 0.815,
+      "p3b_h90_mean_drift_pp": 7.5,
+      "p3b_h90_paired_drift_pp": 7.5,
+      "p3b_h60_rot_mean": 0.01,
+      "p3b_h60_mean_drift_pp": 0.5,
+      "p3b_h60_paired_drift_pp": 1.5
+    },
+    "Proto9_WakeSleep_NoDream_Abl": {
+      "p1_h90_mean": 0.905,
+      "p1_h60_mean": 0.15,
+      "p2_frag_ok_mean": 0.975,
+      "p2_frag_cr_mean": 0.025,
+      "p2_frag_cf_mean": 3.043,
+      "p2_frag_imp5ms_mean": 0.4159,
+      "p4_oof_all_mean": 0.8,
+      "p4_oof_lc_mean": 0.9167,
+      "p4_oof_trig_mean": 0.0,
+      "p4_oof_rerr_min": 0.9529,
+      "p4_ufr_ok_mean": 0.925,
+      "p4_ufr_cr_mean": 0.025,
+      "p4_ufr_cf_mean": 2.969,
+      "p4_ufr_imp5ms_mean": 0.4858,
+      "p5_disguise_mean": 0.8,
+      "p95_ms_mean": 0.632,
+      "fam_rerr_mean": 0.9805,
+      "buf_after_sleep_max": 0,
+      "sleep_cycles_mean": 3.0,
+      "rem_dreams_mean": 0.0
+    },
+    "Proto9_GrandSlam_Full": {
+      "p1_h90_mean": 0.915,
+      "p1_h60_mean": 0.535,
+      "p2_frag_ok_mean": 0.95,
+      "p2_frag_cr_mean": 0.0,
+      "p2_frag_cf_mean": 1.771,
+      "p2_frag_imp5ms_mean": 0.4022,
+      "p4_oof_all_mean": 0.8,
+      "p4_oof_lc_mean": 0.9167,
+      "p4_oof_trig_mean": 0.0,
+      "p4_oof_rerr_min": 0.7081,
+      "p4_ufr_ok_mean": 0.925,
+      "p4_ufr_cr_mean": 0.025,
+      "p4_ufr_cf_mean": 2.969,
+      "p4_ufr_imp5ms_mean": 0.4858,
+      "p5_disguise_mean": 0.7,
+      "p95_ms_mean": 0.668,
+      "fam_rerr_mean": 0.1251,
+      "buf_after_sleep_max": 0,
+      "sleep_cycles_mean": 3.0,
+      "rem_dreams_mean": 8.0,
+      "p3a_h90_rot_mean": 0.915,
+      "p3a_h90_mean_drift_pp": 0.0,
+      "p3a_h90_paired_drift_pp": 0.0,
+      "p3a_h60_paired_drift_pp": 0.0,
+      "p3a_max_act_err_max": 49.47,
+      "p3b_h90_rot_mean": 0.76,
+      "p3b_h90_mean_drift_pp": 15.5,
+      "p3b_h90_paired_drift_pp": 15.5,
+      "p3b_h60_rot_mean": 0.51,
+      "p3b_h60_mean_drift_pp": 2.5,
+      "p3b_h60_paired_drift_pp": 8.5
+    }
+  },
+  "gates": {
+    "G1_core_lines": 495,
+    "G1_core_lines_pass": true,
+    "G1_p95_ms": 0.668,
+    "G1_p95_pass": true,
+    "G1_buf_after_sleep_max": 0,
+    "G1_zero_cache_pass": true,
+    "G2_exact_rot_h90_paired_pp": 0.0,
+    "G2_exact_rot_h60_paired_pp": 0.0,
+    "G2_exact_rot_max_act_err": 49.47,
+    "G2_exact_rot_pass": true,
+    "G3_oof_all_pct": 80.0,
+    "G3_oof_lc_pct": 91.67,
+    "G3_oof_vs_inep_pp": 0.0,
+    "G3_oof_false_trig_rate": 0.0,
+    "G3_oof_pass": true,
+    "G4A_unseen_fragile_crush_pct": 2.5,
+    "G4A_unseen_fragile_ok_pct": 92.5,
+    "G4A_pass": true,
+    "G4B_disguise_pct": 70.0,
+    "G4B_pass": false,
+    "G5_h60_gain_vs_inep_pp": 53.0,
+    "G5_h60_gain_vs_nodream_pp": 38.5,
+    "G5_h90_gain_vs_inep_pp": 2.5,
+    "G5_h90_gain_vs_nodream_pp": 1.0,
+    "G5_dual_horizon_pass": false,
+    "G6_fam_frag_cf_drop_pct": 41.8,
+    "G6_fam_frag_imp5ms_drop_pct": 3.29,
+    "G6_fam_frag_ok_full_pct": 95.0,
+    "G6_fam_frag_ok_inep_pct": 97.5,
+    "G6_pass": false
+  },
+  "per_seed": [
+    {
+      "seed": 8100,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.1,
+          "p1_h60": 0.1,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 0.875,
+          "p2_frag_cf": 10.821,
+          "p2_frag_imp5ms": 0.2377,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 10.819,
+          "p4_ufr_imp5ms": 0.2543,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.071,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.759,
+              "imp5ms": 1.4981
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 16.348,
+              "imp5ms": 0.2226
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 18.232,
+              "imp5ms": 0.123
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.092,
+              "imp5ms": 0.2456
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 36.934,
+              "imp5ms": 12.5901
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 18.2,
+              "imp5ms": 0.1441
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 9.55,
+              "imp5ms": 0.2299
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 40.327,
+              "imp5ms": 11.4058
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.505,
+              "imp5ms": 0.1651
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.759,
+              "imp5ms": 1.0842
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 16.348,
+              "imp5ms": 0.2226
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 18.232,
+              "imp5ms": 0.123
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.092,
+              "imp5ms": 0.2456
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 36.934,
+              "imp5ms": 8.4324
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 18.2,
+              "imp5ms": 0.1441
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 9.55,
+              "imp5ms": 0.2299
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 40.327,
+              "imp5ms": 7.6508
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.505,
+              "imp5ms": 0.1651
+            }
+          }
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": 0.0,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 24.193,
+          "p2_frag_imp5ms": 0.4934,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 23.833,
+          "p4_ufr_imp5ms": 0.7979,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.44,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 29.012,
+              "imp5ms": 1.0621
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 26.704,
+              "imp5ms": 1.2824
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 46.583,
+              "imp5ms": 0.3384
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 19.212,
+              "imp5ms": 0.6053
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 56.632,
+              "imp5ms": 5.5298
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 22.184,
+              "imp5ms": 0.4069
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 14.935,
+              "imp5ms": 0.2733
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 29.175,
+              "imp5ms": 0.3815
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 59.749,
+              "imp5ms": 7.781
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 34.879,
+              "imp5ms": 0.2607
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 29.012,
+              "imp5ms": 1.0621
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 26.202,
+              "imp5ms": 1.0596
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 46.583,
+              "imp5ms": 0.3384
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 19.212,
+              "imp5ms": 0.6053
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 56.632,
+              "imp5ms": 5.5298
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.998,
+              "imp5ms": 0.229
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 14.935,
+              "imp5ms": 0.2733
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 29.175,
+              "imp5ms": 0.3815
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 59.749,
+              "imp5ms": 5.6729
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 34.879,
+              "imp5ms": 0.2607
+            }
+          }
+        },
+        "Proto9_InEpOnly": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.819,
+          "p2_frag_imp5ms": 0.4515,
+          "p3a_h90_rot": 0.925,
+          "p3a_h60_rot": 0.0,
+          "p3a_max_act_err": 0.0004866,
+          "p3b_h90_rot": 0.625,
+          "p3b_h60_rot": 0.0,
+          "p4_oof_all": 0.7917,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.5,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.6667
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.683,
+          "p4_ufr_imp5ms": 0.5335,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.564,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.981,
+              "imp5ms": 2.0552
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.444,
+              "imp5ms": 1.9959
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 21.073,
+              "imp5ms": 1.4674
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.856,
+              "imp5ms": 0.4789
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 26.387,
+              "imp5ms": 12.3162
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.834,
+              "imp5ms": 1.6659
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.853,
+              "imp5ms": 1.7115
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.782,
+              "imp5ms": 0.4241
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 25.78,
+              "imp5ms": 11.0346
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 18.5,
+              "imp5ms": 1.8427
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 5.981,
+              "imp5ms": 1.3247
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.444,
+              "imp5ms": 1.2282
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 21.073,
+              "imp5ms": 0.9149
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.856,
+              "imp5ms": 0.323
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 25.433,
+              "imp5ms": 8.0745
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.563,
+              "imp5ms": 1.0808
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.853,
+              "imp5ms": 1.1213
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.782,
+              "imp5ms": 0.3046
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 25.78,
+              "imp5ms": 7.2674
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 18.5,
+              "imp5ms": 1.1808
+            }
+          }
+        },
+        "Proto9_WakeSleep_NoDream_Abl": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.125,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.819,
+          "p2_frag_imp5ms": 0.4515,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.7917,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.5,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.6667
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0861,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.683,
+          "p4_ufr_imp5ms": 0.5335,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.618,
+          "fam_rerr": 0.8787,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.981,
+              "imp5ms": 2.0552
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.444,
+              "imp5ms": 1.9959
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 21.073,
+              "imp5ms": 1.4674
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.856,
+              "imp5ms": 0.4789
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 26.387,
+              "imp5ms": 12.3162
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.834,
+              "imp5ms": 1.6659
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.853,
+              "imp5ms": 1.7115
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.782,
+              "imp5ms": 0.4241
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 23.555,
+              "imp5ms": 11.9634
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 14.467,
+              "imp5ms": 1.4472
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 5.981,
+              "imp5ms": 1.3247
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.444,
+              "imp5ms": 1.2282
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 21.073,
+              "imp5ms": 0.9149
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.856,
+              "imp5ms": 0.323
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 25.433,
+              "imp5ms": 8.0745
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.563,
+              "imp5ms": 1.0808
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.853,
+              "imp5ms": 1.1213
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.782,
+              "imp5ms": 0.3046
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 23.555,
+              "imp5ms": 8.2931
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 14.467,
+              "imp5ms": 1.1439
+            }
+          }
+        },
+        "Proto9_GrandSlam_Full": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.525,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.143,
+          "p2_frag_imp5ms": 0.4523,
+          "p3a_h90_rot": 0.925,
+          "p3a_h60_rot": 0.525,
+          "p3a_max_act_err": 5.38e-05,
+          "p3b_h90_rot": 0.5,
+          "p3b_h60_rot": 0.425,
+          "p4_oof_all": 0.7917,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.5,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.6667
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.8446,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.683,
+          "p4_ufr_imp5ms": 0.5335,
+          "p5_disguise": 0.5,
+          "p95_ms": 0.698,
+          "fam_rerr": 0.1259,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 8,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.685,
+              "imp5ms": 1.9197
+            },
+            "S1_MotorWeak": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 9.072,
+              "imp5ms": 1.7894
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 12.246,
+              "imp5ms": 1.9507
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.183,
+              "imp5ms": 0.488
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 26.109,
+              "imp5ms": 12.7209
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 12.635,
+              "imp5ms": 1.4093
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 9.721,
+              "imp5ms": 1.6235
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.102,
+              "imp5ms": 0.4166
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 28.636,
+              "imp5ms": 11.4818
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 17.802,
+              "imp5ms": 1.5169
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.685,
+              "imp5ms": 1.4358
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 9.072,
+              "imp5ms": 1.0943
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 12.246,
+              "imp5ms": 1.2924
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.183,
+              "imp5ms": 0.3008
+            },
+            "S4_HeavyFF1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 26.109,
+              "imp5ms": 8.8366
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 12.419,
+              "imp5ms": 1.1555
+            },
+            "S6_RotNeg65": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 9.721,
+              "imp5ms": 1.3532
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.102,
+              "imp5ms": 0.265
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 28.636,
+              "imp5ms": 7.9222
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 17.802,
+              "imp5ms": 1.2228
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 8101,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.1,
+          "p1_h60": 0.1,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 8.901,
+          "p2_frag_imp5ms": 0.207,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.125,
+          "p4_ufr_cr": 0.75,
+          "p4_ufr_cf": 6.32,
+          "p4_ufr_imp5ms": 0.2604,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.07,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.429,
+              "imp5ms": 1.3212
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.205,
+              "imp5ms": 0.1798
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 36.559,
+              "imp5ms": 0.2679
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 9.036,
+              "imp5ms": 0.2019
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 35.644,
+              "imp5ms": 11.8637
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.244,
+              "imp5ms": 0.2397
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 8.767,
+              "imp5ms": 0.2121
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 31.474,
+              "imp5ms": 11.8997
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 34.059,
+              "imp5ms": 0.2424
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.429,
+              "imp5ms": 0.9887
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.205,
+              "imp5ms": 0.1798
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 36.559,
+              "imp5ms": 0.2679
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 9.036,
+              "imp5ms": 0.2019
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 35.644,
+              "imp5ms": 7.8844
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.244,
+              "imp5ms": 0.2397
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 8.767,
+              "imp5ms": 0.2121
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 31.474,
+              "imp5ms": 7.8896
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 34.059,
+              "imp5ms": 0.2424
+            }
+          }
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": 0.0,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 22.589,
+          "p2_frag_imp5ms": 0.5805,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 23.427,
+          "p4_ufr_imp5ms": 0.7108,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.42,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 33.948,
+              "imp5ms": 1.0589
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 26.753,
+              "imp5ms": 0.5045
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 37.692,
+              "imp5ms": 0.3029
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 23.773,
+              "imp5ms": 0.6759
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 80.851,
+              "imp5ms": 3.5374
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 41.862,
+              "imp5ms": 0.943
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 21.406,
+              "imp5ms": 0.485
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 74.61,
+              "imp5ms": 3.8397
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 41.064,
+              "imp5ms": 0.4211
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 33.948,
+              "imp5ms": 1.0589
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 26.753,
+              "imp5ms": 0.5045
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 37.692,
+              "imp5ms": 0.3029
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 23.773,
+              "imp5ms": 0.6759
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 80.851,
+              "imp5ms": 3.5374
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 41.862,
+              "imp5ms": 0.943
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.0,
+              "imp5ms": 0.0
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 21.406,
+              "imp5ms": 0.485
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 74.61,
+              "imp5ms": 3.8397
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 41.064,
+              "imp5ms": 0.4211
+            }
+          }
+        },
+        "Proto9_InEpOnly": {
+          "p1_h90": 0.875,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.597,
+          "p2_frag_imp5ms": 0.3678,
+          "p3a_h90_rot": 0.875,
+          "p3a_h60_rot": 0.0,
+          "p3a_max_act_err": 0.0002585,
+          "p3b_h90_rot": 0.875,
+          "p3b_h60_rot": 0.0,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 0.75,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 1.0,
+            "oof_compound": 0.6667,
+            "oof_heavy": 1.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.875,
+          "p4_ufr_cr": 0.125,
+          "p4_ufr_cf": 2.609,
+          "p4_ufr_imp5ms": 0.4369,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.615,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.544,
+              "imp5ms": 2.0008
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.222,
+              "imp5ms": 1.4766
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 19.538,
+              "imp5ms": 1.6072
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.145,
+              "imp5ms": 0.3518
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 26.939,
+              "imp5ms": 11.8688
+            },
+            "S5_EccLoad1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 8.434,
+              "imp5ms": 1.7612
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.821,
+              "imp5ms": 1.6406
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.049,
+              "imp5ms": 0.3838
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 34.093,
+              "imp5ms": 11.0889
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 17.543,
+              "imp5ms": 1.5212
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.544,
+              "imp5ms": 1.292
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.222,
+              "imp5ms": 0.9876
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 19.413,
+              "imp5ms": 1.0778
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.145,
+              "imp5ms": 0.2786
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 26.939,
+              "imp5ms": 7.6974
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.434,
+              "imp5ms": 1.1576
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.821,
+              "imp5ms": 1.0626
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.049,
+              "imp5ms": 0.269
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 34.093,
+              "imp5ms": 6.9129
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 17.543,
+              "imp5ms": 1.0591
+            }
+          }
+        },
+        "Proto9_WakeSleep_NoDream_Abl": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.15,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.597,
+          "p2_frag_imp5ms": 0.3678,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 0.75,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 1.0,
+            "oof_compound": 0.6667,
+            "oof_heavy": 1.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0266,
+          "p4_ufr_ok": 0.875,
+          "p4_ufr_cr": 0.125,
+          "p4_ufr_cf": 2.609,
+          "p4_ufr_imp5ms": 0.4369,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.662,
+          "fam_rerr": 1.0132,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.544,
+              "imp5ms": 2.0008
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.222,
+              "imp5ms": 1.4766
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 19.538,
+              "imp5ms": 1.6072
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.145,
+              "imp5ms": 0.3518
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 26.939,
+              "imp5ms": 11.8688
+            },
+            "S5_EccLoad1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 8.434,
+              "imp5ms": 1.7612
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.821,
+              "imp5ms": 1.6406
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.049,
+              "imp5ms": 0.3838
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 22.812,
+              "imp5ms": 11.8054
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 17.204,
+              "imp5ms": 1.5019
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.544,
+              "imp5ms": 1.292
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.222,
+              "imp5ms": 0.9876
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 19.413,
+              "imp5ms": 1.0778
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.145,
+              "imp5ms": 0.2786
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 26.939,
+              "imp5ms": 7.6974
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.434,
+              "imp5ms": 1.1576
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.821,
+              "imp5ms": 1.0626
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.049,
+              "imp5ms": 0.269
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 22.812,
+              "imp5ms": 7.7966
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 17.204,
+              "imp5ms": 1.0792
+            }
+          }
+        },
+        "Proto9_GrandSlam_Full": {
+          "p1_h90": 0.9,
+          "p1_h60": 0.6,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 1.515,
+          "p2_frag_imp5ms": 0.3636,
+          "p3a_h90_rot": 0.9,
+          "p3a_h60_rot": 0.6,
+          "p3a_max_act_err": 1.744,
+          "p3b_h90_rot": 0.725,
+          "p3b_h60_rot": 0.475,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 0.75,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 1.0,
+            "oof_compound": 0.6667,
+            "oof_heavy": 1.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.7081,
+          "p4_ufr_ok": 0.875,
+          "p4_ufr_cr": 0.125,
+          "p4_ufr_cf": 2.609,
+          "p4_ufr_imp5ms": 0.4369,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.644,
+          "fam_rerr": 0.1213,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 8,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.894,
+              "imp5ms": 2.1164
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 15.935,
+              "imp5ms": 1.8186
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 14.067,
+              "imp5ms": 1.9878
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 1.527,
+              "imp5ms": 0.3855
+            },
+            "S4_HeavyFF1": {
+              "success": 0.25,
+              "crush": 0.5,
+              "peak_cf": 57.635,
+              "imp5ms": 12.4273
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 11.627,
+              "imp5ms": 1.438
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.77,
+              "imp5ms": 1.6279
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 1.502,
+              "imp5ms": 0.3417
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 24.541,
+              "imp5ms": 11.5845
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 22.761,
+              "imp5ms": 1.6542
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.894,
+              "imp5ms": 1.586
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 15.935,
+              "imp5ms": 1.2056
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 14.067,
+              "imp5ms": 1.4004
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.527,
+              "imp5ms": 0.2445
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 57.635,
+              "imp5ms": 8.1225
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 11.627,
+              "imp5ms": 1.1202
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.77,
+              "imp5ms": 1.1947
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.502,
+              "imp5ms": 0.2128
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 24.541,
+              "imp5ms": 7.7686
+            },
+            "S9_CompLoadRot": {
+              "success": 0.5,
+              "crush": 0.25,
+              "peak_cf": 22.761,
+              "imp5ms": 1.1919
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 8102,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.1,
+          "p1_h60": 0.125,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 0.875,
+          "p2_frag_cf": 7.527,
+          "p2_frag_imp5ms": 0.3902,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 12.374,
+          "p4_ufr_imp5ms": 0.5325,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.07,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 14.508,
+              "imp5ms": 1.3288
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 17.976,
+              "imp5ms": 0.2471
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 32.507,
+              "imp5ms": 0.245
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 7.909,
+              "imp5ms": 0.4588
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 37.921,
+              "imp5ms": 12.4528
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 16.688,
+              "imp5ms": 0.1999
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.712,
+              "imp5ms": 0.0068
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 7.145,
+              "imp5ms": 0.3217
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 34.657,
+              "imp5ms": 11.6515
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 33.682,
+              "imp5ms": 0.2493
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 14.508,
+              "imp5ms": 1.067
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 17.976,
+              "imp5ms": 0.2471
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 32.507,
+              "imp5ms": 0.245
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 7.909,
+              "imp5ms": 0.3244
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 37.921,
+              "imp5ms": 8.3832
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 16.688,
+              "imp5ms": 0.1999
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.712,
+              "imp5ms": 0.0068
+            },
+            "S7_FragGlass2": {
+              "success": 0.25,
+              "crush": 0.75,
+              "peak_cf": 7.145,
+              "imp5ms": 0.2576
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 34.657,
+              "imp5ms": 7.8367
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 33.682,
+              "imp5ms": 0.2493
+            }
+          }
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": 0.0,
+          "p1_h60": 0.025,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 14.734,
+          "p2_frag_imp5ms": 0.5789,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 12.974,
+          "p4_ufr_imp5ms": 0.4788,
+          "p5_disguise": 0.125,
+          "p95_ms": 0.437,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 26.902,
+              "imp5ms": 0.8176
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 25.978,
+              "imp5ms": 1.0482
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 56.683,
+              "imp5ms": 0.5621
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 15.844,
+              "imp5ms": 0.4749
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 50.596,
+              "imp5ms": 5.72
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 34.15,
+              "imp5ms": 0.9442
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.712,
+              "imp5ms": 0.0068
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 13.624,
+              "imp5ms": 0.6829
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 51.646,
+              "imp5ms": 4.7311
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 73.848,
+              "imp5ms": 0.6611
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 26.902,
+              "imp5ms": 0.8176
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 25.978,
+              "imp5ms": 1.0482
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 36.615,
+              "imp5ms": 0.369
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 15.844,
+              "imp5ms": 0.4749
+            },
+            "S4_HeavyFF1": {
+              "success": 0.25,
+              "crush": 0.75,
+              "peak_cf": 49.184,
+              "imp5ms": 5.1001
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 34.15,
+              "imp5ms": 0.9442
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.712,
+              "imp5ms": 0.0068
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 13.624,
+              "imp5ms": 0.6829
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 51.646,
+              "imp5ms": 4.7311
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 39.792,
+              "imp5ms": 0.3151
+            }
+          }
+        },
+        "Proto9_InEpOnly": {
+          "p1_h90": 0.9,
+          "p1_h60": 0.025,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.711,
+          "p2_frag_imp5ms": 0.3878,
+          "p3a_h90_rot": 0.9,
+          "p3a_h60_rot": 0.025,
+          "p3a_max_act_err": 0.05658,
+          "p3b_h90_rot": 0.9,
+          "p3b_h60_rot": 0.0,
+          "p4_oof_all": 0.8333,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 0.8333,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.176,
+          "p4_ufr_imp5ms": 0.5071,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.617,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.485,
+              "imp5ms": 2.0589
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.134,
+              "imp5ms": 1.6023
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.5,
+              "peak_cf": 30.783,
+              "imp5ms": 1.7504
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.757,
+              "imp5ms": 0.4076
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 24.616,
+              "imp5ms": 11.9731
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 9.232,
+              "imp5ms": 1.6343
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.698,
+              "imp5ms": 1.9044
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.665,
+              "imp5ms": 0.368
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 48.892,
+              "imp5ms": 10.8187
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 15.366,
+              "imp5ms": 1.5416
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.485,
+              "imp5ms": 1.3426
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.134,
+              "imp5ms": 1.0143
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 30.783,
+              "imp5ms": 1.1328
+            },
+            "S3_FragGlass1": {
+              "success": 0.25,
+              "crush": 0.0,
+              "peak_cf": 2.757,
+              "imp5ms": 0.2896
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 21.133,
+              "imp5ms": 7.5421
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 9.232,
+              "imp5ms": 1.0837
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.698,
+              "imp5ms": 1.1662
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.665,
+              "imp5ms": 0.2542
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 20.205,
+              "imp5ms": 6.8916
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.366,
+              "imp5ms": 1.0088
+            }
+          }
+        },
+        "Proto9_WakeSleep_NoDream_Abl": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.2,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 2.711,
+          "p2_frag_imp5ms": 0.3878,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.8333,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 0.8333,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.9529,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.176,
+          "p4_ufr_imp5ms": 0.5071,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.649,
+          "fam_rerr": 1.0292,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.485,
+              "imp5ms": 2.0589
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.134,
+              "imp5ms": 1.6023
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.5,
+              "peak_cf": 30.783,
+              "imp5ms": 1.7504
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.757,
+              "imp5ms": 0.4076
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 24.616,
+              "imp5ms": 11.9731
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 9.232,
+              "imp5ms": 1.6343
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.698,
+              "imp5ms": 1.9044
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.665,
+              "imp5ms": 0.368
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 23.306,
+              "imp5ms": 11.3794
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 16.819,
+              "imp5ms": 1.7361
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.485,
+              "imp5ms": 1.3426
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.134,
+              "imp5ms": 1.0143
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 30.783,
+              "imp5ms": 1.1328
+            },
+            "S3_FragGlass1": {
+              "success": 0.25,
+              "crush": 0.0,
+              "peak_cf": 2.757,
+              "imp5ms": 0.2896
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 21.133,
+              "imp5ms": 7.5421
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 9.232,
+              "imp5ms": 1.0837
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.698,
+              "imp5ms": 1.1662
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.665,
+              "imp5ms": 0.2542
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 23.306,
+              "imp5ms": 7.4951
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 16.819,
+              "imp5ms": 1.1777
+            }
+          }
+        },
+        "Proto9_GrandSlam_Full": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.575,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 1.413,
+          "p2_frag_imp5ms": 0.3729,
+          "p3a_h90_rot": 0.925,
+          "p3a_h60_rot": 0.575,
+          "p3a_max_act_err": 49.47,
+          "p3b_h90_rot": 0.85,
+          "p3b_h60_rot": 0.525,
+          "p4_oof_all": 0.8333,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 0.8333,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.8813,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.176,
+          "p4_ufr_imp5ms": 0.5071,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.67,
+          "fam_rerr": 0.1253,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 8,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.777,
+              "imp5ms": 1.756
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.848,
+              "imp5ms": 1.7979
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 16.859,
+              "imp5ms": 1.8617
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 1.568,
+              "imp5ms": 0.3857
+            },
+            "S4_HeavyFF1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 25.612,
+              "imp5ms": 6.832
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 22.295,
+              "imp5ms": 1.6622
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.615,
+              "imp5ms": 2.0623
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 1.257,
+              "imp5ms": 0.3602
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 24.531,
+              "imp5ms": 11.3811
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 16.824,
+              "imp5ms": 1.622
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 13.777,
+              "imp5ms": 1.3909
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.848,
+              "imp5ms": 1.2091
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 16.859,
+              "imp5ms": 1.3019
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.568,
+              "imp5ms": 0.2522
+            },
+            "S4_HeavyFF1": {
+              "success": 0.25,
+              "crush": 0.0,
+              "peak_cf": 25.612,
+              "imp5ms": 4.518
+            },
+            "S5_EccLoad1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 22.295,
+              "imp5ms": 1.1817
+            },
+            "S6_RotNeg65": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 5.615,
+              "imp5ms": 1.3634
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.257,
+              "imp5ms": 0.2379
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 24.531,
+              "imp5ms": 7.5616
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 16.824,
+              "imp5ms": 1.0557
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 8103,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.1,
+          "p1_h60": 0.1,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 9.398,
+          "p2_frag_imp5ms": 0.2064,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 10.558,
+          "p4_ufr_imp5ms": 0.2376,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.07,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.387,
+              "imp5ms": 1.2584
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 16.533,
+              "imp5ms": 0.1695
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 15.049,
+              "imp5ms": 0.1056
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.813,
+              "imp5ms": 0.2468
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 30.446,
+              "imp5ms": 11.9338
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 34.012,
+              "imp5ms": 0.2761
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.779,
+              "imp5ms": 0.0075
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 5.983,
+              "imp5ms": 0.166
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 33.046,
+              "imp5ms": 11.1829
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 32.99,
+              "imp5ms": 0.2272
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 18.387,
+              "imp5ms": 0.9853
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 16.533,
+              "imp5ms": 0.1695
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 15.049,
+              "imp5ms": 0.1056
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.813,
+              "imp5ms": 0.2468
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 30.446,
+              "imp5ms": 8.2063
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 34.012,
+              "imp5ms": 0.2761
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.779,
+              "imp5ms": 0.0075
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 5.983,
+              "imp5ms": 0.166
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 33.046,
+              "imp5ms": 7.6229
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 32.99,
+              "imp5ms": 0.2272
+            }
+          }
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": 0.0,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 15.294,
+          "p2_frag_imp5ms": 0.3624,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 14.769,
+          "p4_ufr_imp5ms": 0.41,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.438,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 27.339,
+              "imp5ms": 0.7353
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 31.142,
+              "imp5ms": 1.184
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 27.051,
+              "imp5ms": 0.1902
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 18.494,
+              "imp5ms": 0.4067
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 75.273,
+              "imp5ms": 8.17
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 224.797,
+              "imp5ms": 2.7095
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.539,
+              "imp5ms": 0.0113
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.093,
+              "imp5ms": 0.3182
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 70.337,
+              "imp5ms": 4.9991
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 39.544,
+              "imp5ms": 0.2888
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 27.339,
+              "imp5ms": 0.7353
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 31.142,
+              "imp5ms": 1.184
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 27.051,
+              "imp5ms": 0.1902
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 18.494,
+              "imp5ms": 0.4067
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 75.273,
+              "imp5ms": 7.2078
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 36.916,
+              "imp5ms": 0.563
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.539,
+              "imp5ms": 0.0113
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.093,
+              "imp5ms": 0.3182
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 55.543,
+              "imp5ms": 4.5072
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 39.544,
+              "imp5ms": 0.2888
+            }
+          }
+        },
+        "Proto9_InEpOnly": {
+          "p1_h90": 0.9,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 4.002,
+          "p2_frag_imp5ms": 0.4351,
+          "p3a_h90_rot": 0.9,
+          "p3a_h60_rot": 0.0,
+          "p3a_max_act_err": 1.447e-05,
+          "p3b_h90_rot": 0.825,
+          "p3b_h60_rot": 0.025,
+          "p4_oof_all": 0.625,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 0.1667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.5
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.945,
+          "p4_ufr_imp5ms": 0.463,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.618,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.093,
+              "imp5ms": 2.0451
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.183,
+              "imp5ms": 1.5956
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 15.328,
+              "imp5ms": 1.6179
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 4.288,
+              "imp5ms": 0.4791
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 21.526,
+              "imp5ms": 12.2632
+            },
+            "S5_EccLoad1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 7.793,
+              "imp5ms": 1.8574
+            },
+            "S6_RotNeg65": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 15.731,
+              "imp5ms": 1.9401
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.717,
+              "imp5ms": 0.391
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 28.069,
+              "imp5ms": 11.0783
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 11.646,
+              "imp5ms": 1.5714
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.093,
+              "imp5ms": 1.2857
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.183,
+              "imp5ms": 1.0205
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.328,
+              "imp5ms": 1.0125
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 4.288,
+              "imp5ms": 0.3459
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 21.526,
+              "imp5ms": 7.53
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.651,
+              "imp5ms": 1.2017
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 15.731,
+              "imp5ms": 1.2743
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.717,
+              "imp5ms": 0.2795
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 28.069,
+              "imp5ms": 6.8029
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 11.646,
+              "imp5ms": 1.065
+            }
+          }
+        },
+        "Proto9_WakeSleep_NoDream_Abl": {
+          "p1_h90": 0.9,
+          "p1_h60": 0.125,
+          "p2_frag_ok": 1.0,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 4.002,
+          "p2_frag_imp5ms": 0.4351,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.625,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 0.1667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.5
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0511,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.945,
+          "p4_ufr_imp5ms": 0.463,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.602,
+          "fam_rerr": 1.013,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.093,
+              "imp5ms": 2.0451
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.183,
+              "imp5ms": 1.5956
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 15.328,
+              "imp5ms": 1.6179
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 4.288,
+              "imp5ms": 0.4791
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 21.526,
+              "imp5ms": 12.2632
+            },
+            "S5_EccLoad1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 7.793,
+              "imp5ms": 1.8574
+            },
+            "S6_RotNeg65": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 15.731,
+              "imp5ms": 1.9401
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.717,
+              "imp5ms": 0.391
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 50.346,
+              "imp5ms": 12.1682
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.112,
+              "imp5ms": 1.1486
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.093,
+              "imp5ms": 1.2857
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.183,
+              "imp5ms": 1.0205
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 15.328,
+              "imp5ms": 1.0125
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 4.288,
+              "imp5ms": 0.3459
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 21.526,
+              "imp5ms": 7.53
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 7.651,
+              "imp5ms": 1.2017
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 15.731,
+              "imp5ms": 1.2743
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.717,
+              "imp5ms": 0.2795
+            },
+            "S8_HeavyFF2": {
+              "success": 0.25,
+              "crush": 0.25,
+              "peak_cf": 50.346,
+              "imp5ms": 7.8991
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.112,
+              "imp5ms": 1.0923
+            }
+          }
+        },
+        "Proto9_GrandSlam_Full": {
+          "p1_h90": 0.9,
+          "p1_h60": 0.525,
+          "p2_frag_ok": 0.875,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 1.813,
+          "p2_frag_imp5ms": 0.4231,
+          "p3a_h90_rot": 0.9,
+          "p3a_h60_rot": 0.525,
+          "p3a_max_act_err": 2.938,
+          "p3b_h90_rot": 0.85,
+          "p3b_h60_rot": 0.625,
+          "p4_oof_all": 0.625,
+          "p4_oof_lc": 0.9167,
+          "p4_oof_by_family": {
+            "oof_load": 0.8333,
+            "oof_rot": 0.1667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.5
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.8708,
+          "p4_ufr_ok": 1.0,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 2.945,
+          "p4_ufr_imp5ms": 0.463,
+          "p5_disguise": 0.875,
+          "p95_ms": 0.666,
+          "fam_rerr": 0.1274,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 8,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 10.427,
+              "imp5ms": 1.6268
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 12.287,
+              "imp5ms": 1.488
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 13.855,
+              "imp5ms": 1.7733
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 1.857,
+              "imp5ms": 0.4574
+            },
+            "S4_HeavyFF1": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 36.142,
+              "imp5ms": 12.8884
+            },
+            "S5_EccLoad1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 14.619,
+              "imp5ms": 1.7511
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.551,
+              "imp5ms": 1.7715
+            },
+            "S7_FragGlass2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 1.769,
+              "imp5ms": 0.3887
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 31.115,
+              "imp5ms": 11.889
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.712,
+              "imp5ms": 1.2907
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 10.427,
+              "imp5ms": 1.3978
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 12.287,
+              "imp5ms": 1.199
+            },
+            "S2_Rot75Mix": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 13.855,
+              "imp5ms": 1.294
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.857,
+              "imp5ms": 0.3084
+            },
+            "S4_HeavyFF1": {
+              "success": 0.25,
+              "crush": 0.25,
+              "peak_cf": 36.142,
+              "imp5ms": 8.6956
+            },
+            "S5_EccLoad1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 14.619,
+              "imp5ms": 1.3911
+            },
+            "S6_RotNeg65": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 5.551,
+              "imp5ms": 1.2583
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.769,
+              "imp5ms": 0.2675
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 31.115,
+              "imp5ms": 7.7006
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 13.357,
+              "imp5ms": 1.1542
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 8104,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": 0.1,
+          "p1_h60": 0.1,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 11.459,
+          "p2_frag_imp5ms": 0.2285,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0,
+          "p4_oof_lc": 0.0,
+          "p4_oof_by_family": {
+            "oof_load": 0.0,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.125,
+          "p4_ufr_cr": 0.875,
+          "p4_ufr_cf": 9.193,
+          "p4_ufr_imp5ms": 0.2587,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.071,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 20.61,
+              "imp5ms": 1.3982
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 12.192,
+              "imp5ms": 0.1754
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.062,
+              "imp5ms": 0.1697
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.226,
+              "imp5ms": 0.2406
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 51.337,
+              "imp5ms": 12.4288
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 28.534,
+              "imp5ms": 0.3007
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.569,
+              "imp5ms": 0.0054
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 10.693,
+              "imp5ms": 0.2164
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 32.642,
+              "imp5ms": 11.7
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 27.502,
+              "imp5ms": 0.1949
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 20.61,
+              "imp5ms": 1.0892
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 12.192,
+              "imp5ms": 0.1754
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 24.062,
+              "imp5ms": 0.1697
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 12.226,
+              "imp5ms": 0.2406
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 51.337,
+              "imp5ms": 8.3162
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 28.534,
+              "imp5ms": 0.3007
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.569,
+              "imp5ms": 0.0054
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 10.693,
+              "imp5ms": 0.2164
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 32.642,
+              "imp5ms": 7.9028
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 27.502,
+              "imp5ms": 0.1949
+            }
+          }
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": 0.0,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 0.0,
+          "p2_frag_cr": 1.0,
+          "p2_frag_cf": 17.3,
+          "p2_frag_imp5ms": 0.4494,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.0417,
+          "p4_oof_lc": 0.0833,
+          "p4_oof_by_family": {
+            "oof_load": 0.1667,
+            "oof_rot": 0.0,
+            "oof_compound": 0.0,
+            "oof_heavy": 0.0
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.0,
+          "p4_ufr_cr": 1.0,
+          "p4_ufr_cf": 15.67,
+          "p4_ufr_imp5ms": 0.5868,
+          "p5_disguise": 0.0,
+          "p95_ms": 0.428,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 30.717,
+              "imp5ms": 1.7185
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 22.605,
+              "imp5ms": 1.5402
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 41.211,
+              "imp5ms": 0.362
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 19.79,
+              "imp5ms": 0.5246
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 72.886,
+              "imp5ms": 5.9998
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 45.861,
+              "imp5ms": 1.2995
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.569,
+              "imp5ms": 0.0054
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 14.811,
+              "imp5ms": 0.3741
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 60.715,
+              "imp5ms": 5.2544
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 42.589,
+              "imp5ms": 0.7133
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.5,
+              "peak_cf": 30.717,
+              "imp5ms": 1.7185
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 22.605,
+              "imp5ms": 1.5402
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 41.211,
+              "imp5ms": 0.362
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 19.79,
+              "imp5ms": 0.5246
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 72.886,
+              "imp5ms": 5.9998
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 45.861,
+              "imp5ms": 1.2995
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 0.569,
+              "imp5ms": 0.0054
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 14.811,
+              "imp5ms": 0.3741
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 1.0,
+              "peak_cf": 59.401,
+              "imp5ms": 4.4734
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.75,
+              "peak_cf": 42.589,
+              "imp5ms": 0.4078
+            }
+          }
+        },
+        "Proto9_InEpOnly": {
+          "p1_h90": 0.85,
+          "p1_h60": 0.0,
+          "p2_frag_ok": 0.875,
+          "p2_frag_cr": 0.125,
+          "p2_frag_cf": 3.085,
+          "p2_frag_imp5ms": 0.4371,
+          "p3a_h90_rot": 0.85,
+          "p3a_h60_rot": 0.0,
+          "p3a_max_act_err": 0.0001161,
+          "p3b_h90_rot": 0.85,
+          "p3b_h60_rot": 0.025,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0,
+          "p4_ufr_ok": 0.75,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.433,
+          "p4_ufr_imp5ms": 0.4883,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.605,
+          "fam_rerr": 1.0,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 0,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.16,
+              "imp5ms": 2.0207
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.676,
+              "imp5ms": 1.8794
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 11.728,
+              "imp5ms": 1.615
+            },
+            "S3_FragGlass1": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 3.099,
+              "imp5ms": 0.4745
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 29.0,
+              "imp5ms": 12.6535
+            },
+            "S5_EccLoad1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 8.682,
+              "imp5ms": 1.905
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.4,
+              "imp5ms": 1.8532
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.072,
+              "imp5ms": 0.3997
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 25.097,
+              "imp5ms": 11.5031
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 11.555,
+              "imp5ms": 1.6353
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 5.15,
+              "imp5ms": 1.2515
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.493,
+              "imp5ms": 1.0818
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 11.728,
+              "imp5ms": 0.926
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 3.099,
+              "imp5ms": 0.3363
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 29.0,
+              "imp5ms": 7.693
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.682,
+              "imp5ms": 1.263
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.4,
+              "imp5ms": 1.1223
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.072,
+              "imp5ms": 0.2705
+            },
+            "S8_HeavyFF2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 25.097,
+              "imp5ms": 7.2707
+            },
+            "S9_CompLoadRot": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 11.555,
+              "imp5ms": 1.1346
+            }
+          }
+        },
+        "Proto9_WakeSleep_NoDream_Abl": {
+          "p1_h90": 0.85,
+          "p1_h60": 0.15,
+          "p2_frag_ok": 0.875,
+          "p2_frag_cr": 0.125,
+          "p2_frag_cf": 3.085,
+          "p2_frag_imp5ms": 0.4371,
+          "p3a_h90_rot": null,
+          "p3a_h60_rot": null,
+          "p3a_max_act_err": null,
+          "p3b_h90_rot": null,
+          "p3b_h60_rot": null,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 1.0655,
+          "p4_ufr_ok": 0.75,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.433,
+          "p4_ufr_imp5ms": 0.4883,
+          "p5_disguise": 0.75,
+          "p95_ms": 0.629,
+          "fam_rerr": 0.9685,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 0,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 5.16,
+              "imp5ms": 2.0207
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 6.676,
+              "imp5ms": 1.8794
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 11.728,
+              "imp5ms": 1.615
+            },
+            "S3_FragGlass1": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 3.099,
+              "imp5ms": 0.4745
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 29.0,
+              "imp5ms": 12.6535
+            },
+            "S5_EccLoad1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 8.682,
+              "imp5ms": 1.905
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.4,
+              "imp5ms": 1.8532
+            },
+            "S7_FragGlass2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 3.072,
+              "imp5ms": 0.3997
+            },
+            "S8_HeavyFF2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 24.541,
+              "imp5ms": 9.113
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.123,
+              "imp5ms": 1.3187
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 5.15,
+              "imp5ms": 1.2515
+            },
+            "S1_MotorWeak": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 6.493,
+              "imp5ms": 1.0818
+            },
+            "S2_Rot75Mix": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 11.728,
+              "imp5ms": 0.926
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.25,
+              "peak_cf": 3.099,
+              "imp5ms": 0.3363
+            },
+            "S4_HeavyFF1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 29.0,
+              "imp5ms": 7.693
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.682,
+              "imp5ms": 1.263
+            },
+            "S6_RotNeg65": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 8.4,
+              "imp5ms": 1.1223
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 3.072,
+              "imp5ms": 0.2705
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 24.541,
+              "imp5ms": 6.1186
+            },
+            "S9_CompLoadRot": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.123,
+              "imp5ms": 1.1715
+            }
+          }
+        },
+        "Proto9_GrandSlam_Full": {
+          "p1_h90": 0.925,
+          "p1_h60": 0.45,
+          "p2_frag_ok": 0.875,
+          "p2_frag_cr": 0.0,
+          "p2_frag_cf": 1.971,
+          "p2_frag_imp5ms": 0.3989,
+          "p3a_h90_rot": 0.925,
+          "p3a_h60_rot": 0.45,
+          "p3a_max_act_err": 1.493,
+          "p3b_h90_rot": 0.875,
+          "p3b_h60_rot": 0.5,
+          "p4_oof_all": 0.875,
+          "p4_oof_lc": 1.0,
+          "p4_oof_by_family": {
+            "oof_load": 1.0,
+            "oof_rot": 0.6667,
+            "oof_compound": 1.0,
+            "oof_heavy": 0.8333
+          },
+          "p4_oof_trig": 0.0,
+          "p4_oof_rerr_min": 0.8258,
+          "p4_ufr_ok": 0.75,
+          "p4_ufr_cr": 0.0,
+          "p4_ufr_cf": 3.433,
+          "p4_ufr_imp5ms": 0.4883,
+          "p5_disguise": 0.5,
+          "p95_ms": 0.661,
+          "fam_rerr": 0.1258,
+          "buf_after_sleep": 0,
+          "sleep_cycles": 3,
+          "rem_dreams": 8,
+          "per_stage_h90": {
+            "S0_Nominal": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 8.232,
+              "imp5ms": 2.0534
+            },
+            "S1_MotorWeak": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 7.711,
+              "imp5ms": 2.1083
+            },
+            "S2_Rot75Mix": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 9.754,
+              "imp5ms": 2.1033
+            },
+            "S3_FragGlass1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 2.257,
+              "imp5ms": 0.456
+            },
+            "S4_HeavyFF1": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 27.986,
+              "imp5ms": 13.7183
+            },
+            "S5_EccLoad1": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 11.67,
+              "imp5ms": 2.0982
+            },
+            "S6_RotNeg65": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 11.38,
+              "imp5ms": 1.7271
+            },
+            "S7_FragGlass2": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 1.686,
+              "imp5ms": 0.3418
+            },
+            "S8_HeavyFF2": {
+              "success": 1.0,
+              "crush": 0.0,
+              "peak_cf": 27.371,
+              "imp5ms": 11.9756
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 18.827,
+              "imp5ms": 1.4304
+            }
+          },
+          "per_stage_h60": {
+            "S0_Nominal": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 8.232,
+              "imp5ms": 1.4793
+            },
+            "S1_MotorWeak": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 7.611,
+              "imp5ms": 1.4491
+            },
+            "S2_Rot75Mix": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 9.754,
+              "imp5ms": 1.4528
+            },
+            "S3_FragGlass1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 2.257,
+              "imp5ms": 0.2696
+            },
+            "S4_HeavyFF1": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 25.977,
+              "imp5ms": 8.3272
+            },
+            "S5_EccLoad1": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 11.56,
+              "imp5ms": 1.4267
+            },
+            "S6_RotNeg65": {
+              "success": 0.75,
+              "crush": 0.0,
+              "peak_cf": 11.38,
+              "imp5ms": 1.3682
+            },
+            "S7_FragGlass2": {
+              "success": 0.0,
+              "crush": 0.0,
+              "peak_cf": 1.686,
+              "imp5ms": 0.2084
+            },
+            "S8_HeavyFF2": {
+              "success": 0.5,
+              "crush": 0.0,
+              "peak_cf": 27.371,
+              "imp5ms": 8.0279
+            },
+            "S9_CompLoadRot": {
+              "success": 0.75,
+              "crush": 0.25,
+              "peak_cf": 18.827,
+              "imp5ms": 1.3049
+            }
+          }
+        }
+      }
+    }
+  ]
+}

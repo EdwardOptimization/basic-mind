@@ -1,0 +1,29 @@
+{
+  "tag": "Proto9_UniformVis_OutcomeES_Excl[load,comp]",
+  "train_seed": 9100,
+  "init_clearance": 0.088,
+  "n_worlds": 18,
+  "generations": 55,
+  "pop_size": 40,
+  "exclude_families": [
+    "load"
+  ],
+  "world_family_counts": {
+    "nominal": 3,
+    "motor": 3,
+    "rot_mix": 3,
+    "fragile": 6,
+    "heavy": 3
+  },
+  "world_specs_sha256": "da06870d537cdac5c979513a8db38e91193b8894e4d4a04e2c78b8418e05eb24",
+  "uniform_random_visuals_all_worlds": true,
+  "param_count": 351,
+  "uses_w_star": false,
+  "uses_class_labels": false,
+  "uses_env_waypoint": false,
+  "init_outcome_score": -0.6614,
+  "best_outcome_score": 0.3588,
+  "train_time_sec": 240.54,
+  "torch_version": "2.11.0+cu130",
+  "timestamp_utc": "2026-12-07T06:56:33.733468+00:00"
+}

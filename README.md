@@ -1,0 +1,74 @@
+# `basic-mind`
+
+> **Toward Native Lifelong-Adaptive Embodied Brains**: An empirically audited research & engineering trilogy progressing from **external directional boundary shields** (`Gen 1`) to **sub-millisecond three-factor synaptic plasticity & zero-cache REM sleep** (`Gen 2`), and **pose-free branch-free neuromodulation, zero-shock sleep morphogenesis, mid-life organ grafting, and counterfactual rehearsal** (`Gen 3`) in **MuJoCo 4.0**.
+
+CI workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml) · License: [MIT](LICENSE)
+
+---
+
+## Motivation: Why Frozen Foundation Policies Are Not Enough for Physical Contact
+
+Modern vision-language-action (VLA) and imitation policies ship with **frozen weights** at deployment:
+1. **First-contact fragility**: When encountering a thin crystal glass disguised as a heavy mug, an eccentric liquid load, a jammed child-lock drawer, or a micro-offset chamfered socket, frozen policies apply nominal force blindly—while online gradient backpropagation (`Adam` / online RL) introduces severe oscillation and latency (`93.8%` fragile crush rate in our benchmarks).
+2. **Goldfish amnesia & privacy limits**: Even when reactive force control fumbles open a hidden latch after 70 steps, a stateless policy forgets everything on the next reset unless raw user-home camera streams are cached and uploaded for cloud fine-tuning.
+3. **Static capacity & body lock-in**: Initializing a giant dense network on Day 0 wastes active compute and overfits spurious cues, while a tiny fixed dense core saturates under conflicting physical regimes and breaks if sensors or actuators are upgraded mid-life.
+
+`basic-mind` investigates how an embodied nervous system can **survive unfamiliar physics in `< 1 ms` without online backprop**, **internalize 1–3 experiences overnight with `buf == 0` zero sample caching**, **rehearse failed attempts via multi-step world models + empty-hand shadow practice**, and **grow/graft new neural circuits during sleep without waking control shock**.
+
+---
+
+## Trilogy Overview & Empirical Progression
+
+Every generation in this monorepo is **100% self-contained**, paired with sealed `weights_only=True` checkpoints, SHA-256 provenance manifests, one-command verifiers, and dedicated **Honest Scope & Non-Claims** audit ledgers verified bit-for-bit by independent read-only adversarial audits.
+
+| Generation | Directory | Core Scientific Question & Architectural Advance | Headline Audited Results (MuJoCo 4.0) |
+| :--- | :--- | :--- | :--- |
+| **Gen 1**<br>*Exoskeleton Boundary Shields* | [`gen1_monotonic_boundary/`](gen1_monotonic_boundary/README.md) | **Scalar Feedback Bottleneck vs. Directional Half-Space Shrinkage**: Proves 1D scalar reward/backoff loses directional contact geometry (`150k` blind rollouts), builds `LHBMCoreV2` oblique half-space intersection shield—and exposes the **frozen-backbone ceiling** under motor decay & novel dynamics (`24.0%`). | **`+32.23 pp`** over scalar MLP (`blind_b3`, 30 sealed worlds); **`100%`** oblique multi-constraint composition; **`24.0%`** ceiling when plant dynamics shift |
+| **Gen 2**<br>*Fast-Slow Synapses & REM Sleep* | [`gen2_lifelong_plasticity/`](gen2_lifelong_plasticity/README.md) | **Sub-Millisecond Three-Factor Tensor Plasticity + Zero-Cache REM Sleep** (`Prototypes 1–9`): Replaces external shields & online `Adam` with self-supervised local Jacobians, mechanical impedance surprise, hidden-layer 3-factor fast weights (`SVD-RLS`), and spherical-attractor REM dream consolidation (`buf == 0`). | **`0.668 ms`** p95 (`0` online backprop); **`80.0%`** unseen-physics OOF (`91.7%` ES-excl.); **`2.5%`** unseen fragile crush (vs `93.8%` `Adam`); **`+53.0 pp`** tight-horizon Sleep gain (`+38.5 pp` REM causal); **`0.000 pp`** Haar $O(3)$ rotation drift |
+| **Gen 3**<br>*Pose-Free Neuromodulation, Sleep Morphogenesis & Rehearsal* | [`gen3_developmental_plasticity/`](gen3_developmental_plasticity/README.md) | **Track 1 (`V2`)**: Removes 3D object coordinates (`y_next`) & hand-coded `if-else` switches (`(0,0,0,0)` AST CTRNN + 60D geometry JEPA + $O(12)$-invariant projections + `f_guard` wrist-force brake), exposing the **`54.7% (8/12)` single-dense-core squeeze wall**.<br>**Track 2 (`V3`)**: Removes `2D task_cue` & `damaged_t` (`166D` pure sensory + full `geom_bodyid` force telemetry); introduces **`<= 1.3e-7` zero-shock sleep growth** (`WidthMitosis` / `SlowHierarchyStack`), **zero-probe REM-distilled sleep pruning**, **regularized 5-DoF mid-life organ grafting**, and **template-free multi-step GRU world-model + `0.0 N` empty-hand shadow rehearsal**. | **`(0,0,0,0)` AST** across all 11 online methods (`< 0.88 ms`); **`80% → 0%`** blind-peg drop under tactile freeze; **`61.7% vs 34.0%`** modular/slow hierarchy over flat dense (`0.33%` lowest dmg); **`58→58`** immediate post-prune wakeup (vs `58→53` raw); **`73/120`** 5-DoF organ graft (`0` Day-1 flips, `+17` vs legacy, `+9` vs channel-ablated); **`16/80 (d19)`** multi-step WM + `0.0 N` shadow (`2.7×` `OneStep`, `-12` dmg vs `MentalOnly`) |
+
+---
+
+## Visual Highlights Across the Trilogy
+
+| Gen 1: Directional Boundary vs. Scalar Bottleneck | Gen 2: Zero-Cache REM Sleep & Fast-Slow Plasticity |
+| :---: | :---: |
+| ![Gen 1 Main](gen1_monotonic_boundary/figures/fig1_main_comparison.png) | ![Gen 2 Wake-Sleep](gen2_lifelong_plasticity/figures/fig3_wakesleep_rem_ablation.png) |
+| **Gen 3 (V3): Mid-Life 5-DoF Organ Grafting (`0` Day-1 Flips)** | **Gen 3 (V3): Multi-Step World Model + `0.0 N` Shadow Practice** |
+| ![Gen 3 Organ Grafting](gen3_developmental_plasticity/figures/fig3_v3_organ_grafting_causal.png) | ![Gen 3 Rehearsal](gen3_developmental_plasticity/figures/fig4_v3_multistep_wm_shadow_5arm.png) |
+
+---
+
+## One-Command Verification & Quickstart
+
+Requires Python `3.10+` (`3.12` tested in CI) on Linux/macOS:
+
+```bash
+pip install -r requirements.txt
+
+# Verify all 3 generations end-to-end (pre-seal SHA-256 manifests, AST anti-crutch contracts,
+# O(3)/O(12) orthogonal invariances, Ban 6d zero-shock growth/graft, 0.0 N shadow, and pytest suites):
+bash scripts/verify_all.sh
+```
+
+Or explore and run any generation standalone:
+
+```bash
+# Generation 1: Monotonic directional half-space boundary shields
+cd gen1_monotonic_boundary && PYTHONPATH=. python3 -O scripts/verify_release.py
+
+# Generation 2: Sub-millisecond 3-factor tensor plasticity & spherical-attractor REM sleep
+cd gen2_lifelong_plasticity && PYTHONPATH=. python3 -O scripts/verify_release.py
+
+# Generation 3: Pose-free branch-free neuromodulation, sleep morphogenesis & counterfactual rehearsal
+cd gen3_developmental_plasticity && PYTHONPATH=. python3 -B scripts/verify_release.py
+```
+
+---
+
+## Scientific Honesty & Non-Claims Discipline
+
+A central engineering principle of `basic-mind` is **never claiming beyond what controlled counter-experiments prove**. Each generation ships an explicit audit & non-claims ledger detailing exact boundary conditions:
+- **Gen 1**: [gen1_monotonic_boundary/docs/AUDIT_AND_EVOLUTION.md](gen1_monotonic_boundary/docs/AUDIT_AND_EVOLUTION.md) — why external action projection fails when underlying plant kinematics/actuation decay.
+- **Gen 2**: [gen2_lifelong_plasticity/docs/AUDIT_AND_EVOLUTION.md](gen2_lifelong_plasticity/docs/AUDIT_AND_EVOLUTION.md) — `70.0%` visual-disguise trade-off and separation between learned meta-modulation and $O(3)$-invariant structural primitives.
+- **Gen 3**: [gen3_developmental_plasticity/docs/HONEST_SCOPE_AND_NON_CLAIMS.md](gen3_developmental_plasticity/docs/HONEST_SCOPE_AND_NON_CLAIMS.md) — V2.6 chamfer-inclusive force rescore (`54.7%`), stationary-task parity of Day-0 modular topologies (`Fixed_Expanded_Day0`), immediate post-prune stability vs. evolutionary recovery plasticity, wristless `17/60` off-axis bayonet push margin, and why **open-loop rehearsed action splines saturate on randomized blind locks/chamfers**—motivating **Gen 4 (`V4`) closed-loop policy dreaming** inside high-dimensional multi-object visual world models.

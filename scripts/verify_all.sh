@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONDONTWRITEBYTECODE=1
+
+TMP_CACHE="$(mktemp -d /tmp/basic_mind_pytest_XXXXXX)"
+trap 'rm -rf "$TMP_CACHE"' EXIT
+
+echo "=================================================================="
+echo "[1/3] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/gen1_monotonic_boundary"
+  PYTHONPATH=. python3 -O -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/g1" tests/
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. \
+    pytest -q -o cache_dir="$TMP_CACHE/g1_adv" -W error -k "not test_real_minilm_384d_cosine_state_gating" fast_track/lhbm_v2/test_lhbm_v2.py
+)
+
+echo "=================================================================="
+echo "[2/3] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/gen2_lifelong_plasticity"
+  PYTHONPATH=. python3 -O -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/g2" tests/
+)
+
+echo "=================================================================="
+echo "[3/3] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/gen3_developmental_plasticity"
+  PYTHONPATH=. python3 -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/g3" tests/test_release.py
+)
+
+echo "=================================================================="
+echo "ALL 3 GENERATIONS IN BASIC-MIND VERIFIED SUCCESSFULLY."
+echo "=================================================================="

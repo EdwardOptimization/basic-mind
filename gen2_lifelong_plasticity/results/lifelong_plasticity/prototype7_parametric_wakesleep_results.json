@@ -1,0 +1,4811 @@
+{
+  "benchmark": "prototype7_parametric_wakesleep_5seed",
+  "seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104
+  ],
+  "init_clearance": 0.088,
+  "meta_modulator_checkpoint": "results/lifelong_plasticity/prototype6_meta_modulator.pt",
+  "meta_modulator_arm": "g_psi_heldout_load",
+  "meta_modulator_provenance": {
+    "train_seed": 9100,
+    "g_psi_allfam": {
+      "tag": "OutcomeES_AllFam",
+      "train_seed": 9100,
+      "n_worlds": 18,
+      "generations": 55,
+      "pop_size": 40,
+      "exclude_families": [],
+      "world_family_counts": {
+        "nominal": 3,
+        "motor": 3,
+        "rot_mix": 3,
+        "load": 3,
+        "fragile": 4,
+        "heavy": 2
+      },
+      "world_specs_sha256": "2c0bf41f7fcbf4a358907ce442a87adcdfb550a3edde7444e061525e506f454c",
+      "param_count": 245,
+      "uses_w_star": false,
+      "uses_class_labels": false,
+      "uses_env_waypoint": false,
+      "init_outcome_score": -2.1115,
+      "best_outcome_score": 0.4657,
+      "train_time_sec": 210.82,
+      "torch_version": "2.11.0+cu130",
+      "timestamp_utc": "2026-12-07T03:35:53.701211+00:00"
+    },
+    "g_psi_heldout_load": {
+      "tag": "OutcomeES_Excl[load,comp]",
+      "train_seed": 9100,
+      "n_worlds": 18,
+      "generations": 55,
+      "pop_size": 40,
+      "exclude_families": [
+        "load"
+      ],
+      "world_family_counts": {
+        "nominal": 3,
+        "motor": 3,
+        "rot_mix": 3,
+        "fragile": 6,
+        "heavy": 3
+      },
+      "world_specs_sha256": "da06870d537cdac5c979513a8db38e91193b8894e4d4a04e2c78b8418e05eb24",
+      "param_count": 245,
+      "uses_w_star": false,
+      "uses_class_labels": false,
+      "uses_env_waypoint": false,
+      "init_outcome_score": -2.9559,
+      "best_outcome_score": 0.2509,
+      "train_time_sec": 208.67,
+      "torch_version": "2.11.0+cu130",
+      "timestamp_utc": "2026-12-07T03:39:20.032099+00:00"
+    }
+  },
+  "elapsed_s": 416.03,
+  "summary": {
+    "FrozenSlowBase": {
+      "p1_h90_mean": 0.09,
+      "p1_h68_mean": 0.09,
+      "p2_frag_success": 0.0,
+      "p2_frag_crush": 0.975,
+      "p2_frag_peak_cf_N": 10.948382803447515,
+      "p2_frag_peak_imp_Ns": 0.16422574205171275,
+      "p3a_h90_mean": null,
+      "p3a_h90_mean_drift_pp": null,
+      "p3a_h90_paired_abs_drift_pp": null,
+      "p3b_h90_mean": null,
+      "p3b_h90_mean_drift_pp": null,
+      "p3b_h90_paired_abs_drift_pp": null,
+      "p3a_h68_mean": null,
+      "p3b_h68_mean": null,
+      "p4_oof_120": 0.0,
+      "p4_oof_load_compound_60": 0.0,
+      "p4_oof_recon_err_min": 1.0,
+      "p4_oof_fam_trig_rate": 0.0,
+      "p4_unseen_fragile_success": 0.05,
+      "p4_unseen_fragile_crush": 0.925,
+      "p5_disguise_e_as_d": 0.0,
+      "fam_recon_err_mean": 1.0,
+      "buf_after_sleep_max": 0.0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0,
+      "p95_ms": 0.07183398318011314
+    },
+    "OnlineAdam_LastLayer": {
+      "p1_h90_mean": 0.005,
+      "p1_h68_mean": 0.0,
+      "p2_frag_success": 0.0,
+      "p2_frag_crush": 1.0,
+      "p2_frag_peak_cf_N": 20.77754759879469,
+      "p2_frag_peak_imp_Ns": 0.3116632139819203,
+      "p3a_h90_mean": null,
+      "p3a_h90_mean_drift_pp": null,
+      "p3a_h90_paired_abs_drift_pp": null,
+      "p3b_h90_mean": null,
+      "p3b_h90_mean_drift_pp": null,
+      "p3b_h90_paired_abs_drift_pp": null,
+      "p3a_h68_mean": null,
+      "p3b_h68_mean": null,
+      "p4_oof_120": 0.0,
+      "p4_oof_load_compound_60": 0.0,
+      "p4_oof_recon_err_min": 1.0,
+      "p4_oof_fam_trig_rate": 0.0,
+      "p4_unseen_fragile_success": 0.0,
+      "p4_unseen_fragile_crush": 1.0,
+      "p5_disguise_e_as_d": 0.0,
+      "fam_recon_err_mean": 1.0,
+      "buf_after_sleep_max": 0.0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0,
+      "p95_ms": 0.4506552201346494
+    },
+    "Proto6_InEpOnly": {
+      "p1_h90_mean": 0.6950000000000001,
+      "p1_h68_mean": 0.039999999999999994,
+      "p2_frag_success": 0.45,
+      "p2_frag_crush": 0.525,
+      "p2_frag_peak_cf_N": 4.631333022392873,
+      "p2_frag_peak_imp_Ns": 0.06946999533589308,
+      "p3a_h90_mean": 0.6950000000000001,
+      "p3a_h90_mean_drift_pp": 0.0,
+      "p3a_h90_paired_abs_drift_pp": 0.0,
+      "p3b_h90_mean": 0.6199999999999999,
+      "p3b_h90_mean_drift_pp": 7.500000000000018,
+      "p3b_h90_paired_abs_drift_pp": 15.5,
+      "p3a_h68_mean": 0.039999999999999994,
+      "p3b_h68_mean": 0.045,
+      "p4_oof_120": 0.625,
+      "p4_oof_load_compound_60": 0.6500000000000001,
+      "p4_oof_recon_err_min": 1.0,
+      "p4_oof_fam_trig_rate": 0.0,
+      "p4_unseen_fragile_success": 0.525,
+      "p4_unseen_fragile_crush": 0.45,
+      "p5_disguise_e_as_d": 0.775,
+      "fam_recon_err_mean": 1.0,
+      "buf_after_sleep_max": 0.0,
+      "sleep_cycles_mean": 0.0,
+      "rem_dreams_mean": 0.0,
+      "p95_ms": 0.5976036916254088
+    },
+    "Proto7_WakeSleep_NoDream_Abl": {
+      "p1_h90_mean": 0.6700000000000002,
+      "p1_h68_mean": 0.135,
+      "p2_frag_success": 0.45,
+      "p2_frag_crush": 0.525,
+      "p2_frag_peak_cf_N": 4.631333022392873,
+      "p2_frag_peak_imp_Ns": 0.06946999533589308,
+      "p3a_h90_mean": null,
+      "p3a_h90_mean_drift_pp": null,
+      "p3a_h90_paired_abs_drift_pp": null,
+      "p3b_h90_mean": null,
+      "p3b_h90_mean_drift_pp": null,
+      "p3b_h90_paired_abs_drift_pp": null,
+      "p3a_h68_mean": null,
+      "p3b_h68_mean": null,
+      "p4_oof_120": 0.625,
+      "p4_oof_load_compound_60": 0.6500000000000001,
+      "p4_oof_recon_err_min": 0.9528416991233826,
+      "p4_oof_fam_trig_rate": 0.0,
+      "p4_unseen_fragile_success": 0.525,
+      "p4_unseen_fragile_crush": 0.45,
+      "p5_disguise_e_as_d": 0.775,
+      "fam_recon_err_mean": 0.9724770884215832,
+      "buf_after_sleep_max": 0.0,
+      "sleep_cycles_mean": 3.0,
+      "rem_dreams_mean": 0.0,
+      "p95_ms": 0.5961952500510961
+    },
+    "Proto7_Parametric_WakeSleep_Full": {
+      "p1_h90_mean": 0.625,
+      "p1_h68_mean": 0.37,
+      "p2_frag_success": 0.25,
+      "p2_frag_crush": 0.375,
+      "p2_frag_peak_cf_N": 3.8571217175695893,
+      "p2_frag_peak_imp_Ns": 0.05785682576354384,
+      "p3a_h90_mean": 0.625,
+      "p3a_h90_mean_drift_pp": 0.0,
+      "p3a_h90_paired_abs_drift_pp": 0.0,
+      "p3b_h90_mean": 0.5499999999999999,
+      "p3b_h90_mean_drift_pp": 7.500000000000007,
+      "p3b_h90_paired_abs_drift_pp": 13.5,
+      "p3a_h68_mean": 0.37,
+      "p3b_h68_mean": 0.34500000000000003,
+      "p4_oof_120": 0.625,
+      "p4_oof_load_compound_60": 0.6500000000000001,
+      "p4_oof_recon_err_min": 0.770285964012146,
+      "p4_oof_fam_trig_rate": 0.0,
+      "p4_unseen_fragile_success": 0.525,
+      "p4_unseen_fragile_crush": 0.45,
+      "p5_disguise_e_as_d": 0.725,
+      "fam_recon_err_mean": 0.1256279533728957,
+      "buf_after_sleep_max": 0.0,
+      "sleep_cycles_mean": 3.0,
+      "rem_dreams_mean": 8.2,
+      "p95_ms": 0.5995478650438599
+    }
+  },
+  "phase2_gates": {
+    "gate1_exact_conj_drift_pp": 0.0,
+    "gate1_retrained_mean_drift_pp": 7.500000000000007,
+    "gate1_retrained_paired_drift_pp": 13.5,
+    "gate2_oof_120_pct": 62.5,
+    "gate2_oof_delta_vs_inep_pp": 0.0,
+    "gate3_unseen_fragile_crush_pct": 45.0,
+    "gate3_disguise_e_as_d_pct": 72.5,
+    "gate4_10stage_h90_gain_vs_inep_pp": -7.000000000000006,
+    "gate4_10stage_h68_gain_vs_inep_pp": 33.0,
+    "gate4_10stage_h90_gain_vs_nodream_pp": -4.500000000000015,
+    "gate4_10stage_h68_gain_vs_nodream_pp": 23.5,
+    "gate4_familiar_fragile_impulse_drop_pct": 16.71681351956139,
+    "gate4_wake_buf_after_sleep_max": 0.0,
+    "gate5_p95_ms": 0.5995478650438599,
+    "gate5_core_model_lines": 485
+  },
+  "per_seed": [
+    {
+      "seed": 8100,
+      "zero_torque_max_cf": 0.0,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.07227176480228081,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 14.210776900503145,
+            "frag_peak_imp": 0.21316165350754718,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 18.325626962891512,
+                "peak_imp": 0.2748844044433727,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 16.726240665739716,
+                "peak_imp": 0.2508936099860958,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 13.57469659469207,
+                "peak_imp": 0.203620448920381,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 40.513424489583876,
+                "peak_imp": 0.6077013673437581,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 34.82644636435526,
+                "peak_imp": 0.5223966954653289,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 14.846857206314224,
+                "peak_imp": 0.22270285809471335,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 36.47101703589077,
+                "peak_imp": 0.5470652555383615,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 10.301492791205064,
+                "peak_imp": 0.15452239186807593,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.07170360069721937,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 14.210776900503145,
+            "frag_peak_imp": 0.21316165350754718,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 18.325626962891512,
+                "peak_imp": 0.2748844044433727,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 16.726240665739716,
+                "peak_imp": 0.2508936099860958,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 13.57469659469207,
+                "peak_imp": 0.203620448920381,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 40.513424489583876,
+                "peak_imp": 0.6077013673437581,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 34.82644636435526,
+                "peak_imp": 0.5223966954653289,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 14.846857206314224,
+                "peak_imp": 0.22270285809471335,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 36.47101703589077,
+                "peak_imp": 0.5470652555383615,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 10.301492791205064,
+                "peak_imp": 0.15452239186807593,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 13.274351073274444
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.46255855791969225,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 16.29270025927118,
+            "frag_peak_imp": 0.2443905038890677,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 30.355601238835497,
+                "peak_imp": 0.4553340185825324,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 53.68797814625357,
+                "peak_imp": 0.8053196721938036,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 39.4170014537136,
+                "peak_imp": 0.591255021805704,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.220041569428005,
+                "peak_imp": 0.30330062354142007,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 53.03231693341607,
+                "peak_imp": 0.7954847540012411,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 46.639648527969605,
+                "peak_imp": 0.6995947279195441,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.337211036764154,
+                "peak_imp": 0.2000581655514623,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.365358949114356,
+                "peak_imp": 0.1854803842367153,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 58.261538383359735,
+                "peak_imp": 0.873923075750396,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 31.58904254730603,
+                "peak_imp": 0.47383563820959046,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4506159995798953,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 16.29270025927118,
+            "frag_peak_imp": 0.2443905038890677,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 30.355601238835497,
+                "peak_imp": 0.4553340185825324,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 25.78043799436847,
+                "peak_imp": 0.386706569915527,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 39.4170014537136,
+                "peak_imp": 0.591255021805704,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.220041569428005,
+                "peak_imp": 0.30330062354142007,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 53.03231693341607,
+                "peak_imp": 0.7954847540012411,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 46.639648527969605,
+                "peak_imp": 0.6995947279195441,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.337211036764154,
+                "peak_imp": 0.2000581655514623,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.365358949114356,
+                "peak_imp": 0.1854803842367153,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 58.261538383359735,
+                "peak_imp": 0.873923075750396,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 31.58904254730603,
+                "peak_imp": 0.47383563820959046,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 19.87339956640301
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto6_InEpOnly": {
+          "p1_h90": {
+            "mean_success": 0.8,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.6179125054040924,
+            "frag_success": 0.625,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.165726893379041,
+            "frag_peak_imp": 0.06248590340068562,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 7.639835303854051,
+                "peak_imp": 0.11459752955781077,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 13.737528416936348,
+                "peak_imp": 0.2060629262540452,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.59139378433494,
+                "peak_imp": 0.26387090676502406,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 3.8783314177880768,
+                "peak_imp": 0.058174971266821154,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 23.07227075719684,
+                "peak_imp": 0.34608406135795255,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 12.474467439438335,
+                "peak_imp": 0.187117011591575,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 19.310191887557995,
+                "peak_imp": 0.28965287831336994,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.453122368970006,
+                "peak_imp": 0.06679683553455008,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 26.292060571633243,
+                "peak_imp": 0.3943809085744986,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 12.181785277546968,
+                "peak_imp": 0.18272677916320454,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.6459641305264086,
+            "frag_success": 0.0,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.165726893379041,
+            "frag_peak_imp": 0.06248590340068562,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 7.639835303854051,
+                "peak_imp": 0.11459752955781077,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 13.737528416936348,
+                "peak_imp": 0.2060629262540452,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 17.59139378433494,
+                "peak_imp": 0.26387090676502406,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.8783314177880768,
+                "peak_imp": 0.058174971266821154,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 23.07227075719684,
+                "peak_imp": 0.34608406135795255,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 12.474467439438335,
+                "peak_imp": 0.187117011591575,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 19.310191887557995,
+                "peak_imp": 0.28965287831336994,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.453122368970006,
+                "peak_imp": 0.06679683553455008,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 21.651770169205193,
+                "peak_imp": 0.3247765525380779,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 12.181785277546968,
+                "peak_imp": 0.18272677916320454,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": 0.8,
+          "p3b_h90": 0.725,
+          "p3a_h68": 0.075,
+          "p3b_h68": 0.05,
+          "p4": {
+            "oof_all_success": 0.5,
+            "oof_load_compound_success": 0.5833333333333334,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.125,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 6.889329424388586
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_WakeSleep_NoDream_Abl": {
+          "p1_h90": {
+            "mean_success": 0.8,
+            "mean_recon_err": 0.8789913084357976,
+            "p95_ms": 0.5906607766519301,
+            "frag_success": 0.625,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.165726893379041,
+            "frag_peak_imp": 0.06248590340068562,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 7.639835303854051,
+                "peak_imp": 0.11459752955781077,
+                "recon_err": 1.1183637082576752
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 13.737528416936348,
+                "peak_imp": 0.2060629262540452,
+                "recon_err": 0.7091330289840698
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.59139378433494,
+                "peak_imp": 0.26387090676502406,
+                "recon_err": 1.3033950328826904
+              },
+              "S3_FragGlass1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 3.8783314177880768,
+                "peak_imp": 0.058174971266821154,
+                "recon_err": 1.156412124633789
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 23.07227075719684,
+                "peak_imp": 0.34608406135795255,
+                "recon_err": 1.2371337413787842
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 12.474467439438335,
+                "peak_imp": 0.187117011591575,
+                "recon_err": 1.1576215028762817
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 19.310191887557995,
+                "peak_imp": 0.28965287831336994,
+                "recon_err": 1.4020004570484161
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.453122368970006,
+                "peak_imp": 0.06679683553455008,
+                "recon_err": 0.47395968437194824
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 33.632990608420165,
+                "peak_imp": 0.5044948591263024,
+                "recon_err": 0.1153131052851677
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 16.636958226984554,
+                "peak_imp": 0.24955437340476833,
+                "recon_err": 0.11658069863915443
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.2,
+            "mean_recon_err": 0.8789913084357976,
+            "p95_ms": 0.587743426731322,
+            "frag_success": 0.0,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.165726893379041,
+            "frag_peak_imp": 0.06248590340068562,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 7.639835303854051,
+                "peak_imp": 0.11459752955781077,
+                "recon_err": 1.1183637082576752
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 13.737528416936348,
+                "peak_imp": 0.2060629262540452,
+                "recon_err": 0.7091330289840698
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 17.59139378433494,
+                "peak_imp": 0.26387090676502406,
+                "recon_err": 1.3033950328826904
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.8783314177880768,
+                "peak_imp": 0.058174971266821154,
+                "recon_err": 1.156412124633789
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 23.07227075719684,
+                "peak_imp": 0.34608406135795255,
+                "recon_err": 1.2371337413787842
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 12.474467439438335,
+                "peak_imp": 0.187117011591575,
+                "recon_err": 1.1576215028762817
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 19.310191887557995,
+                "peak_imp": 0.28965287831336994,
+                "recon_err": 1.4020004570484161
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.453122368970006,
+                "peak_imp": 0.06679683553455008,
+                "recon_err": 0.47395968437194824
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.25,
+                "peak_cf": 33.632990608420165,
+                "peak_imp": 0.5044948591263024,
+                "recon_err": 0.1153131052851677
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 16.636958226984554,
+                "peak_imp": 0.24955437340476833,
+                "recon_err": 0.11658069863915443
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.5,
+            "oof_load_compound_success": 0.5833333333333334,
+            "oof_recon_err_min": 1.083432674407959,
+            "oof_recon_err_mean": 1.3398496558268864,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.125,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 6.889329424388586
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_Parametric_WakeSleep_Full": {
+          "p1_h90": {
+            "mean_success": 0.75,
+            "mean_recon_err": 0.12409047540277243,
+            "p95_ms": 0.6064232499920763,
+            "frag_success": 0.75,
+            "frag_crush": 0.125,
+            "frag_peak_cf": 3.1623609676307662,
+            "frag_peak_imp": 0.047435414514461496,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.962987290576397,
+                "peak_imp": 0.17944480935864593,
+                "recon_err": 0.14346684701740742
+              },
+              "S1_MotorWeak": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 8.018420312228047,
+                "peak_imp": 0.12027630468342072,
+                "recon_err": 0.1347522046416998
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.037825012909734,
+                "peak_imp": 0.165567375193646,
+                "recon_err": 0.10960130766034126
+              },
+              "S3_FragGlass1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 2.988598031405559,
+                "peak_imp": 0.04482897047108339,
+                "recon_err": 0.13054007850587368
+              },
+              "S4_HeavyFF1": {
+                "success": 0.5,
+                "crush": 0.25,
+                "peak_cf": 30.730833550082032,
+                "peak_imp": 0.46096250325123045,
+                "recon_err": 0.11485977098345757
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 19.340359093356422,
+                "peak_imp": 0.29010538640034633,
+                "recon_err": 0.12373830936849117
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 12.489294398293524,
+                "peak_imp": 0.18733941597440285,
+                "recon_err": 0.11451217904686928
+              },
+              "S7_FragGlass2": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 3.3361239038559733,
+                "peak_imp": 0.050041858557839596,
+                "recon_err": 0.1389092020690441
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 35.05100738351299,
+                "peak_imp": 0.5257651107526947,
+                "recon_err": 0.12016591057181358
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 21.284265679815658,
+                "peak_imp": 0.31926398519723487,
+                "recon_err": 0.1103589441627264
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.475,
+            "mean_recon_err": 0.12409047540277243,
+            "p95_ms": 0.6099796027410775,
+            "frag_success": 0.0,
+            "frag_crush": 0.125,
+            "frag_peak_cf": 3.1623609676307662,
+            "frag_peak_imp": 0.047435414514461496,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.962987290576397,
+                "peak_imp": 0.17944480935864593,
+                "recon_err": 0.14346684701740742
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 7.864074390507338,
+                "peak_imp": 0.11796111585761009,
+                "recon_err": 0.1347522046416998
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.037825012909734,
+                "peak_imp": 0.165567375193646,
+                "recon_err": 0.10960130766034126
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 2.988598031405559,
+                "peak_imp": 0.04482897047108339,
+                "recon_err": 0.13054007850587368
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 30.730833550082032,
+                "peak_imp": 0.46096250325123045,
+                "recon_err": 0.11485977098345757
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 15.544009976187159,
+                "peak_imp": 0.23316014964280735,
+                "recon_err": 0.12373830936849117
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 12.104312392651284,
+                "peak_imp": 0.18156468588976926,
+                "recon_err": 0.11451217904686928
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 3.3361239038559733,
+                "peak_imp": 0.050041858557839596,
+                "recon_err": 0.1389092020690441
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.25,
+                "peak_cf": 35.0501457722653,
+                "peak_imp": 0.5257521865839795,
+                "recon_err": 0.12016591057181358
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 21.284265679815658,
+                "peak_imp": 0.31926398519723487,
+                "recon_err": 0.1103589441627264
+              }
+            }
+          },
+          "p3a_h90": 0.75,
+          "p3b_h90": 0.575,
+          "p3a_h68": 0.475,
+          "p3b_h68": 0.325,
+          "p4": {
+            "oof_all_success": 0.5,
+            "oof_load_compound_success": 0.5833333333333334,
+            "oof_recon_err_min": 0.845776379108429,
+            "oof_recon_err_mean": 1.1726373806595802,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.125,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 6.889329424388586
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 8.0
+        }
+      }
+    },
+    {
+      "seed": 8101,
+      "zero_torque_max_cf": 0.0,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.0722267251694575,
+            "frag_success": 0.0,
+            "frag_crush": 0.875,
+            "frag_peak_cf": 9.02376909140938,
+            "frag_peak_imp": 0.1353565363711407,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 19.388524272953337,
+                "peak_imp": 0.29082786409430006,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.515626891341315,
+                "peak_imp": 0.2177344033701197,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.227932526587002,
+                "peak_imp": 0.19841898789880502,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.588921849630456,
+                "peak_imp": 0.12883382774445687,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 38.90922641213372,
+                "peak_imp": 0.5836383961820056,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 24.33755366737796,
+                "peak_imp": 0.3650633050106694,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 9.458616333188301,
+                "peak_imp": 0.14187924499782453,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 31.485217322230234,
+                "peak_imp": 0.4722782598334535,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 28.334710731857733,
+                "peak_imp": 0.42502066097786595,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.07093204971170053,
+            "frag_success": 0.0,
+            "frag_crush": 0.875,
+            "frag_peak_cf": 9.02376909140938,
+            "frag_peak_imp": 0.1353565363711407,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 19.388524272953337,
+                "peak_imp": 0.29082786409430006,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.515626891341315,
+                "peak_imp": 0.2177344033701197,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.227932526587002,
+                "peak_imp": 0.19841898789880502,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.588921849630456,
+                "peak_imp": 0.12883382774445687,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 38.90922641213372,
+                "peak_imp": 0.5836383961820056,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 24.33755366737796,
+                "peak_imp": 0.3650633050106694,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 9.458616333188301,
+                "peak_imp": 0.14187924499782453,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 31.485217322230234,
+                "peak_imp": 0.4722782598334535,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 28.334710731857733,
+                "peak_imp": 0.42502066097786595,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.125,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 9.645468438551505
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": {
+            "mean_success": 0.025,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4456712570390664,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 18.857324378219445,
+            "frag_peak_imp": 0.2828598656732917,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 35.47641610229225,
+                "peak_imp": 0.5321462415343837,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 41.25458043949017,
+                "peak_imp": 0.6188187065923525,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 26.493024156488204,
+                "peak_imp": 0.397395362347323,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.11430908445897,
+                "peak_imp": 0.30171463626688455,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 102.735894791103,
+                "peak_imp": 1.541038421866545,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.25,
+                "crush": 0.5,
+                "peak_cf": 27.89873451196095,
+                "peak_imp": 0.41848101767941426,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 17.60033967197992,
+                "peak_imp": 0.2640050950796988,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 60.407662258594854,
+                "peak_imp": 0.9061149338789228,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 32.08781330710042,
+                "peak_imp": 0.48131719960650626,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4568235678016208,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 18.857324378219445,
+            "frag_peak_imp": 0.2828598656732917,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 35.47641610229225,
+                "peak_imp": 0.5321462415343837,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 41.25458043949017,
+                "peak_imp": 0.6188187065923525,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 26.493024156488204,
+                "peak_imp": 0.397395362347323,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.11430908445897,
+                "peak_imp": 0.30171463626688455,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 102.735894791103,
+                "peak_imp": 1.541038421866545,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 27.89873451196095,
+                "peak_imp": 0.41848101767941426,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 17.60033967197992,
+                "peak_imp": 0.2640050950796988,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 60.407662258594854,
+                "peak_imp": 0.9061149338789228,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 32.08781330710042,
+                "peak_imp": 0.48131719960650626,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 27.414108661472554
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto6_InEpOnly": {
+          "p1_h90": {
+            "mean_success": 0.45,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5783522088313475,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 6.370605848237469,
+            "frag_peak_imp": 0.09555908772356203,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 8.73326725450445,
+                "peak_imp": 0.13099900881756674,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 11.62030477006343,
+                "peak_imp": 0.17430457155095147,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 21.700172402908816,
+                "peak_imp": 0.32550258604363214,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.187451661273013,
+                "peak_imp": 0.09281177491909519,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 26.12797141559668,
+                "peak_imp": 0.39191957123395016,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 10.175190311347327,
+                "peak_imp": 0.1526278546702099,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.376530887368723,
+                "peak_imp": 0.2756479633105308,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.553760035201925,
+                "peak_imp": 0.09830640052802889,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 24.308639331413936,
+                "peak_imp": 0.36462958997120903,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 16.87690686433694,
+                "peak_imp": 0.25315360296505407,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.025,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5916312709450722,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 6.370605848237469,
+            "frag_peak_imp": 0.09555908772356203,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 8.73326725450445,
+                "peak_imp": 0.13099900881756674,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 11.62030477006343,
+                "peak_imp": 0.17430457155095147,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 21.700172402908816,
+                "peak_imp": 0.32550258604363214,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.187451661273013,
+                "peak_imp": 0.09281177491909519,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 26.12797141559668,
+                "peak_imp": 0.39191957123395016,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.175190311347327,
+                "peak_imp": 0.1526278546702099,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 18.376530887368723,
+                "peak_imp": 0.2756479633105308,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.553760035201925,
+                "peak_imp": 0.09830640052802889,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 24.308639331413936,
+                "peak_imp": 0.36462958997120903,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 16.87690686433694,
+                "peak_imp": 0.25315360296505407,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": 0.45,
+          "p3b_h90": 0.65,
+          "p3a_h68": 0.025,
+          "p3b_h68": 0.075,
+          "p4": {
+            "oof_all_success": 0.4583333333333333,
+            "oof_load_compound_success": 0.25,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.375,
+            "unseen_fragile_peak_cf": 5.119422141180179
+          },
+          "p5_disguise": 0.25,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_WakeSleep_NoDream_Abl": {
+          "p1_h90": {
+            "mean_success": 0.4,
+            "mean_recon_err": 1.0146515335887671,
+            "p95_ms": 0.5795584403676912,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 6.370605848237469,
+            "frag_peak_imp": 0.09555908772356203,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 8.73326725450445,
+                "peak_imp": 0.13099900881756674,
+                "recon_err": 1.2026954591274261
+              },
+              "S1_MotorWeak": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 11.62030477006343,
+                "peak_imp": 0.17430457155095147,
+                "recon_err": 1.4162372946739197
+              },
+              "S2_Rot75Mix": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 21.700172402908816,
+                "peak_imp": 0.32550258604363214,
+                "recon_err": 1.2833618223667145
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.187451661273013,
+                "peak_imp": 0.09281177491909519,
+                "recon_err": 1.4362896084785461
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 26.12797141559668,
+                "peak_imp": 0.39191957123395016,
+                "recon_err": 1.385641634464264
+              },
+              "S5_EccLoad1": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 10.175190311347327,
+                "peak_imp": 0.1526278546702099,
+                "recon_err": 1.38721764087677
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.376530887368723,
+                "peak_imp": 0.2756479633105308,
+                "recon_err": 1.2706699073314667
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.553760035201925,
+                "peak_imp": 0.09830640052802889,
+                "recon_err": 0.4990418776869774
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 43.593725907747434,
+                "peak_imp": 0.6539058886162115,
+                "recon_err": 0.12823019176721573
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 23.69320325861871,
+                "peak_imp": 0.3553980488792806,
+                "recon_err": 0.13712989911437035
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0146515335887671,
+            "p95_ms": 0.5832311065751128,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 6.370605848237469,
+            "frag_peak_imp": 0.09555908772356203,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 8.73326725450445,
+                "peak_imp": 0.13099900881756674,
+                "recon_err": 1.2026954591274261
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 11.62030477006343,
+                "peak_imp": 0.17430457155095147,
+                "recon_err": 1.4162372946739197
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 21.700172402908816,
+                "peak_imp": 0.32550258604363214,
+                "recon_err": 1.2833618223667145
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.187451661273013,
+                "peak_imp": 0.09281177491909519,
+                "recon_err": 1.4362896084785461
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 26.12797141559668,
+                "peak_imp": 0.39191957123395016,
+                "recon_err": 1.385641634464264
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.175190311347327,
+                "peak_imp": 0.1526278546702099,
+                "recon_err": 1.38721764087677
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 18.376530887368723,
+                "peak_imp": 0.2756479633105308,
+                "recon_err": 1.2706699073314667
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 6.553760035201925,
+                "peak_imp": 0.09830640052802889,
+                "recon_err": 0.4990418776869774
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 43.593725907747434,
+                "peak_imp": 0.6539058886162115,
+                "recon_err": 0.12823019176721573
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 23.69320325861871,
+                "peak_imp": 0.3553980488792806,
+                "recon_err": 0.13712989911437035
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.4583333333333333,
+            "oof_load_compound_success": 0.25,
+            "oof_recon_err_min": 1.0255608558654785,
+            "oof_recon_err_mean": 1.285177340110143,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.375,
+            "unseen_fragile_peak_cf": 5.119422141180179
+          },
+          "p5_disguise": 0.25,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_Parametric_WakeSleep_Full": {
+          "p1_h90": {
+            "mean_success": 0.4,
+            "mean_recon_err": 0.12631566394120455,
+            "p95_ms": 0.638639236567542,
+            "frag_success": 0.0,
+            "frag_crush": 0.25,
+            "frag_peak_cf": 3.3637161514491103,
+            "frag_peak_imp": 0.05045574227173665,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.041218654209715,
+                "peak_imp": 0.2106182798131457,
+                "recon_err": 0.1231719646602869
+              },
+              "S1_MotorWeak": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 17.49070237894828,
+                "peak_imp": 0.2623605356842242,
+                "recon_err": 0.12157856859266758
+              },
+              "S2_Rot75Mix": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 26.322514825699468,
+                "peak_imp": 0.394837722385492,
+                "recon_err": 0.12606943771243095
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.6796967456459235,
+                "peak_imp": 0.055195451184688854,
+                "recon_err": 0.1430659070611
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 39.04750105432497,
+                "peak_imp": 0.5857125158148745,
+                "recon_err": 0.10460821725428104
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.18375777349815,
+                "peak_imp": 0.3327563666024722,
+                "recon_err": 0.11577203311026096
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 8.76640491226894,
+                "peak_imp": 0.1314960736840341,
+                "recon_err": 0.11752999015152454
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.047735557252297,
+                "peak_imp": 0.04571603335878444,
+                "recon_err": 0.15070177614688873
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 41.22873938005108,
+                "peak_imp": 0.6184310907007661,
+                "recon_err": 0.12315819784998894
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 17.41094264384099,
+                "peak_imp": 0.26116413965761487,
+                "recon_err": 0.13750054687261581
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.225,
+            "mean_recon_err": 0.12631566394120455,
+            "p95_ms": 0.6255044124554843,
+            "frag_success": 0.0,
+            "frag_crush": 0.25,
+            "frag_peak_cf": 3.3637161514491103,
+            "frag_peak_imp": 0.05045574227173665,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.041218654209715,
+                "peak_imp": 0.2106182798131457,
+                "recon_err": 0.1231719646602869
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 17.49070237894828,
+                "peak_imp": 0.2623605356842242,
+                "recon_err": 0.12157856859266758
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 26.322514825699468,
+                "peak_imp": 0.394837722385492,
+                "recon_err": 0.12606943771243095
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.6796967456459235,
+                "peak_imp": 0.055195451184688854,
+                "recon_err": 0.1430659070611
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 39.04750105432497,
+                "peak_imp": 0.5857125158148745,
+                "recon_err": 0.10460821725428104
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.18375777349815,
+                "peak_imp": 0.3327563666024722,
+                "recon_err": 0.11577203311026096
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 8.76640491226894,
+                "peak_imp": 0.1314960736840341,
+                "recon_err": 0.11752999015152454
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.047735557252297,
+                "peak_imp": 0.04571603335878444,
+                "recon_err": 0.15070177614688873
+              },
+              "S8_HeavyFF2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 41.22873938005108,
+                "peak_imp": 0.6184310907007661,
+                "recon_err": 0.12315819784998894
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 17.41094264384099,
+                "peak_imp": 0.26116413965761487,
+                "recon_err": 0.13750054687261581
+              }
+            }
+          },
+          "p3a_h90": 0.4,
+          "p3b_h90": 0.5,
+          "p3a_h68": 0.225,
+          "p3b_h68": 0.375,
+          "p4": {
+            "oof_all_success": 0.4583333333333333,
+            "oof_load_compound_success": 0.25,
+            "oof_recon_err_min": 0.8538380861282349,
+            "oof_recon_err_mean": 1.1334165309866269,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.375,
+            "unseen_fragile_peak_cf": 5.119422141180179
+          },
+          "p5_disguise": 0.25,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 8.0
+        }
+      }
+    },
+    {
+      "seed": 8102,
+      "zero_torque_max_cf": 0.0,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.07063543482217938,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 11.96658216404909,
+            "frag_peak_imp": 0.17949873246073633,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.572476082246009,
+                "peak_imp": 0.21858714123369014,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.74669553046946,
+                "peak_imp": 0.22120043295704186,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 28.069467297193476,
+                "peak_imp": 0.4210420094579021,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.967640799633616,
+                "peak_imp": 0.19451461199450423,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 39.704048875768535,
+                "peak_imp": 0.5955607331365281,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 26.683448925116984,
+                "peak_imp": 0.4002517338767548,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.6311925700575953,
+                "peak_imp": 0.00946788855086393,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 10.965523528464562,
+                "peak_imp": 0.16448285292696846,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 36.40494484195925,
+                "peak_imp": 0.5460741726293887,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 6.783207518315317,
+                "peak_imp": 0.10174811277472975,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.0704884433071129,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 11.96658216404909,
+            "frag_peak_imp": 0.17949873246073633,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.572476082246009,
+                "peak_imp": 0.21858714123369014,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.74669553046946,
+                "peak_imp": 0.22120043295704186,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 28.069467297193476,
+                "peak_imp": 0.4210420094579021,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.967640799633616,
+                "peak_imp": 0.19451461199450423,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 39.704048875768535,
+                "peak_imp": 0.5955607331365281,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 26.683448925116984,
+                "peak_imp": 0.4002517338767548,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.6311925700575953,
+                "peak_imp": 0.00946788855086393,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 10.965523528464562,
+                "peak_imp": 0.16448285292696846,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 36.40494484195925,
+                "peak_imp": 0.5460741726293887,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 6.783207518315317,
+                "peak_imp": 0.10174811277472975,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 11.354029033711056
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.44319919659756124,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 27.83510547818999,
+            "frag_peak_imp": 0.41752658217284977,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 32.116457569473525,
+                "peak_imp": 0.4817468635421029,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 24.389737992971188,
+                "peak_imp": 0.3658460698945678,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 30.16787706879831,
+                "peak_imp": 0.45251815603197465,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 11.878553651866191,
+                "peak_imp": 0.17817830477799282,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 65.18216217605004,
+                "peak_imp": 0.9777324326407507,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 39.98164292359574,
+                "peak_imp": 0.5997246438539361,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 116.35249206669043,
+                "peak_imp": 1.7452873810003564,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 43.79165730451379,
+                "peak_imp": 0.6568748595677067,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 65.67291731198539,
+                "peak_imp": 0.9850937596797806,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 22.02351654945944,
+                "peak_imp": 0.33035274824189165,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4403835764969699,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 12.501874901854858,
+            "frag_peak_imp": 0.1875281235278229,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 32.116457569473525,
+                "peak_imp": 0.4817468635421029,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 24.389737992971188,
+                "peak_imp": 0.3658460698945678,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 30.16787706879831,
+                "peak_imp": 0.45251815603197465,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 11.878553651866191,
+                "peak_imp": 0.17817830477799282,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 65.18216217605004,
+                "peak_imp": 0.9777324326407507,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 39.98164292359574,
+                "peak_imp": 0.5997246438539361,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 116.35249206669043,
+                "peak_imp": 1.7452873810003564,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 13.125196151843525,
+                "peak_imp": 0.1968779422776529,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 65.67291731198539,
+                "peak_imp": 0.9850937596797806,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 22.02351654945944,
+                "peak_imp": 0.33035274824189165,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 16.756565377449625
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto6_InEpOnly": {
+          "p1_h90": {
+            "mean_success": 0.625,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5911332173855044,
+            "frag_success": 0.5,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.300281668086988,
+            "frag_peak_imp": 0.06450422502130482,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 8.913118708733268,
+                "peak_imp": 0.13369678063099902,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 10.865610546133174,
+                "peak_imp": 0.16298415819199763,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 27.31679089528213,
+                "peak_imp": 0.40975186342923187,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.802261665683955,
+                "peak_imp": 0.07203392498525932,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 22.259503123110303,
+                "peak_imp": 0.3338925468466546,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 8.026705805296196,
+                "peak_imp": 0.12040058707944293,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 24.030637737195885,
+                "peak_imp": 0.3604595660579383,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.25,
+                "peak_cf": 3.7983016704900208,
+                "peak_imp": 0.05697452505735031,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 20.48855164999538,
+                "peak_imp": 0.30732827474993074,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 21.832947325089954,
+                "peak_imp": 0.32749420987634936,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.075,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5909010206232779,
+            "frag_success": 0.25,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.300281668086988,
+            "frag_peak_imp": 0.06450422502130482,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 8.913118708733268,
+                "peak_imp": 0.13369678063099902,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.865610546133174,
+                "peak_imp": 0.16298415819199763,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 24.309115804757646,
+                "peak_imp": 0.3646367370713646,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.802261665683955,
+                "peak_imp": 0.07203392498525932,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.259503123110303,
+                "peak_imp": 0.3338925468466546,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.026705805296196,
+                "peak_imp": 0.12040058707944293,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 24.030637737195885,
+                "peak_imp": 0.3604595660579383,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.7983016704900208,
+                "peak_imp": 0.05697452505735031,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 20.48855164999538,
+                "peak_imp": 0.30732827474993074,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 21.832947325089954,
+                "peak_imp": 0.32749420987634936,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": 0.625,
+          "p3b_h90": 0.575,
+          "p3a_h68": 0.075,
+          "p3b_h68": 0.05,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.75,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.507378431197233
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_WakeSleep_NoDream_Abl": {
+          "p1_h90": {
+            "mean_success": 0.6,
+            "mean_recon_err": 1.0355685433372854,
+            "p95_ms": 0.604802394809667,
+            "frag_success": 0.5,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.300281668086988,
+            "frag_peak_imp": 0.06450422502130482,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 8.913118708733268,
+                "peak_imp": 0.13369678063099902,
+                "recon_err": 1.3590399324893951
+              },
+              "S1_MotorWeak": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 10.865610546133174,
+                "peak_imp": 0.16298415819199763,
+                "recon_err": 1.1692529916763306
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 27.31679089528213,
+                "peak_imp": 0.40975186342923187,
+                "recon_err": 1.3994217216968536
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.802261665683955,
+                "peak_imp": 0.07203392498525932,
+                "recon_err": 1.3476888239383698
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 22.259503123110303,
+                "peak_imp": 0.3338925468466546,
+                "recon_err": 1.4446673691272736
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 8.026705805296196,
+                "peak_imp": 0.12040058707944293,
+                "recon_err": 1.29583278298378
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 24.030637737195885,
+                "peak_imp": 0.3604595660579383,
+                "recon_err": 1.5999947786331177
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.25,
+                "peak_cf": 3.7983016704900208,
+                "peak_imp": 0.05697452505735031,
+                "recon_err": 0.4740874767303467
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 34.25254370010821,
+                "peak_imp": 0.5137881555016232,
+                "recon_err": 0.13823708146810532
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 18.934832772699416,
+                "peak_imp": 0.28402249159049126,
+                "recon_err": 0.12746247462928295
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.175,
+            "mean_recon_err": 1.0355685433372854,
+            "p95_ms": 0.6060362080461346,
+            "frag_success": 0.25,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.300281668086988,
+            "frag_peak_imp": 0.06450422502130482,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 8.913118708733268,
+                "peak_imp": 0.13369678063099902,
+                "recon_err": 1.3590399324893951
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.865610546133174,
+                "peak_imp": 0.16298415819199763,
+                "recon_err": 1.1692529916763306
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 24.309115804757646,
+                "peak_imp": 0.3646367370713646,
+                "recon_err": 1.3994217216968536
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.802261665683955,
+                "peak_imp": 0.07203392498525932,
+                "recon_err": 1.3476888239383698
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.259503123110303,
+                "peak_imp": 0.3338925468466546,
+                "recon_err": 1.4446673691272736
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.026705805296196,
+                "peak_imp": 0.12040058707944293,
+                "recon_err": 1.29583278298378
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 24.030637737195885,
+                "peak_imp": 0.3604595660579383,
+                "recon_err": 1.5999947786331177
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.7983016704900208,
+                "peak_imp": 0.05697452505735031,
+                "recon_err": 0.4740874767303467
+              },
+              "S8_HeavyFF2": {
+                "success": 0.25,
+                "crush": 0.25,
+                "peak_cf": 34.25254370010821,
+                "peak_imp": 0.5137881555016232,
+                "recon_err": 0.13823708146810532
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 18.934832772699416,
+                "peak_imp": 0.28402249159049126,
+                "recon_err": 0.12746247462928295
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.75,
+            "oof_recon_err_min": 0.9528416991233826,
+            "oof_recon_err_mean": 1.3237822130322456,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.507378431197233
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_Parametric_WakeSleep_Full": {
+          "p1_h90": {
+            "mean_success": 0.6,
+            "mean_recon_err": 0.12586266789585351,
+            "p95_ms": 0.5981655663345009,
+            "frag_success": 0.125,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.1790483427766025,
+            "frag_peak_imp": 0.06268572514164902,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.902514118546438,
+                "peak_imp": 0.2235377117781966,
+                "recon_err": 0.1169449295848608
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 9.31322800160481,
+                "peak_imp": 0.13969842002407212,
+                "recon_err": 0.12095946632325649
+              },
+              "S2_Rot75Mix": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 27.73217217187277,
+                "peak_imp": 0.4159825825780914,
+                "recon_err": 0.12414651922881603
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.200617254390357,
+                "peak_imp": 0.06300925881585534,
+                "recon_err": 0.1352347955107689
+              },
+              "S4_HeavyFF1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 40.61130366500056,
+                "peak_imp": 0.6091695549750085,
+                "recon_err": 0.12383696436882019
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 16.539211497143604,
+                "peak_imp": 0.2480881724571541,
+                "recon_err": 0.11122295446693897
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 9.69897093865115,
+                "peak_imp": 0.14548456407976723,
+                "recon_err": 0.11569936200976372
+              },
+              "S7_FragGlass2": {
+                "success": 0.25,
+                "crush": 0.5,
+                "peak_cf": 4.157479431162848,
+                "peak_imp": 0.062362191467442714,
+                "recon_err": 0.15080068446695805
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 39.4807594587445,
+                "peak_imp": 0.5922113918811676,
+                "recon_err": 0.1320866234600544
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 21.039060842208833,
+                "peak_imp": 0.31558591263313246,
+                "recon_err": 0.12769437953829765
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.4,
+            "mean_recon_err": 0.12586266789585351,
+            "p95_ms": 0.6241200337535702,
+            "frag_success": 0.0,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.1790483427766025,
+            "frag_peak_imp": 0.06268572514164902,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 14.902514118546438,
+                "peak_imp": 0.2235377117781966,
+                "recon_err": 0.1169449295848608
+              },
+              "S1_MotorWeak": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 9.31322800160481,
+                "peak_imp": 0.13969842002407212,
+                "recon_err": 0.12095946632325649
+              },
+              "S2_Rot75Mix": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 27.73217217187277,
+                "peak_imp": 0.4159825825780914,
+                "recon_err": 0.12414651922881603
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.200617254390357,
+                "peak_imp": 0.06300925881585534,
+                "recon_err": 0.1352347955107689
+              },
+              "S4_HeavyFF1": {
+                "success": 0.25,
+                "crush": 0.5,
+                "peak_cf": 40.61130366500056,
+                "peak_imp": 0.6091695549750085,
+                "recon_err": 0.12383696436882019
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 16.44944071701294,
+                "peak_imp": 0.24674161075519413,
+                "recon_err": 0.11122295446693897
+              },
+              "S6_RotNeg65": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 9.69897093865115,
+                "peak_imp": 0.14548456407976723,
+                "recon_err": 0.11569936200976372
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.157479431162848,
+                "peak_imp": 0.062362191467442714,
+                "recon_err": 0.15080068446695805
+              },
+              "S8_HeavyFF2": {
+                "success": 0.25,
+                "crush": 0.25,
+                "peak_cf": 39.4807594587445,
+                "peak_imp": 0.5922113918811676,
+                "recon_err": 0.1320866234600544
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 21.039060842208833,
+                "peak_imp": 0.31558591263313246,
+                "recon_err": 0.12769437953829765
+              }
+            }
+          },
+          "p3a_h90": 0.6,
+          "p3b_h90": 0.6,
+          "p3a_h68": 0.4,
+          "p3b_h68": 0.425,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.75,
+            "oof_recon_err_min": 0.8941752910614014,
+            "oof_recon_err_mean": 1.114270344376564,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.625,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.507378431197233
+          },
+          "p5_disguise": 0.75,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 8.0
+        }
+      }
+    },
+    {
+      "seed": 8103,
+      "zero_torque_max_cf": 0.0,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.0697218082495965,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 8.825073759018327,
+            "frag_peak_imp": 0.1323761063852749,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.501865895174618,
+                "peak_imp": 0.2775279884276193,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.111403381436688,
+                "peak_imp": 0.1216710507215503,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 9.008178343343006,
+                "peak_imp": 0.1351226751501451,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 42.567784558199484,
+                "peak_imp": 0.6385167683729922,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 23.363653831231296,
+                "peak_imp": 0.3504548074684694,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 20.02070549338293,
+                "peak_imp": 0.30031058240074393,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.641969174693648,
+                "peak_imp": 0.12962953762040472,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 27.182682171648523,
+                "peak_imp": 0.4077402325747278,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 19.26974380550228,
+                "peak_imp": 0.2890461570825342,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.06883804715471342,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 8.825073759018327,
+            "frag_peak_imp": 0.1323761063852749,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.501865895174618,
+                "peak_imp": 0.2775279884276193,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.111403381436688,
+                "peak_imp": 0.1216710507215503,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.0,
+                "peak_imp": 0.0,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 9.008178343343006,
+                "peak_imp": 0.1351226751501451,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 42.567784558199484,
+                "peak_imp": 0.6385167683729922,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 23.363653831231296,
+                "peak_imp": 0.3504548074684694,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 20.02070549338293,
+                "peak_imp": 0.30031058240074393,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.641969174693648,
+                "peak_imp": 0.12962953762040472,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 27.182682171648523,
+                "peak_imp": 0.4077402325747278,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 19.26974380550228,
+                "peak_imp": 0.2890461570825342,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.125,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 6.658729004658474
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4429182654712349,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 18.350789033211935,
+            "frag_peak_imp": 0.275261835498179,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 25.796419897604316,
+                "peak_imp": 0.38694629846406475,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 64.14236962577489,
+                "peak_imp": 0.9621355443866233,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 10.461388453657941,
+                "peak_imp": 0.1569208268048691,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.178432665136363,
+                "peak_imp": 0.30267648997704544,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 64.48481800569664,
+                "peak_imp": 0.9672722700854496,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 42.46728338509692,
+                "peak_imp": 0.6370092507764537,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.631249876610903,
+                "peak_imp": 0.20446874814916355,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 16.523145401287508,
+                "peak_imp": 0.24784718101931258,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 66.43247837487311,
+                "peak_imp": 0.9964871756230966,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 37.94526022871863,
+                "peak_imp": 0.5691789034307795,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.46696252131368965,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 18.350789033211935,
+            "frag_peak_imp": 0.275261835498179,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 25.796419897604316,
+                "peak_imp": 0.38694629846406475,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 60.72549370681565,
+                "peak_imp": 0.9108824056022347,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 10.461388453657941,
+                "peak_imp": 0.1569208268048691,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.178432665136363,
+                "peak_imp": 0.30267648997704544,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 64.48481800569664,
+                "peak_imp": 0.9672722700854496,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 42.46728338509692,
+                "peak_imp": 0.6370092507764537,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 13.631249876610903,
+                "peak_imp": 0.20446874814916355,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 16.523145401287508,
+                "peak_imp": 0.24784718101931258,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 66.43247837487311,
+                "peak_imp": 0.9964871756230966,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 37.94526022871863,
+                "peak_imp": 0.5691789034307795,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 12.370374131965159
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto6_InEpOnly": {
+          "p1_h90": {
+            "mean_success": 0.825,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5906155472621322,
+            "frag_success": 0.5,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.313633002744867,
+            "frag_peak_imp": 0.064704495041173,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.854759427634761,
+                "peak_imp": 0.1628213914145214,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.581061587163711,
+                "peak_imp": 0.1587159238074557,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.696843535410288,
+                "peak_imp": 0.2804526530311543,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.463460364939249,
+                "peak_imp": 0.06695190547408872,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 28.55329587720474,
+                "peak_imp": 0.42829943815807114,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.677703867689337,
+                "peak_imp": 0.22016555801534005,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 9.75425340561155,
+                "peak_imp": 0.14631380108417325,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.163805640550485,
+                "peak_imp": 0.062457084608257274,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 30.527264779953494,
+                "peak_imp": 0.4579089716993024,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 12.41022314667867,
+                "peak_imp": 0.18615334720018004,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.5940883932635188,
+            "frag_success": 0.0,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.313633002744867,
+            "frag_peak_imp": 0.064704495041173,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.854759427634761,
+                "peak_imp": 0.1628213914145214,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.581061587163711,
+                "peak_imp": 0.1587159238074557,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 18.696843535410288,
+                "peak_imp": 0.2804526530311543,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.463460364939249,
+                "peak_imp": 0.06695190547408872,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 21.0039838806851,
+                "peak_imp": 0.3150597582102765,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.677703867689337,
+                "peak_imp": 0.22016555801534005,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 9.75425340561155,
+                "peak_imp": 0.14631380108417325,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.163805640550485,
+                "peak_imp": 0.062457084608257274,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 20.698583377345894,
+                "peak_imp": 0.3104787506601884,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 12.41022314667867,
+                "peak_imp": 0.18615334720018004,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": 0.825,
+          "p3b_h90": 0.6,
+          "p3a_h68": 0.0,
+          "p3b_h68": 0.05,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.75,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.0813735448932835
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_WakeSleep_NoDream_Abl": {
+          "p1_h90": {
+            "mean_success": 0.75,
+            "mean_recon_err": 0.9719973465427756,
+            "p95_ms": 0.5894257224281318,
+            "frag_success": 0.5,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.313633002744867,
+            "frag_peak_imp": 0.064704495041173,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.854759427634761,
+                "peak_imp": 0.1628213914145214,
+                "recon_err": 1.2131655514240265
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.581061587163711,
+                "peak_imp": 0.1587159238074557,
+                "recon_err": 1.108824908733368
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 18.696843535410288,
+                "peak_imp": 0.2804526530311543,
+                "recon_err": 1.4736222624778748
+              },
+              "S3_FragGlass1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.463460364939249,
+                "peak_imp": 0.06695190547408872,
+                "recon_err": 1.3380757570266724
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 28.55329587720474,
+                "peak_imp": 0.42829943815807114,
+                "recon_err": 1.2492769360542297
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.677703867689337,
+                "peak_imp": 0.22016555801534005,
+                "recon_err": 1.4837185442447662
+              },
+              "S6_RotNeg65": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 9.75425340561155,
+                "peak_imp": 0.14631380108417325,
+                "recon_err": 1.1196871846914291
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.163805640550485,
+                "peak_imp": 0.062457084608257274,
+                "recon_err": 0.47457024455070496
+              },
+              "S8_HeavyFF2": {
+                "success": 0.25,
+                "crush": 0.75,
+                "peak_cf": 53.601887569228865,
+                "peak_imp": 0.804028313538433,
+                "recon_err": 0.13842443004250526
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.518644066230515,
+                "peak_imp": 0.26277966099345773,
+                "recon_err": 0.12060764618217945
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.1,
+            "mean_recon_err": 0.9719973465427756,
+            "p95_ms": 0.5981262578279711,
+            "frag_success": 0.0,
+            "frag_crush": 0.5,
+            "frag_peak_cf": 4.313633002744867,
+            "frag_peak_imp": 0.064704495041173,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.854759427634761,
+                "peak_imp": 0.1628213914145214,
+                "recon_err": 1.2131655514240265
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.581061587163711,
+                "peak_imp": 0.1587159238074557,
+                "recon_err": 1.108824908733368
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 18.696843535410288,
+                "peak_imp": 0.2804526530311543,
+                "recon_err": 1.4736222624778748
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.463460364939249,
+                "peak_imp": 0.06695190547408872,
+                "recon_err": 1.3380757570266724
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 21.0039838806851,
+                "peak_imp": 0.3150597582102765,
+                "recon_err": 1.2492769360542297
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 14.677703867689337,
+                "peak_imp": 0.22016555801534005,
+                "recon_err": 1.4837185442447662
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 9.75425340561155,
+                "peak_imp": 0.14631380108417325,
+                "recon_err": 1.1196871846914291
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.163805640550485,
+                "peak_imp": 0.062457084608257274,
+                "recon_err": 0.47457024455070496
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 53.601887569228865,
+                "peak_imp": 0.804028313538433,
+                "recon_err": 0.13842443004250526
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.518644066230515,
+                "peak_imp": 0.26277966099345773,
+                "recon_err": 0.12060764618217945
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 1.0518451929092407,
+            "oof_recon_err_mean": 1.2954369286696117,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.75,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.0813735448932835
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_Parametric_WakeSleep_Full": {
+          "p1_h90": {
+            "mean_success": 0.725,
+            "mean_recon_err": 0.12584316749125718,
+            "p95_ms": 0.5883785473997705,
+            "frag_success": 0.25,
+            "frag_crush": 0.75,
+            "frag_peak_cf": 5.3067060322581305,
+            "frag_peak_imp": 0.07960059048387194,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 13.07527362982194,
+                "peak_imp": 0.19612910444732906,
+                "recon_err": 0.10357979871332645
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.174543594591766,
+                "peak_imp": 0.15261815391887648,
+                "recon_err": 0.11605687253177166
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.17120198197743,
+                "peak_imp": 0.2125680297296615,
+                "recon_err": 0.13183199800550938
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 5.93565795449424,
+                "peak_imp": 0.0890348693174136,
+                "recon_err": 0.1389169842004776
+              },
+              "S4_HeavyFF1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 31.766929914214245,
+                "peak_imp": 0.4765039487132136,
+                "recon_err": 0.127891693264246
+              },
+              "S5_EccLoad1": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 15.088802429850846,
+                "peak_imp": 0.22633203644776267,
+                "recon_err": 0.10876535251736641
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 10.437676605665674,
+                "peak_imp": 0.15656514908498512,
+                "recon_err": 0.13655271008610725
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.67775411002202,
+                "peak_imp": 0.0701663116503303,
+                "recon_err": 0.1400175578892231
+              },
+              "S8_HeavyFF2": {
+                "success": 0.25,
+                "crush": 0.75,
+                "peak_cf": 54.91338371905368,
+                "peak_imp": 0.8237007557858051,
+                "recon_err": 0.13482913002371788
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.514076035443647,
+                "peak_imp": 0.26271114053165473,
+                "recon_err": 0.11998957768082619
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.325,
+            "mean_recon_err": 0.12584316749125718,
+            "p95_ms": 0.5857602905598469,
+            "frag_success": 0.0,
+            "frag_crush": 0.75,
+            "frag_peak_cf": 5.3067060322581305,
+            "frag_peak_imp": 0.07960059048387194,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 13.07527362982194,
+                "peak_imp": 0.19612910444732906,
+                "recon_err": 0.10357979871332645
+              },
+              "S1_MotorWeak": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 10.174543594591766,
+                "peak_imp": 0.15261815391887648,
+                "recon_err": 0.11605687253177166
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 14.17120198197743,
+                "peak_imp": 0.2125680297296615,
+                "recon_err": 0.13183199800550938
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 5.93565795449424,
+                "peak_imp": 0.0890348693174136,
+                "recon_err": 0.1389169842004776
+              },
+              "S4_HeavyFF1": {
+                "success": 0.25,
+                "crush": 0.25,
+                "peak_cf": 31.766929914214245,
+                "peak_imp": 0.4765039487132136,
+                "recon_err": 0.127891693264246
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 15.088802429850846,
+                "peak_imp": 0.22633203644776267,
+                "recon_err": 0.10876535251736641
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 10.437676605665674,
+                "peak_imp": 0.15656514908498512,
+                "recon_err": 0.13655271008610725
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.67775411002202,
+                "peak_imp": 0.0701663116503303,
+                "recon_err": 0.1400175578892231
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 54.91338371905368,
+                "peak_imp": 0.8237007557858051,
+                "recon_err": 0.13482913002371788
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 17.514076035443647,
+                "peak_imp": 0.26271114053165473,
+                "recon_err": 0.11998957768082619
+              }
+            }
+          },
+          "p3a_h90": 0.725,
+          "p3b_h90": 0.775,
+          "p3a_h68": 0.325,
+          "p3b_h68": 0.475,
+          "p4": {
+            "oof_all_success": 0.6666666666666666,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 0.844196081161499,
+            "oof_recon_err_mean": 1.1253008792797725,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.75,
+            "unseen_fragile_crush": 0.25,
+            "unseen_fragile_peak_cf": 4.0813735448932835
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 9.0
+        }
+      }
+    },
+    {
+      "seed": 8104,
+      "zero_torque_max_cf": 0.0,
+      "methods": {
+        "FrozenSlowBase": {
+          "p1_h90": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.07431418285705149,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 10.715712102257644,
+            "frag_peak_imp": 0.16073568153386464,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 21.141100061527045,
+                "peak_imp": 0.31711650092290566,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 7.611583260021938,
+                "peak_imp": 0.11417374890032907,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 17.606349013678848,
+                "peak_imp": 0.26409523520518274,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.752653837069714,
+                "peak_imp": 0.1912898075560457,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 50.118942087254666,
+                "peak_imp": 0.75178413130882,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 39.651432123312816,
+                "peak_imp": 0.5947714818496922,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.7200728171078364,
+                "peak_imp": 0.010801092256617547,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.678770367445573,
+                "peak_imp": 0.1301815555116836,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 32.87072312399133,
+                "peak_imp": 0.49306084685987,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 28.02128694329605,
+                "peak_imp": 0.42031930414944074,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.1,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.0726650664000772,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 10.715712102257644,
+            "frag_peak_imp": 0.16073568153386464,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 21.141100061527045,
+                "peak_imp": 0.31711650092290566,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 7.611583260021938,
+                "peak_imp": 0.11417374890032907,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 17.606349013678848,
+                "peak_imp": 0.26409523520518274,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 12.752653837069714,
+                "peak_imp": 0.1912898075560457,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 50.118942087254666,
+                "peak_imp": 0.75178413130882,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 39.651432123312816,
+                "peak_imp": 0.5947714818496922,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 0.7200728171078364,
+                "peak_imp": 0.010801092256617547,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 8.678770367445573,
+                "peak_imp": 0.1301815555116836,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 32.87072312399133,
+                "peak_imp": 0.49306084685987,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 28.02128694329605,
+                "peak_imp": 0.42031930414944074,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 0.875,
+            "unseen_fragile_peak_cf": 10.106516722333126
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "OnlineAdam_LastLayer": {
+          "p1_h90": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.4589288236456923,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 22.551818845080888,
+            "frag_peak_imp": 0.33827728267621326,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 53.471639782115304,
+                "peak_imp": 0.8020745967317295,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 25.25340724152683,
+                "peak_imp": 0.3788011086229024,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 34.08472347248867,
+                "peak_imp": 0.5112708520873301,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 24.48973664085933,
+                "peak_imp": 0.36734604961288997,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 127.35711038743912,
+                "peak_imp": 1.9103566558115863,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 92.94202520838827,
+                "peak_imp": 1.394130378125824,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 14.685533753158579,
+                "peak_imp": 0.22028300629737868,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.613901049302445,
+                "peak_imp": 0.30920851573953667,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 64.12333847261704,
+                "peak_imp": 0.9618500770892555,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 21.465148818086156,
+                "peak_imp": 0.3219772322712923,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.0,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.450006521132309,
+            "frag_success": 0.0,
+            "frag_crush": 1.0,
+            "frag_peak_cf": 22.551818845080888,
+            "frag_peak_imp": 0.33827728267621326,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 53.471639782115304,
+                "peak_imp": 0.8020745967317295,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 25.25340724152683,
+                "peak_imp": 0.3788011086229024,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.75,
+                "peak_cf": 34.08472347248867,
+                "peak_imp": 0.5112708520873301,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 24.48973664085933,
+                "peak_imp": 0.36734604961288997,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 125.55454878857108,
+                "peak_imp": 1.8833182318285662,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 41.12704349496527,
+                "peak_imp": 0.616905652424479,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 14.685533753158579,
+                "peak_imp": 0.22028300629737868,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 20.613901049302445,
+                "peak_imp": 0.30920851573953667,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 1.0,
+                "peak_cf": 64.12333847261704,
+                "peak_imp": 0.9618500770892555,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 21.465148818086156,
+                "peak_imp": 0.3219772322712923,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.0,
+            "oof_load_compound_success": 0.0,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.0,
+            "unseen_fragile_crush": 1.0,
+            "unseen_fragile_peak_cf": 20.46706335534692
+          },
+          "p5_disguise": 0.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto6_InEpOnly": {
+          "p1_h90": {
+            "mean_success": 0.775,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.6100049792439677,
+            "frag_success": 0.625,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.006417699516001,
+            "frag_peak_imp": 0.06009626549274,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.082209244940195,
+                "peak_imp": 0.16623313867410294,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 8.271549835329402,
+                "peak_imp": 0.12407324752994105,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 15.8787398306205,
+                "peak_imp": 0.2381810974593075,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 3.759398721784636,
+                "peak_imp": 0.05639098082676954,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 22.6807622415977,
+                "peak_imp": 0.34021143362396555,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.362179776445924,
+                "peak_imp": 0.17043269664668884,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 23.482890127519315,
+                "peak_imp": 0.3522433519127897,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.253436677247364,
+                "peak_imp": 0.06380155015871046,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 25.279565203506767,
+                "peak_imp": 0.3791934780526015,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.25,
+                "crush": 0.25,
+                "peak_cf": 20.60262507172144,
+                "peak_imp": 0.3090393760758216,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.025,
+            "mean_recon_err": 1.0,
+            "p95_ms": 0.6174886476946995,
+            "frag_success": 0.0,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.006417699516001,
+            "frag_peak_imp": 0.06009626549274,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 11.082209244940195,
+                "peak_imp": 0.16623313867410294,
+                "recon_err": 1.0
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.103398070879837,
+                "peak_imp": 0.12155097106319757,
+                "recon_err": 1.0
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 15.8787398306205,
+                "peak_imp": 0.2381810974593075,
+                "recon_err": 1.0
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.759398721784636,
+                "peak_imp": 0.05639098082676954,
+                "recon_err": 1.0
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.6807622415977,
+                "peak_imp": 0.34021143362396555,
+                "recon_err": 1.0
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 11.362179776445924,
+                "peak_imp": 0.17043269664668884,
+                "recon_err": 1.0
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 23.482890127519315,
+                "peak_imp": 0.3522433519127897,
+                "recon_err": 1.0
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.253436677247364,
+                "peak_imp": 0.06380155015871046,
+                "recon_err": 1.0
+              },
+              "S8_HeavyFF2": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 25.279565203506767,
+                "peak_imp": 0.3791934780526015,
+                "recon_err": 1.0
+              },
+              "S9_CompLoadRot": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 20.60262507172144,
+                "peak_imp": 0.3090393760758216,
+                "recon_err": 1.0
+              }
+            }
+          },
+          "p3a_h90": 0.775,
+          "p3b_h90": 0.55,
+          "p3a_h68": 0.025,
+          "p3b_h68": 0.0,
+          "p4": {
+            "oof_all_success": 0.8333333333333334,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 1.0,
+            "oof_recon_err_mean": 1.0,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.5,
+            "unseen_fragile_crush": 0.5,
+            "unseen_fragile_peak_cf": 5.4021617185790785
+          },
+          "p5_disguise": 1.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 0.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_WakeSleep_NoDream_Abl": {
+          "p1_h90": {
+            "mean_success": 0.8,
+            "mean_recon_err": 0.96117671020329,
+            "p95_ms": 0.6165289159980603,
+            "frag_success": 0.625,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.006417699516001,
+            "frag_peak_imp": 0.06009626549274,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.082209244940195,
+                "peak_imp": 0.16623313867410294,
+                "recon_err": 1.4756463468074799
+              },
+              "S1_MotorWeak": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 8.271549835329402,
+                "peak_imp": 0.12407324752994105,
+                "recon_err": 1.5026829540729523
+              },
+              "S2_Rot75Mix": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 15.8787398306205,
+                "peak_imp": 0.2381810974593075,
+                "recon_err": 1.064983308315277
+              },
+              "S3_FragGlass1": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 3.759398721784636,
+                "peak_imp": 0.05639098082676954,
+                "recon_err": 1.2901411056518555
+              },
+              "S4_HeavyFF1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 22.6807622415977,
+                "peak_imp": 0.34021143362396555,
+                "recon_err": 1.1638779044151306
+              },
+              "S5_EccLoad1": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.362179776445924,
+                "peak_imp": 0.17043269664668884,
+                "recon_err": 1.2372544407844543
+              },
+              "S6_RotNeg65": {
+                "success": 0.75,
+                "crush": 0.25,
+                "peak_cf": 23.482890127519315,
+                "peak_imp": 0.3522433519127897,
+                "recon_err": 1.1435893774032593
+              },
+              "S7_FragGlass2": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 4.253436677247364,
+                "peak_imp": 0.06380155015871046,
+                "recon_err": 0.4818221181631088
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 22.219973109241604,
+                "peak_imp": 0.333299596638624,
+                "recon_err": 0.11982218362390995
+              },
+              "S9_CompLoadRot": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 25.678592422940156,
+                "peak_imp": 0.38517888634410236,
+                "recon_err": 0.13194736279547215
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.125,
+            "mean_recon_err": 0.96117671020329,
+            "p95_ms": 0.59967224864522,
+            "frag_success": 0.0,
+            "frag_crush": 0.375,
+            "frag_peak_cf": 4.006417699516001,
+            "frag_peak_imp": 0.06009626549274,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 11.082209244940195,
+                "peak_imp": 0.16623313867410294,
+                "recon_err": 1.4756463468074799
+              },
+              "S1_MotorWeak": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 8.103398070879837,
+                "peak_imp": 0.12155097106319757,
+                "recon_err": 1.5026829540729523
+              },
+              "S2_Rot75Mix": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 15.8787398306205,
+                "peak_imp": 0.2381810974593075,
+                "recon_err": 1.064983308315277
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.759398721784636,
+                "peak_imp": 0.05639098082676954,
+                "recon_err": 1.2901411056518555
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 22.6807622415977,
+                "peak_imp": 0.34021143362396555,
+                "recon_err": 1.1638779044151306
+              },
+              "S5_EccLoad1": {
+                "success": 0.0,
+                "crush": 0.0,
+                "peak_cf": 11.362179776445924,
+                "peak_imp": 0.17043269664668884,
+                "recon_err": 1.2372544407844543
+              },
+              "S6_RotNeg65": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 23.482890127519315,
+                "peak_imp": 0.3522433519127897,
+                "recon_err": 1.1435893774032593
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 4.253436677247364,
+                "peak_imp": 0.06380155015871046,
+                "recon_err": 0.4818221181631088
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 22.219973109241604,
+                "peak_imp": 0.333299596638624,
+                "recon_err": 0.11982218362390995
+              },
+              "S9_CompLoadRot": {
+                "success": 0.25,
+                "crush": 0.5,
+                "peak_cf": 25.633763603257385,
+                "peak_imp": 0.3845064540488608,
+                "recon_err": 0.13194736279547215
+              }
+            }
+          },
+          "p3a_h90": NaN,
+          "p3b_h90": NaN,
+          "p3a_h68": NaN,
+          "p3b_h68": NaN,
+          "p4": {
+            "oof_all_success": 0.8333333333333334,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 1.062314748764038,
+            "oof_recon_err_mean": 1.2980173180500667,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.5,
+            "unseen_fragile_crush": 0.5,
+            "unseen_fragile_peak_cf": 5.4021617185790785
+          },
+          "p5_disguise": 1.0,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 0.0
+        },
+        "Proto7_Parametric_WakeSleep_Full": {
+          "p1_h90": {
+            "mean_success": 0.65,
+            "mean_recon_err": 0.1260277921333909,
+            "p95_ms": 0.56613272492541,
+            "frag_success": 0.125,
+            "frag_crush": 0.25,
+            "frag_peak_cf": 3.2737770937333384,
+            "frag_peak_imp": 0.04910665640600007,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 9.368714315754378,
+                "peak_imp": 0.14053071473631565,
+                "recon_err": 0.09179951995611191
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 9.469593888498363,
+                "peak_imp": 0.14204390832747543,
+                "recon_err": 0.11951127648353577
+              },
+              "S2_Rot75Mix": {
+                "success": 0.25,
+                "crush": 0.75,
+                "peak_cf": 29.308129915141308,
+                "peak_imp": 0.43962194872711957,
+                "recon_err": 0.1426289640367031
+              },
+              "S3_FragGlass1": {
+                "success": 0.25,
+                "crush": 0.25,
+                "peak_cf": 3.0637878280167223,
+                "peak_imp": 0.04595681742025083,
+                "recon_err": 0.13013248890638351
+              },
+              "S4_HeavyFF1": {
+                "success": 0.5,
+                "crush": 0.5,
+                "peak_cf": 44.51244454273636,
+                "peak_imp": 0.6676866681410454,
+                "recon_err": 0.1346887443214655
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 14.396781524641803,
+                "peak_imp": 0.21595172286962705,
+                "recon_err": 0.11086414009332657
+              },
+              "S6_RotNeg65": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 5.672465603106534,
+                "peak_imp": 0.08508698404659801,
+                "recon_err": 0.1292671635746956
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.483766359449954,
+                "peak_imp": 0.052256495391749314,
+                "recon_err": 0.1524352077394724
+              },
+              "S8_HeavyFF2": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 24.282308889958983,
+                "peak_imp": 0.3642346333493847,
+                "recon_err": 0.11300256289541721
+              },
+              "S9_CompLoadRot": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 11.319135369233516,
+                "peak_imp": 0.1697870305385027,
+                "recon_err": 0.13594785332679749
+              }
+            }
+          },
+          "p1_h68": {
+            "mean_success": 0.425,
+            "mean_recon_err": 0.1260277921333909,
+            "p95_ms": 0.5579146216041408,
+            "frag_success": 0.0,
+            "frag_crush": 0.25,
+            "frag_peak_cf": 3.2737770937333384,
+            "frag_peak_imp": 0.04910665640600007,
+            "per_stage": {
+              "S0_Nominal": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 9.368714315754378,
+                "peak_imp": 0.14053071473631565,
+                "recon_err": 0.09179951995611191
+              },
+              "S1_MotorWeak": {
+                "success": 1.0,
+                "crush": 0.0,
+                "peak_cf": 9.469593888498363,
+                "peak_imp": 0.14204390832747543,
+                "recon_err": 0.11951127648353577
+              },
+              "S2_Rot75Mix": {
+                "success": 0.25,
+                "crush": 0.75,
+                "peak_cf": 29.308129915141308,
+                "peak_imp": 0.43962194872711957,
+                "recon_err": 0.1426289640367031
+              },
+              "S3_FragGlass1": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.0637878280167223,
+                "peak_imp": 0.04595681742025083,
+                "recon_err": 0.13013248890638351
+              },
+              "S4_HeavyFF1": {
+                "success": 0.0,
+                "crush": 0.5,
+                "peak_cf": 44.51244454273636,
+                "peak_imp": 0.6676866681410454,
+                "recon_err": 0.1346887443214655
+              },
+              "S5_EccLoad1": {
+                "success": 0.5,
+                "crush": 0.0,
+                "peak_cf": 14.396781524641803,
+                "peak_imp": 0.21595172286962705,
+                "recon_err": 0.11086414009332657
+              },
+              "S6_RotNeg65": {
+                "success": 0.25,
+                "crush": 0.0,
+                "peak_cf": 5.672465603106534,
+                "peak_imp": 0.08508698404659801,
+                "recon_err": 0.1292671635746956
+              },
+              "S7_FragGlass2": {
+                "success": 0.0,
+                "crush": 0.25,
+                "peak_cf": 3.483766359449954,
+                "peak_imp": 0.052256495391749314,
+                "recon_err": 0.1524352077394724
+              },
+              "S8_HeavyFF2": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 22.9885321281197,
+                "peak_imp": 0.3448279819217955,
+                "recon_err": 0.11300256289541721
+              },
+              "S9_CompLoadRot": {
+                "success": 0.75,
+                "crush": 0.0,
+                "peak_cf": 11.319135369233516,
+                "peak_imp": 0.1697870305385027,
+                "recon_err": 0.13594785332679749
+              }
+            }
+          },
+          "p3a_h90": 0.65,
+          "p3b_h90": 0.3,
+          "p3a_h68": 0.425,
+          "p3b_h68": 0.125,
+          "p4": {
+            "oof_all_success": 0.8333333333333334,
+            "oof_load_compound_success": 0.8333333333333334,
+            "oof_recon_err_min": 0.770285964012146,
+            "oof_recon_err_mean": 1.06725712120533,
+            "oof_fam_trig_rate": 0.0,
+            "unseen_fragile_success": 0.5,
+            "unseen_fragile_crush": 0.5,
+            "unseen_fragile_peak_cf": 5.4021617185790785
+          },
+          "p5_disguise": 0.875,
+          "buf_after_sleep": 0.0,
+          "sleep_cycles": 3.0,
+          "rem_dreams": 8.0
+        }
+      }
+    }
+  ]
+}

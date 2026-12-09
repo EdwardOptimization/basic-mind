@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "developmental-plasticity-adapt"
+version = "0.1.0"
+description = "Self-contained dual-track benchmark & architecture suite for zero-crutch branch-free latent neuromodulation (V2) and offline sleep developmental growth, REM pruning, mid-life 5-DoF organ grafting, and template-free multi-step world-model + 0.0 N empty-hand shadow rehearsal (V3) in MuJoCo 4.0"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "mujoco>=4.0.0",
+    "numpy>=2.0.0",
+    "scipy>=1.11.0",
+    "torch>=2.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "matplotlib>=3.8.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["embodied_v2*", "developmental_v3*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

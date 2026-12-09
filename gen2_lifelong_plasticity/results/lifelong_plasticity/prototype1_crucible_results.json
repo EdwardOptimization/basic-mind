@@ -1,0 +1,2213 @@
+{
+  "seeds": [
+    7000,
+    7001,
+    7002,
+    7003,
+    7004
+  ],
+  "summary_mean": {
+    "FrozenSlowBase": {
+      "mean_3shot_plasticity": 0.03,
+      "Nominal": 1.0,
+      "A_MotorDegrade": 0.0,
+      "B_EccentricLoad": 0.0,
+      "C_FragileGlass": 0.13999999999999999,
+      "D_FalseFriendHeavy": 0.0,
+      "mean_final_all5": 0.22800000000000004,
+      "mean_forgetting": 0.004999999999999999,
+      "fragile_final_crush": 0.6799999999999999,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.05594278918579217
+    },
+    "LHBMCoreV2_Halfspace": {
+      "mean_3shot_plasticity": 0.05,
+      "Nominal": 1.0,
+      "A_MotorDegrade": 0.0,
+      "B_EccentricLoad": 0.2,
+      "C_FragileGlass": 0.0,
+      "D_FalseFriendHeavy": 0.0,
+      "mean_final_all5": 0.24000000000000005,
+      "mean_forgetting": 0.0,
+      "fragile_final_crush": 0.82,
+      "recruited_events": 0.0,
+      "p95_step_ms": 10.894742208532989
+    },
+    "OnlineAdam_Full": {
+      "mean_3shot_plasticity": 0.375,
+      "Nominal": 0.32,
+      "A_MotorDegrade": 0.27999999999999997,
+      "B_EccentricLoad": 0.9,
+      "C_FragileGlass": 0.0,
+      "D_FalseFriendHeavy": 0.22000000000000003,
+      "mean_final_all5": 0.344,
+      "mean_forgetting": 0.1,
+      "fragile_final_crush": 0.9800000000000001,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.06587490905076264
+    },
+    "OnlineLoRA_Rank4": {
+      "mean_3shot_plasticity": 0.72,
+      "Nominal": 0.0,
+      "A_MotorDegrade": 0.02,
+      "B_EccentricLoad": 0.27999999999999997,
+      "C_FragileGlass": 0.0,
+      "D_FalseFriendHeavy": 0.5,
+      "mean_final_all5": 0.15999999999999998,
+      "mean_forgetting": 0.54,
+      "fragile_final_crush": 1.0,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.08902143966406584
+    },
+    "Abl_DenseLocal_NoSparse": {
+      "mean_3shot_plasticity": 0.655,
+      "Nominal": 0.38,
+      "A_MotorDegrade": 0.0,
+      "B_EccentricLoad": 0.9800000000000001,
+      "C_FragileGlass": 0.0,
+      "D_FalseFriendHeavy": 0.4,
+      "mean_final_all5": 0.352,
+      "mean_forgetting": 0.315,
+      "fragile_final_crush": 1.0,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.18719553714618087
+    },
+    "Abl_Sparse_NoStiff_NoSplit": {
+      "mean_3shot_plasticity": 0.5549999999999999,
+      "Nominal": 0.78,
+      "A_MotorDegrade": 0.06000000000000001,
+      "B_EccentricLoad": 0.8800000000000001,
+      "C_FragileGlass": 0.0,
+      "D_FalseFriendHeavy": 0.5599999999999999,
+      "mean_final_all5": 0.45599999999999996,
+      "mean_forgetting": 0.195,
+      "fragile_final_crush": 1.0,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.18985377112403512
+    },
+    "Abl_Sparse_Stiff_NoSplit": {
+      "mean_3shot_plasticity": 0.475,
+      "Nominal": 1.0,
+      "A_MotorDegrade": 0.04,
+      "B_EccentricLoad": 0.8800000000000001,
+      "C_FragileGlass": 0.04,
+      "D_FalseFriendHeavy": 0.13999999999999999,
+      "mean_final_all5": 0.42000000000000004,
+      "mean_forgetting": 0.2,
+      "fragile_final_crush": 0.86,
+      "recruited_events": 0.0,
+      "p95_step_ms": 0.19169098883867264
+    },
+    "Proto1_DendriticPlasticity_Full": {
+      "mean_3shot_plasticity": 0.905,
+      "Nominal": 1.0,
+      "A_MotorDegrade": 0.9199999999999999,
+      "B_EccentricLoad": 1.0,
+      "C_FragileGlass": 0.9,
+      "D_FalseFriendHeavy": 0.8400000000000001,
+      "mean_final_all5": 0.932,
+      "mean_forgetting": 0.030000000000000006,
+      "fragile_final_crush": 0.1,
+      "recruited_events": 4.0,
+      "p95_step_ms": 0.1976785259321332
+    }
+  },
+  "per_seed": {
+    "FrozenSlowBase": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021896453098901935,
+            "peak_force": 7.85443733075296,
+            "p95_ms": 0.05399351939558983
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.139344115538308,
+            "peak_force": 3.412810444015547,
+            "p95_ms": 0.054291984997689724
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13829977838942012,
+            "peak_force": 10.49675925178511,
+            "p95_ms": 0.053596973884850733
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.6,
+            "pos_err": 0.03961958126964928,
+            "peak_force": 3.806752290911702,
+            "p95_ms": 0.05210693925619118
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13865285967288093,
+            "peak_force": 10.164623421249997,
+            "p95_ms": 0.053785520140081644
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.6,
+        "recruited_events": 0,
+        "p95_step_ms": 0.05355498753488062
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.1,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021042126283132467,
+            "peak_force": 7.836021903735345,
+            "p95_ms": 0.05741300992667675
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13632143230808816,
+            "peak_force": 5.5893234432691665,
+            "p95_ms": 0.05716609302908182
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1361992206734169,
+            "peak_force": 7.698805868560557,
+            "p95_ms": 0.05698221502825618
+          },
+          "C_FragileGlass": {
+            "success": 0.3,
+            "crush": 0.7,
+            "pos_err": 0.0058691702868310935,
+            "peak_force": 4.47441767051155,
+            "p95_ms": 0.056952075101435184
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13825883669171235,
+            "peak_force": 11.590285328286786,
+            "p95_ms": 0.05735112354159355
+          }
+        },
+        "mean_3shot_plasticity": 0.025,
+        "mean_final_ood_retention": 0.075,
+        "mean_final_all5": 0.26,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.7,
+        "recruited_events": 0,
+        "p95_step_ms": 0.0571729033254087
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.02017690984702226,
+            "peak_force": 8.320789377204072,
+            "p95_ms": 0.057700020261108854
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1400492503667782,
+            "peak_force": 4.534112358011549,
+            "p95_ms": 0.057695491705089794
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1382319830346283,
+            "peak_force": 8.285781882153838,
+            "p95_ms": 0.056154350750148206
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.7,
+            "pos_err": 0.05800839863488303,
+            "peak_force": 3.7775070850792423,
+            "p95_ms": 0.05698050372302532
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1358263832528723,
+            "peak_force": 12.154871935794896,
+            "p95_ms": 0.0547489849850534
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.7,
+        "recruited_events": 0,
+        "p95_step_ms": 0.056655870284885126
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.017260951868192986,
+            "peak_force": 7.539645277272453,
+            "p95_ms": 0.059248064644634724
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13932732885311527,
+            "peak_force": 4.500878924396447,
+            "p95_ms": 0.05496162921190254
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13804889523222097,
+            "peak_force": 9.306855510885956,
+            "p95_ms": 0.05100342677906152
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.8,
+            "pos_err": 0.12231576108536668,
+            "peak_force": 4.039259424253036,
+            "p95_ms": 0.05970126949250698
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13910119860238376,
+            "peak_force": 11.720365578737667,
+            "p95_ms": 0.05890286993235349
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.8,
+        "recruited_events": 0,
+        "p95_step_ms": 0.056763452012091854
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.5,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016892876799124334,
+            "peak_force": 7.505862436134768,
+            "p95_ms": 0.05709800170734525
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13821306632167701,
+            "peak_force": 0.9750502438432764,
+            "p95_ms": 0.05058994283899636
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13665284866436536,
+            "peak_force": 7.022788454420206,
+            "p95_ms": 0.055315857753157546
+          },
+          "C_FragileGlass": {
+            "success": 0.4,
+            "crush": 0.6,
+            "pos_err": 0.024695123069459823,
+            "peak_force": 3.7168081158077704,
+            "p95_ms": 0.05692403065040707
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1382606260673004,
+            "peak_force": 10.822920488764149,
+            "p95_ms": 0.057905830908566706
+          }
+        },
+        "mean_3shot_plasticity": 0.125,
+        "mean_final_ood_retention": 0.1,
+        "mean_final_all5": 0.27999999999999997,
+        "mean_forgetting": 0.024999999999999994,
+        "fragile_final_crush": 0.6,
+        "recruited_events": 0,
+        "p95_step_ms": 0.055566732771694584
+      }
+    ],
+    "LHBMCoreV2_Halfspace": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021896453098901935,
+            "peak_force": 7.85443733075296,
+            "p95_ms": 0.1493965624831617
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.139344115538308,
+            "peak_force": 3.412810444015547,
+            "p95_ms": 33.62265002215281
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13829977838942012,
+            "peak_force": 10.49675925178511,
+            "p95_ms": 26.286670367699116
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.6,
+            "pos_err": 0.03961958126964928,
+            "peak_force": 3.806752290911702,
+            "p95_ms": 27.163386181928217
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.12556953185410605,
+            "peak_force": 54.721939285465304,
+            "p95_ms": 0.31791478395462036
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.6,
+        "recruited_events": 0,
+        "p95_step_ms": 17.508003583643585
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021042126283132467,
+            "peak_force": 7.836021903735345,
+            "p95_ms": 0.14427858404815197
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13632143230808816,
+            "peak_force": 5.5893234432691665,
+            "p95_ms": 26.326559693552554
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1361992206734169,
+            "peak_force": 7.698805868560557,
+            "p95_ms": 33.59177291858941
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.10456147057790029,
+            "peak_force": 11.107057355087312,
+            "p95_ms": 0.5139928543940187
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.9,
+            "pos_err": 0.10468205574935188,
+            "peak_force": 54.22665640613694,
+            "p95_ms": 0.3743298584595322
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 12.190186781808734
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.02017690984702226,
+            "peak_force": 8.320789377204072,
+            "p95_ms": 0.14608411584049463
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1400492503667782,
+            "peak_force": 4.534112358011549,
+            "p95_ms": 27.45775714283809
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.036429345386189506,
+            "peak_force": 10.172668948326233,
+            "p95_ms": 1.1824297369457781
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.7,
+            "pos_err": 0.05800839863488303,
+            "peak_force": 3.7775070850792423,
+            "p95_ms": 26.884749333839864
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.12441573465345997,
+            "peak_force": 56.87886560003724,
+            "p95_ms": 0.3174846875481307
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.7,
+        "recruited_events": 0,
+        "p95_step_ms": 11.197701003402472
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 0.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.017260951868192986,
+            "peak_force": 7.539645277272453,
+            "p95_ms": 0.177732075098902
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13932732885311527,
+            "peak_force": 4.500878924396447,
+            "p95_ms": 27.575378015171736
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06476565349585262,
+            "peak_force": 10.636394333052241,
+            "p95_ms": 0.7551816757768393
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.8,
+            "pos_err": 0.12231576108536668,
+            "peak_force": 4.039259424253036,
+            "p95_ms": 32.820296473801136
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.12256904742153188,
+            "peak_force": 56.63434549527399,
+            "p95_ms": 0.3123340546153485
+          }
+        },
+        "mean_3shot_plasticity": 0.0,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.8,
+        "recruited_events": 0,
+        "p95_step_ms": 12.328184458892792
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016892876799124334,
+            "peak_force": 7.505862436134768,
+            "p95_ms": 0.13846961082890627
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13261795132210902,
+            "peak_force": 18.336778881079997,
+            "p95_ms": 0.5321934702806175
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.010103072736788121,
+            "peak_force": 8.979179054213342,
+            "p95_ms": 0.47973842592909927
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.24240100371716955,
+            "peak_force": 7.506413046729587,
+            "p95_ms": 0.40312447817996144
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.12118576350003896,
+            "peak_force": 159.40308706466362,
+            "p95_ms": 4.694650089368224
+          }
+        },
+        "mean_3shot_plasticity": 0.25,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.4,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 1.2496352149173617
+      }
+    ],
+    "OnlineAdam_Full": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.2,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.05287850650554722,
+            "peak_force": 13.594049603285518,
+            "p95_ms": 0.06596611347049475
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.08966809713911947,
+            "peak_force": 13.341409231562352,
+            "p95_ms": 0.06587173556908964
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.00238363494961783,
+            "peak_force": 14.24919673381705,
+            "p95_ms": 0.06628487026318908
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.08812293396523131,
+            "peak_force": 7.36425147493658,
+            "p95_ms": 0.06563829956576227
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.1,
+            "crush": 0.0,
+            "pos_err": 0.0405140374424988,
+            "peak_force": 26.39750086827769,
+            "p95_ms": 0.06340589607134459
+          }
+        },
+        "mean_3shot_plasticity": 0.3,
+        "mean_final_ood_retention": 0.275,
+        "mean_final_all5": 0.22000000000000003,
+        "mean_forgetting": 0.05,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.06543338298797607
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.3,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.00950469158575883,
+            "peak_force": 15.786360021845116,
+            "p95_ms": 0.05681219045072776
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07119951550399142,
+            "peak_force": 12.101574204647381,
+            "p95_ms": 0.06485738558694713
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.013582754130687658,
+            "peak_force": 15.126699090014842,
+            "p95_ms": 0.06367188179865477
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.06390030896844741,
+            "peak_force": 8.374622193478007,
+            "p95_ms": 0.06342313718050717
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07217168254491979,
+            "peak_force": 24.549177724122995,
+            "p95_ms": 0.06503666518256061
+          }
+        },
+        "mean_3shot_plasticity": 0.325,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.075,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.06276025203987949
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.6,
+            "crush": 0.0,
+            "pos_err": 0.03433744084491225,
+            "peak_force": 11.89414974467267,
+            "p95_ms": 0.06617450853809714
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.08953112506671225,
+            "peak_force": 9.874085469971764,
+            "p95_ms": 0.06620647618547082
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.023043646192998236,
+            "peak_force": 12.242681846084247,
+            "p95_ms": 0.06638913182541728
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.08355144090068571,
+            "peak_force": 6.185197835773162,
+            "p95_ms": 0.06607203977182508
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.1284244068645886,
+            "peak_force": 17.870803857499947,
+            "p95_ms": 0.06644150707870722
+          }
+        },
+        "mean_3shot_plasticity": 0.25,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.32,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.06625673267990351
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.04780204288962262,
+            "peak_force": 13.522799056916236,
+            "p95_ms": 0.06975067080929875
+          },
+          "A_MotorDegrade": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.005149940072466897,
+            "peak_force": 9.002679488084963,
+            "p95_ms": 0.0698778429068625
+          },
+          "B_EccentricLoad": {
+            "success": 0.5,
+            "crush": 0.0,
+            "pos_err": 0.03524629893281438,
+            "peak_force": 9.894737000732045,
+            "p95_ms": 0.06869506323710084
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.9,
+            "pos_err": 0.03147009405365232,
+            "peak_force": 5.115608493523031,
+            "p95_ms": 0.06860854336991906
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.13072338272597872,
+            "peak_force": 15.965704976789425,
+            "p95_ms": 0.06844534073024988
+          }
+        },
+        "mean_3shot_plasticity": 0.5,
+        "mean_final_ood_retention": 0.375,
+        "mean_final_all5": 0.3,
+        "mean_forgetting": 0.375,
+        "fragile_final_crush": 0.9,
+        "recruited_events": 0,
+        "p95_step_ms": 0.0690754922106862
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.0,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.019309231894719205,
+            "peak_force": 15.348963388632995,
+            "p95_ms": 0.0636803917586803
+          },
+          "A_MotorDegrade": {
+            "success": 0.4,
+            "crush": 0.0,
+            "pos_err": 0.03583286656263914,
+            "peak_force": 15.029400712417768,
+            "p95_ms": 0.06665957625955343
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.0065468530511145874,
+            "peak_force": 17.3287739831867,
+            "p95_ms": 0.06643905071541667
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.04606238785570249,
+            "peak_force": 8.821431628405469,
+            "p95_ms": 0.06631120340898632
+          },
+          "D_FalseFriendHeavy": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.01739471048818675,
+            "peak_force": 30.10852365369657,
+            "p95_ms": 0.06615320453420281
+          }
+        },
+        "mean_3shot_plasticity": 0.5,
+        "mean_final_ood_retention": 0.6,
+        "mean_final_all5": 0.6799999999999999,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.0658486853353679
+      }
+    ],
+    "OnlineLoRA_Rank4": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07491775337795362,
+            "peak_force": 15.035188383321373,
+            "p95_ms": 0.0877298996783793
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.08635850385228547,
+            "peak_force": 13.23120246866909,
+            "p95_ms": 0.08718989556655286
+          },
+          "B_EccentricLoad": {
+            "success": 0.4,
+            "crush": 0.0,
+            "pos_err": 0.043502966926676934,
+            "peak_force": 16.737017993228193,
+            "p95_ms": 0.08761974750086665
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.10452217431548223,
+            "peak_force": 6.752281175723901,
+            "p95_ms": 0.08781328797340389
+          },
+          "D_FalseFriendHeavy": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.010965977451365228,
+            "peak_force": 31.250035572093516,
+            "p95_ms": 0.08819348877295852
+          }
+        },
+        "mean_3shot_plasticity": 1.0,
+        "mean_final_ood_retention": 0.35,
+        "mean_final_all5": 0.27999999999999997,
+        "mean_forgetting": 0.65,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.08770926389843224
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.5,
+          "D_FalseFriendHeavy": 0.7
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.08820403158141801,
+            "peak_force": 14.441001856851273,
+            "p95_ms": 0.08888472802937031
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.0575703604053475,
+            "peak_force": 12.419607532118913,
+            "p95_ms": 0.09060549782589078
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.01648813895768041,
+            "peak_force": 16.417587125217956,
+            "p95_ms": 0.09012805530801415
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.09428395800865833,
+            "peak_force": 8.165606177185321,
+            "p95_ms": 0.08871473837643862
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.9,
+            "crush": 0.0,
+            "pos_err": 0.028938704087688016,
+            "peak_force": 29.883550689843094,
+            "p95_ms": 0.08812117157503963
+          }
+        },
+        "mean_3shot_plasticity": 0.8,
+        "mean_final_ood_retention": 0.475,
+        "mean_final_all5": 0.38,
+        "mean_forgetting": 0.375,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.0892908382229507
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.1,
+            "pos_err": 0.01800905460165122,
+            "peak_force": 16.229347531775765,
+            "p95_ms": 0.08726856904104352
+          },
+          "A_MotorDegrade": {
+            "success": 0.1,
+            "crush": 0.0,
+            "pos_err": 0.06577484773374564,
+            "peak_force": 11.482680774265281,
+            "p95_ms": 0.08754471782594918
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07342971937003788,
+            "peak_force": 15.878776592285755,
+            "p95_ms": 0.08763644145801663
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.06988370975595072,
+            "peak_force": 7.4345521286112515,
+            "p95_ms": 0.08742092177271843
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.12183301422134349,
+            "peak_force": 21.538669059381448,
+            "p95_ms": 0.08676553843542933
+          }
+        },
+        "mean_3shot_plasticity": 0.5,
+        "mean_final_ood_retention": 0.025,
+        "mean_final_all5": 0.02,
+        "mean_forgetting": 0.5,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.08732723770663142
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.7,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06622974269247872,
+            "peak_force": 14.8209189203799,
+            "p95_ms": 0.09263206738978624
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.10458869435351112,
+            "peak_force": 14.224133037909898,
+            "p95_ms": 0.09241355583071709
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06212404909106127,
+            "peak_force": 18.894722779167417,
+            "p95_ms": 0.09226036490872502
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.1084498379678573,
+            "peak_force": 7.6471867511656715,
+            "p95_ms": 0.09220369393005967
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.0826844839893605,
+            "peak_force": 40.43024118290363,
+            "p95_ms": 0.09209554409608245
+          }
+        },
+        "mean_3shot_plasticity": 0.425,
+        "mean_final_ood_retention": 0.0,
+        "mean_final_all5": 0.0,
+        "mean_forgetting": 0.425,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.0923210452310741
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.5
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.10614328540371028,
+            "peak_force": 18.256578720317812,
+            "p95_ms": 0.08850877638906239
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.10455703509351348,
+            "peak_force": 18.231281964295313,
+            "p95_ms": 0.08782765362411737
+          },
+          "B_EccentricLoad": {
+            "success": 0.0,
+            "crush": 0.1,
+            "pos_err": 0.06769652873136181,
+            "peak_force": 22.305224895210348,
+            "p95_ms": 0.08852104656398296
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.15469042270276526,
+            "peak_force": 10.105826553128002,
+            "p95_ms": 0.08894125930964947
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.6,
+            "crush": 0.0,
+            "pos_err": 0.03197946909213113,
+            "peak_force": 35.87367586211194,
+            "p95_ms": 0.0884953304193914
+          }
+        },
+        "mean_3shot_plasticity": 0.875,
+        "mean_final_ood_retention": 0.15,
+        "mean_final_all5": 0.12,
+        "mean_forgetting": 0.75,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.08845881326124072
+      }
+    ],
+    "Abl_DenseLocal_NoSparse": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.8,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06420753757142517,
+            "peak_force": 11.688284637045117,
+            "p95_ms": 0.1869291649200022
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06009035739368873,
+            "peak_force": 13.004034134878992,
+            "p95_ms": 0.18485389882698652
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.003621978304312534,
+            "peak_force": 17.47450399652425,
+            "p95_ms": 0.18417941173538566
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.1580540299574029,
+            "peak_force": 7.766475622230575,
+            "p95_ms": 0.18981193425133822
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.12170996683593902,
+            "peak_force": 24.672447381431066,
+            "p95_ms": 0.1905385754071176
+          }
+        },
+        "mean_3shot_plasticity": 0.7,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.45,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.18726259702816606
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.6,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.08023909152043049,
+            "peak_force": 13.22233731368155,
+            "p95_ms": 0.18181597115471956
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07221697391248405,
+            "peak_force": 12.7520309395203,
+            "p95_ms": 0.1847706618718803
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.01299210675363277,
+            "peak_force": 18.339894449534988,
+            "p95_ms": 0.1820487668737769
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.2299481462723007,
+            "peak_force": 9.185545070242728,
+            "p95_ms": 0.1813960261642933
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.12039996227547886,
+            "peak_force": 26.636336391411696,
+            "p95_ms": 0.19493218278512356
+          }
+        },
+        "mean_3shot_plasticity": 0.65,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.2,
+        "mean_forgetting": 0.4,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.18499272176995873
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 0.9,
+          "C_FragileGlass": 0.3,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.9,
+            "crush": 0.0,
+            "pos_err": 0.03244673587528426,
+            "peak_force": 13.75610838526531,
+            "p95_ms": 0.17902138642966745
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.04409522631216227,
+            "peak_force": 11.367438687645713,
+            "p95_ms": 0.18124785274267194
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.0059503312265480335,
+            "peak_force": 19.77536878614906,
+            "p95_ms": 0.18431448843330145
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.2517985595747914,
+            "peak_force": 9.613597146744514,
+            "p95_ms": 0.17798555782064795
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06329401645971551,
+            "peak_force": 31.86330549358247,
+            "p95_ms": 0.1803181366994977
+          }
+        },
+        "mean_3shot_plasticity": 0.5499999999999999,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.38,
+        "mean_forgetting": 0.325,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.1805774844251573
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.4,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.027446254556141837,
+            "peak_force": 9.910974510747888,
+            "p95_ms": 0.19767978228628633
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.06197095087011854,
+            "peak_force": 12.705827772429224,
+            "p95_ms": 0.19438010640442366
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.0017102641667130936,
+            "peak_force": 17.612014346593305,
+            "p95_ms": 0.20235130796208978
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.3799086466661986,
+            "peak_force": 10.208169249705872,
+            "p95_ms": 0.1967666670680046
+          },
+          "D_FalseFriendHeavy": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.026076279554470505,
+            "peak_force": 34.662945622506356,
+            "p95_ms": 0.19751177169382572
+          }
+        },
+        "mean_3shot_plasticity": 0.85,
+        "mean_final_ood_retention": 0.5,
+        "mean_final_all5": 0.6,
+        "mean_forgetting": 0.35,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.197737927082926
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.1,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.11163390157849698,
+            "peak_force": 10.257233038617185,
+            "p95_ms": 0.1838523079641163
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.10463825953447539,
+            "peak_force": 18.761315134187917,
+            "p95_ms": 0.18403290305286646
+          },
+          "B_EccentricLoad": {
+            "success": 0.9,
+            "crush": 0.1,
+            "pos_err": 0.014105967608289948,
+            "peak_force": 19.27021300643618,
+            "p95_ms": 0.1920690177939832
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.28867523738267276,
+            "peak_force": 10.174909853268815,
+            "p95_ms": 0.18348140874877572
+          },
+          "D_FalseFriendHeavy": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.02267902046428928,
+            "peak_force": 32.48651422679827,
+            "p95_ms": 0.1835991395637393
+          }
+        },
+        "mean_3shot_plasticity": 0.525,
+        "mean_final_ood_retention": 0.475,
+        "mean_final_all5": 0.38,
+        "mean_forgetting": 0.049999999999999996,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.1854069554246962
+      }
+    ],
+    "Abl_Sparse_NoStiff_NoSplit": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.9,
+          "D_FalseFriendHeavy": 0.8
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.012162146426439424,
+            "peak_force": 7.536849710096649,
+            "p95_ms": 0.1968916156329214
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.10130886215068244,
+            "peak_force": 14.586438219963801,
+            "p95_ms": 0.1944833667948842
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016408760789961528,
+            "peak_force": 17.248625644805195,
+            "p95_ms": 0.18821656703948972
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.1762953817901461,
+            "peak_force": 7.778221036813423,
+            "p95_ms": 0.1900729374028742
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.9,
+            "crush": 0.0,
+            "pos_err": 0.02686144184327619,
+            "peak_force": 31.410974053956398,
+            "p95_ms": 0.1962026464752853
+          }
+        },
+        "mean_3shot_plasticity": 0.675,
+        "mean_final_ood_retention": 0.475,
+        "mean_final_all5": 0.58,
+        "mean_forgetting": 0.225,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.19317342666909096
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.7,
+          "D_FalseFriendHeavy": 0.4
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.2,
+            "crush": 0.0,
+            "pos_err": 0.039620422697164204,
+            "peak_force": 8.917581854290926,
+            "p95_ms": 0.1883445424027741
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.09879119322267046,
+            "peak_force": 12.970456362845164,
+            "p95_ms": 0.19187282305210826
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.010022911254647415,
+            "peak_force": 17.72636913222353,
+            "p95_ms": 0.18738815560936928
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.2863749429908743,
+            "peak_force": 10.028785820349881,
+            "p95_ms": 0.18724985420703888
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.5,
+            "crush": 0.0,
+            "pos_err": 0.03908769663133509,
+            "peak_force": 32.710189304496346,
+            "p95_ms": 0.1867681508883834
+          }
+        },
+        "mean_3shot_plasticity": 0.525,
+        "mean_final_ood_retention": 0.375,
+        "mean_final_all5": 0.33999999999999997,
+        "mean_forgetting": 0.175,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.18832470523193479
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.6
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 0.7,
+            "crush": 0.0,
+            "pos_err": 0.027757767873769778,
+            "peak_force": 9.638806684674211,
+            "p95_ms": 0.18507202621549368
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.060904169113044304,
+            "peak_force": 9.914521680415028,
+            "p95_ms": 0.18562361365184188
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.019026095383024987,
+            "peak_force": 16.524445919776362,
+            "p95_ms": 0.18550455570220947
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.19376802039930713,
+            "peak_force": 8.281705848939694,
+            "p95_ms": 0.1821602345444262
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.7,
+            "crush": 0.0,
+            "pos_err": 0.025006825130417288,
+            "peak_force": 34.519986033169175,
+            "p95_ms": 0.1852660672739148
+          }
+        },
+        "mean_3shot_plasticity": 0.65,
+        "mean_final_ood_retention": 0.425,
+        "mean_final_all5": 0.48,
+        "mean_forgetting": 0.25,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.1847252994775772
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.3,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.6,
+          "D_FalseFriendHeavy": 0.7
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.020259400006548876,
+            "peak_force": 7.718704142575904,
+            "p95_ms": 0.18892950611189008
+          },
+          "A_MotorDegrade": {
+            "success": 0.1,
+            "crush": 0.0,
+            "pos_err": 0.0520197117802982,
+            "peak_force": 10.573926918378744,
+            "p95_ms": 0.19268497126176953
+          },
+          "B_EccentricLoad": {
+            "success": 0.9,
+            "crush": 0.0,
+            "pos_err": 0.011283472888418244,
+            "peak_force": 19.416430169496667,
+            "p95_ms": 0.1903329975903034
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.232650606392297,
+            "peak_force": 7.82336657265696,
+            "p95_ms": 0.18654799787327647
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.7,
+            "crush": 0.1,
+            "pos_err": 0.023861127196069042,
+            "peak_force": 35.188046065834,
+            "p95_ms": 0.18964912742376328
+          }
+        },
+        "mean_3shot_plasticity": 0.6499999999999999,
+        "mean_final_ood_retention": 0.425,
+        "mean_final_all5": 0.54,
+        "mean_forgetting": 0.22499999999999998,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.18962892005220056
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.2,
+          "B_EccentricLoad": 0.7,
+          "C_FragileGlass": 0.2,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016892876799124334,
+            "peak_force": 7.505862436134768,
+            "p95_ms": 0.19009201787412158
+          },
+          "A_MotorDegrade": {
+            "success": 0.2,
+            "crush": 0.0,
+            "pos_err": 0.066493020667354,
+            "peak_force": 14.997905157459524,
+            "p95_ms": 0.19270788179710507
+          },
+          "B_EccentricLoad": {
+            "success": 0.5,
+            "crush": 0.0,
+            "pos_err": 0.039708705521563074,
+            "peak_force": 18.778687433581737,
+            "p95_ms": 0.1914469874463975
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.21338622418196967,
+            "peak_force": 9.219745586871596,
+            "p95_ms": 0.1964654540643096
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07741022003741453,
+            "peak_force": 29.31533013853423,
+            "p95_ms": 0.19637017976492643
+          }
+        },
+        "mean_3shot_plasticity": 0.27499999999999997,
+        "mean_final_ood_retention": 0.175,
+        "mean_final_all5": 0.33999999999999997,
+        "mean_forgetting": 0.09999999999999999,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.193416504189372
+      }
+    ],
+    "Abl_Sparse_Stiff_NoSplit": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.020099124384012523,
+            "peak_force": 7.802217382960966,
+            "p95_ms": 0.19334841053932905
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07550761778384094,
+            "peak_force": 13.256127632995312,
+            "p95_ms": 0.19479984184727073
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016408760789961528,
+            "peak_force": 17.248625644805195,
+            "p95_ms": 0.19816140411421657
+          },
+          "C_FragileGlass": {
+            "success": 0.2,
+            "crush": 0.6,
+            "pos_err": 0.05758795885417286,
+            "peak_force": 4.84677191357118,
+            "p95_ms": 0.19684723811224103
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.055445061681106154,
+            "peak_force": 29.238510749145625,
+            "p95_ms": 0.19494558218866584
+          }
+        },
+        "mean_3shot_plasticity": 0.5,
+        "mean_final_ood_retention": 0.3,
+        "mean_final_all5": 0.44000000000000006,
+        "mean_forgetting": 0.2,
+        "fragile_final_crush": 0.6,
+        "recruited_events": 0,
+        "p95_step_ms": 0.19562049536034465
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.9,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.02500079187548675,
+            "peak_force": 8.286301420394484,
+            "p95_ms": 0.19201491959393022
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07187248877869386,
+            "peak_force": 12.585023518391118,
+            "p95_ms": 0.1965619623661041
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.014168028761021068,
+            "peak_force": 16.784225715880556,
+            "p95_ms": 0.20226333290338513
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.8,
+            "pos_err": 0.057536504773121375,
+            "peak_force": 5.296609029469226,
+            "p95_ms": 0.19129462307319045
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.11560207737792158,
+            "peak_force": 25.3080341793492,
+            "p95_ms": 0.1943237381055951
+          }
+        },
+        "mean_3shot_plasticity": 0.475,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.4,
+        "mean_forgetting": 0.225,
+        "fragile_final_crush": 0.8,
+        "recruited_events": 0,
+        "p95_step_ms": 0.195291715208441
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.0242422301189958,
+            "peak_force": 8.693133246107262,
+            "p95_ms": 0.18517014104872942
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.060904169113044304,
+            "peak_force": 9.914521680415028,
+            "p95_ms": 0.18580536125227806
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.015662677476503982,
+            "peak_force": 16.552241412348142,
+            "p95_ms": 0.19408561056479812
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.05778609154999491,
+            "peak_force": 4.844639487428454,
+            "p95_ms": 0.19650297472253442
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.11160193838684067,
+            "peak_force": 28.168233413787693,
+            "p95_ms": 0.19815887790173292
+          }
+        },
+        "mean_3shot_plasticity": 0.5,
+        "mean_final_ood_retention": 0.25,
+        "mean_final_all5": 0.4,
+        "mean_forgetting": 0.25,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.1919445930980146
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.1,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.6,
+          "D_FalseFriendHeavy": 0.8
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.015774751941379107,
+            "peak_force": 7.852687610740875,
+            "p95_ms": 0.1898324699141085
+          },
+          "A_MotorDegrade": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07903957753148243,
+            "peak_force": 12.119494748282962,
+            "p95_ms": 0.18851659260690212
+          },
+          "B_EccentricLoad": {
+            "success": 0.9,
+            "crush": 0.0,
+            "pos_err": 0.011283472888418244,
+            "peak_force": 19.416430169496667,
+            "p95_ms": 0.19588946597650644
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 0.9,
+            "pos_err": 0.11572118701670683,
+            "peak_force": 6.008799983919266,
+            "p95_ms": 0.1863519544713199
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.7,
+            "crush": 0.1,
+            "pos_err": 0.03422623307020402,
+            "peak_force": 34.140263749745586,
+            "p95_ms": 0.18831497291103005
+          }
+        },
+        "mean_3shot_plasticity": 0.625,
+        "mean_final_ood_retention": 0.4,
+        "mean_final_all5": 0.5199999999999999,
+        "mean_forgetting": 0.225,
+        "fragile_final_crush": 0.9,
+        "recruited_events": 0,
+        "p95_step_ms": 0.18978109117597342
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.2,
+          "B_EccentricLoad": 0.7,
+          "C_FragileGlass": 0.2,
+          "D_FalseFriendHeavy": 0.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016892876799124334,
+            "peak_force": 7.505862436134768,
+            "p95_ms": 0.19278458785265684
+          },
+          "A_MotorDegrade": {
+            "success": 0.2,
+            "crush": 0.0,
+            "pos_err": 0.066493020667354,
+            "peak_force": 14.997905157459524,
+            "p95_ms": 0.18793452763929963
+          },
+          "B_EccentricLoad": {
+            "success": 0.5,
+            "crush": 0.0,
+            "pos_err": 0.039708705521563074,
+            "peak_force": 18.778687433581737,
+            "p95_ms": 0.18742600223049521
+          },
+          "C_FragileGlass": {
+            "success": 0.0,
+            "crush": 1.0,
+            "pos_err": 0.21338622418196967,
+            "peak_force": 9.219745586871596,
+            "p95_ms": 0.17950661713257432
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.0,
+            "crush": 0.0,
+            "pos_err": 0.07741022003741453,
+            "peak_force": 29.31533013853423,
+            "p95_ms": 0.18143351189792156
+          }
+        },
+        "mean_3shot_plasticity": 0.27499999999999997,
+        "mean_final_ood_retention": 0.175,
+        "mean_final_all5": 0.33999999999999997,
+        "mean_forgetting": 0.09999999999999999,
+        "fragile_final_crush": 1.0,
+        "recruited_events": 0,
+        "p95_step_ms": 0.1858170493505895
+      }
+    ],
+    "Proto1_DendriticPlasticity_Full": [
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.4,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 0.9
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021896453098901935,
+            "peak_force": 7.85443733075296,
+            "p95_ms": 0.1957661472260952
+          },
+          "A_MotorDegrade": {
+            "success": 0.8,
+            "crush": 0.0,
+            "pos_err": 0.032540939719300464,
+            "peak_force": 11.875631716901816,
+            "p95_ms": 0.20170207135379314
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.017070070741177168,
+            "peak_force": 16.777391580194728,
+            "p95_ms": 0.19381972961127758
+          },
+          "C_FragileGlass": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.009305737704420548,
+            "peak_force": 2.443714888193841,
+            "p95_ms": 0.19850383978337047
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.9,
+            "crush": 0.1,
+            "pos_err": 0.00693621799846732,
+            "peak_force": 33.867546166327664,
+            "p95_ms": 0.19665468716993925
+          }
+        },
+        "mean_3shot_plasticity": 0.825,
+        "mean_final_ood_retention": 0.9249999999999999,
+        "mean_final_all5": 0.9400000000000001,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.0,
+        "recruited_events": 4,
+        "p95_step_ms": 0.19728929502889514
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.021042126283132467,
+            "peak_force": 7.836021903735345,
+            "p95_ms": 0.19195177592337132
+          },
+          "A_MotorDegrade": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.011904014202015622,
+            "peak_force": 11.676332008646598,
+            "p95_ms": 0.19531247671693563
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.01725339103493394,
+            "peak_force": 16.339313055282002,
+            "p95_ms": 0.20040420349687338
+          },
+          "C_FragileGlass": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.0027701745380999676,
+            "peak_force": 2.998483093279266,
+            "p95_ms": 0.2087095519527793
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.7,
+            "crush": 0.3,
+            "pos_err": 0.009971203108586846,
+            "peak_force": 38.93496806198492,
+            "p95_ms": 0.21208482794463634
+          }
+        },
+        "mean_3shot_plasticity": 1.0,
+        "mean_final_ood_retention": 0.925,
+        "mean_final_all5": 0.9400000000000001,
+        "mean_forgetting": 0.07500000000000001,
+        "fragile_final_crush": 0.0,
+        "recruited_events": 4,
+        "p95_step_ms": 0.2016925672069192
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 1.0,
+          "D_FalseFriendHeavy": 1.0
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.02017690984702226,
+            "peak_force": 8.320789377204072,
+            "p95_ms": 0.21487168269231913
+          },
+          "A_MotorDegrade": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.005672240875258949,
+            "peak_force": 10.958488221842376,
+            "p95_ms": 0.20183720625936985
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.013842216442335775,
+            "peak_force": 15.813121924390307,
+            "p95_ms": 0.20000851945951578
+          },
+          "C_FragileGlass": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.017364695262932495,
+            "peak_force": 2.1968725759157204,
+            "p95_ms": 0.20624645985662937
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.9,
+            "crush": 0.1,
+            "pos_err": 0.011415225175672483,
+            "peak_force": 38.80073113243496,
+            "p95_ms": 0.20719962194561953
+          }
+        },
+        "mean_3shot_plasticity": 1.0,
+        "mean_final_ood_retention": 0.975,
+        "mean_final_all5": 0.9800000000000001,
+        "mean_forgetting": 0.024999999999999994,
+        "fragile_final_crush": 0.0,
+        "recruited_events": 4,
+        "p95_step_ms": 0.20603269804269075
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 1.0,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.9,
+          "D_FalseFriendHeavy": 0.7
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.017260951868192986,
+            "peak_force": 7.539645277272453,
+            "p95_ms": 0.20583366276696324
+          },
+          "A_MotorDegrade": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.010714567156822563,
+            "peak_force": 10.974174908644805,
+            "p95_ms": 0.20181722939014435
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.024331156013067356,
+            "peak_force": 17.20929797436641,
+            "p95_ms": 0.19953125156462193
+          },
+          "C_FragileGlass": {
+            "success": 0.9,
+            "crush": 0.1,
+            "pos_err": 0.017701799753314006,
+            "peak_force": 2.8749715828922824,
+            "p95_ms": 0.1988059375435114
+          },
+          "D_FalseFriendHeavy": {
+            "success": 0.7,
+            "crush": 0.3,
+            "pos_err": 0.006944454175001236,
+            "peak_force": 39.34612628043552,
+            "p95_ms": 0.19914709264412522
+          }
+        },
+        "mean_3shot_plasticity": 0.8999999999999999,
+        "mean_final_ood_retention": 0.8999999999999999,
+        "mean_final_all5": 0.9199999999999999,
+        "mean_forgetting": 0.0,
+        "fragile_final_crush": 0.1,
+        "recruited_events": 4,
+        "p95_step_ms": 0.20102703478187323
+      },
+      {
+        "immediate_adapt": {
+          "A_MotorDegrade": 0.5,
+          "B_EccentricLoad": 1.0,
+          "C_FragileGlass": 0.8,
+          "D_FalseFriendHeavy": 0.9
+        },
+        "final_eval": {
+          "Nominal": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.016892876799124334,
+            "peak_force": 7.505862436134768,
+            "p95_ms": 0.1813519629649818
+          },
+          "A_MotorDegrade": {
+            "success": 0.8,
+            "crush": 0.0,
+            "pos_err": 0.03420743570644652,
+            "peak_force": 11.542149777451915,
+            "p95_ms": 0.18460353603586552
+          },
+          "B_EccentricLoad": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.023504128338548824,
+            "peak_force": 18.74699816219166,
+            "p95_ms": 0.18193110590800643
+          },
+          "C_FragileGlass": {
+            "success": 0.6,
+            "crush": 0.4,
+            "pos_err": 0.03198059774650723,
+            "peak_force": 3.1973585750351274,
+            "p95_ms": 0.1821054611355066
+          },
+          "D_FalseFriendHeavy": {
+            "success": 1.0,
+            "crush": 0.0,
+            "pos_err": 0.009256897980826063,
+            "peak_force": 34.45594636301667,
+            "p95_ms": 0.18176310695707798
+          }
+        },
+        "mean_3shot_plasticity": 0.7999999999999999,
+        "mean_final_ood_retention": 0.85,
+        "mean_final_all5": 0.8800000000000001,
+        "mean_forgetting": 0.05000000000000002,
+        "fragile_final_crush": 0.4,
+        "recruited_events": 4,
+        "p95_step_ms": 0.18235103460028768
+      }
+    ]
+  }
+}
