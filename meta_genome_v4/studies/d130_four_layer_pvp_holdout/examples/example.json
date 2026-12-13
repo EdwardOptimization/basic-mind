@@ -1,0 +1,17 @@
+{
+ "actions": 1654,
+ "apoptosis": 56,
+ "cells": 23,
+ "energy_ticks": 804338,
+ "group": 0,
+ "length": 75272,
+ "mitosis": 78,
+ "offset": 4989312,
+ "panel": "p_aba",
+ "previews": 527,
+ "seat": 0,
+ "seed": 0,
+ "sha256": "9956c73fe13c5ad7a83c26f761ba1c6c66d49d2b5bff8c8705e9e7dacc930d60",
+ "ticks": 2688,
+ "world": 413000000
+}

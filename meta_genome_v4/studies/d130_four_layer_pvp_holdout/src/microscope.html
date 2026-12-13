@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一颗细胞的生命史 · Meta-Genome v4</title>
+<style>
+:root{color-scheme:light;--bg:#f6f7f4;--card:#fff;--teal:#006c63;--dark:#142833;--dim:#50656c;--contour:#dbe2df;--gold:#b4450a;--blue:#315ca4;--light:#d6f5ed}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:system-ui,"Noto Sans CJK SC",sans-serif;color:var(--dark);font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums}
+main{width:min(1180px,calc(100% - 42px));margin:30px auto 42px}
+header,.flex,.tools,#nav,.guide{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.flex{justify-content:space-between}
+header>span,.top{letter-spacing:.08em;font-weight:700;color:var(--teal);font-size:12px}
+header>span{background:#e0f2ec;border-radius:20px;padding:5px 14px}
+h1{font-size:clamp(25px,3.2vw,36px);margin:2px 0 3px;font-weight:720}
+h2{font-size:17px;margin:0}
+p{margin:5px 0}
+.small,.guide,.note,.sub,.secondary{color:var(--dim);font-size:12px}
+.note{font-size:13px;line-height:1.7}
+.card{background:white;border:1px solid var(--contour);border-radius:15px;min-width:0}
+.pad{padding:18px 20px}
+.tools{margin:16px 0 9px;gap:10px}
+label{font-size:13px;color:var(--dim)}
+button,select,.upload{font:inherit;font-size:13px;background:white;color:var(--dark);border:1px solid #b8c9c7;border-radius:7px;padding:6px 11px;min-height:34px;cursor:pointer;min-width:0;max-width:100%}
+.upload{color:var(--teal);font-weight:600}
+button:hover,button:focus,.upload:hover{background:#e4f6f0}
+input:focus-visible,button:focus-visible,select:focus-visible,.upload:focus-within{outline:3px solid #82b5ff}
+button:disabled{opacity:.5;cursor:default}
+.tools .sub{margin-left:auto;overflow-wrap:anywhere}
+.upload input{width:1px;opacity:0;position:absolute}
+#error{color:#833016;background:#ffebdf;padding:8px;border-radius:7px}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:12px}
+#stats>div{padding:14px 18px;min-width:0}
+#stats>div+div{border-left:1px solid var(--contour)}
+#stats strong{font-size:clamp(21px,2.6vw,27px);display:block;line-height:1.4;margin:2px 0;overflow-wrap:anywhere;letter-spacing:-.02em}
+#stats>div:first-child strong{color:var(--teal)}
+#stats>div:nth-child(2) strong{color:var(--blue)}
+#chron{margin:10px 0}
+#tick{font-weight:700;letter-spacing:.025em}
+#scroller{width:100%;margin:0;accent-color:var(--teal);cursor:ew-resize}
+#graph{display:block;height:109px;width:100%;cursor:crosshair;touch-action:pan-y;margin:5px 0 0}
+#nav{margin-top:7px}
+#nav .jump{margin-left:auto;display:flex;gap:6px;max-width:100%;flex-wrap:wrap}
+.legend{display:inline-block;width:11px;height:3px;margin-right:4px;vertical-align:middle}
+.guide{gap:9px 14px}
+#step{font-weight:600;margin:15px 0 3px}
+#step b{color:var(--gold)}
+article{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(395px,1fr);gap:10px}
+#pool{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px;margin-top:18px}
+.cell{padding:0;min-height:0;aspect-ratio:1;border:1px solid transparent;border-radius:50%;font-size:clamp(11px,1.1vw,14px);font-weight:630;position:relative;background:#f3f5f4;color:#91a6a4}
+.cell:disabled{color:#74868b;opacity:1;cursor:default}
+.live{background:#d7eee7;color:#064e45;border-color:#bfdfd5}
+.sleep{background:#f5f3e6;color:#635b37;border-color:#e6dfbd}
+.busy{background:var(--teal);color:white}
+.cell.live:hover{color:#12353d;background:#c6e7fd}
+.selected{box-shadow:0 0 0 2px white,0 0 0 4px var(--gold)}
+.new:after{content:'';position:absolute;top:0;right:0;width:9px;height:9px;background:var(--gold);border-radius:50%;border:1px solid white}
+#poolkey{margin-top:15px}
+.ball{display:inline-block;border-radius:50%;width:10px;height:10px;vertical-align:middle;margin-right:3px}
+#roads{border-top:1px solid var(--contour);margin-top:13px;padding-top:10px;display:grid;gap:6px}
+.route{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:26px}
+.route span{font-size:12px;color:var(--dim)}
+.route button{border-color:var(--contour);padding:3px 6px;font-size:12px;min-height:25px;color:var(--teal)}
+#individual .flex{gap:4px}
+#follow{color:var(--teal);min-height:30px;font-size:12px;padding:4px 7px}
+#state{margin:11px 0;color:var(--dim);line-height:1.8;font-size:13px}
+#state b{color:var(--dark)}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:5px}
+th,td{text-align:right;padding:6px 4px;border-bottom:1px solid #e4e9e5}
+th{font-size:12px;color:var(--dim);font-weight:550}
+th:first-child,td:first-child{text-align:left}
+tr.chosen{background:#e4f6f0;color:#134f47;font-weight:700}
+td.need{color:var(--gold);font-weight:650}
+#explain{margin-top:14px}
+#footer{margin-top:10px}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+a{color:var(--teal)}
+@media(max-width:925px){article{grid-template-columns:1fr}#pool{gap:12px}#pool button{font-size:15px}.tools .sub{margin-left:0}}
+@media(max-width:670px){main{width:calc(100% - 22px);margin-top:16px}.pad{padding:14px}#stats{grid-template-columns:1fr 1fr}#stats>div{padding:10px 12px}#stats>div:nth-child(3){border-left:0}#stats>div:nth-child(n+3){border-top:1px solid var(--contour)}#pool{gap:8px;grid-template-columns:repeat(8,minmax(0,1fr))}#pool button{font-size:13px}.tools select{flex:1;min-width:146px}#nav .jump{margin-left:0}header>span{display:none}}
+@media(max-width:396px){#pool{grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}th,td{font-size:11px;padding:6px 2px}#stats strong{font-size:19px}#stats .sub{font-size:11px}.tools select{flex-basis:100%}}
+</style>
+<main>
+<header><div><div class="top">META-GENOME V4　·　逐拍观察</div><h1>一颗细胞的生命史</h1></div><span>全离线 · 只读</span></header>
+<p class="note" id="description"></p>
+<section class="tools">
+<label for="sample">接触记录</label><select id="sample"></select>
+<label class="upload">打开本地记录<input id="file" type="file" accept=".bin"></label><span class="sub" id="source"></span>
+</section>
+<div id="error" hidden></div>
+<section id="stats" class="card"></section>
+<section id="chron" class="card pad">
+<div class="flex"><span id="tick">加载记录</span><div class="guide"><span><i class="legend" style="background:#006c63"></i>体力</span><span><i class="legend" style="background:#315ca4"></i>在池数</span><span>各按本生范围缩放</span></div></div>
+<canvas id="graph" aria-label="体力与在池细胞数随时间变化"></canvas>
+<input id="scroller" type="range" min="0" max="0" value="0" step="1" aria-label="当前物理拍">
+<div id="nav"><button id="first">回到出生</button><button id="prev">上一拍</button><button id="next">下一拍</button><button id="finish">生命末拍</button>
+<div class="jump"><select id="event" aria-label="事件类型"></select><button id="jump">跳到下一次</button></div></div>
+<div id="step" aria-live="polite"></div>
+<div class="note" id="cash"></div>
+</section>
+<article>
+<section class="card pad">
+<div class="flex"><h2>细胞总池</h2><span id="bytes" class="sub"></span></div>
+<div id="pool"></div>
+<div class="guide" id="poolkey"><span><i class="ball" style="background:#006c63"></i>当前服务</span><span><i class="ball" style="background:#c5e5d9"></i>首选</span><span><i class="ball" style="background:#e3d8a6"></i>同址候补</span><span><i class="ball" style="background:#b4450a"></i>刚分裂</span><span>外圈为选中</span></div>
+<div id="roads"></div>
+<div class="note" id="history"></div>
+</section>
+<section id="individual" class="card pad">
+<div class="flex"><h2 id="title">选中细胞</h2><button id="follow">跟随服务细胞</button></div>
+<div id="state"></div>
+<table><thead><tr><th>动作</th><th>估值</th><th>痛感</th><th>后继</th><th>置信</th><th>尝试</th></tr></thead><tbody id="actions"></tbody></table>
+<p id="explain" class="note"></p>
+</section>
+</article>
+<details class="card pad" id="footer"><summary>读图口径与本地记录</summary>
+<p class="note">每拍展示结算后的状态。出生时只有一颗受精卵，第一拍仍只使用它。每颗占 40 B，另有固定的 24 B 体内寄存器与 256 B 触感目录。物理上整池预留 2,040 B。凋亡释放地址，下拍免租，地址日后可被其他细胞复用。一个编号表示一个位置，跨越回收时不代表同一个细胞。分裂与回收可在同一拍发生。</p>
+<p class="note">动作 0 为静止。深色底表示实际动作，星号表示预演时查询了该动作的后继。先选和改选均在反馈前，表中数据为当拍反馈后。使用过的预测在环境变化后也可能过期。无后继置信时无法读取。预演付费不等于改变动作。体力以卡显示，内部每卡 60 个整数刻度。时间线灰色部分为死后的记录填充，不会再次行动。</p>
+<p class="note">导入文件须为 mg4_shadow.py 的 --out 原始小端输出，逐拍 64 个 int32 事件字段与 2,040 B 完整内存。浏览器只在本机读取。内置样例来自逐字节复核的记录。打开自有文件只做基础结构检查，无法凭一份轨迹核验世界真值或证明因果。</p>
+</details>
+</main>
+<script>
+"use strict";
+const SHOW=/*EXAMPLES*/, F=/*FIELDS*/, $=id=>document.getElementById(id), canvas=$("graph"), pen=canvas.getContext("2d");
+const names=["未接触","移动到新站点","受阻","回退","受伤","进食","空盘","关门"];
+const num=v=>v.toLocaleString("en-US",{maximumFractionDigits:2}), cal=v=>num(v/60);
+const size=2296;
+let d,t=0,n=0,life=0,selected=0,meta=[],events,epoch=0;
+const f=(tag,i=t)=>d.getInt32(i*size+F[tag]*4,true),base=(i=t)=>i*size+256,
+      u=(j,i=t)=>d.getUint8(base(i)+j), s=(j,i=t)=>d.getInt8(base(i)+j),h=(j,i=t)=>d.getUint16(base(i)+j,true);
+const addr=k=>280+40*(k-1), live=(k,i=t)=>k>=1&&k<=44&&((u(8+Math.floor((k-1)/8),i)>>((k-1)%8))&1),
+      usable=k=>live(k)&&u(24+u(addr(k)+30))===k;
+function fail(reason){$("error").hidden=false;$("error").textContent="无法打开记录。"+reason}
+function consume(bytes,origin,initial){
+ const data=new DataView(bytes);
+ if(!bytes.byteLength||bytes.byteLength%size||bytes.byteLength>8192*size)throw Error("每拍应为 2,296 字节。");
+ const steps=bytes.byteLength/size;
+ let alive=steps,dead=false,born=0,death=0,views=0,swaps=0,actions=0,late=0,incoming=0,hurt=0;
+ let rows=[],marks={分裂:[],凋亡:[],预演改选:[],唤醒:[],上游回写:[],遭遇空盘:[],受伤:[],进食:[]};
+ for(let i=0;i<steps;i++){
+   const off=i*size,frame=key=>data.getInt32(off+F[key]*4,true),cc=data.getUint8(off+256+16),
+   energy=data.getInt32(off+256,true),before=frame("before"),act=frame("act"),paid=frame("time");
+   let tally=0;
+   for(let k=0;k<44;k++)tally+=(data.getUint8(off+264+Math.floor(k/8))>>(k%8))&1;
+   if(cc!==tally||cc<1||cc>44||(!dead&&(paid!==i+1||energy!==frame("end")||cc!==frame("count1")))||(dead&&paid)||act<0||act>6)throw Error("状态与事件不符。");
+   const changed=act&&before!==frame("bet");
+   if(frame("baby")){born++;marks.分裂.push(i)}
+   if(frame("recycle")){death++;marks.凋亡.push(i)}
+   if(changed){swaps++;marks.预演改选.push(i)}
+   if(frame("woke"))marks.唤醒.push(i);
+   if(frame("traceback"))marks.上游回写.push(i);
+   if(frame("out")===6){marks.遭遇空盘.push(i);late++}
+   if(frame("net")>0){marks.进食.push(i);incoming+=frame("net")}
+   if(frame("net")<0){marks.受伤.push(i);hurt-=frame("net")}
+   if(frame("reads"))views++;if(act)actions++;
+   if(energy<=0&&!dead){alive=i+1;dead=true}
+   rows.push({energy,cc,born,death,views,swaps,actions,late,incoming,hurt})
+ }
+ d=data;n=steps;life=alive;events=marks;meta=rows;selected=0;
+ $("source").textContent=origin;$("error").hidden=true;
+ $("scroller").max=n-1;
+ $("event").replaceChildren();
+ for(let key in events)$("event").add(new Option(key+" · "+events[key].length,key));
+ $("event").value=marks.预演改选.length?"预演改选":"分裂";
+ go(initial?(marks.预演改选[0]??marks.分裂[0]??0):0);
+}
+async function choose(){
+ const id=++epoch, entry=SHOW.items[+$("sample").value];
+ try{
+  const data=Uint8Array.from(atob(entry.z),c=>c.charCodeAt(0));
+  const out=await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer();
+  if(id!==epoch)return;
+  if(crypto.subtle){const hash=[...new Uint8Array(await crypto.subtle.digest("SHA-256",out))].map(x=>x.toString(16).padStart(2,"0")).join("");if(hash!==entry.sha)throw Error("样例校验失败。")}
+  if(id===epoch)consume(out,entry.note,true);
+ }catch(e){if(id===epoch)fail(e.message)}
+}
+function chart(){
+ if(!n)return;
+ const w=canvas.clientWidth,H=canvas.clientHeight,scale=Math.min(window.devicePixelRatio||1,2);
+ canvas.width=w*scale;canvas.height=H*scale;
+ pen.setTransform(scale,0,0,scale,0,0);
+ const x=i=>5+i*(w-10)/Math.max(n-1,1);
+ if(life<n){pen.fillStyle="#e4e7e5";pen.fillRect(x(life-1),2,w-x(life-1),H-4)}
+ pen.strokeStyle="#dfeae4";
+ for(let y of [6,H/2,H-7]){pen.beginPath();pen.moveTo(5,y);pen.lineTo(w-5,y);pen.stroke()}
+ for(let [key,color] of [["energy","#006c63"],["cc","#315ca4"]]){
+  const values=meta.map(v=>v[key]),lo=Math.min(...values),hi=Math.max(...values);
+  const yy=v=>hi===lo?H/2:H-7-((v-lo)/(hi-lo))*(H-13);
+  pen.beginPath();pen.lineWidth=1.55;pen.strokeStyle=color;
+  for(let i=0;i<life;i++){if(!i)pen.moveTo(x(i),yy(values[i]));else pen.lineTo(x(i),yy(values[i]))}
+  pen.stroke();if(t<life){pen.beginPath();pen.arc(x(t),yy(values[t]),3.8,0,Math.PI*2);pen.fillStyle=color;pen.fill()}
+ }
+ pen.strokeStyle="#b4450a";pen.lineWidth=1.4;
+ pen.beginPath();pen.moveTo(x(t),0);pen.lineTo(x(t),H);pen.stroke()
+}
+function links(keys,caption){
+ let line=document.createElement("div");line.className="route";const title=document.createElement("span");
+ title.textContent=caption+(keys.length?"":"　无");line.append(title);
+ for(let j of keys){
+   let b=document.createElement("button");b.textContent="#"+j;b.disabled=!live(j);
+   b.onclick=()=>{selected=j;cells()};line.append(b)
+ }
+ $("roads").append(line)
+}
+function cells(){
+ let a=f("active"),q=live(selected)?selected:(live(a)?a:u(17));
+ if(!live(q))q=Array.from({length:44},(_,i)=>i+1).find(k=>live(k));
+ const followers=[];const peers=[];
+ const at=addr(q),skin=u(at+30);
+ for(let j=1;j<=44;j++){
+   const b=$("p"+j);
+   b.disabled=!live(j);
+   b.className="cell"+(live(j)?" live"+(a===j?" busy":usable(j)?"":" sleep")+(q===j?" selected":"")+(f("baby")===j?" new":""):"");
+   b.setAttribute("aria-pressed",j===q?"true":"false");
+   b.title=live(j)?"#"+j+" · 触面 "+u(addr(j)+30):"未占用";
+   if(live(j)&&u(addr(j)+32)===q)followers.push(j);
+   if(j!==q&&live(j)&&u(addr(j)+30)===skin)peers.push(j)
+ }
+ $("roads").replaceChildren();
+ links(u(at+32)?[u(at+32)]:[],"直接上游");
+ links(followers,"读取本颗的下游");
+ links(peers,"同触面其他细胞");
+ const y=u(at+34),h0=h(at+38);let idle=h(4)-h0;
+ $("history").textContent="位置 #"+q+" 的本次生命已服务 "+(y===255?"至少 ":"")+y+" 次，距上次服务 "+idle+" 拍。";
+ $("title").textContent="细胞 #"+q+" · 触面 "+skin;
+ $("follow").disabled=selected===0;
+ $("state").innerHTML=(q===a?"正在服务":usable(q)?"同址首选":"同址候补")+"　压力 <b>"+u(at+33)+"</b>　脉冲 <b>"+s(at+36)+"</b>　预期 <b>"+s(at+37)+"</b>　扰动 <b>"+s(at+35)+"</b>";
+ let text="";
+ for(let i=0;i<6;i++){
+   const asked=a===q&&((f("readset")>>i)&1),yes=a===q&&f("act")===i+1;
+   const dest=u(at+12+i),conf=u(at+18+i);
+   text+='<tr class="'+(yes?"chosen":"")+'"><td>'+i+(asked?" *":"")+'</td><td>'+s(at+i)+'</td><td>'+u(at+6+i)+'</td><td class="'+(asked?"need":"")+'">'+(conf?dest:"—")+'</td><td>'+conf+'</td><td>'+u(at+24+i)+'</td></tr>'
+ }
+ $("actions").innerHTML=text;
+ $("explain").textContent=q===a?"星号标出决策前确实读取的候选。着色行是实际执行的动作。表中显示结算后的局部记忆。":"选中的是当前拍未服务的细胞。本拍没有使用它出手。";
+}
+function go(i){
+ if(!n)return;
+ t=Math.max(0,Math.min(n-1,i));$("scroller").value=t;
+ let v=meta[t],liveTick=!!f("time"),act=f("act"),ch=act&&f("before")!==f("bet");
+ if(!live(selected))selected=0;
+ $("tick").textContent="第 "+(t+1)+" / "+n+" 拍"+(v.energy<=0?"　已死亡":"");
+ $("stats").innerHTML=[
+ ["剩余体力 · 卡",cal(v.energy),"食物 "+cal(v.incoming)+"　损伤 "+cal(v.hurt)],
+ ["在池细胞",v.cc+" / 44","分裂 "+v.born+"　回收 "+v.death],
+ ["预演改选",v.swaps+" 次","付费预演 "+v.views+" 拍"],
+ ["真实动作",v.actions+" 次","累计空盘 "+v.late+" 次"]
+ ].map(x=>"<div><span class='secondary'>"+x[0]+"</span><strong>"+x[1]+"</strong><div class='sub'>"+x[2]+"</div></div>").join("");
+ const a=[];
+ if(liveTick){
+    if(f("recycle"))a.push("回收 #"+f("recycle"));
+    if(f("baby"))a.push("#"+Math.abs(f("mother"))+" 分出 #"+f("baby")+(f("mother")<0?"（同址）":""));
+    if(f("woke"))a.push("唤醒 #"+f("woke"));
+    if(f("nap"))a.push("回巢等待");
+    if(act){
+       a.push("触面 "+f("token")+" · #"+f("active")+" 服务");
+       a.push(ch?"<b>预演后从 "+f("before")+" 改选 "+(act-1)+"</b>":"动作 "+(act-1));
+       a.push((names[f("out")]||"其他接触")+(f("net")?" "+(f("net")>0?"+":"")+cal(f("net"))+" 卡":""));
+       if(f("traceback"))a.push("向 #"+f("traceback")+" 回写 "+f("spread"))
+    }
+    if(f("died"))a.push("体力耗尽")
+ }else a.push("生命已结束，保留最后的完整内存");
+ $("step").innerHTML=a.join("　·　");
+ $("cash").textContent=liveTick?("本拍支出　基础 "+cal(24)+"　细胞 "+cal(f("count0"))+"　行动 "+cal(f("drive"))+"　预演 "+cal(f("burden"))+"　建设自付 "+cal(f("charge"))+"　｜　卵黄抵扣 "+cal(f("embryo"))+"，余额 "+cal(f("y1"))):"无新增动作、收入与费用。";
+ $("bytes").textContent="活细胞 "+(v.cc*40)+" B · 可用 "+((44-v.cc)*40)+" B";
+ $("prev").disabled=t===0;$("next").disabled=t===n-1;$("jump").disabled=!events[$("event").value].length;
+ cells();chart()
+}
+$("description").textContent=SHOW.caption;
+SHOW.items.forEach((r,i)=>$("sample").add(new Option(r.title,i)));
+$("sample").onchange=choose;
+$("file").onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ const id=++epoch;
+ try{
+  if(file.size>8192*size)throw Error("记录大于 8,192 拍。");
+  let buf=await file.arrayBuffer();if(id===epoch){consume(buf,file.name,false);$("sample").selectedIndex=-1}
+ }catch(ex){fail(ex.message)}
+ e.target.value=""
+};
+for(let i=1;i<=44;i++){
+ const b=document.createElement("button");b.id="p"+i;b.className="cell";b.textContent=i;
+ b.onclick=()=>{selected=i;cells()};$("pool").append(b)
+}
+$("follow").onclick=()=>{selected=0;cells()};
+$("scroller").oninput=e=>go(+e.target.value);
+$("prev").onclick=()=>go(t-1);$("next").onclick=()=>go(t+1);$("first").onclick=()=>go(0);$("finish").onclick=()=>go(life-1);
+$("event").onchange=e=>{$("jump").disabled=!events[e.target.value].length};
+$("jump").onclick=()=>{const seq=events[$("event").value];if(seq.length){selected=0;go(seq.find(i=>i>t)??seq[0])}};
+canvas.onclick=e=>go(Math.round((e.offsetX-5)/(canvas.clientWidth-10)*(n-1)));
+window.addEventListener("resize",chart);
+choose();
+</script>
+</html>

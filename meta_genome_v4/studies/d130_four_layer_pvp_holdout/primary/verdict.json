@@ -1,0 +1,34 @@
+{
+ "dual": false,
+ "economy": true,
+ "fixture": false,
+ "growth": {
+  "pvp": true,
+  "solo": true
+ },
+ "lone": {
+  "pvp": true,
+  "solo": true
+ },
+ "paired_tests": 18,
+ "planning": {
+  "pvp": {
+   "actions_delta": -6372447,
+   "alive_delta": 2084,
+   "post_change_reroute": 4232823,
+   "supported": true
+  },
+  "solo": {
+   "actions_delta": -12157047,
+   "alive_delta": 560,
+   "post_change_reroute": 6466702,
+   "supported": true
+  }
+ },
+ "scaling": true,
+ "total": 22,
+ "wiring": {
+  "pvp": false,
+  "solo": false
+ }
+}

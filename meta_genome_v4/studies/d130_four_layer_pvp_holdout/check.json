@@ -1,0 +1,26 @@
+{
+ "actions": 878062962,
+ "births": 557056,
+ "blocks": 2032,
+ "charged": 1225010303,
+ "cloud": "NVIDIA A100-SXM4-40GB",
+ "compressed_bytes": 41240398129,
+ "deaths": 267468,
+ "event_ints": 132472897536,
+ "fixture": false,
+ "from_all_logs": false,
+ "host": "NVIDIA GeForce RTX 5080",
+ "late": 6400117,
+ "memory_bytes": 4222573608960,
+ "mismatches": 0,
+ "mitoses": 53478134,
+ "prefix": 241599048,
+ "raw_bytes": 4752465199104,
+ "source": "75b4f3b0602fcb996e6be5f189735156962a9d44b75c7a37310873a35b81100a",
+ "summary_ints": 24510464,
+ "threads": [
+  30,
+  12
+ ],
+ "ticks": 2069889024
+}

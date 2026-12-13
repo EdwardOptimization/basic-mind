@@ -1,0 +1,117 @@
+{
+ "discrepancies": 0,
+ "equality": true,
+ "fixture": false,
+ "results": {
+  "comfort_R": {
+   "lower": 188.83509970925073,
+   "p_ge": 1,
+   "passed": true
+  },
+  "comfort_energy": {
+   "lower": 0.10267273242698863,
+   "p_ge": 1,
+   "passed": true
+  },
+  "comfort_scale": {
+   "lower": 21.121112730223867,
+   "p_ge": 1,
+   "passed": true
+  },
+  "comfort_space": {
+   "lower": 246.4145578375348,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_blank": {
+   "lower": 16767.738452559446,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_injury": {
+   "lower": 260.21756036931816,
+   "p_ge": 110,
+   "passed": true
+  },
+  "pvp_lone": {
+   "lower": 14268.361749481304,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_noplan": {
+   "lower": 14292.03484373356,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_sham": {
+   "lower": 16668.68845994532,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_stop": {
+   "lower": 16724.1528260346,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_tuned": {
+   "lower": -6042.3712338102705,
+   "p_ge": 59718,
+   "passed": false
+  },
+  "pvp_unicell": {
+   "lower": 16757.879248877118,
+   "p_ge": 1,
+   "passed": true
+  },
+  "pvp_unwire": {
+   "lower": -24.555205045244104,
+   "p_ge": 2304,
+   "passed": false
+  },
+  "solo_blank": {
+   "lower": 23363.714674297295,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_injury": {
+   "lower": 416.6363547585227,
+   "p_ge": 95,
+   "passed": true
+  },
+  "solo_lone": {
+   "lower": 19986.232913429954,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_noplan": {
+   "lower": 17731.673616610442,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_sham": {
+   "lower": 21215.895835854888,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_stop": {
+   "lower": 24629.613218556413,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_tuned": {
+   "lower": -14341.142268152718,
+   "p_ge": 65536,
+   "passed": false
+  },
+  "solo_unicell": {
+   "lower": 20279.525839054608,
+   "p_ge": 1,
+   "passed": true
+  },
+  "solo_unwire": {
+   "lower": -70.21564606945924,
+   "p_ge": 7552,
+   "passed": false
+  }
+ }
+}

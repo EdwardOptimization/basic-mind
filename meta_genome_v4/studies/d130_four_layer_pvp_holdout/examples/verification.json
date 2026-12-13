@@ -1,0 +1,12 @@
+{
+ "cases": 384,
+ "cli": true,
+ "deaths": 46,
+ "differences": 0,
+ "fixture": false,
+ "html": "97eb56072463c2bd1c8c8704b89c7e51f24ed472ebd8580d2271ca8e4fb2ba4f",
+ "samples": 24,
+ "ticks": 1431552,
+ "worlds": 112,
+ "zip_sha256": "3dc0fdc5623ae4a52b6e10a43c43319e11fdf840ada4473e0b658fce6ddfbb28"
+}

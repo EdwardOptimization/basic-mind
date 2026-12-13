@@ -1,7 +1,7 @@
 # basic_mind 总纲（North Star 2.0）：大规模元训练“数字基因组”，在模拟童年与真实世界中长出完整具身智能体
 
 版本：2026-12-13 Rev.2（North Star 2.0 机械生命总纲 —— 融合 `Meta-Genome v1 / D113–D118` 实证结论、`v1 → v10` 多细胞去规则化拆拐杖阶梯与“丰饶+振荡+PVP”三齿轮演化反应堆）  
-前序与关联文档：[NORTH_STAR_FAST_ADAPTATION.md](NORTH_STAR_FAST_ADAPTATION.md)（1.0 部署后极少样本适应靶标） · [一例学会：婴儿网络全套实验设计.md](一例学会：婴儿网络全套实验设计.md) · [LIFELONG_PLASTICITY_DIRECTION.md](LIFELONG_PLASTICITY_DIRECTION.md)（V1–V6 演进主线） · [META_GENOME_V1_HANDOFF.md](META_GENOME_V1_HANDOFF.md)（`200 B` 元基因 v1 结项移交） · [EMBODIED_CELL_EVOLUTION_PLAN.md](EMBODIED_CELL_EVOLUTION_PLAN.md)（底层算子与细胞发育探索线） · [basic-mind 统一旗舰开源总仓](../README.md)
+前序与关联文档：[NORTH_STAR_FAST_ADAPTATION.md](NORTH_STAR_FAST_ADAPTATION.md)（1.0 部署后极少样本适应靶标） · [一例学会：婴儿网络全套实验设计.md](一例学会：婴儿网络全套实验设计.md) · [LIFELONG_PLASTICITY_DIRECTION.md](LIFELONG_PLASTICITY_DIRECTION.md)（V1–V6 演进主线） · [META_GENOME_V1_HANDOFF.md](META_GENOME_V1_HANDOFF.md)（`200 B` 元基因 v1 结项移交） · [EMBODIED_CELL_EVOLUTION_PLAN.md](EMBODIED_CELL_EVOLUTION_PLAN.md)（底层算子与细胞发育探索线） · [basic-mind 统一旗舰开源总仓](../release/basic-mind/README.md)
 
 ---
 
