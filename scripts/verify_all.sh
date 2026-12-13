@@ -8,7 +8,7 @@ TMP_CACHE="$(mktemp -d /tmp/basic_mind_pytest_XXXXXX)"
 trap 'rm -rf "$TMP_CACHE"' EXIT
 
 echo "=================================================================="
-echo "[1/3] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
+echo "[1/4] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen1_monotonic_boundary"
@@ -19,7 +19,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[2/3] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
+echo "[2/4] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen2_lifelong_plasticity"
@@ -28,7 +28,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[3/3] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
+echo "[3/4] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen3_developmental_plasticity"
@@ -37,5 +37,14 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "ALL 3 GENERATIONS IN BASIC-MIND VERIFIED SUCCESSFULLY."
+echo "[4/4] Verifying Meta-Genome v1: meta_genome_v1 (200-Byte Genome)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/meta_genome_v1"
+  PYTHONPATH=. python3 -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/mg1" tests/test_release.py
+)
+
+echo "=================================================================="
+echo "ALL 4 MODULES IN BASIC-MIND VERIFIED SUCCESSFULLY."
 echo "=================================================================="

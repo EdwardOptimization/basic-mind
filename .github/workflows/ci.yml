@@ -82,3 +82,27 @@ jobs:
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py
           python3 -B scripts/generate_figures.py
+
+  verify-meta-genome-v1:
+    name: "Meta-Genome v1: 200-Byte Evolved Digital Genome"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_v1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "numpy>=2.0.0" "pytest>=8.0.0"
+      - name: Run Meta-Genome v1 observer self-test & C++17 2-step witness parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -B observer/mg1_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py

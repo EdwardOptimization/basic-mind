@@ -1,0 +1,22 @@
+{
+ "version": "MG1-observer-1",
+ "files": {
+  "README.md": "6748ddaab095dc80ef5a4bfb17c8a36aa7bfe7b75eca1975b62b9d69d9db412d",
+  "mg1_cell.h": "e7f51481eab0a173a429fc325092b0f12af3f11f1afacbea2e548b5ba4140682",
+  "mg1_shadow.cc": "e3fe80e9f0bf4beba463977573736422f32ff6fc2c6261d6dcd9cf7c4ef07435",
+  "mg1_shadow.py": "24d3e2b7c674bf10486004470f8186ffd2c663d0a4b407d9cefc22e5e60210f1",
+  "one_contact.json.gz": "0feb076130c29371b7f5238c5af283e0c42acd0a4048f59aa056c1f966687072",
+  "v1_all.bin": "6d01eb921b029f225c27fa17dd40e92c2b8014cef8f8be29efd51597ed3b424a",
+  "v1_seed0.bin": "7c8e7e525da34b5e8c40eca8e3ecdcff4a6614fac6638233e2686eaef7d4752d"
+ },
+ "source": "development_d114_20261213_1329",
+ "representative": 0,
+ "weights": 200,
+ "shape": [
+  16,
+  200
+ ],
+ "witness": "development only, first case of each single-contact family in panel 0",
+ "full_replay": 49152,
+ "embedded_examples": 3072
+}

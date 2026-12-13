@@ -1,0 +1,57 @@
+{
+ "predecessors": {
+  "113": "cdc3121aaf6bd1e97aec6a4d0e2d563f526c689b6b06fb997acd6684d5859881",
+  "114": "179cea3377656d53033ad43ef518a37db4934f3d625d0af7fc512fbae90112b6"
+ },
+ "holdout": "75247830f6418c366f30212a2c7795c64e0b86d5b68fff07248dbeed8e289cde",
+ "shape": [
+  16,
+  32,
+  204
+ ],
+ "primary": "6d01eb921b029f225c27fa17dd40e92c2b8014cef8f8be29efd51597ed3b424a",
+ "panel": "8940f0076f9e3c357cde25da3b4be6bbaeb96815ec9e975fb9a243699a04b3df",
+ "files": {
+  "PROTOCOL.md": "ea25735072a560e919ce00519221eeee3541606be125b2c0c3bbc895d2c51fc3",
+  "design.json": "65321872ab9f116d79fdfee6dfa229cfd32322444d7ac9b4d54c30d8c05ce3e8",
+  "deployment.npy": "78b6bc564cbb9442cf215d2093d3f0bc3fbc19d9d589da47b50bfaa13e817f7b",
+  "v1_seed0.bin": "7c8e7e525da34b5e8c40eca8e3ecdcff4a6614fac6638233e2686eaef7d4752d",
+  "v1_all.bin": "6d01eb921b029f225c27fa17dd40e92c2b8014cef8f8be29efd51597ed3b424a",
+  "checked_manual.json": "d57b4572bbae4b134cde2dea8c28a782fc6a1aad5f67eec820da2e7f837b5e42",
+  "meta_genome_v1_observer.zip": "5003cce816a5a030ed1b8151c989a104412c5124ed0ebb66fd1ff9faf9c356b3",
+  "statistics.json": "fcbb1169f8fa6ff48dd45f028b8e8705bb7637effe9f4869043192262f16f9fa",
+  "prepared.sha256": "1d620218859e591f8355be8d40ed8dd1d3b1908af16aca141f59c5843c6dc859"
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "representative": 0,
+ "development_count": 73728,
+ "range_used": [
+  13000000,
+  14153071
+ ],
+ "types": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}
