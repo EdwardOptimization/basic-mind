@@ -106,3 +106,27 @@ jobs:
           python3 -B observer/mg1_shadow.py
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py
+
+  verify-meta-genome-v2:
+    name: "Meta-Genome v2: 304-Byte Survival-Surplus Genome"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_v2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "pytest>=8.0.0"
+      - name: Run Meta-Genome v2 dual-interpreter observer & C++17 primitive parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -B observer/mg2_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py

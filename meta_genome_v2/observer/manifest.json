@@ -1,0 +1,17 @@
+{
+ "seed_count": 16,
+ "ticks": 36864,
+ "body": 964,
+ "genome": 304,
+ "source": "D121 development, first case in each family",
+ "files": {
+  "README.md": "21010b0b00d3cce284a3ca36b6a779ba79257dd15dea60ca7d5df1074738944f",
+  "mg2.h": "9720952dd4abc6de394cabf0ba0d510bd81b9f60f7784f2f18bce92a9efdbfcc",
+  "mg2_shadow.py": "c99b3fcff551ff85d78d3bd37e2c0750ba8504ed52c8312223919f18dde5bf7e",
+  "obs_api.cc": "a7eebaaf3721528fef3bfd5c30e78b2e58c89147ea5cd9481aa88a05617fe790",
+  "samples.json.gz": "30bdd056d549ddeda9d88e750cc520175d77306d3b997af3704029b67544a6e3",
+  "v2_all.bin": "1597eb3b1c9a61194e6cbb2c74d11886a9fd3e7d84429afc1ea1fe84c3e730a3",
+  "v2_seed0.bin": "289dad5eec44a91c6d22a5308ad4f09f09195712c88a9d25980445413400b3bf",
+  "witness.h": "4cba83e5c2ea3454f948b059771276b88db3d37f371d93146167bae536a3158d"
+ }
+}
