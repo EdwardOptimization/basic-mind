@@ -8,7 +8,7 @@ TMP_CACHE="$(mktemp -d /tmp/basic_mind_pytest_XXXXXX)"
 trap 'rm -rf "$TMP_CACHE"' EXIT
 
 echo "=================================================================="
-echo "[1/5] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
+echo "[1/6] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen1_monotonic_boundary"
@@ -19,7 +19,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[2/5] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
+echo "[2/6] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen2_lifelong_plasticity"
@@ -28,7 +28,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[3/5] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
+echo "[3/6] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen3_developmental_plasticity"
@@ -37,7 +37,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[4/5] Verifying Meta-Genome v1: meta_genome_v1 (200-Byte Genome)"
+echo "[4/6] Verifying Meta-Genome v1: meta_genome_v1 (200-Byte Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v1"
@@ -46,7 +46,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[5/5] Verifying Meta-Genome v2: meta_genome_v2 (304-Byte Genome)"
+echo "[5/6] Verifying Meta-Genome v2: meta_genome_v2 (304-Byte Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v2"
@@ -55,5 +55,14 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "ALL 5 MODULES IN BASIC-MIND VERIFIED SUCCESSFULLY."
+echo "[6/6] Verifying Meta-Genome v3: meta_genome_v3 (284-Byte PVP Genome)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/meta_genome_v3"
+  PYTHONPATH=. python3 -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/mg3" tests/test_release.py
+)
+
+echo "=================================================================="
+echo "ALL 6 MODULES IN BASIC-MIND VERIFIED SUCCESSFULLY."
 echo "=================================================================="

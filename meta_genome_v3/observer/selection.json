@@ -1,0 +1,43 @@
+{
+ "order": [
+  "v3",
+  "sham-v3",
+  "private",
+  "static",
+  "coarse",
+  "repeat",
+  "blank-v3",
+  "tuned-v3"
+ ],
+ "rules": [
+  31529,
+  14953,
+  13929,
+  7785,
+  31017,
+  5801,
+  22057,
+  18713,
+  31273,
+  31289,
+  10857,
+  6825,
+  14873,
+  23145,
+  23065,
+  1705
+ ],
+ "deploy": "69af631ed688c86f6bbde6e9eb5ee6c40c2a83c60a4ee15665721b0c662e0639",
+ "main": "da92d0b49c2f40cb0c29888635a6fc48a514f6ad95f3e04860a19c8c120dd498",
+ "same_frozen_main": true,
+ "cross": 144,
+ "grid_births": 536870912,
+ "grid_moves": 243610362662,
+ "dev_births": 2097152,
+ "cpu_replay": 27017216,
+ "timing_seconds": [
+  341.8535232245922,
+  782.6442306650133
+ ],
+ "default": 0
+}

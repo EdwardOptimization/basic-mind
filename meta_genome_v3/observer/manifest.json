@@ -1,0 +1,19 @@
+{
+ "gene": 284,
+ "body": 964,
+ "programs": 16,
+ "default": 0,
+ "calls": 64119,
+ "distribution": "Two-touch, same opponents, first eight development worlds per seed",
+ "files": {
+  "README.md": "39f067725dc59d8488002550337cfbeb0ff617bd84c85d658f989b51bb829a21",
+  "body.h": "16d4da5ee574e51bc0022df2e2993a399be9f9ae42364d6b8ef4600e62e66f91",
+  "check.h": "5ff134651e424712279f05f6cc68dc11571336a8a2eaf49b52bca5e594272756",
+  "image.h": "0068696867cfbee0a7b0cabe0b6cce4c35c12ec47d21683c9032af7e3d5fda39",
+  "mg3_shadow.py": "e2e18657ab7faab77decf6593473d3ba966ff0d9bf5b8b150cd80ce3e829afe6",
+  "samples.json.gz": "0bfe122f4cfa52edc462745e63d38af698428cef461290e692040bb0afac07d4",
+  "shadow.cc": "7a05d5248e496e366c00e688a8fa6485443a0b607178fd9d6bf50e7e4b8a903d",
+  "v3_all.bin": "da92d0b49c2f40cb0c29888635a6fc48a514f6ad95f3e04860a19c8c120dd498",
+  "v3_seed0.bin": "fbf95b963a25167190156929dd2cc26262edbc050c531d24b3172519093f2ffc"
+ }
+}
