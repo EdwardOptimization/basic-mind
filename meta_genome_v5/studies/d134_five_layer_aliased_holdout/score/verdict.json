@@ -1,0 +1,24 @@
+{
+ "alias": 2,
+ "bank": "77fa12b68db717e291b3b80d46ae29d65e04fe9d0006a64f2101a4a2ceac1269",
+ "dual": false,
+ "edge": 2,
+ "forks": 6,
+ "joint_return": 3,
+ "kind": "release",
+ "logic": "v5-30",
+ "passed": 23,
+ "scaling": 2,
+ "shrink": false,
+ "six": 4,
+ "solo": 4,
+ "total": 30,
+ "trigger": {
+  "active_cells": true,
+  "active_synapses": true,
+  "cell_down": true,
+  "edge_down": true,
+  "survival": true
+ },
+ "uniform": false
+}

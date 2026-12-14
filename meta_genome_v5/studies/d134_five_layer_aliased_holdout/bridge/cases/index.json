@@ -1,0 +1,41 @@
+[
+  {
+    "axis": "solo_main",
+    "case": 1,
+    "layer": 2,
+    "raw": "52b2eb55ec7cf277bf904bf54053ef6567b305f1a4e8649d0ab507ececbcb178",
+    "row": 0,
+    "sample": "b33d79fc071e267314f6774f728f3b0eaa566d962a134b13d38d0d1229913c81",
+    "seat": 0,
+    "source": "rtx0/tapes/s_aba-main.mg5",
+    "tape_sha256": "0ea84ebdba130a799b036bebffb9794d554d6bfb019ef52241010b24ee0d69ab",
+    "trials": "962955bc5d63c9fd6d55f3ce3b43e1d7fb266987ae4e230a66e2479659d42d58",
+    "world": 600000000
+  },
+  {
+    "axis": "solo_main",
+    "case": 608,
+    "layer": 4,
+    "raw": "b16b0629ebf27baefcf3ad08352357662d0ec7a57a897021dd926451f9cdb772",
+    "row": 11,
+    "sample": "684c6d9011ccc541921eb8ea3e632838f9b0eb55b4baf94aed748d1a25a28252",
+    "seat": 0,
+    "source": "rtx0/tapes/s_aba-main.mg5",
+    "tape_sha256": "0ea84ebdba130a799b036bebffb9794d554d6bfb019ef52241010b24ee0d69ab",
+    "trials": "7489390a452c7168efd1eac0f21e8c3cf00a646295dbc7e4c7b8664976be3bd1",
+    "world": 600000011
+  },
+  {
+    "axis": "pvp_main",
+    "case": 246478,
+    "layer": 4,
+    "raw": "f0e9dca5f074531aeb2169ef6e055b8b950be82001c6ece8167027e3aa91d579",
+    "row": 7,
+    "sample": "08015cac7ff7a1c4d10e4200d0646c43bdcd9eb98964243dcc8896032ff91e32",
+    "seat": 1,
+    "source": "rtx0/tapes/p_aba-main.mg5",
+    "tape_sha256": "f8c95f911a9da31971be738d629ce557cfaec3177c5f9ff7ce53cd01078be067",
+    "trials": "28d2bc5e7421c698ed7e970a2fc7215e364948b15045a30147e8a7c3686c4f49",
+    "world": 603000001
+  }
+]

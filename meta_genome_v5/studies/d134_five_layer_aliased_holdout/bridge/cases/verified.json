@@ -1,0 +1,60 @@
+{
+ "cases": [
+  {
+   "actions": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "alternatives": 27,
+   "alternatives_to_donor": 27,
+   "case": 1,
+   "donor": "4A",
+   "original": "34",
+   "ticks": 3584,
+   "wire": [
+    1,
+    2
+   ]
+  },
+  {
+   "actions": [
+    5,
+    2,
+    5,
+    2
+   ],
+   "alternatives": 69,
+   "alternatives_to_donor": 0,
+   "case": 608,
+   "donor": "A8",
+   "original": "C2",
+   "ticks": 3584,
+   "wire": [
+    1,
+    2
+   ]
+  },
+  {
+   "actions": [
+    3,
+    1,
+    3,
+    1
+   ],
+   "alternatives": 69,
+   "alternatives_to_donor": 17,
+   "case": 246478,
+   "donor": "5B",
+   "original": "6E",
+   "ticks": 3584,
+   "wire": [
+    1,
+    2
+   ]
+  }
+ ],
+ "errors": 0,
+ "original_trials": 774
+}
