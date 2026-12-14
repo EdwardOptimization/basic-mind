@@ -1,0 +1,117 @@
+1 cold zygote
+threshold offset -1
+2 rent
+3 mitosis
+4 chemistry
+5 still
+6 walk
+7 damage
+threshold offset 0
+8 rent
+9 mitosis
+10 chemistry
+11 still
+12 walk
+13 damage
+threshold offset 1
+14 rent
+15 mitosis
+16 chemistry
+17 still
+18 walk
+19 damage
+20 paid by yolk
+21 asymmetric GRN
+22 expired yolk
+23 nodiff
+24 single
+25 low affinity rejected
+26 specific synthesis
+27 edge rent
+28 no recency weight
+29 GRN decay
+30 transmission gate
+31 prune
+32 no dangling references
+33 two live address bits
+34 two live address bits
+35 two live address bits
+36 two live address bits
+37 single active read
+38 no input base
+39 address intervention keeps transmissions
+40 mute silent
+41 empty protected
+42 unpaid transition
+43 discounted legal max excludes still, other rows, curiosity
+44 zero bootstrap retains costs
+45 terminal still uses paid tax only
+46 no contact bonus
+47 no contact bonus
+48 no contact bonus
+49 no contact bonus
+50 absorbing death
+51 unique lock in 48 trips / 3 laws
+52 24 trip law
+53 dead end still pays
+54 free of injury, no calories
+55 one real dead-end excursion, zero repeat, zero still / 24 trips
+56 unchanged 60-byte action budget, pool < 2048
+57 wall immediate or terminal toxin, scalar and GPU formulation
+58 toxin shared inhibition in base + four contexts
+59 wall immediate or terminal toxin, scalar and GPU formulation
+60 toxin shared inhibition in base + four contexts
+61 wall immediate or terminal toxin, scalar and GPU formulation
+62 toxin shared inhibition in base + four contexts
+63 wall immediate or terminal toxin, scalar and GPU formulation
+64 toxin shared inhibition in base + four contexts
+65 wall immediate or terminal toxin, scalar and GPU formulation
+66 wall shared inhibition in base + four contexts
+67 wall immediate or terminal toxin, scalar and GPU formulation
+68 wall shared inhibition in base + four contexts
+69 wall immediate or terminal toxin, scalar and GPU formulation
+70 wall shared inhibition in base + four contexts
+71 wall immediate or terminal toxin, scalar and GPU formulation
+72 wall shared inhibition in base + four contexts
+73 nonterminal toxin pending with shared visit
+74 nonterminal toxin bootstrap into zero next state suppresses all five rows
+75 wall cannot self-bootstrap from 557
+76 bounded familiar-action perturbation cannot outscore an available zero
+77 50000 saturation and signed zero-sum projection checks
+78 base learning cannot change residuals
+79 pool intervention keeps baseline and signals
+80 pool intervention writes baseline with no residual leak
+prior 557 after one excursion -75 echo 0
+81 557 / -137 reroute by second return with exactly paid physical costs
+prior 557 after one excursion -75 echo 0
+82 557 / -137 reroute by second return with exactly paid physical costs
+prior 557 after one excursion 518 echo 1
+83 D146 echo control repeats 557 -> 518
+84 ejection toward another texture is not a confirmed two-step return
+85 old exact gate control rejects non-identical surface
+86 silent non-exact recruitment
+87 40 non-exact corridor distractors kept out
+88 closer stimulus overrides locked memory
+89 last protected tick
+90 lower-priority stimulus accepted after expiry
+91 GRN hold central span
+permuted law 0 doors 15234 first successes 8 5 4 7 changed 4
+stable last decisions 16/16
+92 online zero-prior lock / last 16 decisions
+permuted law 1 doors 35421 first successes 7 1 1 7 changed 2
+stable last decisions 16/16
+93 online zero-prior lock / last 16 decisions
+permuted law 2 doors 21543 first successes 3 7 7 2 changed 4
+stable last decisions 16/16
+94 online zero-prior lock / last 16 decisions
+permuted law 3 doors 21345 first successes 1 3 10 11 changed 3
+stable last decisions 16/16
+95 online zero-prior lock / last 16 decisions
+permuted law 4 doors 25431 first successes 1 2 2 2 changed 3
+stable last decisions 16/16
+96 online zero-prior lock / last 16 decisions
+permuted law 5 doors 35214 first successes 17 1 13 5 changed 3
+stable last decisions 16/16
+97 online zero-prior lock / last 16 decisions
+98 34 intervening steps, no direct writes to lock value rows
+PASS 98

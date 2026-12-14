@@ -1,0 +1,4694 @@
+[
+  {
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -13,
+          83,
+          -83,
+          -421,
+          1077,
+          4
+        ],
+        "bids": [
+          -1674,
+          -12113,
+          -4260,
+          -26898,
+          -220,
+          -2841
+        ],
+        "cost": 352,
+        "ctx": 2,
+        "end": 1283,
+        "lead": 9,
+        "min_lead": 9,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -53,
+          -379,
+          -134,
+          -841,
+          -44,
+          -89
+        ],
+        "repeated": 46,
+        "skin": 139,
+        "start": 1237,
+        "target": -44,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 352,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 142,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 1652,
+        "q_after": 708,
+        "q_before": 1652,
+        "rate16": 10,
+        "skin": 188,
+        "tick": 1470,
+        "work": 6
+      }
+    ]
+  },
+  {
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -201,
+          -266,
+          -799,
+          -68,
+          -181,
+          -397
+        ],
+        "bids": [
+          -11455,
+          -14541,
+          -25560,
+          -17310,
+          -1571,
+          -31225
+        ],
+        "cost": 398,
+        "ctx": 3,
+        "end": 5432,
+        "lead": 308,
+        "min_lead": 308,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -358,
+          -455,
+          -799,
+          -541,
+          -50,
+          -976
+        ],
+        "repeated": 42,
+        "skin": 193,
+        "start": 5390,
+        "target": -50,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 465,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 4252,
+        "harm": -11520,
+        "next_action": 4,
+        "next_max": 5841,
+        "q_after": 4249,
+        "q_before": 4245,
+        "rate16": 10,
+        "skin": 74,
+        "tick": 1195,
+        "work": 18
+      },
+      {
+        "action": 4,
+        "cost": 465,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 4252,
+        "harm": -11520,
+        "next_action": 4,
+        "next_max": 5841,
+        "q_after": 4249,
+        "q_before": 4245,
+        "rate16": 10,
+        "skin": 74,
+        "tick": 1195,
+        "work": 18
+      }
+    ]
+  },
+  {
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -181,
+          89,
+          -251,
+          -464,
+          -109,
+          -335
+        ],
+        "bids": [
+          -9505,
+          -602,
+          -15006,
+          -29708,
+          -14196,
+          -21905
+        ],
+        "cost": 347,
+        "ctx": 2,
+        "end": 3192,
+        "lead": 255,
+        "min_lead": 255,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -298,
+          -43,
+          -469,
+          -929,
+          -444,
+          -685
+        ],
+        "repeated": 49,
+        "skin": 52,
+        "start": 3143,
+        "target": -43,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 5,
+        "cost": 423,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 1831,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max": 3377,
+        "q_after": 1739,
+        "q_before": 1585,
+        "rate16": 10,
+        "skin": 169,
+        "tick": 1473,
+        "work": 3
+      },
+      {
+        "action": 2,
+        "cost": 366,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 2141,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 3684,
+        "q_after": 2720,
+        "q_before": 3684,
+        "rate16": 10,
+        "skin": 212,
+        "tick": 1619,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -486,
+          -642,
+          -568,
+          451,
+          -636,
+          -290
+        ],
+        "bids": [
+          -21080,
+          -23643,
+          -21712,
+          -1161,
+          -22550,
+          -12299
+        ],
+        "cost": 342,
+        "ctx": 2,
+        "end": 3080,
+        "lead": 342,
+        "min_lead": 342,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -659,
+          -739,
+          -679,
+          -43,
+          -705,
+          -385
+        ],
+        "repeated": 44,
+        "skin": 179,
+        "start": 3036,
+        "target": -43,
+        "tried": 63,
+        "work": 9
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 344,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 1397,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 2194,
+        "q_after": 1021,
+        "q_before": 194,
+        "rate16": 11,
+        "skin": 204,
+        "tick": 2134,
+        "work": 2
+      },
+      {
+        "action": 4,
+        "cost": 344,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 138,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 915,
+        "q_after": 381,
+        "q_before": 915,
+        "rate16": 11,
+        "skin": 156,
+        "tick": 1323,
+        "work": 7
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -147,
+          474,
+          -236,
+          172,
+          288,
+          735
+        ],
+        "bids": [
+          -7828,
+          -3964,
+          -11799,
+          -1170,
+          -17876,
+          -10262
+        ],
+        "cost": 310,
+        "ctx": 2,
+        "end": 3976,
+        "lead": 85,
+        "min_lead": 85,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -245,
+          -124,
+          -369,
+          -39,
+          -559,
+          -321
+        ],
+        "repeated": 51,
+        "skin": 154,
+        "start": 3925,
+        "target": -39,
+        "tried": 63,
+        "work": 2
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 5,
+        "cost": 313,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 4463,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 5305,
+        "q_after": 3840,
+        "q_before": 2470,
+        "rate16": 11,
+        "skin": 206,
+        "tick": 1408,
+        "work": 2
+      },
+      {
+        "action": 4,
+        "cost": 312,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 795,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 1579,
+        "q_after": 1040,
+        "q_before": 1579,
+        "rate16": 11,
+        "skin": 243,
+        "tick": 1236,
+        "work": 3
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -13,
+          357,
+          -265,
+          -385,
+          -375,
+          -232
+        ],
+        "bids": [
+          -1895,
+          -528,
+          -19128,
+          -8192,
+          -22018,
+          -4916
+        ],
+        "cost": 352,
+        "ctx": 3,
+        "end": 2744,
+        "lead": 16,
+        "min_lead": 16,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -60,
+          -44,
+          -598,
+          -256,
+          -689,
+          -154
+        ],
+        "repeated": 53,
+        "skin": 244,
+        "start": 2691,
+        "target": -44,
+        "tried": 63,
+        "work": 8
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 336,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 782,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 1934,
+        "q_after": 525,
+        "q_before": -42,
+        "rate16": 11,
+        "skin": 128,
+        "tick": 2020,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -307,
+          -41,
+          -265,
+          -387,
+          -365,
+          -470
+        ],
+        "bids": [
+          -9809,
+          -533,
+          -8479,
+          -12371,
+          -11673,
+          -15032
+        ],
+        "cost": 327,
+        "ctx": 0,
+        "end": 2688,
+        "lead": 224,
+        "min_lead": 224,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -307,
+          -41,
+          -265,
+          -387,
+          -365,
+          -470
+        ],
+        "repeated": 55,
+        "skin": 231,
+        "start": 2633,
+        "target": -41,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 388,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 14,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 1161,
+        "q_after": 372,
+        "q_before": 1161,
+        "rate16": 11,
+        "skin": 132,
+        "tick": 1625,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -64,
+          -910,
+          -509,
+          -533,
+          -40,
+          -250
+        ],
+        "bids": [
+          -2038,
+          -29094,
+          -16257,
+          -17036,
+          -360,
+          -7998
+        ],
+        "cost": 319,
+        "ctx": 0,
+        "end": 2184,
+        "lead": 24,
+        "min_lead": 24,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -64,
+          -910,
+          -509,
+          -533,
+          -40,
+          -250
+        ],
+        "repeated": 55,
+        "skin": 53,
+        "start": 2129,
+        "target": -40,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 320,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 2478,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max": 4021,
+        "q_after": 2960,
+        "q_before": 4021,
+        "rate16": 11,
+        "skin": 53,
+        "tick": 1121,
+        "work": 4
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -158,
+          -308,
+          -320,
+          -94,
+          438,
+          -65
+        ],
+        "bids": [
+          -6070,
+          -13754,
+          -19753,
+          -8501,
+          -5665,
+          -1380
+        ],
+        "cost": 354,
+        "ctx": 1,
+        "end": 2296,
+        "lead": 134,
+        "min_lead": 134,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -190,
+          -430,
+          -618,
+          -266,
+          -178,
+          -44
+        ],
+        "repeated": 53,
+        "skin": 190,
+        "start": 2243,
+        "target": -44,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 354,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 190,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 969,
+        "q_after": 433,
+        "q_before": 969,
+        "rate16": 11,
+        "skin": 118,
+        "tick": 1888,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -99,
+          -80,
+          -263,
+          -79,
+          -331,
+          -40
+        ],
+        "bids": [
+          -3150,
+          -2534,
+          -8396,
+          -2508,
+          -10583,
+          -80
+        ],
+        "cost": 318,
+        "ctx": 0,
+        "end": 2464,
+        "lead": 39,
+        "min_lead": 39,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -99,
+          -80,
+          -263,
+          -79,
+          -331,
+          -40
+        ],
+        "repeated": 55,
+        "skin": 134,
+        "start": 2409,
+        "target": -40,
+        "tried": 63,
+        "work": 2
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 332,
+        "ctx": 1,
+        "discount64": 62,
+        "goal": 453,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 1254,
+        "q_after": 236,
+        "q_before": -42,
+        "rate16": 9,
+        "skin": 25,
+        "tick": 1177,
+        "work": 5
+      },
+      {
+        "action": 3,
+        "cost": 332,
+        "ctx": 1,
+        "discount64": 62,
+        "goal": 453,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 1254,
+        "q_after": 236,
+        "q_before": -42,
+        "rate16": 9,
+        "skin": 25,
+        "tick": 1177,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -45,
+          -218,
+          -207,
+          -34,
+          -41,
+          107
+        ],
+        "bids": [
+          -2105,
+          -13628,
+          -4002,
+          -1885,
+          -2661,
+          -387
+        ],
+        "cost": 347,
+        "ctx": 1,
+        "end": 1506,
+        "lead": 16,
+        "min_lead": 16,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -66,
+          -426,
+          -126,
+          -59,
+          -84,
+          -43
+        ],
+        "repeated": 37,
+        "skin": 124,
+        "start": 1469,
+        "target": -43,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -65,
+          -320,
+          -292,
+          -317,
+          -71,
+          -290
+        ],
+        "bids": [
+          -3273,
+          -9296,
+          -10869,
+          -6727,
+          -1345,
+          -16969
+        ],
+        "cost": 341,
+        "ctx": 3,
+        "end": 1258,
+        "lead": 60,
+        "min_lead": 60,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -103,
+          -291,
+          -340,
+          -211,
+          -43,
+          -531
+        ],
+        "repeated": 19,
+        "skin": 106,
+        "start": 1239,
+        "target": -43,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -122,
+          -466,
+          -41,
+          -314,
+          -229,
+          -257
+        ],
+        "bids": [
+          -3899,
+          -14905,
+          -369,
+          -10023,
+          -7309,
+          -8211
+        ],
+        "cost": 330,
+        "ctx": 0,
+        "end": 2632,
+        "lead": 81,
+        "min_lead": 81,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -122,
+          -466,
+          -41,
+          -314,
+          -229,
+          -257
+        ],
+        "repeated": 55,
+        "skin": 192,
+        "start": 2577,
+        "target": -41,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 5,
+        "cost": 347,
+        "ctx": 2,
+        "discount64": 62,
+        "goal": 2613,
+        "harm": -8640,
+        "next_action": 5,
+        "next_max": 3857,
+        "q_after": 3157,
+        "q_before": 3857,
+        "rate16": 9,
+        "skin": 243,
+        "tick": 1903,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -64,
+          -81,
+          164,
+          49,
+          -386,
+          -423
+        ],
+        "bids": [
+          -2899,
+          -8890,
+          -3011,
+          -731,
+          -24721,
+          -10733
+        ],
+        "cost": 347,
+        "ctx": 3,
+        "end": 1283,
+        "lead": 48,
+        "min_lead": 48,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -91,
+          -278,
+          -95,
+          -43,
+          -773,
+          -336
+        ],
+        "repeated": 15,
+        "skin": 70,
+        "start": 1268,
+        "target": -43,
+        "tried": 63,
+        "work": 2
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 346,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 728,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max": 1881,
+        "q_after": 1088,
+        "q_before": 1881,
+        "rate16": 11,
+        "skin": 23,
+        "tick": 1233,
+        "work": 7
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -194,
+          -311,
+          389,
+          -428,
+          593,
+          -292
+        ],
+        "bids": [
+          -6905,
+          -6571,
+          -630,
+          -12764,
+          -9609,
+          -6217
+        ],
+        "cost": 332,
+        "ctx": 2,
+        "end": 2240,
+        "lead": 153,
+        "min_lead": 153,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -216,
+          -206,
+          -42,
+          -399,
+          -301,
+          -195
+        ],
+        "repeated": 52,
+        "skin": 220,
+        "start": 2188,
+        "target": -42,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -77,
+          -168,
+          -576,
+          -407,
+          -40,
+          -129
+        ],
+        "bids": [
+          -2456,
+          -5353,
+          -18432,
+          -13003,
+          -1040,
+          -4112
+        ],
+        "cost": 320,
+        "ctx": 0,
+        "end": 2968,
+        "lead": 37,
+        "min_lead": 37,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -77,
+          -168,
+          -576,
+          -407,
+          -40,
+          -129
+        ],
+        "repeated": 55,
+        "skin": 55,
+        "start": 2913,
+        "target": -40,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 2808,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 3992,
+        "q_after": 2014,
+        "q_before": 268,
+        "rate16": 11,
+        "skin": 7,
+        "tick": 1170,
+        "work": 2
+      },
+      {
+        "action": 3,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 3891,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 5093,
+        "q_after": 4267,
+        "q_before": 5093,
+        "rate16": 11,
+        "skin": 7,
+        "tick": 1161,
+        "work": 2
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -216,
+          -314,
+          -557,
+          -57,
+          -284,
+          -265
+        ],
+        "bids": [
+          -9554,
+          -12249,
+          -24937,
+          -1283,
+          -12406,
+          -16908
+        ],
+        "cost": 330,
+        "ctx": 2,
+        "end": 1788,
+        "lead": 258,
+        "min_lead": 258,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -299,
+          -383,
+          -780,
+          -41,
+          -388,
+          -529
+        ],
+        "repeated": 38,
+        "skin": 109,
+        "start": 1750,
+        "target": -41,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -47,
+          -448,
+          123,
+          -418,
+          -35,
+          -99
+        ],
+        "bids": [
+          -2076,
+          -11563,
+          -45,
+          -21614,
+          -1715,
+          -3039
+        ],
+        "cost": 359,
+        "ctx": 4,
+        "end": 1336,
+        "lead": 9,
+        "min_lead": 9,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -65,
+          -362,
+          -45,
+          -676,
+          -54,
+          -95
+        ],
+        "repeated": 41,
+        "skin": 5,
+        "start": 1295,
+        "target": -45,
+        "tried": 63,
+        "work": 8
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -83,
+          -67,
+          -306,
+          1408,
+          241,
+          -406
+        ],
+        "bids": [
+          -3211,
+          -1374,
+          -5715,
+          -5552,
+          -12497,
+          -8360
+        ],
+        "cost": 347,
+        "ctx": 3,
+        "end": 1287,
+        "lead": 58,
+        "min_lead": 58,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -101,
+          -43,
+          -179,
+          -174,
+          -391,
+          -262
+        ],
+        "repeated": 50,
+        "skin": 236,
+        "start": 1237,
+        "target": -43,
+        "tried": 63,
+        "work": 8
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 346,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 309,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 1455,
+        "q_after": 667,
+        "q_before": 1455,
+        "rate16": 11,
+        "skin": 197,
+        "tick": 1182,
+        "work": 6
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -83,
+          -1015,
+          -649,
+          -94,
+          -42,
+          -538
+        ],
+        "bids": [
+          -2625,
+          -32454,
+          -20766,
+          -2985,
+          -882,
+          -17192
+        ],
+        "cost": 336,
+        "ctx": 0,
+        "end": 6608,
+        "lead": 41,
+        "min_lead": 41,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -83,
+          -1015,
+          -649,
+          -94,
+          -42,
+          -538
+        ],
+        "repeated": 55,
+        "skin": 226,
+        "start": 6553,
+        "target": -42,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 420,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 1612,
+        "harm": -11520,
+        "next_action": 3,
+        "next_max": 3154,
+        "q_after": 1417,
+        "q_before": 988,
+        "rate16": 11,
+        "skin": 189,
+        "tick": 1263,
+        "work": 9
+      },
+      {
+        "action": 2,
+        "cost": 360,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 6099,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 7704,
+        "q_after": 6601,
+        "q_before": 7704,
+        "rate16": 11,
+        "skin": 85,
+        "tick": 1233,
+        "work": 8
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -218,
+          -815,
+          -1015,
+          -267,
+          -1015,
+          -39
+        ],
+        "bids": [
+          -6945,
+          -26073,
+          -32461,
+          -8527,
+          -32456,
+          -156
+        ],
+        "cost": 311,
+        "ctx": 0,
+        "end": 1624,
+        "lead": 179,
+        "min_lead": 179,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -218,
+          -815,
+          -1015,
+          -267,
+          -1015,
+          -39
+        ],
+        "repeated": 55,
+        "skin": 56,
+        "start": 1569,
+        "target": -39,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 315,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 4460,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 6034,
+        "q_after": 4952,
+        "q_before": 6034,
+        "rate16": 11,
+        "skin": 107,
+        "tick": 3266,
+        "work": 4
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -325,
+          -1069,
+          -688,
+          -716,
+          -77,
+          -596
+        ],
+        "bids": [
+          -13443,
+          -45615,
+          -44184,
+          -33763,
+          -1253,
+          -11856
+        ],
+        "cost": 316,
+        "ctx": 3,
+        "end": 1620,
+        "lead": 331,
+        "min_lead": 331,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -421,
+          -1426,
+          -1381,
+          -1056,
+          -40,
+          -371
+        ],
+        "repeated": 27,
+        "skin": 210,
+        "start": 1593,
+        "target": -40,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -111,
+          2054,
+          113,
+          897,
+          -260,
+          -258
+        ],
+        "bids": [
+          -3593,
+          -8957,
+          -42,
+          -2901,
+          -16768,
+          -6284
+        ],
+        "cost": 336,
+        "ctx": 1,
+        "end": 1339,
+        "lead": 49,
+        "min_lead": 49,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -113,
+          -280,
+          -42,
+          -91,
+          -524,
+          -197
+        ],
+        "repeated": 40,
+        "skin": 172,
+        "start": 1299,
+        "target": -42,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 333,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 8736,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 9648,
+        "q_after": 9021,
+        "q_before": 9648,
+        "rate16": 11,
+        "skin": 56,
+        "tick": 1233,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -108,
+          -809,
+          -40,
+          -400,
+          -330,
+          -313
+        ],
+        "bids": [
+          -3425,
+          -25858,
+          -800,
+          -12796,
+          -10558,
+          -10007
+        ],
+        "cost": 316,
+        "ctx": 0,
+        "end": 1344,
+        "lead": 68,
+        "min_lead": 68,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -108,
+          -809,
+          -40,
+          -400,
+          -330,
+          -313
+        ],
+        "repeated": 55,
+        "skin": 114,
+        "start": 1289,
+        "target": -40,
+        "tried": 63,
+        "work": 3
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -75,
+          -491,
+          -620,
+          -134,
+          -829,
+          -45
+        ],
+        "bids": [
+          -2390,
+          -15695,
+          -19825,
+          -4268,
+          -26521,
+          -270
+        ],
+        "cost": 356,
+        "ctx": 0,
+        "end": 1680,
+        "lead": 30,
+        "min_lead": 30,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -75,
+          -491,
+          -620,
+          -134,
+          -829,
+          -45
+        ],
+        "repeated": 55,
+        "skin": 28,
+        "start": 1625,
+        "target": -45,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 356,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 11104,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 12788,
+        "q_after": 11420,
+        "q_before": 12788,
+        "rate16": 13,
+        "skin": 49,
+        "tick": 1234,
+        "work": 4
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -343,
+          -776,
+          -771,
+          -424,
+          -40,
+          -571
+        ],
+        "bids": [
+          -10954,
+          -24811,
+          -24655,
+          -13541,
+          -960,
+          -18251
+        ],
+        "cost": 320,
+        "ctx": 0,
+        "end": 4760,
+        "lead": 303,
+        "min_lead": 303,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -343,
+          -776,
+          -771,
+          -424,
+          -40,
+          -571
+        ],
+        "repeated": 55,
+        "skin": 88,
+        "start": 4705,
+        "target": -40,
+        "tried": 63,
+        "work": 5
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 324,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 232,
+        "harm": -5760,
+        "next_action": 5,
+        "next_max": 1008,
+        "q_after": 224,
+        "q_before": 190,
+        "rate16": 13,
+        "skin": 107,
+        "tick": 1341,
+        "work": 0
+      },
+      {
+        "action": 3,
+        "cost": 324,
+        "ctx": 0,
+        "discount64": 63,
+        "goal": 1456,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 2252,
+        "q_after": 1605,
+        "q_before": 2252,
+        "rate16": 13,
+        "skin": 88,
+        "tick": 1121,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -58,
+          -50,
+          -606,
+          -897,
+          -614,
+          -110
+        ],
+        "bids": [
+          -1828,
+          -1588,
+          -19379,
+          -28679,
+          -19645,
+          -3497
+        ],
+        "cost": 403,
+        "ctx": 0,
+        "end": 1288,
+        "lead": 8,
+        "min_lead": 8,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -58,
+          -50,
+          -606,
+          -897,
+          -614,
+          -110
+        ],
+        "repeated": 54,
+        "skin": 117,
+        "start": 1234,
+        "target": -50,
+        "tried": 63,
+        "work": 12
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 463,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 767,
+        "harm": -11520,
+        "next_action": 3,
+        "next_max": 2301,
+        "q_after": 1055,
+        "q_before": 2301,
+        "rate16": 13,
+        "skin": 117,
+        "tick": 1345,
+        "work": 12
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -230,
+          -309,
+          -2063,
+          -477,
+          -43,
+          -483
+        ],
+        "bids": [
+          -9444,
+          -28148,
+          -88480,
+          -18902,
+          -966,
+          -15155
+        ],
+        "cost": 371,
+        "ctx": 1,
+        "end": 2856,
+        "lead": 250,
+        "min_lead": 250,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -296,
+          -880,
+          -2765,
+          -591,
+          -46,
+          -474
+        ],
+        "repeated": 35,
+        "skin": 41,
+        "start": 2821,
+        "target": -46,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 372,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 7183,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 8441,
+        "q_after": 7419,
+        "q_before": 8441,
+        "rate16": 13,
+        "skin": 146,
+        "tick": 2353,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -53,
+          -40,
+          -209,
+          35,
+          -485,
+          -43
+        ],
+        "bids": [
+          -3153,
+          -3753,
+          -9484,
+          -11896,
+          -10586,
+          -760
+        ],
+        "cost": 316,
+        "ctx": 2,
+        "end": 1512,
+        "lead": 59,
+        "min_lead": 59,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -99,
+          -118,
+          -297,
+          -372,
+          -331,
+          -40
+        ],
+        "repeated": 55,
+        "skin": 157,
+        "start": 1457,
+        "target": -40,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 316,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 660,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 1808,
+        "q_after": 875,
+        "q_before": 1808,
+        "rate16": 13,
+        "skin": 157,
+        "tick": 1289,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -38,
+          -102,
+          1875,
+          388,
+          -39,
+          -247
+        ],
+        "bids": [
+          -2301,
+          -15485,
+          -816,
+          -1947,
+          -1710,
+          -5224
+        ],
+        "cost": 382,
+        "ctx": 3,
+        "end": 1390,
+        "lead": 6,
+        "min_lead": 6,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -72,
+          -484,
+          -48,
+          -61,
+          -54,
+          -164
+        ],
+        "repeated": 27,
+        "skin": 22,
+        "start": 1363,
+        "target": -48,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 5,
+        "cost": 368,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 2504,
+        "harm": -5760,
+        "next_action": 5,
+        "next_max": 3322,
+        "q_after": 2657,
+        "q_before": 3322,
+        "rate16": 13,
+        "skin": 119,
+        "tick": 1121,
+        "work": 11
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -103,
+          -342,
+          -343,
+          -50,
+          -395,
+          133
+        ],
+        "bids": [
+          -3707,
+          -10277,
+          -7271,
+          -1313,
+          -9072,
+          -4778
+        ],
+        "cost": 332,
+        "ctx": 1,
+        "end": 1288,
+        "lead": 74,
+        "min_lead": 74,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -116,
+          -322,
+          -228,
+          -42,
+          -284,
+          -150
+        ],
+        "repeated": 52,
+        "skin": 30,
+        "start": 1236,
+        "target": -42,
+        "tried": 63,
+        "work": 1
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -121,
+          -114,
+          -162,
+          433,
+          -33,
+          -474
+        ],
+        "bids": [
+          -2742,
+          -2581,
+          -14927,
+          -615,
+          -8787,
+          -20210
+        ],
+        "cost": 331,
+        "ctx": 3,
+        "end": 1512,
+        "lead": 40,
+        "min_lead": 40,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -86,
+          -81,
+          -467,
+          -41,
+          -275,
+          -632
+        ],
+        "repeated": 55,
+        "skin": 121,
+        "start": 1457,
+        "target": -41,
+        "tried": 63,
+        "work": 2
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 5,
+        "cost": 334,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 1655,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max": 2455,
+        "q_after": 1271,
+        "q_before": 631,
+        "rate16": 10,
+        "skin": 73,
+        "tick": 6258,
+        "work": 4
+      },
+      {
+        "action": 5,
+        "cost": 332,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 743,
+        "harm": -5760,
+        "next_action": 5,
+        "next_max": 1528,
+        "q_after": 1037,
+        "q_before": 1528,
+        "rate16": 10,
+        "skin": 60,
+        "tick": 1140,
+        "work": 4
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -225,
+          -182,
+          -188,
+          -212,
+          1129,
+          -365
+        ],
+        "bids": [
+          -6259,
+          -13929,
+          -7343,
+          -12059,
+          -779,
+          -7747
+        ],
+        "cost": 331,
+        "ctx": 3,
+        "end": 2464,
+        "lead": 155,
+        "min_lead": 155,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -196,
+          -436,
+          -230,
+          -377,
+          -41,
+          -243
+        ],
+        "repeated": 45,
+        "skin": 239,
+        "start": 2419,
+        "target": -41,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 2059,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 2866,
+        "q_after": 1334,
+        "q_before": 125,
+        "rate16": 10,
+        "skin": 187,
+        "tick": 1347,
+        "work": 7
+      },
+      {
+        "action": 2,
+        "cost": 333,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 2598,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max": 3413,
+        "q_after": 2904,
+        "q_before": 3413,
+        "rate16": 10,
+        "skin": 243,
+        "tick": 1268,
+        "work": 7
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -232,
+          -875,
+          -635,
+          136,
+          -732,
+          78
+        ],
+        "bids": [
+          -7746,
+          -31911,
+          -15199,
+          -946,
+          -24567,
+          -2595
+        ],
+        "cost": 347,
+        "ctx": 4,
+        "end": 3752,
+        "lead": 39,
+        "min_lead": 39,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -243,
+          -998,
+          -475,
+          -43,
+          -768,
+          -82
+        ],
+        "repeated": 49,
+        "skin": 254,
+        "start": 3703,
+        "target": -43,
+        "tried": 63,
+        "work": 2
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 393,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 355,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 1508,
+        "q_after": 787,
+        "q_before": 1508,
+        "rate16": 10,
+        "skin": 254,
+        "tick": 1405,
+        "work": 2
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -73,
+          -41,
+          -124,
+          -352,
+          -368,
+          -91
+        ],
+        "bids": [
+          -2315,
+          -246,
+          -3947,
+          -11264,
+          -11774,
+          -2903
+        ],
+        "cost": 329,
+        "ctx": 0,
+        "end": 1512,
+        "lead": 32,
+        "min_lead": 32,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -73,
+          -41,
+          -124,
+          -352,
+          -368,
+          -91
+        ],
+        "repeated": 55,
+        "skin": 37,
+        "start": 1457,
+        "target": -41,
+        "tried": 63,
+        "work": 8
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 412,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 973,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 2138,
+        "q_after": 750,
+        "q_before": 378,
+        "rate16": 10,
+        "skin": 192,
+        "tick": 2302,
+        "work": 2
+      },
+      {
+        "action": 4,
+        "cost": 348,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 162,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 1306,
+        "q_after": 591,
+        "q_before": 1306,
+        "rate16": 10,
+        "skin": 141,
+        "tick": 2244,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -73,
+          -213,
+          -273,
+          -923,
+          -493,
+          -39
+        ],
+        "bids": [
+          -2306,
+          -6798,
+          -8728,
+          -29520,
+          -15769,
+          -429
+        ],
+        "cost": 313,
+        "ctx": 0,
+        "end": 1792,
+        "lead": 34,
+        "min_lead": 34,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -73,
+          -213,
+          -273,
+          -923,
+          -493,
+          -39
+        ],
+        "repeated": 55,
+        "skin": 123,
+        "start": 1737,
+        "target": -39,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 340,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 3755,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max": 5321,
+        "q_after": 4342,
+        "q_before": 5321,
+        "rate16": 10,
+        "skin": 158,
+        "tick": 1178,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -382,
+          -352,
+          -410,
+          464,
+          -353,
+          -745
+        ],
+        "bids": [
+          -7373,
+          -7464,
+          -19913,
+          -1144,
+          -7502,
+          -23764
+        ],
+        "cost": 352,
+        "ctx": 3,
+        "end": 1399,
+        "lead": 187,
+        "min_lead": 187,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -231,
+          -234,
+          -623,
+          -44,
+          -235,
+          -743
+        ],
+        "repeated": 44,
+        "skin": 254,
+        "start": 1355,
+        "target": -44,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -80,
+          -367,
+          1271,
+          -41,
+          -41,
+          -62
+        ],
+        "bids": [
+          -3408,
+          -7618,
+          -16341,
+          -3722,
+          -13865,
+          -1302
+        ],
+        "cost": 330,
+        "ctx": 1,
+        "end": 1232,
+        "lead": 66,
+        "min_lead": 66,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -107,
+          -239,
+          -511,
+          -117,
+          -434,
+          -41
+        ],
+        "repeated": 26,
+        "skin": 110,
+        "start": 1206,
+        "target": -41,
+        "tried": 63,
+        "work": 10
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 393,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 648,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max": 1805,
+        "q_after": 1082,
+        "q_before": 1805,
+        "rate16": 10,
+        "skin": 145,
+        "tick": 1287,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -203,
+          550,
+          -220,
+          -287,
+          -378,
+          -476
+        ],
+        "bids": [
+          -4726,
+          -560,
+          -5610,
+          -13989,
+          -23258,
+          -19470
+        ],
+        "cost": 357,
+        "ctx": 1,
+        "end": 3024,
+        "lead": 103,
+        "min_lead": 103,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -148,
+          -45,
+          -176,
+          -438,
+          -727,
+          -609
+        ],
+        "repeated": 37,
+        "skin": 155,
+        "start": 2987,
+        "target": -45,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 409,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 7018,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 8278,
+        "q_after": 5430,
+        "q_before": 2784,
+        "rate16": 10,
+        "skin": 247,
+        "tick": 2668,
+        "work": 9
+      },
+      {
+        "action": 1,
+        "cost": 395,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 550,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 1706,
+        "q_after": 983,
+        "q_before": 1706,
+        "rate16": 10,
+        "skin": 39,
+        "tick": 1233,
+        "work": 8
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -221,
+          -684,
+          -428,
+          -67,
+          -680,
+          -452
+        ],
+        "bids": [
+          -7396,
+          -21927,
+          -25587,
+          -1255,
+          -23480,
+          -11045
+        ],
+        "cost": 322,
+        "ctx": 1,
+        "end": 2576,
+        "lead": 192,
+        "min_lead": 192,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -232,
+          -686,
+          -800,
+          -40,
+          -734,
+          -346
+        ],
+        "repeated": 51,
+        "skin": 211,
+        "start": 2525,
+        "target": -40,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 328,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 738,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 1888,
+        "q_after": 1097,
+        "q_before": 1888,
+        "rate16": 11,
+        "skin": 135,
+        "tick": 1248,
+        "work": 6
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -116,
+          35,
+          -129,
+          -159,
+          1105,
+          -126
+        ],
+        "bids": [
+          -3065,
+          -5589,
+          -1332,
+          -4900,
+          -861,
+          -3440
+        ],
+        "cost": 331,
+        "ctx": 4,
+        "end": 1391,
+        "lead": 1,
+        "min_lead": 1,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -96,
+          -175,
+          -42,
+          -154,
+          -41,
+          -108
+        ],
+        "repeated": 43,
+        "skin": 138,
+        "start": 1348,
+        "target": -41,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 332,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 3589,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 4420,
+        "q_after": 3192,
+        "q_before": 2320,
+        "rate16": 11,
+        "skin": 214,
+        "tick": 1146,
+        "work": 6
+      },
+      {
+        "action": 4,
+        "cost": 392,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 666,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 1458,
+        "q_after": 913,
+        "q_before": 1458,
+        "rate16": 11,
+        "skin": 107,
+        "tick": 1191,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -57,
+          -43,
+          -134,
+          -284,
+          -407,
+          -94
+        ],
+        "bids": [
+          -1758,
+          -301,
+          -3272,
+          -6092,
+          -8637,
+          -2129
+        ],
+        "cost": 345,
+        "ctx": 1,
+        "end": 2121,
+        "lead": 12,
+        "min_lead": 12,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -55,
+          -43,
+          -103,
+          -191,
+          -270,
+          -67
+        ],
+        "repeated": 46,
+        "skin": 112,
+        "start": 2075,
+        "target": -43,
+        "tried": 63,
+        "work": 9
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 360,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 234,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 1381,
+        "q_after": 592,
+        "q_before": 1381,
+        "rate16": 11,
+        "skin": 140,
+        "tick": 1274,
+        "work": 7
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -149,
+          -78,
+          -342,
+          -290,
+          -46,
+          -203
+        ],
+        "bids": [
+          -4755,
+          -2479,
+          -10929,
+          -9261,
+          -276,
+          -6467
+        ],
+        "cost": 364,
+        "ctx": 0,
+        "end": 3640,
+        "lead": 32,
+        "min_lead": 32,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -149,
+          -78,
+          -342,
+          -290,
+          -46,
+          -203
+        ],
+        "repeated": 55,
+        "skin": 70,
+        "start": 3585,
+        "target": -46,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 437,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 1145,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 1950,
+        "q_after": 1042,
+        "q_before": 814,
+        "rate16": 11,
+        "skin": 145,
+        "tick": 1480,
+        "work": 13
+      },
+      {
+        "action": 3,
+        "cost": 437,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 1145,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 1950,
+        "q_after": 1042,
+        "q_before": 814,
+        "rate16": 11,
+        "skin": 145,
+        "tick": 1480,
+        "work": 13
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -68,
+          -533,
+          871,
+          -68,
+          -85,
+          -404
+        ],
+        "bids": [
+          -2448,
+          -34142,
+          -46,
+          -9374,
+          -4488,
+          -8597
+        ],
+        "cost": 371,
+        "ctx": 1,
+        "end": 1288,
+        "lead": 31,
+        "min_lead": 31,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -77,
+          -1067,
+          -46,
+          -293,
+          -141,
+          -269
+        ],
+        "repeated": 36,
+        "skin": 92,
+        "start": 1252,
+        "target": -46,
+        "tried": 63,
+        "work": 12
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 373,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 515,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max": 2033,
+        "q_after": 392,
+        "q_before": 122,
+        "rate16": 11,
+        "skin": 224,
+        "tick": 1590,
+        "work": 0
+      },
+      {
+        "action": 4,
+        "cost": 429,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 2843,
+        "harm": -11520,
+        "next_action": 4,
+        "next_max": 4405,
+        "q_after": 3331,
+        "q_before": 4405,
+        "rate16": 11,
+        "skin": 168,
+        "tick": 1289,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -215,
+          247,
+          -270,
+          -619,
+          138,
+          -736
+        ],
+        "bids": [
+          -5613,
+          -6176,
+          -22573,
+          -6300,
+          -1053,
+          -6176
+        ],
+        "cost": 315,
+        "ctx": 3,
+        "end": 5880,
+        "lead": 137,
+        "min_lead": 137,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -176,
+          -193,
+          -706,
+          -197,
+          -39,
+          -193
+        ],
+        "repeated": 55,
+        "skin": 239,
+        "start": 5825,
+        "target": -39,
+        "tried": 63,
+        "work": 3
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 322,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 3137,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 4325,
+        "q_after": 2840,
+        "q_before": 2344,
+        "rate16": 10,
+        "skin": 191,
+        "tick": 1440,
+        "work": 0
+      },
+      {
+        "action": 4,
+        "cost": 322,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 2632,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 3812,
+        "q_after": 3074,
+        "q_before": 3812,
+        "rate16": 10,
+        "skin": 191,
+        "tick": 1438,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -57,
+          -275,
+          -40,
+          -201,
+          -269,
+          -76
+        ],
+        "bids": [
+          -1821,
+          -8774,
+          -1160,
+          -6431,
+          -8585,
+          -2420
+        ],
+        "cost": 320,
+        "ctx": 0,
+        "end": 1450,
+        "lead": 17,
+        "min_lead": 17,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -57,
+          -275,
+          -40,
+          -201,
+          -269,
+          -76
+        ],
+        "repeated": 49,
+        "skin": 186,
+        "start": 1401,
+        "target": -40,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 2355,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 3532,
+        "q_after": 1597,
+        "q_before": 333,
+        "rate16": 10,
+        "skin": 61,
+        "tick": 1718,
+        "work": 3
+      },
+      {
+        "action": 1,
+        "cost": 340,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 4072,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max": 5277,
+        "q_after": 4524,
+        "q_before": 5277,
+        "rate16": 10,
+        "skin": 162,
+        "tick": 1234,
+        "work": 7
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -173,
+          -43,
+          -448,
+          -99,
+          -151,
+          -403
+        ],
+        "bids": [
+          -5518,
+          -172,
+          -14323,
+          -3166,
+          -4823,
+          -12867
+        ],
+        "cost": 340,
+        "ctx": 0,
+        "end": 3640,
+        "lead": 56,
+        "min_lead": 56,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -173,
+          -43,
+          -448,
+          -99,
+          -151,
+          -403
+        ],
+        "repeated": 55,
+        "skin": 218,
+        "start": 3585,
+        "target": -43,
+        "tried": 63,
+        "work": 1
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 371,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 2890,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 3714,
+        "q_after": 2244,
+        "q_before": 1167,
+        "rate16": 10,
+        "skin": 167,
+        "tick": 1418,
+        "work": 9
+      },
+      {
+        "action": 3,
+        "cost": 371,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 870,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 1662,
+        "q_after": 1167,
+        "q_before": 1662,
+        "rate16": 10,
+        "skin": 167,
+        "tick": 1417,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -94,
+          -484,
+          -46,
+          -333,
+          -101,
+          -494
+        ],
+        "bids": [
+          -2990,
+          -15465,
+          -230,
+          -10644,
+          -3227,
+          -15778
+        ],
+        "cost": 369,
+        "ctx": 0,
+        "end": 2632,
+        "lead": 48,
+        "min_lead": 48,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -94,
+          -484,
+          -46,
+          -333,
+          -101,
+          -494
+        ],
+        "repeated": 55,
+        "skin": 33,
+        "start": 2577,
+        "target": -46,
+        "tried": 63,
+        "work": 10
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 390,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 250,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max": 1401,
+        "q_after": 446,
+        "q_before": 1293,
+        "rate16": 13,
+        "skin": 89,
+        "tick": 1211,
+        "work": 16
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -227,
+          -434,
+          -182,
+          -581,
+          -630,
+          -380
+        ],
+        "bids": [
+          -9922,
+          -28133,
+          -1516,
+          -10730,
+          -13381,
+          -12118
+        ],
+        "cost": 383,
+        "ctx": 1,
+        "end": 1960,
+        "lead": 263,
+        "min_lead": 263,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -311,
+          -880,
+          -48,
+          -336,
+          -419,
+          -379
+        ],
+        "repeated": 49,
+        "skin": 163,
+        "start": 1911,
+        "target": -48,
+        "tried": 63,
+        "work": 14
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -320,
+          -536,
+          -659,
+          2603,
+          -138,
+          -607
+        ],
+        "bids": [
+          -6129,
+          -4590,
+          -13862,
+          -576,
+          -3101,
+          -18693
+        ],
+        "cost": 386,
+        "ctx": 1,
+        "end": 2856,
+        "lead": 49,
+        "min_lead": 49,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -192,
+          -144,
+          -434,
+          -48,
+          -97,
+          -585
+        ],
+        "repeated": 50,
+        "skin": 12,
+        "start": 2806,
+        "target": -48,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 386,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 244,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 1028,
+        "q_after": 391,
+        "q_before": 1028,
+        "rate16": 13,
+        "skin": 65,
+        "tick": 3810,
+        "work": 6
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -210,
+          -533,
+          -101,
+          -360,
+          -350,
+          35
+        ],
+        "bids": [
+          -3516,
+          -21405,
+          -3098,
+          -7401,
+          -8224,
+          -940
+        ],
+        "cost": 376,
+        "ctx": 3,
+        "end": 2128,
+        "lead": 50,
+        "min_lead": 50,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -110,
+          -669,
+          -97,
+          -232,
+          -257,
+          -47
+        ],
+        "repeated": 50,
+        "skin": 247,
+        "start": 2078,
+        "target": -47,
+        "tried": 63,
+        "work": 7
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 393,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 1936,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 2748,
+        "q_after": 1768,
+        "q_before": 1040,
+        "rate16": 13,
+        "skin": 208,
+        "tick": 1181,
+        "work": 12
+      },
+      {
+        "action": 1,
+        "cost": 452,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 889,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 1692,
+        "q_after": 1040,
+        "q_before": 1692,
+        "rate16": 13,
+        "skin": 208,
+        "tick": 1180,
+        "work": 12
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -640,
+          -38,
+          -1047,
+          -676,
+          -709,
+          -798
+        ],
+        "bids": [
+          -20476,
+          -228,
+          -33479,
+          -21629,
+          -22667,
+          -25531
+        ],
+        "cost": 302,
+        "ctx": 0,
+        "end": 1400,
+        "lead": 602,
+        "min_lead": 602,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -640,
+          -38,
+          -1047,
+          -676,
+          -709,
+          -798
+        ],
+        "repeated": 44,
+        "skin": 162,
+        "start": 1356,
+        "target": -38,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -75,
+          -252,
+          267,
+          1649,
+          -152,
+          -87
+        ],
+        "bids": [
+          -5666,
+          -15447,
+          -1232,
+          -5336,
+          -7048,
+          -6006
+        ],
+        "cost": 353,
+        "ctx": 2,
+        "end": 2240,
+        "lead": 123,
+        "min_lead": 123,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -178,
+          -483,
+          -44,
+          -167,
+          -221,
+          -188
+        ],
+        "repeated": 49,
+        "skin": 76,
+        "start": 2191,
+        "target": -44,
+        "tried": 63,
+        "work": 12
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 364,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 1377,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 2176,
+        "q_after": 999,
+        "q_before": 369,
+        "rate16": 10,
+        "skin": 77,
+        "tick": 2916,
+        "work": 13
+      },
+      {
+        "action": 3,
+        "cost": 364,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 2327,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 3142,
+        "q_after": 2633,
+        "q_before": 3142,
+        "rate16": 10,
+        "skin": 77,
+        "tick": 1233,
+        "work": 12
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -87,
+          -115,
+          -283,
+          28,
+          -255,
+          -312
+        ],
+        "bids": [
+          -2499,
+          -4178,
+          -8079,
+          -246,
+          -5163,
+          -17056
+        ],
+        "cost": 328,
+        "ctx": 3,
+        "end": 2629,
+        "lead": 38,
+        "min_lead": 38,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -79,
+          -131,
+          -253,
+          -41,
+          -162,
+          -533
+        ],
+        "repeated": 48,
+        "skin": 39,
+        "start": 2581,
+        "target": -41,
+        "tried": 63,
+        "work": 6
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 2,
+        "cost": 394,
+        "ctx": 2,
+        "discount64": 63,
+        "goal": 2315,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max": 3133,
+        "q_after": 2232,
+        "q_before": 2093,
+        "rate16": 10,
+        "skin": 223,
+        "tick": 1324,
+        "work": 0
+      },
+      {
+        "action": 3,
+        "cost": 335,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 1524,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 2322,
+        "q_after": 1823,
+        "q_before": 2322,
+        "rate16": 10,
+        "skin": 247,
+        "tick": 1169,
+        "work": 6
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 4,
+        "base": [
+          -459,
+          -249,
+          -706,
+          -639,
+          -44,
+          -675
+        ],
+        "bids": [
+          -14659,
+          -7960,
+          -22576,
+          -20418,
+          -572,
+          -21586
+        ],
+        "cost": 350,
+        "ctx": 0,
+        "end": 4872,
+        "lead": 205,
+        "min_lead": 205,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -459,
+          -249,
+          -706,
+          -639,
+          -44,
+          -675
+        ],
+        "repeated": 55,
+        "skin": 249,
+        "start": 4817,
+        "target": -44,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 380,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 4657,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 5876,
+        "q_after": 4228,
+        "q_before": 3512,
+        "rate16": 10,
+        "skin": 225,
+        "tick": 1252,
+        "work": 9
+      },
+      {
+        "action": 3,
+        "cost": 380,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 3064,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max": 4258,
+        "q_after": 3512,
+        "q_before": 4258,
+        "rate16": 10,
+        "skin": 225,
+        "tick": 1251,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -93,
+          -44,
+          -265,
+          -526,
+          -923,
+          -511
+        ],
+        "bids": [
+          -3885,
+          -1472,
+          -11707,
+          -12026,
+          -29526,
+          -23440
+        ],
+        "cost": 366,
+        "ctx": 1,
+        "end": 3635,
+        "lead": 76,
+        "min_lead": 76,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -122,
+          -46,
+          -366,
+          -376,
+          -923,
+          -733
+        ],
+        "repeated": 50,
+        "skin": 42,
+        "start": 3585,
+        "target": -46,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 383,
+        "ctx": 1,
+        "discount64": 63,
+        "goal": 415,
+        "harm": -11520,
+        "next_action": 4,
+        "next_max": 1933,
+        "q_after": 984,
+        "q_before": 1933,
+        "rate16": 10,
+        "skin": 111,
+        "tick": 2360,
+        "work": 10
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": [
+      {
+        "action": 3,
+        "base": [
+          -84,
+          -569,
+          -491,
+          -48,
+          -704,
+          -558
+        ],
+        "bids": [
+          -2839,
+          -26192,
+          -10763,
+          -800,
+          -29519,
+          -13084
+        ],
+        "cost": 320,
+        "ctx": 1,
+        "end": 1512,
+        "lead": 49,
+        "min_lead": 49,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -89,
+          -819,
+          -337,
+          -40,
+          -923,
+          -409
+        ],
+        "repeated": 52,
+        "skin": 62,
+        "start": 1460,
+        "target": -40,
+        "tried": 63,
+        "work": 4
+      }
+    ],
+    "positive_harm": []
+  },
+  {
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": [
+      {
+        "action": 5,
+        "base": [
+          -303,
+          -339,
+          1095,
+          83,
+          -257,
+          103
+        ],
+        "bids": [
+          -14815,
+          -30446,
+          -5743,
+          -18978,
+          -30473,
+          -924
+        ],
+        "cost": 336,
+        "ctx": 1,
+        "end": 3808,
+        "lead": 138,
+        "min_lead": 138,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -463,
+          -952,
+          -180,
+          -594,
+          -953,
+          -42
+        ],
+        "repeated": 55,
+        "skin": 113,
+        "start": 3753,
+        "target": -42,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 4,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 9751,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max": 11046,
+        "q_after": 8483,
+        "q_before": 2986,
+        "rate16": 13,
+        "skin": 217,
+        "tick": 1183,
+        "work": 7
+      },
+      {
+        "action": 4,
+        "cost": 336,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 4429,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max": 5639,
+        "q_after": 4656,
+        "q_before": 5639,
+        "rate16": 13,
+        "skin": 217,
+        "tick": 1234,
+        "work": 5
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": [],
+    "positive_harm": []
+  },
+  {
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": [
+      {
+        "action": 1,
+        "base": [
+          -71,
+          715,
+          -133,
+          -344,
+          -279,
+          -117
+        ],
+        "bids": [
+          -4252,
+          -768,
+          -16463,
+          -7064,
+          -5914,
+          -4575
+        ],
+        "cost": 380,
+        "ctx": 1,
+        "end": 2912,
+        "lead": 85,
+        "min_lead": 85,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -133,
+          -48,
+          -515,
+          -221,
+          -185,
+          -143
+        ],
+        "repeated": 55,
+        "skin": 92,
+        "start": 2857,
+        "target": -48,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 1,
+        "cost": 380,
+        "ctx": 3,
+        "discount64": 63,
+        "goal": 1214,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max": 2013,
+        "q_after": 978,
+        "q_before": -47,
+        "rate16": 13,
+        "skin": 148,
+        "tick": 1666,
+        "work": 14
+      },
+      {
+        "action": 1,
+        "cost": 380,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 4665,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max": 5519,
+        "q_after": 4825,
+        "q_before": 5519,
+        "rate16": 13,
+        "skin": 89,
+        "tick": 2293,
+        "work": 9
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": [
+      {
+        "action": 2,
+        "base": [
+          -60,
+          121,
+          -70,
+          -364,
+          -319,
+          116
+        ],
+        "bids": [
+          -2383,
+          -3868,
+          -1333,
+          -20561,
+          -6900,
+          -2639
+        ],
+        "cost": 332,
+        "ctx": 3,
+        "end": 1680,
+        "lead": 33,
+        "min_lead": 33,
+        "novelty": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": [
+          -75,
+          -121,
+          -42,
+          -643,
+          -216,
+          -83
+        ],
+        "repeated": 55,
+        "skin": 24,
+        "start": 1625,
+        "target": -42,
+        "tried": 63,
+        "work": 0
+      }
+    ],
+    "positive_harm": [
+      {
+        "action": 3,
+        "cost": 332,
+        "ctx": 4,
+        "discount64": 63,
+        "goal": 1209,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max": 2002,
+        "q_after": 1358,
+        "q_before": 2002,
+        "rate16": 13,
+        "skin": 24,
+        "tick": 1233,
+        "work": 0
+      }
+    ]
+  }
+]
