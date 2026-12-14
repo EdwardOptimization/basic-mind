@@ -346,3 +346,27 @@ jobs:
           python3 -I -B observer/cmg2_shadow.py
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py
+
+  verify-meta-genome-c3:
+    name: "Continuous Meta-Genome c3: 144-Byte Spontaneous 2-Cell Continuous Working Memory"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_c3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "pytest>=8.0.0"
+      - name: Run Continuous Meta-Genome c3 observer & 70-assertion 4-way Walsh-Hadamard parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -I -B observer/cmg3_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
