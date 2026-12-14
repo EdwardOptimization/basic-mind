@@ -1,0 +1,23 @@
+{
+  "streams": 128,
+  "discrepancies": 0,
+  "counts": {
+    "live": 528152,
+    "actions": 378608,
+    "uses_context": 221532,
+    "bootstrap_updates": 313235,
+    "nonzero_value": 304403,
+    "protected_empty": 3460,
+    "immediate": 61890,
+    "no_echo": 46038,
+    "confirmed_returns": 4820,
+    "checked_cell_snapshots": 10563040,
+    "shared_visit_repeats": 365190,
+    "actions_changed_by_residual": 50523
+  },
+  "scope": "All 128 streams for snapshot checks. Returns below use the 96 battle streams post-switch only. IDs zero-based, ticks one-based.",
+  "combat_closures": 2575,
+  "repeats": 81,
+  "same_address": 2283,
+  "same_address_repeat": 9
+}

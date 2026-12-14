@@ -1,0 +1,12 @@
+{
+  "script": "evolve152.py",
+  "device": "cpu",
+  "batch": 4,
+  "lines": [
+    0,
+    21,
+    48,
+    95
+  ],
+  "start_epoch": 1797250614
+}

@@ -1,0 +1,151 @@
+1 cold zygote
+threshold offset -1
+2 rent
+3 mitosis
+4 chemistry
+5 still
+6 walk
+7 damage
+threshold offset 0
+8 rent
+9 mitosis
+10 chemistry
+11 still
+12 walk
+13 damage
+threshold offset 1
+14 rent
+15 mitosis
+16 chemistry
+17 still
+18 walk
+19 damage
+20 paid by yolk
+21 asymmetric GRN
+22 expired yolk
+23 nodiff
+24 single
+25 low affinity rejected
+26 specific synthesis
+27 edge rent
+28 no recency weight
+29 GRN decay
+30 transmission gate
+31 prune
+32 no dangling references
+33 two live address bits
+34 two live address bits
+35 two live address bits
+36 two live address bits
+37 single active read
+38 no input base
+39 address intervention keeps transmissions
+40 mute silent
+41 empty protected
+42 unpaid transition
+43 discounted legal max excludes still, other rows, curiosity
+44 zero bootstrap retains costs
+45 terminal still uses paid tax only
+46 no contact bonus
+47 no contact bonus
+48 no contact bonus
+49 no contact bonus
+50 absorbing death
+51 unique lock in 48 trips / 3 laws
+52 24 trip law
+53 dead end still pays
+54 free of injury, no calories
+55 route unlocked, alternative physical exit selected
+wall repeats active 5 ablated 56
+56 D150 all-tried wall lock and counterfactual
+57 same local harm, identical successor at gamma 63/64
+58 same local harm, identical successor at gamma 63/64
+pain 4245 -> -1498 uncapped 4249
+59 D150 poison dividend removed
+60 silent duplicate cannot veto motor recruitment
+61 conducting port protected from replacement, no hidden fee
+62 nonconducting port can rebind and pays actual fee
+63 unselected negative and contrast approach rest at zero sum
+64 genetic relaxation off
+65 one real dead-end excursion, zero repeat, zero still / 24 trips
+66 unchanged 60-byte action budget, pool < 2048
+67 wall immediate or terminal toxin, scalar and GPU formulation
+68 toxin shared inhibition in base + four contexts
+69 wall immediate or terminal toxin, scalar and GPU formulation
+70 toxin shared inhibition in base + four contexts
+71 wall immediate or terminal toxin, scalar and GPU formulation
+72 toxin shared inhibition in base + four contexts
+73 wall immediate or terminal toxin, scalar and GPU formulation
+74 toxin shared inhibition in base + four contexts
+75 wall immediate or terminal toxin, scalar and GPU formulation
+76 wall shared inhibition in base + four contexts
+77 wall immediate or terminal toxin, scalar and GPU formulation
+78 wall shared inhibition in base + four contexts
+79 wall immediate or terminal toxin, scalar and GPU formulation
+80 wall shared inhibition in base + four contexts
+81 wall immediate or terminal toxin, scalar and GPU formulation
+82 wall shared inhibition in base + four contexts
+83 immediate injury with shared visit
+84 nonterminal toxin ignores positive future and suppresses all five rows
+85 wall cannot self-bootstrap from 557
+86 all familiar negative scores rank below zero
+87 50000 saturation and signed zero-sum projection checks
+88 base learning cannot change residuals
+89 pool intervention keeps baseline and signals
+90 pool intervention writes baseline with no residual leak
+prior 557 after one excursion -75 echo 0
+91 557 / -137 reroute by second return with exactly paid physical costs
+prior 557 after one excursion -75 echo 0
+92 557 / -137 reroute by second return with exactly paid physical costs
+prior 557 after one excursion 518 echo 1
+93 D146 echo control repeats 557 -> 518
+94 ejection toward another texture is not a confirmed two-step return
+95 silent non-exact recruitment
+96 35 gap 0 or 1 ordinary ADVANCE contacts cannot wash out a silent bit
+97 inclusive last refractory tick
+98 trace changes on expiry
+99 unhold removes the protection
+100 GRN hold central span
+clamped stimuli, 35 pure ADVANCE
+permuted law 0 doors 14235 first successes 6 3 3 6 changed 4
+stable last decisions 16/16
+101 online zero-prior lock / last 16 decisions
+permuted law 1 doors 31425 first successes 7 3 3 7 changed 4
+stable last decisions 16/16
+102 online zero-prior lock / last 16 decisions
+permuted law 2 doors 35421 first successes 1 6 5 1 changed 2
+stable last decisions 16/16
+103 online zero-prior lock / last 16 decisions
+permuted law 3 doors 52431 first successes 2 1 1 5 changed 2
+stable last decisions 16/16
+104 online zero-prior lock / last 16 decisions
+permuted law 4 doors 24531 first successes 7 2 2 2 changed 4
+stable last decisions 16/16
+105 online zero-prior lock / last 16 decisions
+permuted law 5 doors 32145 first successes 8 3 11 1 changed 3
+stable last decisions 16/16
+106 online zero-prior lock / last 16 decisions
+107 35 intervening steps, no direct writes to lock value rows
+closed-loop locomotion, refuel corridor
+permuted law 0 doors 14235 first successes 3 6 6 3 changed 4
+stable last decisions 16/16
+108 online zero-prior lock / last 16 decisions
+permuted law 1 doors 31425 first successes 3 6 6 3 changed 4
+stable last decisions 16/16
+109 online zero-prior lock / last 16 decisions
+permuted law 2 doors 35421 first successes 1 3 2 1 changed 2
+stable last decisions 16/16
+110 online zero-prior lock / last 16 decisions
+permuted law 3 doors 52431 first successes 2 1 1 5 changed 2
+stable last decisions 16/16
+111 online zero-prior lock / last 16 decisions
+permuted law 4 doors 24531 first successes 9 3 3 2 changed 4
+stable last decisions 16/16
+112 online zero-prior lock / last 16 decisions
+permuted law 5 doors 32145 first successes 12 3 6 1 changed 3
+stable last decisions 16/16
+113 online zero-prior lock / last 16 decisions
+114 35 intervening steps, no direct writes to lock value rows
+115 all 13 texture budgets 28..40 have unique reachable node labels
+116 12288 training rich paths span 20..35 contacts, independent action enumeration
+PASS 116

@@ -1,0 +1,388 @@
+{
+  "calibration": [
+    {
+      "boundaries": 0,
+      "changed": 0,
+      "cues": [
+        25877,
+        25611,
+        25721,
+        25703
+      ],
+      "lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_distinct_reachable": 33.9128,
+      "mean_on_rich_route": 30.9128,
+      "mode": 0,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        102912,
+        0
+      ],
+      "worlds": 2144
+    },
+    {
+      "boundaries": 4288,
+      "changed": 4054,
+      "cues": [
+        51244,
+        51351,
+        51764,
+        51465
+      ],
+      "lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_distinct_reachable": 34.0224,
+      "mean_on_rich_route": 31.0224,
+      "mode": 1,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        102595,
+        103229
+      ],
+      "worlds": 4288
+    },
+    {
+      "boundaries": 6432,
+      "changed": 6123,
+      "cues": [
+        77392,
+        77517,
+        76580,
+        77247
+      ],
+      "lengths": [
+        19279,
+        19300,
+        19350,
+        19467,
+        19525,
+        19434,
+        19105,
+        19177,
+        19260,
+        19326,
+        19333,
+        19273,
+        19480,
+        19028,
+        19113,
+        19286
+      ],
+      "mean_distinct_reachable": 33.9897,
+      "mean_on_rich_route": 30.9897,
+      "mode": 2,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        154639,
+        154097
+      ],
+      "worlds": 6432
+    },
+    {
+      "boundaries": 4288,
+      "changed": 4068,
+      "cues": [
+        25814,
+        25759,
+        25548,
+        25791
+      ],
+      "lengths": [
+        6542,
+        6365,
+        6363,
+        6458,
+        6434,
+        6460,
+        6410,
+        6357,
+        6522,
+        6399,
+        6383,
+        6431,
+        6408,
+        6548,
+        6361,
+        6471
+      ],
+      "mean_distinct_reachable": 33.8699,
+      "mean_on_rich_route": 30.8699,
+      "mode": 3,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        51605,
+        51307
+      ],
+      "worlds": 2144
+    },
+    {
+      "boundaries": 2144,
+      "changed": 2028,
+      "cues": [
+        25587,
+        25895,
+        25674,
+        25756
+      ],
+      "lengths": [
+        6378,
+        6417,
+        6487,
+        6477,
+        6405,
+        6439,
+        6429,
+        6407,
+        6375,
+        6227,
+        6441,
+        6545,
+        6435,
+        6357,
+        6531,
+        6562
+      ],
+      "mean_distinct_reachable": 34.0201,
+      "mean_on_rich_route": 31.0201,
+      "mode": 4,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        77156,
+        25756
+      ],
+      "worlds": 2144
+    }
+  ],
+  "input_sha256": "027b55787401399821a02f98f79314c73e15be15897a9ad3dd9309ebd6cb44d5",
+  "reference_sha256": "49feea7f955ff739c26e818952d22486a2c68e3aade6438e3756fe544e5b9fa9",
+  "training": [
+    {
+      "boundaries": 0,
+      "changed": 0,
+      "cues": [
+        196671,
+        196698,
+        196499,
+        196564
+      ],
+      "lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_distinct_reachable": 33.9474,
+      "mean_on_rich_route": 30.9474,
+      "mode": 0,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        786432,
+        0
+      ],
+      "worlds": 16384
+    },
+    {
+      "boundaries": 49152,
+      "changed": 46639,
+      "cues": [
+        590307,
+        589204,
+        589546,
+        590239
+      ],
+      "lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_distinct_reachable": 33.9897,
+      "mean_on_rich_route": 30.9897,
+      "mode": 1,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        1179511,
+        1179785
+      ],
+      "worlds": 49152
+    },
+    {
+      "boundaries": 81920,
+      "changed": 77785,
+      "cues": [
+        982399,
+        983850,
+        981560,
+        984351
+      ],
+      "lengths": [
+        246709,
+        245353,
+        245332,
+        245704,
+        245325,
+        245871,
+        246005,
+        245376,
+        245028,
+        245809,
+        244746,
+        246929,
+        245887,
+        245826,
+        246573,
+        245687
+      ],
+      "mean_distinct_reachable": 33.9866,
+      "mean_on_rich_route": 30.9866,
+      "mode": 2,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        1966750,
+        1965410
+      ],
+      "worlds": 81920
+    },
+    {
+      "boundaries": 163840,
+      "changed": 155595,
+      "cues": [
+        983032,
+        982843,
+        983619,
+        982666
+      ],
+      "lengths": [
+        245777,
+        246114,
+        246501,
+        244748,
+        246168,
+        244935,
+        245737,
+        245724,
+        246449,
+        245702,
+        245989,
+        245825,
+        246334,
+        245347,
+        245155,
+        245655
+      ],
+      "mean_distinct_reachable": 33.9864,
+      "mean_on_rich_route": 30.9864,
+      "mode": 3,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        1965698,
+        1966462
+      ],
+      "worlds": 81920
+    },
+    {
+      "boundaries": 32768,
+      "changed": 31160,
+      "cues": [
+        394152,
+        392382,
+        392906,
+        393424
+      ],
+      "lengths": [
+        98740,
+        97885,
+        98565,
+        98310,
+        98300,
+        98842,
+        98310,
+        98591,
+        98507,
+        98385,
+        98264,
+        98077,
+        97973,
+        98537,
+        98035,
+        97543
+      ],
+      "mean_distinct_reachable": 34.0199,
+      "mean_on_rich_route": 31.0199,
+      "mode": 4,
+      "reachable_max": 40,
+      "reachable_min": 28,
+      "target": [
+        1179440,
+        393424
+      ],
+      "worlds": 32768
+    }
+  ]
+}

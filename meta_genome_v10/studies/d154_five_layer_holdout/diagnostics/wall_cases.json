@@ -1,0 +1,1916 @@
+[
+  {
+    "bounded_harm": [],
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 745,
+        "skin": 152,
+        "tick": 1251,
+        "work": 18
+      }
+    ],
+    "cluster": 0,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 378,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1487,
+        "harm": -11520,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1487,
+        "q_before": 3048,
+        "skin": 186,
+        "tick": 1233,
+        "work": 0
+      }
+    ],
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 0,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 1873,
+        "skin": 196,
+        "tick": 1233,
+        "work": 14
+      }
+    ],
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 371,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -1486,
+        "harm": -11520,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1486,
+        "q_before": 39,
+        "skin": 216,
+        "tick": 1157,
+        "work": 8
+      }
+    ],
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 379,
+        "ctx": 2,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 1491,
+        "skin": 201,
+        "tick": 1237,
+        "work": 4
+      }
+    ],
+    "cluster": 1,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -767,
+        "q_before": 868,
+        "skin": 189,
+        "tick": 1177,
+        "work": 0
+      }
+    ],
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 434,
+        "ctx": 2,
+        "genome_discount64": 63,
+        "goal": -774,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -774,
+        "q_before": 1881,
+        "skin": 75,
+        "tick": 1121,
+        "work": 4
+      }
+    ],
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 438,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1135,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1135,
+        "q_before": 2465,
+        "skin": 181,
+        "tick": 1123,
+        "work": 3
+      }
+    ],
+    "cluster": 1,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 385,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -768,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 8,
+        "q_after": -768,
+        "q_before": 931,
+        "skin": 69,
+        "tick": 1233,
+        "work": 0
+      }
+    ],
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 8,
+        "q_after": -767,
+        "q_before": 3248,
+        "skin": 48,
+        "tick": 1177,
+        "work": 0
+      }
+    ],
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 8,
+        "q_after": -767,
+        "q_before": 1644,
+        "skin": 202,
+        "tick": 1241,
+        "work": 16
+      }
+    ],
+    "cluster": 2,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 378,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1487,
+        "harm": -11520,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 8,
+        "q_after": -1487,
+        "q_before": 1016,
+        "skin": 49,
+        "tick": 1233,
+        "work": 0
+      }
+    ],
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 378,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 8,
+        "q_after": -767,
+        "q_before": 1460,
+        "skin": 66,
+        "tick": 1124,
+        "work": 2
+      }
+    ],
+    "cluster": 2,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -767,
+        "q_before": 1601,
+        "skin": 51,
+        "tick": 1233,
+        "work": 0
+      }
+    ],
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 375,
+        "ctx": 2,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 2250,
+        "skin": 193,
+        "tick": 1233,
+        "work": 15
+      }
+    ],
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 437,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -1135,
+        "harm": -8640,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1135,
+        "q_before": 5885,
+        "skin": 184,
+        "tick": 1237,
+        "work": 15
+      }
+    ],
+    "cluster": 3,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 377,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 2635,
+        "skin": 134,
+        "tick": 1166,
+        "work": 14
+      }
+    ],
+    "cluster": 3,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 368,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1486,
+        "harm": -11520,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 6,
+        "q_after": -1486,
+        "q_before": 660,
+        "skin": 123,
+        "tick": 1173,
+        "work": 13
+      }
+    ],
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 368,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -766,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 6,
+        "q_after": -766,
+        "q_before": 875,
+        "skin": 125,
+        "tick": 1258,
+        "work": 14
+      }
+    ],
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 368,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1126,
+        "harm": -8640,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 6,
+        "q_after": -1126,
+        "q_before": 6646,
+        "skin": 201,
+        "tick": 1124,
+        "work": 18
+      }
+    ],
+    "cluster": 4,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 4,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 367,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -766,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -766,
+        "q_before": 25,
+        "skin": 47,
+        "tick": 1257,
+        "work": 3
+      }
+    ],
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 370,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1486,
+        "harm": -11520,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1486,
+        "q_before": 4882,
+        "skin": 74,
+        "tick": 1123,
+        "work": 15
+      }
+    ],
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 128,
+        "skin": 0,
+        "tick": 1238,
+        "work": 12
+      }
+    ],
+    "cluster": 5,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 2323,
+        "skin": 0,
+        "tick": 1121,
+        "work": 3
+      }
+    ],
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 375,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 1045,
+        "skin": 105,
+        "tick": 1236,
+        "work": 4
+      }
+    ],
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 5,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 362,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -765,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -765,
+        "q_before": 5180,
+        "skin": 11,
+        "tick": 1236,
+        "work": 11
+      }
+    ],
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 1958,
+        "skin": 2,
+        "tick": 1177,
+        "work": 15
+      }
+    ],
+    "cluster": 6,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 8630,
+        "skin": 121,
+        "tick": 1180,
+        "work": 4
+      }
+    ],
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 370,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1486,
+        "harm": -11520,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1486,
+        "q_before": 4577,
+        "skin": 7,
+        "tick": 1181,
+        "work": 18
+      }
+    ],
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 6,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 370,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -766,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -766,
+        "q_before": 1118,
+        "skin": 1,
+        "tick": 1161,
+        "work": 10
+      }
+    ],
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 381,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1488,
+        "harm": -11520,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1488,
+        "q_before": 2813,
+        "skin": 4,
+        "tick": 1233,
+        "work": 19
+      }
+    ],
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 369,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -766,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -766,
+        "q_before": 2432,
+        "skin": 130,
+        "tick": 1245,
+        "work": 17
+      }
+    ],
+    "cluster": 7,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 7,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 222,
+        "skin": 215,
+        "tick": 1207,
+        "work": 8
+      }
+    ],
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 372,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1487,
+        "harm": -11520,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1487,
+        "q_before": 2486,
+        "skin": 68,
+        "tick": 1169,
+        "work": 13
+      }
+    ],
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 439,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1135,
+        "harm": -8640,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1135,
+        "q_before": 3427,
+        "skin": 219,
+        "tick": 1131,
+        "work": 17
+      }
+    ],
+    "cluster": 8,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 8,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 381,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1488,
+        "harm": -11520,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1488,
+        "q_before": 666,
+        "skin": 103,
+        "tick": 1190,
+        "work": 19
+      }
+    ],
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 372,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 2073,
+        "skin": 81,
+        "tick": 1256,
+        "work": 17
+      }
+    ],
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 376,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 3879,
+        "skin": 159,
+        "tick": 1143,
+        "work": 2
+      }
+    ],
+    "cluster": 9,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 371,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -766,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -766,
+        "q_before": 3125,
+        "skin": 35,
+        "tick": 1267,
+        "work": 13
+      }
+    ],
+    "cluster": 9,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 456,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1497,
+        "harm": -11520,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1497,
+        "q_before": 9005,
+        "skin": 51,
+        "tick": 1180,
+        "work": 17
+      }
+    ],
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 381,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1128,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1128,
+        "q_before": 501,
+        "skin": 130,
+        "tick": 1216,
+        "work": 14
+      }
+    ],
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 448,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -776,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -776,
+        "q_before": 9764,
+        "skin": 44,
+        "tick": 1212,
+        "work": 13
+      }
+    ],
+    "cluster": 10,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 377,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1487,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1487,
+        "q_before": 151,
+        "skin": 109,
+        "tick": 1126,
+        "work": 7
+      }
+    ],
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 456,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -777,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -777,
+        "q_before": 1642,
+        "skin": 241,
+        "tick": 1233,
+        "work": 0
+      }
+    ],
+    "cluster": 10,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 385,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -1128,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1128,
+        "q_before": 1356,
+        "skin": 89,
+        "tick": 1282,
+        "work": 18
+      }
+    ],
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 372,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 3931,
+        "skin": 207,
+        "tick": 1123,
+        "work": 16
+      }
+    ],
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 385,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1488,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1488,
+        "q_before": 312,
+        "skin": 118,
+        "tick": 1158,
+        "work": 8
+      }
+    ],
+    "cluster": 11,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 628,
+        "skin": 184,
+        "tick": 1121,
+        "work": 0
+      }
+    ],
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 437,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1495,
+        "harm": -11520,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1495,
+        "q_before": 5748,
+        "skin": 34,
+        "tick": 1247,
+        "work": 17
+      }
+    ],
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 11,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 381,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -768,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -768,
+        "q_before": 420,
+        "skin": 249,
+        "tick": 1549,
+        "work": 8
+      }
+    ],
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 440,
+        "ctx": 4,
+        "genome_discount64": 63,
+        "goal": -775,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -775,
+        "q_before": 703,
+        "skin": 210,
+        "tick": 1185,
+        "work": 4
+      }
+    ],
+    "cluster": 12,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 1,
+        "applied_rate16": 16,
+        "cost": 388,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1489,
+        "harm": -11520,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1489,
+        "q_before": 1892,
+        "skin": 20,
+        "tick": 1187,
+        "work": 5
+      }
+    ],
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 2,
+        "applied_rate16": 16,
+        "cost": 383,
+        "ctx": 2,
+        "genome_discount64": 63,
+        "goal": -1128,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1128,
+        "q_before": 272,
+        "skin": 135,
+        "tick": 1121,
+        "work": 5
+      }
+    ],
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 453,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1137,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1137,
+        "q_before": 438,
+        "skin": 18,
+        "tick": 1121,
+        "work": 0
+      }
+    ],
+    "cluster": 12,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 398,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -770,
+        "harm": -5760,
+        "next_action": 3,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -770,
+        "q_before": 1260,
+        "skin": 219,
+        "tick": 1121,
+        "work": 0
+      }
+    ],
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 380,
+        "ctx": 3,
+        "genome_discount64": 63,
+        "goal": -768,
+        "harm": -5760,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -768,
+        "q_before": 1042,
+        "skin": 84,
+        "tick": 1278,
+        "work": 9
+      }
+    ],
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 381,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1128,
+        "harm": -8640,
+        "next_action": 1,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1128,
+        "q_before": 3501,
+        "skin": 59,
+        "tick": 1205,
+        "work": 12
+      }
+    ],
+    "cluster": 13,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 378,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 292,
+        "skin": 134,
+        "tick": 1121,
+        "work": 0
+      }
+    ],
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 378,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1127,
+        "q_before": 302,
+        "skin": 181,
+        "tick": 1282,
+        "work": 11
+      }
+    ],
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 373,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1487,
+        "harm": -11520,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1487,
+        "q_before": 2696,
+        "skin": 38,
+        "tick": 1134,
+        "work": 13
+      }
+    ],
+    "cluster": 13,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 377,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 5,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 8,
+        "skin": 146,
+        "tick": 1231,
+        "work": 7
+      }
+    ],
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 439,
+        "skin": 250,
+        "tick": 1121,
+        "work": 11
+      }
+    ],
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 371,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -1126,
+        "harm": -8640,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -1126,
+        "q_before": 5417,
+        "skin": 112,
+        "tick": 1201,
+        "work": 11
+      }
+    ],
+    "cluster": 14,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 4,
+        "next_max_used": 0,
+        "ordinary_rate16": 9,
+        "q_after": -767,
+        "q_before": 3804,
+        "skin": 255,
+        "tick": 1307,
+        "work": 19
+      }
+    ],
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 14,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 420,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1133,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1133,
+        "q_before": 2859,
+        "skin": 100,
+        "tick": 1346,
+        "work": 2
+      }
+    ],
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 3,
+        "applied_rate16": 16,
+        "cost": 376,
+        "ctx": 0,
+        "genome_discount64": 63,
+        "goal": -767,
+        "harm": -5760,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -767,
+        "q_before": 2260,
+        "skin": 243,
+        "tick": 1128,
+        "work": 3
+      }
+    ],
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 374,
+        "ctx": 4,
+        "genome_discount64": 63,
+        "goal": -1127,
+        "harm": -8640,
+        "next_action": 0,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1127,
+        "q_before": 2049,
+        "skin": 129,
+        "tick": 1144,
+        "work": 4
+      }
+    ],
+    "cluster": 15,
+    "field": "solo",
+    "panel": "solo_ABC",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [],
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 4,
+        "applied_rate16": 16,
+        "cost": 362,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1125,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1125,
+        "q_before": 14,
+        "skin": 65,
+        "tick": 1199,
+        "work": 2
+      }
+    ],
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABABABA",
+    "plateau": []
+  },
+  {
+    "bounded_harm": [
+      {
+        "action": 5,
+        "applied_rate16": 16,
+        "cost": 431,
+        "ctx": 1,
+        "genome_discount64": 63,
+        "goal": -1134,
+        "harm": -8640,
+        "next_action": 2,
+        "next_max_used": 0,
+        "ordinary_rate16": 10,
+        "q_after": -1134,
+        "q_before": 1138,
+        "skin": 144,
+        "tick": 1333,
+        "work": 11
+      }
+    ],
+    "cluster": 15,
+    "field": "pvp",
+    "panel": "pvp_ABC",
+    "plateau": []
+  }
+]
