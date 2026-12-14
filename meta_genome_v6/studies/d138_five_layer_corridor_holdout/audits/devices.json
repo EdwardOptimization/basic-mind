@@ -1,0 +1,17 @@
+{
+  "csv": "c937320a2710f9b1733bc3357b4009b4bbf768e8ac93bc5e67eb4f74dc317710",
+  "errors": 0,
+  "rows": 8,
+  "tapes": "1dac526e81442c941cf29e9da1027765f64d17da33f8881a52051133ac1c8f02",
+  "totals": {
+    "a100_launches": 9,
+    "births": 405504,
+    "blocks": 3456,
+    "formal_tapes": 936,
+    "identical_prefix_slots": 458213280,
+    "recovery_tapes": 83,
+    "rtx_launches": 9,
+    "slots": 2906652672,
+    "uncompressed": 10324430290944
+  }
+}
