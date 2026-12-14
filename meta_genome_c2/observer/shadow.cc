@@ -1,0 +1,47 @@
+// No arena, law, global coordinates, target direction, competitors or analytic labels.
+#include "scalar.h"
+#include <cstring>
+static_assert(sizeof(Frame) == 344 && sizeof(Pool) == 2000);
+struct Contact {
+    int active, coin, hit, y, home, stuck, z[8];
+};
+static_assert(sizeof(Contact) == 56);
+extern "C" int shadow(const DNA *d, const unsigned char *bytes, int length, Frame *stream,
+                      Pool *history) {
+    Pool p{};
+    ref::birth(p);
+    if (length < 1 || length > 65534)
+        return -1;
+    for (int i = 0; i < length; i++) {
+        Contact x;
+        std::memcpy(&x, bytes + size_t(i) * sizeof x, sizeof x);
+        if (unsigned(x.active) > 1 || unsigned(x.stuck) > 1 || x.coin < 0)
+            return 1;
+        Frame f{};
+        f.start = x.active;
+        for (int j = 0; j < 8; j++) {
+            if (x.z[j] < -127 || x.z[j] > 127)
+                return 2;
+            f.z[j] = x.z[j];
+        }
+        ref::begin(p, *d, U(x.coin), 0, f);
+        if ((!f.a && (x.hit || x.y || x.stuck || x.home)) ||
+            (f.a && (x.hit < ADVANCE || x.hit > EMPTY)))
+            return 3;
+        if ((x.hit == HARM) != (x.y < 0) || (x.hit == FOOD) != (x.y > 0) || x.y < -120000 ||
+            x.y > 120000)
+            return 4;
+        if (unsigned(x.home) > 1)
+            return 5;
+        f.h = x.hit;
+        f.y = x.y;
+        f.stuck = x.stuck;
+        f.home = x.home;
+        ref::learn(p, *d, 0, f);
+        if (f.t)
+            f.post = p.cash;
+        stream[i] = f;
+        history[i] = p;
+    }
+    return 0;
+}

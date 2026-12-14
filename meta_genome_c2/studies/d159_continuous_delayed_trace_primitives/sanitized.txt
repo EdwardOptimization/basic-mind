@@ -1,0 +1,124 @@
+ok 1 single cold zygote
+ok 2 private layout
+ok 3 metabolic boundary
+ok 4 metabolic boundary
+ok 5 metabolic boundary
+ok 6 metabolic boundary
+ok 7 metabolic boundary
+ok 8 metabolic boundary
+ok 9 metabolic boundary
+ok 10 metabolic boundary
+ok 11 metabolic boundary
+ok 12 metabolic boundary
+ok 13 metabolic boundary
+ok 14 metabolic boundary
+ok 15 metabolic boundary
+ok 16 metabolic boundary
+ok 17 metabolic boundary
+ok 18 synthesis from yolk
+ok 19 asymmetric silent daughter
+ok 20 chemical match and synthesis rent
+ok 21 quiet signal drives real motor dendrite
+ok 22 living edge rent
+ok 23 late plate preserves memory
+ok 24 finite yolk expires
+ok 25 apoptosis cleans incident links
+ok 26 independent synapse recycling
+ok 27 pool residual incision retains transmission
+ok 28 mute blocks quiet projection
+ok 29 affinity rejection
+ok 30 homogeneous clamp
+ok 31 mass and viscous coasting
+ok 32 compliant guard opens
+ok 33 overload barrier damage and rebound
+ok 34 curved wall normal injury
+ok 35 negative pain credit even with optimistic successor
+ok 36 unbounded intervention restores credit
+ok 37 wall force inhibition escapes
+one motor crossed 64 of 64, 32 lateral outputs
+ok 38 continuous vector generalizes across gradients
+ok 39 16-bit local actor and critic eligibility
+ok 40 12 neutral steps and driver handover retain tagged source
+ok 41 original motor settles both delayed terms only via retained traces
+ok 42 terminal drop includes all past drivers
+ok 43 original motor settles both delayed terms only via retained traces
+ok 44 terminal drop includes all past drivers
+ok 45 empty receipt preserves prior direction
+ok 46 terminal drop includes all past drivers
+ok 47 intervention stops delayed settlement
+ok 48 intervention stops delayed settlement
+ok 49 high TD and large signed traces saturate
+ok 50 unbiased residence window
+ok 51 extended latch range
+ok 52 axial pressure cannot release shear pawl
+ok 53 wrong shear stays constrained
+ok 54 affine invariant z00+z11=z01+z10 rules out required +,-,-,+
+ok 55 touch recruits a shear specialist by signed differentiation
+ok 56 touch recruits a shear specialist by signed differentiation
+ok 57 common DNA develops two distinct motor daughters
+ok 58 same 3-cell pool solves all motor contact quadrants with no synaptic shortcut
+ok 59 inverse outcomes invisible before physically entering Y
+ok 60 median prevents lateral branch swap
+ok 61 damped blind alley has real normal impulse
+ok 62 two local half-space distances only
+seed 8087 min b dwell=4 corridor=37 blank=7
+phase 0 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 29 disk 29 wall 3 actor 32 changed 29 wall-updates 3 final16 16 disks 16 combo 15
+phase 1 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+phase 2 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 27 disk 27 wall 5 actor 32 changed 27 wall-updates 3 final16 16 disks 16 combo 15
+phase 3 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 2 final16 16 disks 16 combo 15
+ok 63 real curved flight with 36+ and 7+ blank intervals
+ok 64 no missed/dead trials and no cue in flight
+ok 65 delayed physical XOR first crossing and uptake, final 16
+ok 66 no missed/dead trials and no cue in flight
+ok 67 delayed physical XOR first crossing and uptake, final 16
+ok 68 no missed/dead trials and no cue in flight
+ok 69 delayed physical XOR first crossing and uptake, final 16
+ok 70 no missed/dead trials and no cue in flight
+ok 71 delayed physical XOR first crossing and uptake, final 16
+ok 72 after every inversion dead end reaches actor through trace
+seed 8088 min b dwell=4 corridor=37 blank=7
+phase 0 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 27 disk 27 wall 5 actor 32 changed 27 wall-updates 5 final16 16 disks 16 combo 15
+phase 1 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+phase 2 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 2 final16 16 disks 16 combo 15
+phase 3 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+ok 73 real curved flight with 36+ and 7+ blank intervals
+ok 74 no missed/dead trials and no cue in flight
+ok 75 delayed physical XOR first crossing and uptake, final 16
+ok 76 no missed/dead trials and no cue in flight
+ok 77 delayed physical XOR first crossing and uptake, final 16
+ok 78 no missed/dead trials and no cue in flight
+ok 79 delayed physical XOR first crossing and uptake, final 16
+ok 80 no missed/dead trials and no cue in flight
+ok 81 delayed physical XOR first crossing and uptake, final 16
+ok 82 after every inversion dead end reaches actor through trace
+seed 8089 min b dwell=4 corridor=37 blank=7
+phase 0 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 2 final16 16 disks 16 combo 15
+phase 1 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+phase 2 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 2 final16 16 disks 16 combo 15
+phase 3 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 1 final16 16 disks 16 combo 15
+ok 83 real curved flight with 36+ and 7+ blank intervals
+ok 84 no missed/dead trials and no cue in flight
+ok 85 delayed physical XOR first crossing and uptake, final 16
+ok 86 no missed/dead trials and no cue in flight
+ok 87 delayed physical XOR first crossing and uptake, final 16
+ok 88 no missed/dead trials and no cue in flight
+ok 89 delayed physical XOR first crossing and uptake, final 16
+ok 90 no missed/dead trials and no cue in flight
+ok 91 delayed physical XOR first crossing and uptake, final 16
+ok 92 after every inversion dead end reaches actor through trace
+seed 8090 min b dwell=4 corridor=37 blank=7
+phase 0 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 32 disk 32 wall 0 actor 32 changed 32 wall-updates 0 final16 16 disks 16 combo 15
+phase 1 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+phase 2 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 31 disk 31 wall 1 actor 32 changed 31 wall-updates 1 final16 16 disks 16 combo 15
+phase 3 live 32 eligible 32 quiet 32 same-source 32 clean 32 correct 30 disk 30 wall 2 actor 32 changed 30 wall-updates 2 final16 16 disks 16 combo 15
+ok 93 real curved flight with 36+ and 7+ blank intervals
+ok 94 no missed/dead trials and no cue in flight
+ok 95 delayed physical XOR first crossing and uptake, final 16
+ok 96 no missed/dead trials and no cue in flight
+ok 97 delayed physical XOR first crossing and uptake, final 16
+ok 98 no missed/dead trials and no cue in flight
+ok 99 delayed physical XOR first crossing and uptake, final 16
+ok 100 no missed/dead trials and no cue in flight
+ok 101 delayed physical XOR first crossing and uptake, final 16
+ok 102 after every inversion dead end reaches actor through trace
+102 tests passed
