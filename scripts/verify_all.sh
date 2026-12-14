@@ -8,7 +8,7 @@ TMP_CACHE="$(mktemp -d /tmp/basic_mind_pytest_XXXXXX)"
 trap 'rm -rf "$TMP_CACHE"' EXIT
 
 echo "=================================================================="
-echo "[1/16] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
+echo "[1/17] Verifying Gen 1: gen1_monotonic_boundary (LHBMCoreV2)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen1_monotonic_boundary"
@@ -19,7 +19,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[2/16] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
+echo "[2/17] Verifying Gen 2: gen2_lifelong_plasticity (Prototypes 1-9)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen2_lifelong_plasticity"
@@ -28,7 +28,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[3/16] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
+echo "[3/17] Verifying Gen 3: gen3_developmental_plasticity (V2 + V3)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen3_developmental_plasticity"
@@ -37,7 +37,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[4/16] Verifying Meta-Genome v1: meta_genome_v1 (200-Byte Genome)"
+echo "[4/17] Verifying Meta-Genome v1: meta_genome_v1 (200-Byte Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v1"
@@ -46,7 +46,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[5/16] Verifying Meta-Genome v2: meta_genome_v2 (304-Byte Genome)"
+echo "[5/17] Verifying Meta-Genome v2: meta_genome_v2 (304-Byte Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v2"
@@ -55,7 +55,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[6/16] Verifying Meta-Genome v3: meta_genome_v3 (284-Byte PVP Genome)"
+echo "[6/17] Verifying Meta-Genome v3: meta_genome_v3 (284-Byte PVP Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v3"
@@ -64,7 +64,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[7/16] Verifying Meta-Genome v4: meta_genome_v4 (304-Byte Zygote Multicellular Genome)"
+echo "[7/17] Verifying Meta-Genome v4: meta_genome_v4 (304-Byte Zygote Multicellular Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v4"
@@ -73,7 +73,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[8/16] Verifying Meta-Genome v5: meta_genome_v5 (384-Byte Chemical Synaptogenesis Genome)"
+echo "[8/17] Verifying Meta-Genome v5: meta_genome_v5 (384-Byte Chemical Synaptogenesis Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v5"
@@ -82,7 +82,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[9/16] Verifying Meta-Genome v6: meta_genome_v6 (512-Byte GRN Persistence Diagnostic Genome)"
+echo "[9/17] Verifying Meta-Genome v6: meta_genome_v6 (512-Byte GRN Persistence Diagnostic Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v6"
@@ -91,7 +91,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[10/16] Verifying Meta-Genome v7: meta_genome_v7 (180-Byte Zero-Spill Fast-Protocol Diagnostic Genome)"
+echo "[10/17] Verifying Meta-Genome v7: meta_genome_v7 (180-Byte Zero-Spill Fast-Protocol Diagnostic Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v7"
@@ -100,7 +100,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[11/16] Verifying Meta-Genome v8: meta_genome_v8 (120-Byte Plastic Context, Physical TD & Dual-Recycling Genome)"
+echo "[11/17] Verifying Meta-Genome v8: meta_genome_v8 (120-Byte Plastic Context, Physical TD & Dual-Recycling Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v8"
@@ -109,7 +109,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[12/16] Verifying Meta-Genome v9: meta_genome_v9 (120-Byte Shared-Trunk Residual & 0/64 Zero-Mask Reversal Genome)"
+echo "[12/17] Verifying Meta-Genome v9: meta_genome_v9 (120-Byte Shared-Trunk Residual & 0/64 Zero-Mask Reversal Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v9"
@@ -118,7 +118,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[13/16] Verifying Meta-Genome v10: meta_genome_v10 (120-Byte Homeostatic Forgetting & 6-Player PVP Tuned-Victory Genome)"
+echo "[13/17] Verifying Meta-Genome v10: meta_genome_v10 (120-Byte Homeostatic Forgetting & 6-Player PVP Tuned-Victory Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_v10"
@@ -127,7 +127,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[14/16] Verifying Continuous Meta-Genome c2: meta_genome_c2 (144-Byte Continuous Vector & Delayed-Trace Genome)"
+echo "[14/17] Verifying Continuous Meta-Genome c2: meta_genome_c2 (144-Byte Continuous Vector & Delayed-Trace Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_c2"
@@ -136,7 +136,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[15/16] Verifying Continuous Meta-Genome c3: meta_genome_c3 (144-Byte 4-Way Spontaneous 2-Cell Continuous Working-Memory Genome)"
+echo "[15/17] Verifying Continuous Meta-Genome c3: meta_genome_c3 (144-Byte 4-Way Spontaneous 2-Cell Continuous Working-Memory Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_c3"
@@ -145,7 +145,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[16/16] Verifying Continuous Meta-Genome c4: meta_genome_c4 (144-Byte Route-A Graduation Odd-Walsh & 6-Player PVP Champion Genome)"
+echo "[16/17] Verifying Continuous Meta-Genome c4: meta_genome_c4 (144-Byte Route-A Graduation Odd-Walsh & 6-Player PVP Champion Genome)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/meta_genome_c4"
@@ -154,5 +154,14 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "ALL 16 MODULES IN BASIC-MIND VERIFIED SUCCESSFULLY."
+echo "[17/17] Verifying Continuous Meta-Genome c5: meta_genome_c5 (148-Byte Route B->A Mixed-Actuator Gauge-Invariance & 9.84x PVP Champion Genome)"
+echo "=================================================================="
+(
+  cd "$ROOT_DIR/meta_genome_c5"
+  PYTHONPATH=. python3 -B scripts/verify_release.py
+  PYTHONPATH=. pytest -q -o cache_dir="$TMP_CACHE/cmg5" tests/test_release.py
+)
+
+echo "=================================================================="
+echo "ALL 17 MODULES IN BASIC-MIND VERIFIED SUCCESSFULLY."
 echo "=================================================================="

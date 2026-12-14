@@ -1,0 +1,20 @@
+{
+  "actions_all": 2819036939,
+  "actual_actions": 72006508,
+  "common_prefix": 27510912,
+  "differences": 0,
+  "eligible_all": 19690071,
+  "fields": 120,
+  "full_overlap_blocks": 7,
+  "living_positions": 85047949,
+  "paired_hits_all": 6815137,
+  "paired_trials_all": 14520866,
+  "pool": 2036,
+  "rows": 745920,
+  "scalar_positions": 143007744,
+  "scheduled": 5696452608,
+  "spot_overlap_blocks": 112,
+  "summary_columns": 316,
+  "time_all": 3294645632,
+  "worlds": 7152
+}
