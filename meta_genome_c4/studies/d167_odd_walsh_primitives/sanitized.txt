@@ -1,0 +1,140 @@
+ok 1 single cold zygote
+ok 2 private layout
+ok 3 metabolic boundary
+ok 4 metabolic boundary
+ok 5 metabolic boundary
+ok 6 metabolic boundary
+ok 7 metabolic boundary
+ok 8 metabolic boundary
+ok 9 metabolic boundary
+ok 10 metabolic boundary
+ok 11 metabolic boundary
+ok 12 metabolic boundary
+ok 13 metabolic boundary
+ok 14 metabolic boundary
+ok 15 metabolic boundary
+ok 16 metabolic boundary
+ok 17 metabolic boundary
+ok 18 synthesis from yolk
+ok 19 asymmetric silent daughter
+ok 20 chemical match and synthesis rent
+ok 21 quiet signal drives real motor dendrite
+ok 22 living edge rent
+ok 23 late plate preserves memory
+ok 24 finite yolk expires
+ok 25 apoptosis cleans incident links
+ok 26 independent synapse recycling
+ok 27 pool residual incision retains transmission
+ok 28 mute blocks quiet projection
+ok 29 affinity rejection
+ok 30 homogeneous clamp
+ok 31 mass and viscous coasting
+ok 32 compliant guard opens
+ok 33 overload barrier damage and rebound
+ok 34 curved wall normal injury
+ok 35 negative pain credit even with optimistic successor
+ok 36 unbounded intervention restores credit
+ok 37 wall force inhibition escapes
+one motor crossed 64 of 64, 50 lateral outputs
+ok 38 continuous vector generalizes across gradients
+ok 39 12 blank ticks with driver handover preserve factored actor and critic traces
+ok 40 settlement on original cell, empty and cuts, terminal trace clearing
+ok 41 settlement on original cell, empty and cuts, terminal trace clearing
+ok 42 settlement on original cell, empty and cuts, terminal trace clearing
+ok 43 settlement on original cell, empty and cuts, terminal trace clearing
+ok 44 settlement on original cell, empty and cuts, terminal trace clearing
+ok 45 settlement on original cell, empty and cuts, terminal trace clearing
+ok 46 settlement on original cell, empty and cuts, terminal trace clearing
+ok 47 settlement on original cell, empty and cuts, terminal trace clearing
+ok 48 settlement on original cell, empty and cuts, terminal trace clearing
+ok 49 remote ablation keeps local receptor
+ok 50 recruitment refractory window and matched release
+ok 51 recruitment refractory window and matched release
+ok 52 no locomotion leakage into either beacon projection
+ok 53 24 bijections and 96 exact four-term reconstructions
+ok 54 axial pressure cannot release shear pawl
+ok 55 wrong shear stays constrained
+ok 56 affine invariant z00+z11=z01+z10 rules out required +,-,-,+
+ok 57 touch recruits a shear specialist by signed differentiation
+ok 58 touch recruits a shear specialist by signed differentiation
+ok 59 common DNA develops two distinct motor daughters
+ok 60 same 3-cell pool solves all motor contact quadrants with no synaptic shortcut
+ok 61 inverse outcomes invisible before physically entering fork
+ok 62 median prevents lateral branch swap
+ok 63 damped blind alley has real normal impulse
+ok 64 two local half-space distances only
+ok 65 signed odd effort, no half-axis dead interval
+ok 66 mirrored Q7 policy updates with both TD signs and residuals
+ok 67 unit TD sends actor and critic sub-LSB updates
+ok 68 single-sample actor and critic leave the other three outputs exactly fixed
+ok 69 one hit pulls mean to exploratory impulse, no subsequent positive overshoot
+ok 70 physical inner branch stays inner under repeated correct payments
+ok 71 physical inner branch stays inner under repeated correct payments
+ok 72 both policy and critic carry tiny steps to the next integer
+ok 73 symmetric headroom at physical saturation
+ok 74 one local band, one coherent draw
+ok 75 fall and rise resample sign
+ok 76 white bypass resamples only disturbance
+ok 77 positive value gates effort even under stress
+ok 78 integrated efference survives last-frame reversal
+ok 79 nonterminal overload restores bootstrap despite coincident stall
+ok 80 ordinary stuck retains direct closure
+ok 81 unexpected loss unlearns even with zero innovation
+fixture seed8701 op0 segment0 map17 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8701 op0 segment1 map0 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8701 op0 segment2 map14 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8701 op0 segment3 map11 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8702 op0 segment0 map22 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8702 op0 segment1 map5 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8702 op0 segment2 map3 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8702 op0 segment3 map8 hit19 paid19 injured5 read24 settled24 tail7/8/8
+fixture seed8703 op0 segment0 map8 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8703 op0 segment1 map9 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8703 op0 segment2 map18 hit14 paid14 injured10 read24 settled24 tail8/8/8
+fixture seed8703 op0 segment3 map3 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8704 op0 segment0 map13 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8704 op0 segment1 map4 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8704 op0 segment2 map22 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8704 op0 segment3 map16 hit20 paid20 injured4 read24 settled24 tail8/8/8
+aggregate first=8701 seeds=4 op=0 correct=281/384 tail=127/128 observed=128 final=31/32 observed=32 blank=39 free=7 delayed=9 unique=13
+ok 82 real beacon-free movement before and after near beacon
+ok 83 delayed learning and interventions on both denominators
+fixture seed8701 op512 segment0 map17 hit3 paid3 injured21 read0 settled24 tail0/8/8
+fixture seed8701 op512 segment1 map0 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8701 op512 segment2 map14 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8701 op512 segment3 map11 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8702 op512 segment0 map22 hit9 paid9 injured15 read0 settled24 tail4/8/8
+fixture seed8702 op512 segment1 map5 hit2 paid2 injured22 read0 settled24 tail1/8/8
+fixture seed8702 op512 segment2 map3 hit4 paid4 injured12 read0 settled16 tail0/0/8
+fixture seed8702 op512 segment3 map8 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8703 op512 segment0 map8 hit0 paid0 injured13 read0 settled13 tail0/0/8
+fixture seed8703 op512 segment1 map9 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8703 op512 segment2 map18 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8703 op512 segment3 map3 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8704 op512 segment0 map13 hit8 paid8 injured16 read0 settled24 tail4/8/8
+fixture seed8704 op512 segment1 map4 hit4 paid4 injured20 read0 settled24 tail1/8/8
+fixture seed8704 op512 segment2 map22 hit11 paid11 injured13 read0 settled24 tail4/8/8
+fixture seed8704 op512 segment3 map16 hit7 paid7 injured17 read0 settled24 tail2/8/8
+aggregate first=8701 seeds=4 op=512 correct=48/384 tail=16/128 observed=56 final=2/32 observed=8 blank=39 free=7 delayed=10 unique=13
+ok 84 real beacon-free movement before and after near beacon
+ok 85 delayed learning and interventions on both denominators
+fixture seed8701 op64 segment0 map17 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8701 op64 segment1 map0 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8701 op64 segment2 map14 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8701 op64 segment3 map11 hit0 paid0 injured3 read3 settled0 tail0/0/8
+fixture seed8702 op64 segment0 map22 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8702 op64 segment1 map5 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8702 op64 segment2 map3 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8702 op64 segment3 map8 hit0 paid0 injured2 read3 settled0 tail0/0/8
+fixture seed8703 op64 segment0 map8 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8703 op64 segment1 map9 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8703 op64 segment2 map18 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8703 op64 segment3 map3 hit1 paid1 injured5 read6 settled0 tail0/0/8
+fixture seed8704 op64 segment0 map13 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8704 op64 segment1 map4 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8704 op64 segment2 map22 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8704 op64 segment3 map16 hit0 paid0 injured3 read3 settled0 tail0/0/8
+aggregate first=8701 seeds=4 op=64 correct=73/384 tail=24/128 observed=96 final=0/32 observed=0 blank=39 free=7 delayed=9 unique=13
+ok 86 real beacon-free movement before and after near beacon
+ok 87 delayed learning and interventions on both denominators
+87 tests passed

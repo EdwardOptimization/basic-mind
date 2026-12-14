@@ -1,0 +1,232 @@
+{
+  "groups": {
+    "pvp_main": {
+      "POST_ACT": 22815666,
+      "POST_RIDGE": 2315006,
+      "POST_RIDGE_LAP": 95556,
+      "POST_SHEAR": 57530,
+      "POST_WORK": 173126408,
+      "R": 4839197707,
+      "births": 6048,
+      "disk": 138529,
+      "mid_count": 89504,
+      "mid_harm": 80314440,
+      "positive": 138529,
+      "positive_e": 138424,
+      "positive_update": 9313,
+      "shear_work": 172959933,
+      "td_plus": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "update": 9313
+    },
+    "pvp_tuned": {
+      "POST_ACT": 15204388,
+      "POST_RIDGE": 872390,
+      "POST_RIDGE_LAP": 73033,
+      "POST_SHEAR": 59090,
+      "POST_WORK": 26436773,
+      "R": 3595462638,
+      "births": 4320,
+      "disk": 92172,
+      "mid_count": 94821,
+      "mid_harm": 86514960,
+      "positive": 92172,
+      "positive_e": 92170,
+      "positive_update": 0,
+      "shear_work": 26436773,
+      "td_plus": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "update": 0
+    },
+    "solo_main": {
+      "POST_ACT": 21541363,
+      "POST_RIDGE": 2257880,
+      "POST_RIDGE_LAP": 92248,
+      "POST_SHEAR": 55719,
+      "POST_WORK": 186237494,
+      "R": 12883819139,
+      "births": 4608,
+      "disk": 152774,
+      "mid_count": 86927,
+      "mid_harm": 75907860,
+      "positive": 152774,
+      "positive_e": 152643,
+      "positive_update": 11783,
+      "shear_work": 185774503,
+      "td_plus": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "update": 11783
+    },
+    "solo_tuned": {
+      "POST_ACT": 22654102,
+      "POST_RIDGE": 1351079,
+      "POST_RIDGE_LAP": 103260,
+      "POST_SHEAR": 81900,
+      "POST_WORK": 39459996,
+      "R": 17786592274,
+      "births": 4608,
+      "disk": 195551,
+      "mid_count": 154763,
+      "mid_harm": 138725640,
+      "positive": 195551,
+      "positive_e": 194261,
+      "positive_update": 4,
+      "shear_work": 39443868,
+      "td_plus": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "update": 4
+    }
+  },
+  "inputs": {
+    "c00.npz": "f95263572ce8c77fc8e89d40fba0a1fcdde02d549e2992f8dd08cc62a96c2d66",
+    "c01.npz": "e5c531e3eed7c784131924a7514d28f82d7988db74510ead29530fa149a0175d",
+    "c02.npz": "0032f21569dfc592720688cabbe1a445a73b39cc5a38a7ac764cd52a0e337921",
+    "c03.npz": "7629857ce7f10d64e5ee01ca7f8ac6d4e356ca56ba30a6f18bb2de2ba52394b5",
+    "c04.npz": "40a05f5556c7b41f03df52a2d5524aef1b432b02da16c63cb46d77b72d389cf4",
+    "c05.npz": "11df6ffbcb01e521eefced5cdad4d0393b0e956fa731e198ad45f16dee5a7529",
+    "c06.npz": "88ba145267d878b124467a58c90c2e3db05501824c323f88b89fb9afdd25677a",
+    "c07.npz": "fbdb05192e16f062bb34ae4ab385d57747cfaac95c9d4cd08bd802807a8f396a",
+    "c08.npz": "5b6745fe90362c62734327c91a4eab719c38a2247de3542615a2d6e01b304afe",
+    "c09.npz": "bb9935785001039b18bebdc44a8303d87096f4edb2fa3e3e9a7e1547754fea90",
+    "c10.npz": "403ceb2adab4e831d4610a7faa0db9e117074a579af02b111e72904b33be5150",
+    "c11.npz": "0aae138134c03851e8b2d940d1f112e8f8d51f3511f0191556547c9f7ad76a6a",
+    "c12.npz": "d6a6e63411d59527cc3b925e4d99318fdf02f41108562e13e02a5e14a4765318",
+    "c13.npz": "6c9bd5edf270ee15377d9eba5f088d6e70c2ed16429b836510722240ada36eec",
+    "c14.npz": "b1ca35358366c6aa88520c0a6900ddd4ac1dbbcfdb7a2e0db8f9ed05c42d2e4e",
+    "c15.npz": "2a5320cc6b031527f14fe70fc3b832794dd6b68f4ec83cc8156670811185dbdd",
+    "repeat_credit.csv": "f11cf67eb2f88b040096518e1393d2feb89b587d94d310ccc39e2cc90b81ffce"
+  },
+  "meta": {
+    "actions": 186540226,
+    "differences": 0,
+    "fields": 239,
+    "lives": 45504,
+    "old_sha": "3238f8c20c58ab7f559174db496bb6874dbe978162643abee11a564f54550d3c"
+  },
+  "reentry": {
+    "main": {
+      "changed": 171,
+      "n": 225,
+      "same_y": 58
+    },
+    "tuned": {
+      "changed": 6,
+      "n": 19,
+      "same_y": 13
+    }
+  },
+  "relative": {
+    "pvp": {
+      "CONSTRUCTION": 250560,
+      "EARLY": 43686816,
+      "LAST": 77058048,
+      "MOTION": 170451217,
+      "PAIN": 269391834,
+      "R": -460709213,
+      "RENT": 65052465,
+      "WIRING": 31260,
+      "births": 4320,
+      "left": 3134753425,
+      "right": 3595462638
+    },
+    "solo": {
+      "CONSTRUCTION": 295680,
+      "EARLY": -39070080,
+      "LAST": -4676198400,
+      "MOTION": 96672210,
+      "PAIN": 260053930,
+      "R": -4902773135,
+      "RENT": -33544240,
+      "WIRING": 36300,
+      "births": 4608,
+      "left": 12883819139,
+      "right": 17786592274
+    }
+  },
+  "repeat": {
+    "main": {
+      "negative": [
+        29,
+        743
+      ],
+      "positive": [
+        196,
+        1013
+      ]
+    },
+    "tuned": {
+      "negative": [
+        0,
+        834
+      ],
+      "positive": [
+        19,
+        922
+      ]
+    }
+  }
+}
