@@ -1,0 +1,180 @@
+ok 1 single cold zygote
+ok 2 private layout
+ok 3 metabolic boundary
+ok 4 metabolic boundary
+ok 5 metabolic boundary
+ok 6 metabolic boundary
+ok 7 metabolic boundary
+ok 8 metabolic boundary
+ok 9 metabolic boundary
+ok 10 metabolic boundary
+ok 11 metabolic boundary
+ok 12 metabolic boundary
+ok 13 metabolic boundary
+ok 14 metabolic boundary
+ok 15 metabolic boundary
+ok 16 metabolic boundary
+ok 17 metabolic boundary
+ok 18 synthesis from yolk
+ok 19 asymmetric silent daughter
+ok 20 chemical match and synthesis rent
+ok 21 quiet signal drives real motor dendrite
+ok 22 living edge rent
+ok 23 late plate preserves memory
+ok 24 finite yolk expires
+ok 25 apoptosis cleans incident links
+ok 26 independent synapse recycling
+ok 27 pool residual incision retains transmission
+ok 28 mute blocks quiet projection
+ok 29 affinity rejection
+ok 30 homogeneous clamp
+ok 31 mass and viscous coasting
+ok 32 lip stores low-speed load
+ok 33 compliant guard opens
+ok 34 overload barrier damage and rebound
+ok 35 curved wall normal injury
+ok 36 negative pain credit even with optimistic successor
+ok 37 unbounded intervention restores credit
+ok 38 wall force inhibition escapes
+one motor crossed 64 of 64, 161 lateral outputs
+ok 39 continuous vector generalizes across gradients
+ok 40 12 blank ticks with driver handover preserve factored actor and critic traces
+ok 41 settlement on original cell, empty and cuts, terminal trace clearing
+ok 42 settlement on original cell, empty and cuts, terminal trace clearing
+ok 43 settlement on original cell, empty and cuts, terminal trace clearing
+ok 44 settlement on original cell, empty and cuts, terminal trace clearing
+ok 45 settlement on original cell, empty and cuts, terminal trace clearing
+ok 46 settlement on original cell, empty and cuts, terminal trace clearing
+ok 47 settlement on original cell, empty and cuts, terminal trace clearing
+ok 48 settlement on original cell, empty and cuts, terminal trace clearing
+ok 49 settlement on original cell, empty and cuts, terminal trace clearing
+ok 50 remote ablation keeps local receptor
+ok 51 recruitment refractory window and matched release
+ok 52 recruitment refractory window and matched release
+ok 53 no locomotion leakage into either beacon projection
+ok 54 24 bijections and 96 exact four-term reconstructions
+ok 55 axial pressure cannot release shear pawl
+ok 56 wrong shear stays constrained
+ok 57 affine invariant z00+z11=z01+z10 rules out required +,-,-,+
+ok 58 touch recruits a shear specialist by signed differentiation
+ok 59 touch recruits a shear specialist by signed differentiation
+ok 60 common DNA develops two distinct motor daughters
+ok 61 same 3-cell pool solves all motor contact quadrants with no synaptic shortcut
+ok 62 inverse outcomes invisible before physically entering fork
+ok 63 median prevents lateral branch swap
+ok 64 damped blind alley has real normal impulse
+ok 65 two local half-space distances only
+ok 66 signed odd effort, no half-axis dead interval
+ok 67 mirrored Q7 policy updates with both TD signs and residuals
+ok 68 unit TD sends actor and critic sub-LSB updates
+ok 69 single-sample actor and critic leave the other three outputs exactly fixed
+ok 70 one hit pulls mean to exploratory impulse, no subsequent positive overshoot
+ok 71 physical inner branch stays inner under repeated correct payments
+ok 72 physical inner branch stays inner under repeated correct payments
+ok 73 both policy and critic carry tiny steps to the next integer
+ok 74 symmetric headroom at physical saturation
+ok 75 one local band, one coherent draw
+ok 76 fall and rise resample sign
+ok 77 white bypass resamples only disturbance
+ok 78 positive value gates effort even under stress
+ok 79 integrated efference survives last-frame reversal
+ok 80 nonterminal overload restores bootstrap despite coincident stall
+ok 81 ordinary stuck retains direct closure
+ok 82 unexpected loss unlearns even with zero innovation
+gauge 0 position=0 cmd=16 estimate=0 equilibrium=0 drive=16 net_braked=4 raw_braked=4
+ok 83 measured inverse unloads where raw shrink can increase drive
+ok 84 two positions reverse the same command
+ok 85 rejection follows static effort
+gauge 1 position=0 cmd=16 estimate=-14 equilibrium=-16 drive=32 net_braked=10 raw_braked=20
+ok 86 measured inverse unloads where raw shrink can increase drive
+ok 87 two positions reverse the same command
+ok 88 rejection follows static effort
+gauge 2 position=49152 cmd=16 estimate=31 equilibrium=32 drive=-16 net_braked=-5 raw_braked=-28
+ok 89 measured inverse unloads where raw shrink can increase drive
+ok 90 two positions reverse the same command
+ok 91 rejection follows static effort
+ok 92 translation covariance of actuator law at the same estimated error
+ok 93 zero modulation still carries the full lateral effort
+ok 94 negative credit reaches the zero-steer blind spot
+ok 95 counterfactual keeps inverse and changes only unloading and credit frame
+ok 96 hidden origin, geometry and answer do not enter command
+ok 97 solved quadrant ignores shared bias -800 and wall motion, three orthogonal unseen quadrants explore
+ok 98 negative TD on a different quadrant cannot re-open solved context
+ok 99 cancelled net effort falls back to last nonzero sign, even after a zero sample
+ok 100 zero movement in a fresh band never fabricates an eligibility
+ok 101 cancelled net effort falls back to last nonzero sign, even after a zero sample
+ok 102 zero movement in a fresh band never fabricates an eligibility
+ok 103 front first tactile stroke selectively loads axial brake
+ok 104 next stroke opens real latch, no preload injury or loss of shear
+ok 105 front first tactile stroke selectively loads axial brake
+ok 106 next stroke opens real latch, no preload injury or loss of shear
+ok 107 open axial feeler, side graze preserves approach speed
+ok 108 open axial feeler, side graze preserves approach speed
+shift 92 -> -92 velocity 61 estimate -91
+ok 109 large origin shift tracks in one identifiable free response
+ok 110 clipped velocity gives a tighter one-sided bound toward new origin
+ok 111 clipping cannot dislodge already compatible estimate
+shift -92 -> 92 velocity -61 estimate 91
+ok 112 large origin shift tracks in one identifiable free response
+ok 113 clipped velocity gives a tighter one-sided bound toward new origin
+ok 114 clipping cannot dislodge already compatible estimate
+ok 115 small unsaturated direct-drive fluctuations stay bounded at equilibrium
+ok 116 innovation gain monotone and bounded over the full register domain
+fixture seed8801 op0 segment0 map13 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8801 op0 segment1 map16 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8801 op0 segment2 map13 hit19 paid19 injured5 read24 settled24 tail7/8/8
+fixture seed8801 op0 segment3 map8 hit17 paid17 injured7 read24 settled24 tail8/8/8
+fixture seed8802 op0 segment0 map15 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8802 op0 segment1 map9 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8802 op0 segment2 map5 hit14 paid14 injured10 read24 settled24 tail8/8/8
+fixture seed8802 op0 segment3 map14 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8803 op0 segment0 map1 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8803 op0 segment1 map10 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8803 op0 segment2 map11 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8803 op0 segment3 map15 hit16 paid16 injured8 read24 settled24 tail8/8/8
+fixture seed8804 op0 segment0 map14 hit18 paid18 injured6 read24 settled24 tail8/8/8
+fixture seed8804 op0 segment1 map8 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8804 op0 segment2 map6 hit20 paid20 injured4 read24 settled24 tail8/8/8
+fixture seed8804 op0 segment3 map9 hit12 paid12 injured12 read24 settled24 tail8/8/8
+aggregate first=8801 seeds=4 op=0 correct=286/384 tail=127/128 observed=128 final=32/32 observed=32 blank=39 free=7 delayed=10 unique=11
+ok 117 real beacon-free movement before and after near beacon
+ok 118 delayed learning and interventions on both denominators
+fixture seed8801 op512 segment0 map13 hit4 paid4 injured20 read0 settled24 tail2/8/8
+fixture seed8801 op512 segment1 map16 hit4 paid4 injured13 read0 settled17 tail0/1/8
+fixture seed8801 op512 segment2 map13 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8801 op512 segment3 map8 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8802 op512 segment0 map15 hit3 paid3 injured20 read0 settled23 tail1/7/8
+fixture seed8802 op512 segment1 map9 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8802 op512 segment2 map5 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8802 op512 segment3 map14 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8803 op512 segment0 map1 hit5 paid5 injured19 read0 settled24 tail0/8/8
+fixture seed8803 op512 segment1 map10 hit9 paid9 injured15 read0 settled24 tail4/8/8
+fixture seed8803 op512 segment2 map11 hit7 paid7 injured17 read0 settled24 tail2/8/8
+fixture seed8803 op512 segment3 map15 hit4 paid4 injured20 read0 settled24 tail1/8/8
+fixture seed8804 op512 segment0 map14 hit6 paid6 injured18 read0 settled24 tail2/8/8
+fixture seed8804 op512 segment1 map8 hit3 paid3 injured18 read0 settled21 tail0/5/8
+fixture seed8804 op512 segment2 map6 hit0 paid0 injured0 read0 settled0 tail0/0/8
+fixture seed8804 op512 segment3 map9 hit0 paid0 injured0 read0 settled0 tail0/0/8
+aggregate first=8801 seeds=4 op=512 correct=45/384 tail=12/128 observed=61 final=1/32 observed=8 blank=39 free=7 delayed=10 unique=11
+ok 119 real beacon-free movement before and after near beacon
+ok 120 delayed learning and interventions on both denominators
+fixture seed8801 op64 segment0 map13 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8801 op64 segment1 map16 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8801 op64 segment2 map13 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8801 op64 segment3 map8 hit2 paid2 injured9 read11 settled0 tail0/0/8
+fixture seed8802 op64 segment0 map15 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8802 op64 segment1 map9 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8802 op64 segment2 map5 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8802 op64 segment3 map14 hit2 paid2 injured8 read10 settled0 tail0/0/8
+fixture seed8803 op64 segment0 map1 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8803 op64 segment1 map10 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8803 op64 segment2 map11 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8803 op64 segment3 map15 hit0 paid0 injured3 read3 settled0 tail0/0/8
+fixture seed8804 op64 segment0 map14 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8804 op64 segment1 map8 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8804 op64 segment2 map6 hit6 paid6 injured18 read24 settled0 tail2/8/8
+fixture seed8804 op64 segment3 map9 hit3 paid3 injured11 read14 settled0 tail0/0/8
+aggregate first=8801 seeds=4 op=64 correct=79/384 tail=24/128 observed=96 final=0/32 observed=0 blank=39 free=7 delayed=10 unique=11
+ok 121 real beacon-free movement before and after near beacon
+ok 122 delayed learning and interventions on both denominators
+122 tests passed

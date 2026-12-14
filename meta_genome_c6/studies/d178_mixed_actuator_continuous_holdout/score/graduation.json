@@ -1,0 +1,49 @@
+{
+  "pvp_tuned_5pct": true,
+  "pvp_tuned_win": true,
+  "science_conjunction": false,
+  "tests": {
+    "memory": {
+      "failed": [
+        [
+          "solo",
+          "memory",
+          "opposite_b"
+        ],
+        [
+          "pvp",
+          "memory",
+          "opposite_b"
+        ]
+      ],
+      "passed": 2,
+      "total": 4
+    },
+    "memory_cuts": {
+      "failed": [],
+      "passed": 6,
+      "total": 6
+    },
+    "mixed_effort": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "pvp": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "servo": {
+      "failed": [
+        [
+          "pvp",
+          "gauge",
+          "damage_saved"
+        ]
+      ],
+      "passed": 5,
+      "total": 6
+    }
+  }
+}
