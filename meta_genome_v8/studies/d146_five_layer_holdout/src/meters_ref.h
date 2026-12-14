@@ -1,0 +1,343 @@
+#pragma once
+#include "readouts.h"
+#include <cstring>
+#include <algorithm>
+// Scalar witness pairs the nth successes/failures by ordinal in two explicit arrays.
+struct Ledger {
+    int a[STRIDE];
+    bool first4, first5, farWritten, nearWritten, still, available, recent, lastReturn;
+    int freezeRun, passageRun, prevNeuron, prevBank, prevMove;
+    int bt, ct, recorded, span, cnt[2][2], answers[2][2][144];
+    void remember(const Pool &p, int site, int t, int mode) {
+        if (site != 36 || first5 || t < mode / 256)
+            return;
+        still = available = recent = false;
+        for (int i = 0; i < CAP; i++)
+            if (ref::live(p, i)) {
+                const Cell &u = p.c[i];
+                if (bt > 0 && u.wrote == bt) {
+                    still = true;
+                    available |= ref::firing(u, t + 1, 0);
+                }
+                if (ct > 0 && u.wrote == ct)
+                    recent |= ref::firing(u, t + 1, 0);
+            }
+    }
+    void structure(const Pool &p, bool initial) {
+        bool altered = false, tags = false;
+        int mute = 0;
+        for (int i = 0; i < CAP; i++)
+            if (ref::live(p, i)) {
+                auto &z = p.c[i];
+                if (!z.motor)
+                    mute++;
+                altered |= memcmp(z.r, p.c->r, 6) != 0;
+                tags |= z.tag != p.c->tag;
+            }
+        if (initial) {
+            a[SWITCH_E] = p.edges;
+            a[SWITCH_N] = p.n;
+            a[SWITCH_TAG] = tags;
+            a[SWITCH_DIFF] = altered;
+            a[SWITCH_MUTE] = mute;
+        } else {
+            if (p.edges)
+                ++a[POST_CONN];
+            a[POST_MUTE] += mute;
+            if (altered)
+                ++a[POST_HETERO];
+            if (tags)
+                ++a[POST_TAG];
+        }
+    }
+    void append(int flag, bool correct, int address = 0, int move = 0) {
+        int epoch = flag / 128 % 8, b = flag / 32 % 2, c = flag / 16 % 2;
+        if (epoch != recorded) {
+            memset(cnt, 0, sizeof cnt);
+            recorded = epoch;
+        }
+        int i = cnt[c][b]++;
+        answers[c][b][i] = int(correct) + 2 * move + 16 * address;
+        if (i < cnt[c][1 - b]) {
+            a[PAIRS] += 2;
+            int former = answers[c][1 - b][i];
+            a[GOOD] += correct + former % 2;
+            a[BOTH_OK] += correct && former % 2;
+            a[SAME_BANK] += former / 16 % 5 == address % 5;
+            a[SAME_ADDR] += former / 16 == address;
+            a[SPLIT_ACT] += former / 2 % 8 != move;
+        }
+    }
+    void arrival(const Pool &p, const Frame &r, int index, U seed, const DNA &dna) {
+        first5 = true;
+        a[ARRIVE]++;
+        if (!(r.price / 1024 % 2) || !(r.price / 4096 % 2))
+            return;
+        bool solved = r.lot == 9;
+        ++a[ELIG];
+        a[HIT] += solved;
+        int elapsed = r.t - bt;
+        a[TOTAL_DELAY] += elapsed;
+        if (a[ELIG] == 1 || a[MIN_DELAY] > elapsed)
+            a[MIN_DELAY] = elapsed;
+        a[MAX_DELAY] = std::max(a[MAX_DELAY], elapsed);
+        a[B_WRITTEN] += farWritten;
+        a[C_WRITTEN] += nearWritten;
+        a[B_STILL] += still;
+        a[B_FIRE] += available;
+        a[C_FIRE] += recent;
+        a[EMIT_BOTH] += available && recent;
+        int high[2]{}, read[2]{}, hint[2] = {bt, ct}, muted[2]{}, edge[2]{};
+        for (int x = 0; x < 2; x++)
+            if (hint[x]) {
+                for (int i = 3; i >= 0; --i) {
+                    int source = p.c[p.driver].e[i].id;
+                    if (source && p.c[source - 1].wrote == hint[x])
+                        edge[x] = 1;
+                    if (r.origin[i] == hint[x]) {
+                        read[x] = 1;
+                        high[x] |= r.signals[i] > 1;
+                        if (r.quiet >> i & 1)
+                            muted[x] = 1;
+                    }
+                }
+            }
+        a[B_LINK] += edge[0];
+        a[C_LINK] += edge[1];
+        a[B_DIRECT] += read[0];
+        a[C_DIRECT] += read[1];
+        a[B_SILENT] += muted[0];
+        a[C_SILENT] += muted[1];
+        int offset = index >> 5;
+        U bit = U(1) << (index & 31);
+        a[FIFTH0 + offset] |= bit;
+        if (solved)
+            a[SUCCESS0 + offset] |= bit;
+        if (bt != ct && read[0] && read[1]) {
+            a[DUAL]++;
+            a[DUAL_HIT] += solved;
+            a[DUAL_BASE] += r.ctx == 0;
+            a[BC_QUIET] += muted[0];
+            a[BOTH_CODE] += high[0] * high[1];
+            if (r.ctx) {
+                int codes[4]{}, bins = 0;
+                for (int opt = 0; opt < 4; opt++) {
+                    int sum = 0;
+                    for (int j = 0; j < 4; j++)
+                        if (r.signals[j]) {
+                            int bit = r.signals[j] - 1;
+                            int cue = ((opt & 1) && r.origin[j] == bt)   ? 40
+                                      : ((opt & 2) && r.origin[j] == ct) ? 32
+                                                                         : 0;
+                            if (cue) {
+                                auto surf = [&](int point) {
+                                    return ((seed | 1u) * point + seed / 131072) % 256;
+                                };
+                                U tag = static_cast<uint8_t>(dna.d[j + 112]);
+                                bit ^= __builtin_parity((surf(cue) ^ surf(cue + 1)) & tag);
+                            }
+                            sum += bit * (1 + (dna.d[116 + j] & 1));
+                        }
+                    codes[opt] = sum % 4;
+                    bins |= 1 << codes[opt];
+                }
+                a[DUAL_FAR] += codes[0] != codes[1];
+                a[DUAL_NEAR] += codes[0] != codes[2];
+                a[DUAL_SEPARABLE] += (codes[0] != codes[1]) && (codes[0] != codes[2]);
+                if (bins == 15) {
+                    a[DUAL_MAP4]++;
+                    a[DUAL_MAP4_HIT] += solved;
+                }
+            }
+            a[BOTH0 + offset] |= bit;
+        }
+        a[B_POSTCODE] += high[0];
+        a[C_POSTCODE] += high[1];
+        a[ELIG_CONTEXT] += r.ctx > 0;
+        append(r.price, solved, 5 * p.driver + r.ctx, r.a);
+    }
+    void add(const Pool &p, const Frame &r, int t, int, int mode, U seed, const DNA &dna) {
+        if (!r.t)
+            return;
+        int lap = t / 56, cut = mode / 256;
+        a[TIME] = r.t;
+        a[ACT] += r.a > 0;
+        if (r.y < 0)
+            a[PAIN] -= r.y;
+        else
+            a[EAT] += r.y;
+        a[BILL] += r.pre + r.y - p.cash;
+        a[DEAD] = r.died;
+        if (r.bound)
+            ++a[EDGE];
+        if (r.child)
+            ++a[NEW];
+        int degree = ref::pop(r.mask);
+        a[READS] += degree != 0;
+        a[MULTI] += degree >= 2;
+        if (r.quiet)
+            a[SILENT]++;
+        a[QWRITE] += r.quietwrite;
+        a[CTX_USED] += r.ctx > 0 && r.a > 0;
+        a[BOOT_USED] += r.nextval != 0;
+        a[MOVE] += r.move;
+        a[WIRE] += r.wire;
+        a[BUILD] += r.build;
+        a[MILK] += r.milk;
+        if (r.y < 0)
+            a[DAMAGE]++;
+        if (r.lot && r.y == 0)
+            a[EMPTY_N]++;
+        a[PEAK_N] = std::max(a[PEAK_N], int(p.n));
+        a[PEAK_E] = std::max(a[PEAK_E], int(p.edges));
+        if (r.t == 56)
+            stamp(p, a + EARLY0);
+        if (lap > 0 && r.child)
+            ++a[ANY_MORE];
+        if (r.t == cut) {
+            stamp(p, a + SWITCH0);
+            if (p.cash > 0)
+                structure(p, true);
+        }
+        if ((mode % 256) > 2) {
+            if (lap >= 32 && lap <= 47) {
+                a[PRE_N] += r.old;
+                a[PRE_E] += r.edges;
+            } else if (lap > 71) {
+                a[END_N] += r.old;
+                a[END_E] += r.edges;
+                a[TAX_LATE] += r.base;
+                if (r.child)
+                    ++a[NEW_LATE];
+            }
+        }
+        if (t < cut)
+            return;
+        if (t == 56 * lap) {
+            structure(p, false);
+            first4 = first5 = farWritten = nearWritten = false;
+            bt = ct = span = freezeRun = passageRun = 0;
+            lastReturn = false;
+        }
+        ++a[POST_LIVE];
+        a[POST_RENT_N] += r.old;
+        a[POST_RENT_E] += r.edges;
+        a[POST_MULTI_CELL] += r.old >= 2;
+        a[POST_NEW] += r.child > 0;
+        a[POST_WIRE] += r.bound > 0;
+        a[POST_CUTCELL] += r.removed > 0;
+        a[POST_CUTLINK] += r.snip;
+        a[POST_TAX] += r.base + r.move + r.build + r.wire;
+        if (!r.a)
+            return;
+        a[POST_ACT]++;
+        a[POST_SEEN] += bool(r.seen & (r.seen - 1));
+        a[POST_READ] += degree > 0;
+        a[POST_MULTI] += degree >= 2;
+        for (int w = 3; w >= 0; --w)
+            if (r.seen & (1 << w)) {
+                const int sender = p.c[p.driver].e[w].id - 1;
+                int next = sender;
+                do {
+                    next = (next + 1) % CAP;
+                } while (!ref::live(p, next));
+                if (p.c[next].tag != p.c[sender].tag) {
+                    ++a[TAG_MOVED];
+                    break;
+                }
+            }
+        a[POST_QUIET] += r.quiet > 0;
+        a[POST_CTX] += r.ctx != 0;
+        if (r.nextval)
+            ++a[POST_BOOT];
+        a[POST_CHANGED] += r.changed != 0;
+        a[POST_GAIN] += std::max(0, r.y);
+        a[POST_PAIN] -= std::min(0, r.y);
+        a[POST_EMPTY] += r.h == EMPTY;
+        a[POST_FOOD] += r.h == FOOD;
+        a[POST_Q_WRITE] += r.quietwrite;
+        a[POST_NONROOT] += p.driver != 0;
+        int z = r.start - 1;
+        if (r.removed == prevNeuron)
+            prevNeuron = 0;
+        bool same = r.work == prevNeuron && prevBank == r.ctx;
+        bool positive = same && !r.home && p.c[prevNeuron - 1].q[prevBank][prevMove] > 0;
+        if (lastReturn) {
+            ++a[BACK_NEXT];
+            if (same)
+                ++a[BACK_REUSE];
+            a[BACK_ENTRY_POS] += positive;
+        }
+        if (z < 40 && z % 8 < 2 && r.finish == 8 * (z / 8) + 6) {
+            prevNeuron = r.work;
+            prevBank = r.ctx;
+            prevMove = r.a - 1;
+            if (lastReturn) {
+                ++a[same ? AGAIN_REUSE : AGAIN_SWITCH];
+                if (positive)
+                    ++a[AGAIN_POS];
+            }
+            ++a[POST_ENTER];
+            if (lastReturn)
+                ++a[POST_AGAIN];
+        }
+        lastReturn = r.h == REBOUND;
+        if (r.h != STALL)
+            freezeRun = 0;
+        else if (++freezeRun == 10)
+            ++a[POST_STAY_RUN];
+        if (r.h != STALL || z < 42 || z > 47)
+            passageRun = 0;
+        else if (++passageRun == 10)
+            ++a[POST_HALL_RUN];
+        if (r.h == STALL)
+            ++a[STALLS];
+        if (z == 5 || z == 13 || z == 21 || z == 29 || z == 37) {
+            ++a[BACK];
+            if (r.h == REBOUND)
+                ++a[RETURNED];
+            if (r.h == STALL) {
+                ++a[STALL_BACK];
+                span++;
+                if (t % 56 == 55 && span >= 20)
+                    ++a[BACK20];
+            } else
+                span = 0;
+        } else
+            span = 0;
+        if (z > 41 && z < 48) {
+            ++a[HALL];
+            if (r.h == STALL)
+                ++a[HALL_STALL];
+        }
+        if ((z == 40 || z == 41) && r.h == ADVANCE) {
+            bt = r.t;
+            for (const Cell &x : p.c)
+                if (x.wrote == bt)
+                    farWritten = true;
+        }
+        if ((z == 32 || z == 33) && r.finish == 37) {
+            ct = r.t;
+            nearWritten = false;
+            for (const Cell &x : p.c)
+                if (x.wrote == ct)
+                    nearWritten = true;
+        }
+        if (z == 28 && !first4) {
+            first4 = true;
+            a[LOCK4]++;
+            if (r.lot == 7)
+                ++a[LOCK4_OK];
+        }
+        if (z == 36 && !first5)
+            arrival(p, r, lap, seed, dna);
+    }
+    void finish(const Pool &p, int *out) {
+        a[CASH] = p.cash;
+        a[LAST_N] = p.n;
+        a[LAST_E] = p.edges;
+        a[R] = std::max(0, a[EAT] - a[PAIN] - a[BILL]);
+        stamp(p, a + FINAL0);
+        std::copy_n(a, STRIDE, out);
+    }
+};

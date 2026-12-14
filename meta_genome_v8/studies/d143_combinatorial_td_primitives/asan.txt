@@ -1,0 +1,72 @@
+1 cold zygote
+threshold offset -1
+2 rent
+3 mitosis
+4 chemistry
+5 still
+6 walk
+7 damage
+threshold offset 0
+8 rent
+9 mitosis
+10 chemistry
+11 still
+12 walk
+13 damage
+threshold offset 1
+14 rent
+15 mitosis
+16 chemistry
+17 still
+18 walk
+19 damage
+20 paid by yolk
+21 asymmetric GRN
+22 expired yolk
+23 nodiff
+24 single
+25 low affinity rejected
+26 specific synthesis
+27 edge rent
+28 no recency weight
+29 GRN decay
+30 transmission gate
+31 prune
+32 no dangling references
+33 two live address bits
+34 two live address bits
+35 two live address bits
+36 two live address bits
+37 single active read
+38 no input base
+39 address intervention keeps transmissions
+40 mute silent
+41 empty protected
+42 unpaid transition
+43 discounted legal max excludes still, other rows, curiosity
+44 zero bootstrap retains costs
+45 terminal still uses paid tax only
+46 no contact bonus
+47 no contact bonus
+48 no contact bonus
+49 no contact bonus
+50 absorbing death
+51 unique lock in 48 trips / 3 laws
+52 24 trip law
+53 dead end still pays
+54 free of injury, no calories
+55 one real dead-end excursion, zero repeat, zero still / 24 trips
+permuted law 0 doors 13524 first successes 1 4 5 4 changed 4
+56 online zero-prior lock / last 16 decisions
+permuted law 1 doors 34152 first successes 4 5 6 2 changed 4
+57 online zero-prior lock / last 16 decisions
+permuted law 2 doors 31542 first successes 1 7 3 1 changed 2
+58 online zero-prior lock / last 16 decisions
+permuted law 3 doors 14523 first successes 4 1 1 6 changed 2
+59 online zero-prior lock / last 16 decisions
+permuted law 4 doors 34215 first successes 7 4 8 1 changed 3
+60 online zero-prior lock / last 16 decisions
+permuted law 5 doors 54321 first successes 2 1 2 3 changed 3
+61 online zero-prior lock / last 16 decisions
+62 26 intervening steps, no direct writes to lock value rows
+PASS 62
