@@ -1,0 +1,16 @@
+{
+  "actions": 138850800508,
+  "alive_ticks": 285982000306,
+  "births": 805306368,
+  "canaries": {
+    "0": "27d9016fe82660dc000b21d2d14b7d2c3081d7ee40678431662d856d690b3034",
+    "21": "30393e19ac9756dff22226f47687a7f23efe28278168f34012173fa3a8170033",
+    "48": "a31a9114df8ad7a63421916b00f9f08adacce539010850d8357a64d40dcea70f",
+    "95": "18cd8d206a7d17dd3781caa761bb267c3f60c0aebb49024bac1b945e6a998d96"
+  },
+  "differences": 0,
+  "generations": 32768,
+  "lines": 128,
+  "parents": "86154eee8262f422baf2beb28c745fe03f40dd3d0f84ddb0e75a095f5f37517c",
+  "verified_generations": 1024
+}
