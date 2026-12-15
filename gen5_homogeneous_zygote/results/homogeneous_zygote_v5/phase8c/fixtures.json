@@ -1,0 +1,450 @@
+{
+  "W3": {
+    "blind_n": 81920,
+    "double_R": 0,
+    "mean_R": 0.0,
+    "positive": 0,
+    "pvp": {
+      "controls": {
+        "Idle": 0.0,
+        "Learn": 9525.568359375,
+        "Light": 0.0,
+        "Mono": 0.0,
+        "Shallow": 0.0,
+        "SingleBand": 59.435546875
+      },
+      "learning_1_2_4_8_16": [
+        1.0078125,
+        387.951171875,
+        2722.87109375,
+        6156.998046875,
+        9525.568359375
+      ],
+      "threshold_scan": [
+        70.009765625,
+        221.53515625,
+        98.01953125,
+        37.126953125,
+        33.072265625,
+        34.146484375,
+        8.2109375,
+        35.064453125,
+        9.470703125,
+        0.0,
+        4.041015625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "solo": {
+      "controls": {
+        "Idle": 0.0,
+        "Learn": 11064.7421875,
+        "Light": 0.0,
+        "Mono": 0.0,
+        "Shallow": 0.0,
+        "SingleBand": 13.716796875
+      },
+      "learning_1_2_4_8_16": [
+        5.326171875,
+        211.060546875,
+        3470.375,
+        7626.552734375,
+        11064.7421875
+      ],
+      "threshold_scan": [
+        265.13671875,
+        139.720703125,
+        13.818359375,
+        40.955078125,
+        28.259765625,
+        43.23046875,
+        0.0,
+        0.0,
+        18.73046875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "W4": {
+    "blind_n": 81920,
+    "double_R": 0,
+    "mean_R": 0.0,
+    "positive": 0,
+    "pvp": {
+      "controls": {
+        "Idle": 0.0,
+        "Learn": 13686.0234375,
+        "Light": 5.939453125,
+        "Mono": 0.0,
+        "Shallow": 0.0,
+        "SingleBand": 171.341796875
+      },
+      "learning_1_2_4_8_16": [
+        17.75,
+        411.142578125,
+        3415.09765625,
+        8804.203125,
+        13686.0234375
+      ],
+      "threshold_scan": [
+        778.744140625,
+        277.60546875,
+        213.03515625,
+        124.65234375,
+        155.892578125,
+        63.947265625,
+        5.36328125,
+        62.931640625,
+        35.294921875,
+        75.6953125,
+        0.0,
+        0.0,
+        7.16015625,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "solo": {
+      "controls": {
+        "Idle": 0.0,
+        "Learn": 14226.931640625,
+        "Light": 11.6171875,
+        "Mono": 0.0,
+        "Shallow": 0.0,
+        "SingleBand": 172.1484375
+      },
+      "learning_1_2_4_8_16": [
+        0.0,
+        491.9296875,
+        3630.1875,
+        8875.57421875,
+        14226.931640625
+      ],
+      "threshold_scan": [
+        488.208984375,
+        218.419921875,
+        258.857421875,
+        38.1171875,
+        137.880859375,
+        146.302734375,
+        23.228515625,
+        29.384765625,
+        23.056640625,
+        50.28515625,
+        17.005859375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "ast": {
+    "kernel.hpp": {
+      "branches": 46,
+      "calls": [
+        "Motor",
+        "__builtin_popcount",
+        "ab",
+        "accumulate",
+        "attach",
+        "bound",
+        "channel",
+        "develop",
+        "divide_cell",
+        "exchange",
+        "hi",
+        "integrate",
+        "lo",
+        "mix",
+        "operator=",
+        "peripheral",
+        "pos",
+        "receptor",
+        "remove_cell",
+        "roll",
+        "root",
+        "send",
+        "sq",
+        "squash",
+        "synchronize",
+        "terminal",
+        "upkeep",
+        "used_sites"
+      ],
+      "functions": [
+        "accumulate",
+        "attach",
+        "develop",
+        "divide_cell",
+        "exchange",
+        "germ",
+        "integrate",
+        "peripheral",
+        "receptor",
+        "remove_cell",
+        "send",
+        "squash",
+        "synchronize",
+        "terminal",
+        "tick",
+        "upkeep",
+        "used_sites"
+      ],
+      "nodes": 5589,
+      "violations": []
+    }
+  },
+  "latency": [
+    {
+      "N_max": 256,
+      "checksum": 238165,
+      "median_ns": 28003,
+      "p95_ns": 49439,
+      "p99_ns": 59061,
+      "samples": 5686,
+      "stress": 0
+    },
+    {
+      "N_max": 256,
+      "checksum": -231843,
+      "median_ns": 200125,
+      "p95_ns": 410972,
+      "p99_ns": 449864,
+      "samples": 4620,
+      "stress": 1
+    }
+  ],
+  "pilot": {
+    "W4_peak": 256,
+    "first_last_R": [
+      496.138671875,
+      14349.953125
+    ],
+    "first_last_shells": [
+      0.41455078125,
+      2.6591796875
+    ],
+    "gen0_positive": 28,
+    "generations": 104,
+    "index": 43,
+    "mean_runoff_R": 30298.291666666668,
+    "n768_W0_W2_W3_W4": [
+      9.091679890950521,
+      60.55683390299479,
+      124.84767405192058,
+      115.5779037475586
+    ],
+    "passed": true,
+    "rows": 128,
+    "site": 118,
+    "tests": [
+      {
+        "block": "adaptation",
+        "draws": 100000,
+        "effect": 17.88330078125,
+        "holm": 9.999900000999991e-05,
+        "losses": 84,
+        "n": 512,
+        "name": "solo/net_late_minus_early",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 2.3097781256568832,
+        "ties": 244,
+        "wins": 184
+      },
+      {
+        "block": "adaptation",
+        "draws": 100000,
+        "effect": 0.0002797444661458333,
+        "holm": 0.0003199968000319997,
+        "losses": 52,
+        "n": 512,
+        "name": "solo/toxic_avoidance",
+        "p": 7.999920000799993e-05,
+        "pass": true,
+        "required": true,
+        "se": 7.326638997693947e-05,
+        "ties": 364,
+        "wins": 96
+      },
+      {
+        "block": "adaptation",
+        "draws": 100000,
+        "effect": 13.5498046875,
+        "holm": 9.999900000999991e-05,
+        "losses": 99,
+        "n": 512,
+        "name": "pvp/net_late_minus_early",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 2.343799518378122,
+        "ties": 255,
+        "wins": 158
+      },
+      {
+        "block": "adaptation",
+        "draws": 100000,
+        "effect": 0.00023396809895833332,
+        "holm": 0.0015799842001579985,
+        "losses": 44,
+        "n": 512,
+        "name": "pvp/toxic_avoidance",
+        "p": 0.0007899921000789992,
+        "pass": true,
+        "required": true,
+        "se": 7.304944332862783e-05,
+        "ties": 380,
+        "wins": 88
+      },
+      {
+        "block": "scaling",
+        "draws": 100000,
+        "effect": 18434.65625,
+        "holm": 9.999900000999991e-05,
+        "losses": 38,
+        "n": 512,
+        "name": "W4/16_to_64/R",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 1423.3905525433418,
+        "ties": 243,
+        "wins": 231
+      },
+      {
+        "block": "scaling",
+        "draws": 100000,
+        "effect": 3127.0078125,
+        "holm": 0.01874981250187498,
+        "losses": 145,
+        "n": 512,
+        "name": "W4/64_to_256/R",
+        "p": 0.01874981250187498,
+        "pass": true,
+        "required": true,
+        "se": 1504.2309054275497,
+        "ties": 202,
+        "wins": 165
+      },
+      {
+        "block": "scaling",
+        "draws": 100000,
+        "effect": 1.677734375,
+        "holm": 9.999900000999991e-05,
+        "losses": 78,
+        "n": 512,
+        "name": "W4/16_to_64/hard",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 0.12352088085711235,
+        "ties": 160,
+        "wins": 274
+      },
+      {
+        "block": "scaling",
+        "draws": 100000,
+        "effect": 0.435546875,
+        "holm": 0.0003599964000359997,
+        "losses": 130,
+        "n": 512,
+        "name": "W4/64_to_256/hard",
+        "p": 0.00011999880001199988,
+        "pass": true,
+        "required": true,
+        "se": 0.11615398456568247,
+        "ties": 208,
+        "wins": 174
+      },
+      {
+        "block": "opening_rate",
+        "draws": 100000,
+        "effect": 0.0012105305989583333,
+        "holm": 9.999900000999991e-05,
+        "losses": 103,
+        "n": 512,
+        "name": "solo/opening_rate",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 0.00019766640954302158,
+        "ties": 236,
+        "wins": 173
+      },
+      {
+        "block": "opening_rate",
+        "draws": 100000,
+        "effect": 0.0008951822916666666,
+        "holm": 9.999900000999991e-05,
+        "losses": 113,
+        "n": 512,
+        "name": "pvp/opening_rate",
+        "p": 9.99990000099999e-06,
+        "pass": true,
+        "required": true,
+        "se": 0.00018909680781456452,
+        "ties": 247,
+        "wins": 152
+      }
+    ],
+    "worlds": 16
+  },
+  "unit": {
+    "cell_bytes": 264,
+    "dna_bytes": 80,
+    "exchange_hops": 2,
+    "flux": [
+      {
+        "fibres": 1,
+        "mean": 319.603516,
+        "snr": 2.233033,
+        "variance": 20484.8428
+      },
+      {
+        "fibres": 2,
+        "mean": 320.060547,
+        "snr": 3.148102,
+        "variance": 10336.340084
+      },
+      {
+        "fibres": 4,
+        "mean": 320.105469,
+        "snr": 4.480686,
+        "variance": 5103.840439
+      },
+      {
+        "fibres": 8,
+        "mean": 320.154053,
+        "snr": 6.330402,
+        "variance": 2557.73408
+      },
+      {
+        "fibres": 16,
+        "mean": 320.037842,
+        "snr": 8.955288,
+        "variance": 1277.154818
+      }
+    ],
+    "isolate_steps": 1536,
+    "leaked_bytes": 0,
+    "pool_bytes": 67672,
+    "spectral_equivariance": true,
+    "sync_steps": 768,
+    "wire_steps": 768
+  }
+}

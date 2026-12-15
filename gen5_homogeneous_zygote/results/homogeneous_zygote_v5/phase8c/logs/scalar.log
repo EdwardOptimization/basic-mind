@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase8c/scalar.py", line 25, in <module>
+    if __name__=='__main__':run(sys.argv[1])
+                                ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?

@@ -600,6 +600,172 @@ def check_7_phase8b12_2d_foundation_positive_graduation() -> dict:
     }
 
 
+def check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale() -> dict:
+    src8c = ROOT / "homogeneous_zygote_v5" / "phase8c"
+    res8c = ROOT / "results" / "homogeneous_zygote_v5" / "phase8c"
+
+    # 1. Zero external imports, absence of maturation/scalar-pump confounds, & FROZEN.json SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    py_files = sorted(src8c.rglob("*.py"))
+    for pf in py_files:
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    doc8c = ROOT / "docs" / "V5_PHASE8C_HANDOFF.md"
+    assert doc8c.is_file() and doc8c.stat().st_size > 5000
+
+    kernel_src = (src8c / "kernel.hpp").read_text(encoding="utf-8")
+    assert "CAP=256" in kernel_src and "LENGTH=80" in kernel_src
+    assert "fiber" not in kernel_src and "tone" not in kernel_src and "assimilation" not in kernel_src
+
+    frozen = json.loads((res8c / "FROZEN.json").read_text(encoding="utf-8"))
+    frozen_sha = sha256_file(res8c / "FROZEN.json")
+    primary_started = json.loads((res8c / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    holdout_started = json.loads((res8c / "HOLDOUT_STARTED.json").read_text(encoding="utf-8"))
+    assert primary_started["freeze"] == frozen_sha and holdout_started["freeze"] == frozen_sha
+    assert holdout_started["champions"] == sha256_file(res8c / "CHAMPIONS.json")
+
+    pinned_src = 0
+    for rel_src, expected_sha in frozen["source"].items():
+        target = src8c / rel_src
+        assert target.is_file(), f"Missing phase8c pinned source: {rel_src}"
+        assert sha256_file(target) == expected_sha, f"SHA-256 mismatch on phase8c/{rel_src}"
+        pinned_src += 1
+    assert pinned_src == 29
+
+    pinned_in = 0
+    for rel_in, expected_sha in frozen["inputs"].items():
+        if rel_in.endswith(("upstream.before.json", ".npz")):
+            continue
+        target = res8c / rel_in
+        assert target.is_file(), f"Missing phase8c pinned input: {rel_in}"
+        assert sha256_file(target) == expected_sha, f"SHA-256 mismatch on phase8c/{rel_in}"
+        pinned_in += 1
+    assert pinned_in == 8
+
+    champs = json.loads((res8c / "CHAMPIONS.json").read_text(encoding="utf-8"))
+    for dna_name, expected_sha in champs["dnas"].items():
+        p = res8c / dna_name
+        assert p.is_file() and p.stat().st_size == 80 and sha256_file(p) == expected_sha
+    dna_b = res8c / "DNA_B.bin"
+
+    # 2. Dual-GPU + Full-Island CPU 3-backend parity (3,145,728 births, 786,432 shared-island CPU births, 4,096 pools = 277.2 MB 0-diff)
+    ver = json.loads((res8c / "selection" / "verification.json").read_text(encoding="utf-8"))
+    loc_rec = json.loads((res8c / "selection" / "local" / "receipt.json").read_text(encoding="utf-8"))
+    cld_rec = json.loads((res8c / "selection" / "cloud" / "receipt.json").read_text(encoding="utf-8"))
+    assert ver["arms"] == ["Natural-B", "MultiScale-A", "Unicell-Evo"]
+    assert ver["births_per_arm"] == 1_048_576 and len(ver["arms"]) * ver["births_per_arm"] == 3_145_728
+    assert ver["common"]["delta"] == 0 and ver["common"]["scalar_births"] == 786_432
+    assert ver["probes"]["delta"] == 0 and ver["probes"]["pool_bytes"] == 277_184_512
+    assert loc_rec["probe"]["pool_sha256"] == cld_rec["probe"]["pool_sha256"] == ver["probes"]["pool_sha256"]
+    overlap_s = min(loc_rec["utc_end"], cld_rec["utc_end"]) - max(loc_rec["utc_start"], cld_rec["utc_start"])
+    assert overlap_s > 400.0
+
+    # 3. Live C++17 compilation & execution of phase8c unit.cpp (Isolate 0-leak + Rose-DeVries 4x SNR) & 256-cell latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_8c_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        unit_bin = tmp_dir / "unit8c"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                "-Wno-unused-variable",
+                "-I",
+                str(src8c),
+                str(src8c / "unit.cpp"),
+                "-lm",
+                "-o",
+                str(unit_bin),
+            ],
+            check=True,
+        )
+        unit_json = json.loads(subprocess.check_output([str(unit_bin)], text=True).strip())
+        assert unit_json["isolate_steps"] == 1536 and unit_json["leaked_bytes"] == 0
+        assert unit_json["spectral_equivariance"] is True and unit_json["dna_bytes"] == 80
+        snr_ratio = unit_json["flux"][-1]["snr"] / unit_json["flux"][0]["snr"]
+        assert 3.9 < snr_ratio < 4.1
+
+        lat_bin = tmp_dir / "lat8c"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                "-Wno-misleading-indentation",
+                "-Wno-unused-parameter",
+                "-I",
+                str(src8c),
+                str(src8c / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            check=True,
+        )
+        lat_lines = subprocess.check_output([str(lat_bin), str(dna_b)], text=True).strip().splitlines()
+        assert len(lat_lines) == 2
+        assert int(lat_lines[1].split()[2]) == 256
+        p95_ns = [int(ln.split()[4]) for ln in lat_lines]
+        assert all(ns < 1_500_000 for ns in p95_ns), f"256-cell latency gate exceeded: {p95_ns}"
+
+    # 4. Verify 58/58 required gates (science_conjunction == True, 77/101 Holm), W4 1->256 scaling, 2B vs 2A win, & 3x 16-thread replay parity
+    grad = json.loads((res8c / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction"] is True
+    assert grad["required"] == 58 and grad["required_hits"] == 58
+    assert grad["family"] == 101 and grad["holm_hits"] == 77
+    assert all(block["all"] is True for block in grad["blocks"].values())
+    b_means = grad["morphology"]["B"]["means"]
+    assert b_means[0] < 10.0 and b_means[4] > 130.0 and grad["morphology"]["B"]["peaks"][4] == 256
+
+    with (res8c / "score" / "surface.csv").open(encoding="utf-8") as f:
+        surf = {(r["arm"], int(r["mode"]), int(r["cap"])): float(r["R"]) for r in csv.DictReader(f)}
+    w4_curve = [surf[("B", 4, c)] for c in (1, 4, 16, 64, 128, 256)]
+    assert all(w4_curve[i] < w4_curve[i + 1] for i in range(5)), f"W4 curve not strictly monotonic: {w4_curve}"
+    assert w4_curve[-1] > 35_000.0
+
+    with (res8c / "score" / "tests.csv").open(encoding="utf-8") as f:
+        test_rows = list(csv.DictReader(f))
+    assert len(test_rows) == 101
+    assert sum(r["pass"] == "True" for r in test_rows) == 77
+    assert sum(r["required"] == "True" and r["pass"] == "True" for r in test_rows) == 58
+
+    recs = [json.loads((res8c / f"{k}.json").read_text(encoding="utf-8")) for k in ("primary", "replay1", "replay2")]
+    assert len({r["pid"] for r in recs}) == 3
+    assert all(r["different_bytes"] == 0 and r["bytes"] == 22_465_024 and r["sha256"] == recs[0]["sha256"] for r in recs)
+
+    return {
+        "pinned_sources_verified": pinned_src,
+        "selection_births": 3_145_728,
+        "shared_island_cpu_births": 786_432,
+        "science_conjunction": True,
+        "required_passed": "58/58 (77/101 Holm)",
+        "w4_b_scaling_curve": [round(x, 1) for x in w4_curve],
+        "p95_256cell_ns": p95_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -608,6 +774,7 @@ def main() -> None:
     c5 = check_5_honest_falsification_and_replay_ledger()
     c6 = check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
     c7 = check_7_phase8b12_2d_foundation_positive_graduation()
+    c8 = check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -616,6 +783,7 @@ def main() -> None:
         "ledger": c5,
         "phase8b2": c6,
         "phase8b12_graduation": c7,
+        "phase8c_256cell_scaling": c8,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

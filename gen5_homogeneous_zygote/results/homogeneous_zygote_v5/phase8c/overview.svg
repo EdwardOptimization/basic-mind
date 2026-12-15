@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1132" viewBox="0 0 1480 1132" role="img" aria-labelledby="title desc">
+<title id="title">Phase 8C 冻结 DNA 容量实验</title>
+<desc id="desc">两臂的平均净盈余表、深礁开壳曲线、实存规模曲线与配对竞技结果。数据来自核心矩阵。</desc>
+<rect x="0" y="0" width="1480" height="1132" fill="#f5f7f7" rx="0"/>
+<rect x="0" y="0" width="1480" height="145" fill="#132c40" rx="0"/>
+<text x="44" y="38" fill="#92dfd5" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">V5     /     PHASE 8C       ·       80 B DNA     /     768 TICKS</text>
+<text x="44" y="90" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="36" font-weight="700" text-anchor="start">冻结同一份 DNA，放宽容量后能多获得多少能量？</text>
+<text x="44" y="124" fill="#d4e4eb" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">每格 256 个未见世界。横向只改变容量上限，纵向改变生境。两臂使用同一组种子。</text>
+<text x="1432" y="55" fill="#cce0e6" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="end">全部 Holm 检验</text>
+<text x="1432" y="106" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="38" font-weight="700" text-anchor="end">77 / 101</text>
+<rect x="40" y="167" width="690" height="373" fill="#fff" rx="12"/>
+<rect x="60" y="187" width="5" height="25" fill="#006961" rx="0"/>
+<text x="76" y="207" fill="#006961" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="23" font-weight="700" text-anchor="start">Natural-B  ·  自然混养</text>
+<text x="704" y="206" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="end">平均净盈余 R</text>
+<text x="60" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start">容量上限</text>
+<text x="208" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="299" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<text x="390" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">16</text>
+<text x="481" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">64</text>
+<text x="572" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">128</text>
+<text x="663" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">256</text>
+<text x="58" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W0  荒漠</text>
+<rect x="164" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="208" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="255" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="299" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="346" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="390" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="437" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="481" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="528" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="572" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="619" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="663" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="58" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W1  浅滩</text>
+<rect x="164" y="309" width="88" height="45" fill="#ebf3f4" rx="4"/>
+<text x="208" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">300</text>
+<rect x="255" y="309" width="88" height="45" fill="#e7eff1" rx="4"/>
+<text x="299" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">918</text>
+<rect x="346" y="309" width="88" height="45" fill="#d2dfe3" rx="4"/>
+<text x="390" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4,232</text>
+<rect x="437" y="309" width="88" height="45" fill="#b7cad2" rx="4"/>
+<text x="481" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8,395</text>
+<rect x="528" y="309" width="88" height="45" fill="#b7cbd2" rx="4"/>
+<text x="572" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8,346</text>
+<rect x="619" y="309" width="88" height="45" fill="#b7cad2" rx="4"/>
+<text x="663" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8,404</text>
+<text x="58" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W2  三谱</text>
+<rect x="164" y="358" width="88" height="45" fill="#ecf3f4" rx="4"/>
+<text x="208" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">215</text>
+<rect x="255" y="358" width="88" height="45" fill="#e6eff1" rx="4"/>
+<text x="299" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">1,051</text>
+<rect x="346" y="358" width="88" height="45" fill="#cad9de" rx="4"/>
+<text x="390" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">5,414</text>
+<rect x="437" y="358" width="88" height="45" fill="#789aa9" rx="4"/>
+<text x="481" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">18,164</text>
+<rect x="528" y="358" width="88" height="45" fill="#5e8698" rx="4"/>
+<text x="572" y="387" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">22,146</text>
+<rect x="619" y="358" width="88" height="45" fill="#668d9e" rx="4"/>
+<text x="663" y="387" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">20,827</text>
+<text x="58" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W3  六谱</text>
+<rect x="164" y="407" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="208" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="255" y="407" width="88" height="45" fill="#ecf3f4" rx="4"/>
+<text x="299" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">161</text>
+<rect x="346" y="407" width="88" height="45" fill="#dbe7ea" rx="4"/>
+<text x="390" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">2,722</text>
+<rect x="437" y="407" width="88" height="45" fill="#8daab7" rx="4"/>
+<text x="481" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">14,898</text>
+<rect x="528" y="407" width="88" height="45" fill="#406f85" rx="4"/>
+<text x="572" y="436" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">26,818</text>
+<rect x="619" y="407" width="88" height="45" fill="#558093" rx="4"/>
+<text x="663" y="436" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">23,466</text>
+<text x="58" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W4  深礁</text>
+<rect x="164" y="456" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="208" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="255" y="456" width="88" height="45" fill="#ecf3f4" rx="4"/>
+<text x="299" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">230</text>
+<rect x="346" y="456" width="88" height="45" fill="#d7e3e7" rx="4"/>
+<text x="390" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">3,454</text>
+<rect x="437" y="456" width="88" height="45" fill="#668c9d" rx="4"/>
+<text x="481" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">20,921</text>
+<rect x="528" y="456" width="88" height="45" fill="#1c546d" rx="4"/>
+<text x="572" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">32,315</text>
+<rect x="619" y="456" width="88" height="45" fill="#06435f" rx="4"/>
+<text x="663" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">35,759</text>
+<text x="60" y="526" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start">同一色阶，颜色越深表示盈余越高。数值取整。</text>
+<rect x="750" y="167" width="690" height="373" fill="#fff" rx="12"/>
+<rect x="770" y="187" width="5" height="25" fill="#a74619" rx="0"/>
+<text x="786" y="207" fill="#a74619" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="23" font-weight="700" text-anchor="start">MultiScale-A  ·  多尺度选育</text>
+<text x="1414" y="206" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="end">平均净盈余 R</text>
+<text x="770" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start">容量上限</text>
+<text x="918" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="1009" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<text x="1100" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">16</text>
+<text x="1191" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">64</text>
+<text x="1282" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">128</text>
+<text x="1373" y="248" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">256</text>
+<text x="768" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W0  荒漠</text>
+<rect x="874" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="918" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="965" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="1009" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="1056" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="1100" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="1147" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="1191" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="1238" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="1282" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="1329" y="260" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="1373" y="289" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<text x="768" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W1  浅滩</text>
+<rect x="874" y="309" width="88" height="45" fill="#ecf3f4" rx="4"/>
+<text x="918" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">193</text>
+<rect x="965" y="309" width="88" height="45" fill="#dfe9ec" rx="4"/>
+<text x="1009" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">2,172</text>
+<rect x="1056" y="309" width="88" height="45" fill="#cddce0" rx="4"/>
+<text x="1100" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4,941</text>
+<rect x="1147" y="309" width="88" height="45" fill="#c0d1d8" rx="4"/>
+<text x="1191" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">6,971</text>
+<rect x="1238" y="309" width="88" height="45" fill="#c1d3d9" rx="4"/>
+<text x="1282" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">6,762</text>
+<rect x="1329" y="309" width="88" height="45" fill="#c1d2d8" rx="4"/>
+<text x="1373" y="338" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">6,801</text>
+<text x="768" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W2  三谱</text>
+<rect x="874" y="358" width="88" height="45" fill="#ebf2f4" rx="4"/>
+<text x="918" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">309</text>
+<rect x="965" y="358" width="88" height="45" fill="#e1ebed" rx="4"/>
+<text x="1009" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">1,892</text>
+<rect x="1056" y="358" width="88" height="45" fill="#bacdd4" rx="4"/>
+<text x="1100" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">7,838</text>
+<rect x="1147" y="358" width="88" height="45" fill="#9bb5c0" rx="4"/>
+<text x="1191" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">12,680</text>
+<rect x="1238" y="358" width="88" height="45" fill="#9cb6c0" rx="4"/>
+<text x="1282" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">12,601</text>
+<rect x="1329" y="358" width="88" height="45" fill="#acc2cb" rx="4"/>
+<text x="1373" y="387" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">10,080</text>
+<text x="768" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W3  六谱</text>
+<rect x="874" y="407" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="918" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">0</text>
+<rect x="965" y="407" width="88" height="45" fill="#e8f0f1" rx="4"/>
+<text x="1009" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">842</text>
+<rect x="1056" y="407" width="88" height="45" fill="#d1dfe3" rx="4"/>
+<text x="1100" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4,264</text>
+<rect x="1147" y="407" width="88" height="45" fill="#9eb8c2" rx="4"/>
+<text x="1191" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">12,207</text>
+<rect x="1238" y="407" width="88" height="45" fill="#779aa8" rx="4"/>
+<text x="1282" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">18,260</text>
+<rect x="1329" y="407" width="88" height="45" fill="#80a0ae" rx="4"/>
+<text x="1373" y="436" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">16,936</text>
+<text x="768" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start">W4  深礁</text>
+<rect x="874" y="456" width="88" height="45" fill="#edf4f5" rx="4"/>
+<text x="918" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">10</text>
+<rect x="965" y="456" width="88" height="45" fill="#e8f0f2" rx="4"/>
+<text x="1009" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">830</text>
+<rect x="1056" y="456" width="88" height="45" fill="#c6d6db" rx="4"/>
+<text x="1100" y="485" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">6,095</text>
+<rect x="1147" y="456" width="88" height="45" fill="#628a9b" rx="4"/>
+<text x="1191" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">21,473</text>
+<rect x="1238" y="456" width="88" height="45" fill="#36687e" rx="4"/>
+<text x="1282" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">28,374</text>
+<rect x="1329" y="456" width="88" height="45" fill="#61899a" rx="4"/>
+<text x="1373" y="485" fill="#fff" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">21,709</text>
+<text x="770" y="526" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start">同一色阶，颜色越深表示盈余越高。数值取整。</text>
+<rect x="40" y="562" width="1400" height="334" fill="#fff" rx="12"/>
+<text x="64" y="602" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="23" font-weight="700" text-anchor="start">实存规模与开壳表现</text>
+<path d="M 892,594 L 932,594" stroke="#006961" stroke-width="4" fill="none"/>
+<text x="942" y="601" fill="#006961" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start">Natural-B</text>
+<path d="M 1114,594 L 1154,594" stroke="#a74619" stroke-width="4" fill="none"/>
+<text x="1164" y="601" fill="#a74619" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start">MultiScale-A</text>
+<text x="310.0" y="644" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="middle">上限 256 时的全程平均胞数</text>
+<path d="M 123,833.0 L 497,833.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="109" y="839.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">0</text>
+<path d="M 123,793.0 L 497,793.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="109" y="799.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">40</text>
+<path d="M 123,753.0 L 497,753.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="109" y="759.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">80</text>
+<path d="M 123,713.0 L 497,713.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="109" y="719.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">120</text>
+<path d="M 123,673.0 L 497,673.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="109" y="679.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">160</text>
+<text x="123" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">W0</text>
+<text x="216.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">W1</text>
+<text x="310.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">W2</text>
+<text x="403.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">W3</text>
+<text x="497" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">W4</text>
+<path d="M 123,825.3 L 216.5,802.21" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 216.5,802.21 L 310.0,748.93" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 310.0,748.93 L 403.5,688.0" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 403.5,688.0 L 497,697.43" stroke="#006961" stroke-width="3" fill="none"/>
+<circle cx="123" cy="825.3" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="216.5" cy="802.21" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="310.0" cy="748.93" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="403.5" cy="688.0" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="497" cy="697.43" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<path d="M 123,826.75 L 216.5,809.46" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 216.5,809.46 L 310.0,774.41" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 310.0,774.41 L 403.5,712.09" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 403.5,712.09 L 497,725.84" stroke="#a74619" stroke-width="3" fill="none"/>
+<circle cx="123" cy="826.75" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="216.5" cy="809.46" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="310.0" cy="774.41" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="403.5" cy="712.09" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="497" cy="725.84" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<text x="310.0" y="885" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle">生境 · 死后按零胞计</text>
+<text x="770.0" y="644" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="middle">W3 · 每生开壳数</text>
+<path d="M 583,833.0 L 957,833.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="569" y="839.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">0</text>
+<path d="M 583,793.0 L 957,793.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="569" y="799.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">1.25</text>
+<path d="M 583,753.0 L 957,753.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="569" y="759.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">2.5</text>
+<path d="M 583,713.0 L 957,713.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="569" y="719.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">3.75</text>
+<path d="M 583,673.0 L 957,673.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="569" y="679.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">5</text>
+<text x="583.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="676.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<text x="770.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">16</text>
+<text x="863.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">64</text>
+<text x="910.25" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">128</text>
+<text x="957.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">256</text>
+<path d="M 583.0,830.5 L 676.5,818.75" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 676.5,818.75 L 770.0,777.5" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 770.0,777.5 L 863.5,722.5" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 863.5,722.5 L 910.25,688.62" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 910.25,688.62 L 957.0,684.25" stroke="#006961" stroke-width="3" fill="none"/>
+<circle cx="583.0" cy="830.5" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="676.5" cy="818.75" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="770.0" cy="777.5" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="863.5" cy="722.5" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="910.25" cy="688.62" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="957.0" cy="684.25" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<path d="M 583.0,831.12 L 676.5,806.25" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 676.5,806.25 L 770.0,767.62" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 770.0,767.62 L 863.5,735.25" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 863.5,735.25 L 910.25,710.88" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 910.25,710.88 L 957.0,707.25" stroke="#a74619" stroke-width="3" fill="none"/>
+<circle cx="583.0" cy="831.12" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="676.5" cy="806.25" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="770.0" cy="767.62" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="863.5" cy="735.25" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="910.25" cy="710.88" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="957.0" cy="707.25" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<text x="770.0" y="885" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle">容量上限 · 对数刻度</text>
+<text x="1230.0" y="644" fill="#132c40" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="middle">W4 · 每生开壳数</text>
+<path d="M 1043,833.0 L 1417,833.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="1029" y="839.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">0</text>
+<path d="M 1043,793.0 L 1417,793.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="1029" y="799.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">1.25</text>
+<path d="M 1043,753.0 L 1417,753.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="1029" y="759.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">2.5</text>
+<path d="M 1043,713.0 L 1417,713.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="1029" y="719.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">3.75</text>
+<path d="M 1043,673.0 L 1417,673.0" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="1029" y="679.0" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end">5</text>
+<text x="1043.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="1136.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<text x="1230.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">16</text>
+<text x="1323.5" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">64</text>
+<text x="1370.25" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">128</text>
+<text x="1417.0" y="861" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle">256</text>
+<path d="M 1043.0,831.0 L 1136.5,822.88" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 1136.5,822.88 L 1230.0,792.5" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 1230.0,792.5 L 1323.5,738.12" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 1323.5,738.12 L 1370.25,711.38" stroke="#006961" stroke-width="3" fill="none"/>
+<path d="M 1370.25,711.38 L 1417.0,698.62" stroke="#006961" stroke-width="3" fill="none"/>
+<circle cx="1043.0" cy="831.0" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="1136.5" cy="822.88" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="1230.0" cy="792.5" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="1323.5" cy="738.12" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="1370.25" cy="711.38" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<circle cx="1417.0" cy="698.62" r="4.5" fill="#006961" stroke="white" stroke-width="1"/>
+<path d="M 1043.0,830.88 L 1136.5,811.75" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 1136.5,811.75 L 1230.0,780.5" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 1230.0,780.5 L 1323.5,739.5" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 1323.5,739.5 L 1370.25,720.75" stroke="#a74619" stroke-width="3" fill="none"/>
+<path d="M 1370.25,720.75 L 1417.0,730.12" stroke="#a74619" stroke-width="3" fill="none"/>
+<circle cx="1043.0" cy="830.88" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="1136.5" cy="811.75" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="1230.0" cy="780.5" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="1323.5" cy="739.5" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="1370.25" cy="720.75" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<circle cx="1417.0" cy="730.12" r="4.5" fill="#a74619" stroke="white" stroke-width="1"/>
+<text x="1230.0" y="885" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle">容量上限 · 对数刻度</text>
+<rect x="40" y="920" width="1400" height="135" fill="#fff" rx="12"/>
+<text x="66" y="958" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start">同场 2 对 2 · 换座后人均 R</text>
+<text x="66" y="1013" fill="#006961" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">B  24,321</text>
+<text x="256" y="1013" fill="#a74619" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">A  17,003</text>
+<path d="M 493,940 L 493,1033" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="526" y="958" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start">单机同世界 · 人均 R</text>
+<text x="526" y="1013" fill="#006961" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">B  21,632</text>
+<text x="716" y="1013" fill="#a74619" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">A  19,107</text>
+<path d="M 953,940 L 953,1033" stroke="#d6dee2" stroke-width="1" fill="none"/>
+<text x="986" y="958" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start">四人同对手 · 焦点 R</text>
+<text x="986" y="1013" fill="#006961" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">B  26,394</text>
+<text x="1176" y="1013" fill="#a74619" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="26" font-weight="700" text-anchor="start">A  15,260</text>
+<text x="42" y="1095" fill="#456174" font-family="DejaVu Sans, Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">竞技与机制面板各 128 个配对世界。两个深礁的 16 → 64 → 256 跃升另用合计 896 对检验。统计判定见 tests.csv。</text>
+</svg>

@@ -1,0 +1,78 @@
+{
+  "A/W3": {
+    "first_max_example": {
+      "bytes_live": 17740,
+      "edges_at_peak": 271,
+      "muscles_at_peak": 16,
+      "peak": 256,
+      "receptor_count": 160,
+      "scalars_live": 8846,
+      "stamp": 1150000000
+    },
+    "genome_bytes": 80,
+    "mature": 186,
+    "mature_means": {
+      "bytes_live": 215.94112903225806,
+      "scalars_live": 107.67056451612902
+    },
+    "maxN": 256,
+    "n": 256
+  },
+  "A/W4": {
+    "first_max_example": {
+      "bytes_live": 17728,
+      "edges_at_peak": 270,
+      "muscles_at_peak": 16,
+      "peak": 256,
+      "receptor_count": 160,
+      "scalars_live": 8840,
+      "stamp": 1150000000
+    },
+    "genome_bytes": 80,
+    "mature": 176,
+    "mature_means": {
+      "bytes_live": 211.07102272727275,
+      "scalars_live": 105.23551136363638
+    },
+    "maxN": 256,
+    "n": 256
+  },
+  "B/W3": {
+    "first_max_example": {
+      "bytes_live": 17740,
+      "edges_at_peak": 271,
+      "muscles_at_peak": 16,
+      "peak": 256,
+      "receptor_count": 160,
+      "scalars_live": 8846,
+      "stamp": 1150000000
+    },
+    "genome_bytes": 80,
+    "mature": 222,
+    "mature_means": {
+      "bytes_live": 215.38310810810813,
+      "scalars_live": 107.39155405405407
+    },
+    "maxN": 256,
+    "n": 256
+  },
+  "B/W4": {
+    "first_max_example": {
+      "bytes_live": 17740,
+      "edges_at_peak": 271,
+      "muscles_at_peak": 16,
+      "peak": 256,
+      "receptor_count": 160,
+      "scalars_live": 8846,
+      "stamp": 1150000000
+    },
+    "genome_bytes": 80,
+    "mature": 197,
+    "mature_means": {
+      "bytes_live": 216.3203045685279,
+      "scalars_live": 107.86015228426395
+    },
+    "maxN": 256,
+    "n": 256
+  }
+}

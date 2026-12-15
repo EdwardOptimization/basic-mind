@@ -1,4 +1,4 @@
-# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–1.55 µs` `p95`), 11-Round First-Principles Ecological Physics Calibration & Full 5-Sector 2D Continuous Foundation Positive Graduation (`science_conjunction = true`, `61/71` Holm)
+# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 → 8C — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–268 µs` `p95`), 2D Continuous Foundation Graduation (`61/71` Holm), Cross-Magnitude `1 → 256`-Cell Frozen-DNA Scaling Law & `Natural-B vs. MultiScale-A` Direct Victory (`58/58` Required Gates, `216×` Adult Compression)
 
 > **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
 
@@ -96,7 +96,26 @@ Following the project's strict scientific honesty rule (**zero artificial game r
 
 ---
 
-## 6. One-Command Verification
+## 6. `Phase 8C`: Breaking the `16`-Cell Plateau — Cross-Magnitude `1 → 256`-Cell Frozen-DNA Scaling Law (`80 B` DNA, `216.3×` Byte / `77.3×` Dynamic-Scalar Compression) & `Natural-B vs. MultiScale-A` Head-to-Head Victory ([V5_PHASE8C_HANDOFF.md](docs/V5_PHASE8C_HANDOFF.md))
+
+Expanding the homogeneous single-zygote pool to **`CAP = 256`** (`160` fine-aperture Poisson quantum shot-noise receptor bundles obeying the Rose-DeVries $\text{SNR} \propto \sqrt{N}$ law + up to `16` distributed neuromuscular endplate units + square-root homeostatic density/trophic control, `248–268 µs` full `256`-cell `4,096`-bundle 1-thread `p95`, **`science_conjunction = true`, `58/58` required gates passed, `77/101` Holm**, `20.57s` holdout + `2×` `20s` 16-thread replays at `0`-byte diff across `22,465,024 B`):
+
+| Frozen `80 B` DNA (`100%` Cleared Memory, Grown from `1` Zygote) | `N = 1` | `N = 4` | `N = 16` | `N = 64` | `N = 128` | `N = 256` | Full-768 Mean `N` *(Peak)* |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **`Natural-B` · `W0` Barren Desert** | `0` | `0` | `0` | `0` | `0` | `0` | **`7.70`** *(`24`, autophagic → `1.0`)* |
+| **`Natural-B` · `W1` 1-Band Shallows** | `300` | `918` | `4,232` | `8,395` | `8,346` | `8,404` | `30.79` *(`256`)* |
+| **`Natural-B` · `W2` 3-Band Tidal Reef** | `215` | `1,051` | `5,414` | `18,164` | `22,146` | `20,827` | `84.07` *(`256`)* |
+| **`Natural-B` · `W3` 6-Band Shear-Current Reef** | `0` | `161` | `2,722` | `14,898` | **`26,818`** | `23,466` | `145.00` *(`256`)* |
+| **`Natural-B` · `W4` 6-Band Turbid Deep Reef** | **`0`** | **`230`** | **`3,454`** | **`20,921`** | **`32,315`** | **`35,759`** | **`135.57`** *(**`256`**)* |
+| `MultiScale-A` · `W4` 6-Band Turbid Deep Reef | `10` | `830` | `6,095` | `21,473` | `28,374` | `21,709` | `107.16` *(`256`)* |
+
+- **Cross-Magnitude Post-`16` Scaling (`896`-Pair Extended Sample, all `12/12` `Natural-B` slopes & jumps $p_{\text{Holm}}=0.00101$)**: On `W4`, `Natural-B` climbs **`+17,739` cal (`+1.712` shells)** from `16 → 64` and **`+12,973` cal (`+1.114` shells)** from `64 → 256` (cracked shells per life climb **`67.7×` monotonically `0.062 → 0.316 → 1.266 → 2.965 → 3.801 → 4.199`**), achieving **`216.32×` occupied-byte (`154.60×` dynamic-byte) and `77.26×` active dynamic-scalar compression** over `80 B` DNA (`83/256` `W4` and `123/256` `W3` lives simultaneously co-express `<= 2`-tick fast and `>= 88`-tick slow gating cells!).
+- **Matched-Budget `Natural-B vs. MultiScale-A` Head-to-Head (`3,145,728` Births, Full `786,432`-Birth Island-4 3-Backend `0`-Diff)**: While explicit capacity stratification (`MultiScale-A`) scores higher at small caps (`N = 4, 16`), **pure natural co-existing evolution (`Natural-B`) wins 4-Player Same-Opponent PVP (`26,394 vs 15,260`, $p_{\text{Holm}}=0.02295$) and the Seat-Swapped `2 Natural-B vs 2 MultiScale-A` Direct Tournament (`24,320.57 vs 17,002.94`, `1.430×`, $p_{\text{Holm}}=0.00174$)**, while preserving `senses 7/7`, `6-band spectrum 16/16` (`100%` 6-band pathway coverage among winners), `tissue 14/14`, and `adaptation + opening_rate 6/6` (`1,817→2,399` & `1,689→2,195` shells, `231→163` & `237→136` acids, `0/1,217` overspeed bursts).
+- **Explicit Scientific Boundaries ([overview.svg](results/homogeneous_zygote_v5/phase8c/overview.svg) · [graduation.json](results/homogeneous_zygote_v5/phase8c/score/graduation.json))**: ① `W3` net surplus peaks at `128` cells (`26,818 → 23,466` at `256` as extra acid/rent costs exceed `+0.137` extra shells); ② `W4 vs W1` caloric slope interaction (`+3,745.6`, $p_{\text{Holm}}=0.00101$) depends on habitat shell caloric pricing (`16,800 vs 6,900`, [price_sensitivity.csv](results/homogeneous_zygote_v5/phase8c/price_sensitivity.csv)); ③ only `20/197` mature `W4` graphs have shortest sensory-to-motor paths `>= 2` hops (gains come primarily from parallel multi-fiber SNR + distributed motor units).
+
+---
+
+## 7. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

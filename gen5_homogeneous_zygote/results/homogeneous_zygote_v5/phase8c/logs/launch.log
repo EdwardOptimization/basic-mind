@@ -1,0 +1,10 @@
+input 606d801a476a82913c8d19082b82db61d3dcb509c33dd052e5353c69f4c38c42 remote /content/tide8c_606d801a476a82
+[bm-cell-a100] gpu-a100-hm-ass1c0-2vngyf1xeupt6 | Hardware: A100 | Shape: High-RAM | Variant: GPU
+parallel launch 1797373201.9574945 668873 668872
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase8c/train_pair.py", line 119, in <module>
+    main(Path(workdir))
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase8c/train_pair.py", line 88, in main
+    assert worker.wait()==0
+           ^^^^^^^^^^^^^^^^
+AssertionError

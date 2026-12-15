@@ -1,0 +1,157 @@
+{
+  "activation": {
+    "MultiScale-A": [
+      {
+        "N_max": 256,
+        "checksum": -21784,
+        "median_ns": 2460,
+        "p95_ns": 26111,
+        "p99_ns": 29081,
+        "samples": 4553,
+        "stress": 0
+      },
+      {
+        "N_max": 256,
+        "checksum": -144351,
+        "median_ns": 120806,
+        "p95_ns": 227971,
+        "p99_ns": 267732,
+        "samples": 2562,
+        "stress": 1
+      }
+    ],
+    "Natural-B": [
+      {
+        "N_max": 256,
+        "checksum": 42418,
+        "median_ns": 6720,
+        "p95_ns": 26571,
+        "p99_ns": 35241,
+        "samples": 5618,
+        "stress": 0
+      },
+      {
+        "N_max": 256,
+        "checksum": -431660,
+        "median_ns": 125196,
+        "p95_ns": 268192,
+        "p99_ns": 293453,
+        "samples": 2281,
+        "stress": 1
+      }
+    ],
+    "Unicell-Evo": [
+      {
+        "N_max": 49,
+        "checksum": -24398,
+        "median_ns": 500,
+        "p95_ns": 4041,
+        "p99_ns": 5841,
+        "samples": 2424,
+        "stress": 0
+      },
+      {
+        "N_max": 256,
+        "checksum": -222101,
+        "median_ns": 118536,
+        "p95_ns": 180708,
+        "p99_ns": 235839,
+        "samples": 6144,
+        "stress": 1
+      }
+    ]
+  },
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "hardware": {
+    "sm_120": {
+      "compiler": "13.1.115",
+      "model": "NVIDIA GeForce RTX 5080, 16303 MiB, 591.86",
+      "registers": 154,
+      "shared_bytes": 28192,
+      "spill_load": 0,
+      "spill_store": 0,
+      "stack": 240
+    },
+    "sm_80": {
+      "compiler": "13.0.88",
+      "model": "NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07",
+      "registers": 163,
+      "shared_bytes": 28192,
+      "spill_load": 0,
+      "spill_store": 0,
+      "stack": 240
+    }
+  },
+  "measurements": [
+    {
+      "bytes": 22465024,
+      "different_bytes": 0,
+      "elapsed": 20.57398773310706,
+      "engine_seconds": 20.52473161974922,
+      "fork_prefixes": {
+        "orbit": 384,
+        "pvp": 384,
+        "solo": 384
+      },
+      "library": "1bf7046d7af1789ae54f102a1f3ab3605ff5facb7144a4942e7d28f56886c2ca",
+      "pid": 671157,
+      "platform": "x86_64",
+      "report_items": 31552,
+      "scenes": 30784,
+      "scheduled_births": 41920,
+      "sha256": "f66f975c8da4826885c507256da5e4b5c47157d6995424209d035d79de0383fe",
+      "tag": "primary",
+      "threads": 16,
+      "utc": 1797374166.449811
+    },
+    {
+      "bytes": 22465024,
+      "different_bytes": 0,
+      "elapsed": 19.988598906900734,
+      "engine_seconds": 19.934432918205857,
+      "fork_prefixes": {
+        "orbit": 384,
+        "pvp": 384,
+        "solo": 384
+      },
+      "library": "1bf7046d7af1789ae54f102a1f3ab3605ff5facb7144a4942e7d28f56886c2ca",
+      "pid": 671200,
+      "platform": "x86_64",
+      "report_items": 31552,
+      "scenes": 30784,
+      "scheduled_births": 41920,
+      "sha256": "f66f975c8da4826885c507256da5e4b5c47157d6995424209d035d79de0383fe",
+      "tag": "replay1",
+      "threads": 16,
+      "utc": 1797374186.5129704
+    },
+    {
+      "bytes": 22465024,
+      "different_bytes": 0,
+      "elapsed": 20.6954224309884,
+      "engine_seconds": 20.639887392055243,
+      "fork_prefixes": {
+        "orbit": 384,
+        "pvp": 384,
+        "solo": 384
+      },
+      "library": "1bf7046d7af1789ae54f102a1f3ab3605ff5facb7144a4942e7d28f56886c2ca",
+      "pid": 671228,
+      "platform": "x86_64",
+      "report_items": 31552,
+      "scenes": 30784,
+      "scheduled_births": 41920,
+      "sha256": "f66f975c8da4826885c507256da5e4b5c47157d6995424209d035d79de0383fe",
+      "tag": "replay2",
+      "threads": 16,
+      "utc": 1797374206.3041208
+    }
+  ],
+  "probe": {
+    "count": 4096,
+    "delta": 0,
+    "pool_bytes": 277184512,
+    "pool_sha256": "7436199969393216b752c832caade0955a9c9a66b15d36412e1d331c2d2c201f",
+    "sha256": "91508d943fd942956d4d0a84160c7fc4d8e04ae53e072e2df53e0c46f85d637b"
+  }
+}

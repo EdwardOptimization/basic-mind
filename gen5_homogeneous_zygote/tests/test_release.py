@@ -50,3 +50,12 @@ def test_phase8b12_2d_foundation_positive_graduation():
     assert res["replay_different_bytes"] == 0
     assert max(res["p95_ns"]) < 1_500_000
 
+
+def test_phase8c_256cell_scaling_law_and_natural_vs_multiscale():
+    res = vr.check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale()
+    assert res["science_conjunction"] is True
+    assert res["required_passed"] == "58/58 (77/101 Holm)"
+    assert res["replay_different_bytes"] == 0
+    assert max(res["p95_256cell_ns"]) < 1_500_000
+
+

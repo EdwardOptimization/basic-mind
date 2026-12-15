@@ -1,0 +1,6 @@
+ptxas info    : 107520 bytes gmem
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE' for 'sm_120'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE
+    240 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 154 registers, used 0 barriers, 240 bytes cumulative stack size, 28192 bytes smem
+ptxas info    : Compile time = 383.361 ms

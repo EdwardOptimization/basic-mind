@@ -1,0 +1,87 @@
+{
+  "blocks": {
+    "B_interaction": {
+      "all": true,
+      "missing": [],
+      "passed": 3,
+      "total": 3
+    },
+    "B_scaling": {
+      "all": true,
+      "missing": [],
+      "passed": 12,
+      "total": 12
+    },
+    "adaptation": {
+      "all": true,
+      "missing": [],
+      "passed": 4,
+      "total": 4
+    },
+    "opening_rate": {
+      "all": true,
+      "missing": [],
+      "passed": 2,
+      "total": 2
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "passed": 7,
+      "total": 7
+    },
+    "spectrum": {
+      "all": true,
+      "missing": [],
+      "passed": 16,
+      "total": 16
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "family": 101,
+  "holm_hits": 77,
+  "morphology": {
+    "A": {
+      "all": true,
+      "means": [
+        6.2492319742838545,
+        23.542739868164062,
+        58.58617146809896,
+        120.91332499186198,
+        107.1558329264323
+      ],
+      "peaks": [
+        15,
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "B": {
+      "all": true,
+      "means": [
+        7.6973520914713545,
+        30.787760416666668,
+        84.06932067871094,
+        145.0035654703776,
+        135.5678965250651
+      ],
+      "peaks": [
+        24,
+        256,
+        256,
+        256,
+        256
+      ]
+    }
+  },
+  "required": 58,
+  "required_hits": 58,
+  "science_conjunction": true
+}

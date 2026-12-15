@@ -1,0 +1,29 @@
+{
+  "duel_mean_R": [
+    24320.568359375,
+    17002.943359375
+  ],
+  "path_audit": {
+    "pvp": {
+      "all_fast_bursts": 0,
+      "connected_winners": 528,
+      "high_cap": 796,
+      "total_bursts": 615,
+      "unmediated_fast_bursts": 0,
+      "winners": 528
+    },
+    "solo": {
+      "all_fast_bursts": 0,
+      "connected_winners": 573,
+      "high_cap": 820,
+      "total_bursts": 602,
+      "unmediated_fast_bursts": 0,
+      "winners": 573
+    }
+  },
+  "tracking": {
+    "full": 0.46857671384458194,
+    "permuted": 0.0012444655100504558,
+    "zero": 0.002699560589260525
+  }
+}
