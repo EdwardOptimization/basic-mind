@@ -1,0 +1,131 @@
+{
+  "family": 71,
+  "holm_hits": 61,
+  "science_conjunction": true,
+  "sectors": {
+    "adaptation": {
+      "all": true,
+      "missing": [],
+      "n": 4,
+      "passed": 4
+    },
+    "scaling": {
+      "adjacent": {
+        "high": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_16_to_32",
+              "high/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "2_4": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "4_8": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_8_to_16",
+              "high/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        },
+        "medium": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_16_to_32",
+              "medium/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "2_4": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "4_8": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_8_to_16",
+              "medium/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        }
+      },
+      "all": true,
+      "all_adjacent": false,
+      "joint_steps": {
+        "high": [
+          "1_2",
+          "2_4",
+          "4_8"
+        ],
+        "medium": [
+          "1_2",
+          "2_4",
+          "4_8"
+        ]
+      },
+      "slopes": {
+        "all": true,
+        "missing": [],
+        "n": 6,
+        "passed": 6
+      }
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "n": 7,
+      "passed": 7
+    },
+    "spectrum": {
+      "all": true,
+      "missing": [],
+      "n": 16,
+      "passed": 16
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "n": 12,
+      "passed": 12
+    }
+  }
+}

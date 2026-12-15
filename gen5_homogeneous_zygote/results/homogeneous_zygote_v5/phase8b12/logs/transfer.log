@@ -1,0 +1,19 @@
+1797368176.831265 gen 8 secs 1.493 R head means [9275.546875   1563.67578125] population N 3.534423828125
+1797368211.5257869 gen 32 secs 1.546 R head means [24417.44921875  2083.69921875] population N 5.973876953125
+1797368246.6976943 gen 48 secs 1.59 R head means [30938.33984375  1848.61328125] population N 6.721944173177083
+1797368281.297686 gen 72 secs 1.64 R head means [31469.0234375  2000.078125 ] population N 6.87554931640625
+1797368345.8437982 gen 96 secs 1.651 R head means [34916.23046875  2020.75      ] population N 7.44775390625
+1797368380.2885468 gen 136 secs 1.679 R head means [37655.98828125  1846.32421875] population N 7.708272298177083
+1797368415.8820271 gen 152 secs 1.666 R head means [36943.26953125  2158.046875  ] population N 7.965657552083333
+1797368451.4591396 gen 176 secs 1.676 R head means [37356.0390625   2248.28515625] population N 7.844197591145833
+1797368486.1808548 gen 192 secs 1.683 R head means [42040.359375   1888.9765625] population N 8.0069580078125
+1797368520.9276912 gen 216 secs 1.679 R head means [37493.20703125  2138.67578125] population N 7.986918131510417
+1797368556.5047698 gen 240 secs 1.686 R head means [38154.4921875  1945.8671875] population N 8.250569661458334
+1797368592.089686 RESULT8B12
+[colab] Downloaded '/content/tide8b12_f501c071f86dc8/cloud/receipt.json' to '/tmp/tmpyzbqkjg9/0receipt.json'
+[colab] Downloaded '/content/tide8b12_f501c071f86dc8/cloud/island_5.npz' to '/tmp/tmpyzbqkjg9/0island_5.npz'
+[colab] Downloaded '/content/tide8b12_f501c071f86dc8/cloud/island_4.npz' to '/tmp/tmpyzbqkjg9/0island_4.npz'
+[colab] Downloaded '/content/tide8b12_f501c071f86dc8/cloud/island_6.npz' to '/tmp/tmpyzbqkjg9/0island_6.npz'
+[colab] Downloaded '/content/tide8b12_f501c071f86dc8/cloud/island_7.npz' to '/tmp/tmpyzbqkjg9/0island_7.npz'
+verified downloaded cloud population digests /content/tide8b12_f501c071f86dc8/cloud/
+downloads verified

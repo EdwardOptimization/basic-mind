@@ -1,0 +1,233 @@
+{
+  "base_hash": "a2bfee164965739013c47535e6f65d637510b7d269f595a8cbcf023bf453346b",
+  "calibration_only": true,
+  "chosen": 112,
+  "extension_hash": "b2c626677fa049f2ba45e2095bd3e21f0c9746ec01e6efa8cbc746ac133ff03b",
+  "lengths": {
+    "112": {
+      "digest": "e7e6efa7d2c8a55552e7692086c4aee5565eba2115a33e67412fbdafe51f8d00",
+      "pvp": {
+        "R": 28905.98046875,
+        "acid": [
+          109,
+          37
+        ],
+        "hard": [
+          630,
+          678
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 21.3623046875,
+          "lo": 8.056640625,
+          "loss": 49,
+          "mean": 14.6484375,
+          "n": 256,
+          "name": "pvp/net_late_minus_early",
+          "p": 9.99990000099999e-06,
+          "tie": 120,
+          "win": 87
+        },
+        "survived": 159,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.0009765624999999999,
+          "lo": 0.0005086263020833333,
+          "loss": 17,
+          "mean": 0.000732421875,
+          "n": 256,
+          "name": "pvp/toxic_avoidance",
+          "p": 9.99990000099999e-06,
+          "tie": 169,
+          "win": 70
+        }
+      },
+      "solo": {
+        "R": 29148.87109375,
+        "acid": [
+          105,
+          47
+        ],
+        "hard": [
+          645,
+          700
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 20.6298828125,
+          "lo": 6.8359375,
+          "loss": 47,
+          "mean": 13.7939453125,
+          "n": 256,
+          "name": "solo/net_late_minus_early",
+          "p": 6.999930000699993e-05,
+          "tie": 118,
+          "win": 91
+        },
+        "survived": 169,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.0008443196614583333,
+          "lo": 0.000335693359375,
+          "loss": 23,
+          "mean": 0.0005900065104166666,
+          "n": 256,
+          "name": "solo/toxic_avoidance",
+          "p": 9.99990000099999e-06,
+          "tie": 163,
+          "win": 70
+        }
+      }
+    },
+    "128": {
+      "digest": "5aab6a514d3efe203636f52f74a2b64de768e125f530f5bf50039663e966c0c8",
+      "pvp": {
+        "R": 27550.1953125,
+        "acid": [
+          91,
+          40
+        ],
+        "hard": [
+          646,
+          636
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 12.451171875,
+          "lo": -2.0751953125,
+          "loss": 65,
+          "mean": 5.0048828125,
+          "n": 256,
+          "name": "pvp/net_late_minus_early",
+          "p": 0.0972290277097229,
+          "tie": 118,
+          "win": 73
+        },
+        "survived": 175,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.0007425944010416665,
+          "lo": 0.0002950032552083333,
+          "loss": 21,
+          "mean": 0.000518798828125,
+          "n": 256,
+          "name": "pvp/toxic_avoidance",
+          "p": 9.99990000099999e-06,
+          "tie": 171,
+          "win": 64
+        }
+      },
+      "solo": {
+        "R": 34963.015625,
+        "acid": [
+          97,
+          55
+        ],
+        "hard": [
+          740,
+          767
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 16.357421875,
+          "lo": 0.6103515625,
+          "loss": 69,
+          "mean": 8.4228515625,
+          "n": 256,
+          "name": "solo/net_late_minus_early",
+          "p": 0.01782982170178298,
+          "tie": 99,
+          "win": 88
+        },
+        "survived": 182,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.000701904296875,
+          "lo": 0.000152587890625,
+          "loss": 25,
+          "mean": 0.00042724609375,
+          "n": 256,
+          "name": "solo/toxic_avoidance",
+          "p": 0.0015199848001519985,
+          "tie": 168,
+          "win": 63
+        }
+      }
+    },
+    "96": {
+      "digest": "712ad5616cf82f1de007b231266f031da41be03bb866a9994cdd1bd1cba4642e",
+      "pvp": {
+        "R": 28526.265625,
+        "acid": [
+          78,
+          36
+        ],
+        "hard": [
+          603,
+          676
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 20.751953125,
+          "lo": 7.4462890625,
+          "loss": 46,
+          "mean": 14.0380859375,
+          "n": 256,
+          "name": "pvp/net_late_minus_early",
+          "p": 9.99990000099999e-06,
+          "tie": 118,
+          "win": 92
+        },
+        "survived": 169,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.0006306966145833333,
+          "lo": 0.000213623046875,
+          "loss": 16,
+          "mean": 0.00042724609375,
+          "n": 256,
+          "name": "pvp/toxic_avoidance",
+          "p": 5.999940000599994e-05,
+          "tie": 182,
+          "win": 58
+        }
+      },
+      "solo": {
+        "R": 31331.94140625,
+        "acid": [
+          82,
+          48
+        ],
+        "hard": [
+          631,
+          750
+        ],
+        "net_late_minus_early": {
+          "flips": 100000,
+          "hi": 26.3671875,
+          "lo": 11.3525390625,
+          "loss": 50,
+          "mean": 18.6767578125,
+          "n": 256,
+          "name": "solo/net_late_minus_early",
+          "p": 9.99990000099999e-06,
+          "tie": 113,
+          "win": 93
+        },
+        "survived": 175,
+        "toxic_avoidance": {
+          "flips": 100000,
+          "hi": 0.0005696614583333333,
+          "lo": 0.00011189778645833334,
+          "loss": 27,
+          "mean": 0.0003458658854166667,
+          "n": 256,
+          "name": "solo/toxic_avoidance",
+          "p": 0.0017999820001799983,
+          "tie": 174,
+          "win": 55
+        }
+      }
+    }
+  }
+}

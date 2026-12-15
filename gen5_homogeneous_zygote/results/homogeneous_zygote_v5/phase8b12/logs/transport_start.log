@@ -1,0 +1,3 @@
+input f501c071f86dc8a11522e3ccba99ffc059837a767b8feb9e0595c294bdfb5ea5 remote /content/tide8b12_f501c071f86dc8
+[bm-cell-a100] gpu-a100-hm-ass1c0-2vngyf1xeupt6 | Hardware: A100 | Shape: High-RAM | Variant: GPU
+parallel launch 1797368078.7791965 654241 654240

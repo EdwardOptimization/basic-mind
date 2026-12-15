@@ -1,0 +1,184 @@
+{
+  "pvp": {
+    "R_from_lives_opening_no_shell": 0.0,
+    "active_steps_per_half": [
+      194909,
+      167050
+    ],
+    "born": 6866,
+    "coexist": 0,
+    "colors": [
+      {
+        "acid": 1,
+        "mean_R": 36876.25274725275,
+        "n": 91,
+        "opened": 549,
+        "ruptures": 64,
+        "shell": 0
+      },
+      {
+        "acid": 2,
+        "mean_R": 31107.147727272728,
+        "n": 88,
+        "opened": 483,
+        "ruptures": 78,
+        "shell": 0
+      },
+      {
+        "acid": 0,
+        "mean_R": 34765.307692307695,
+        "n": 91,
+        "opened": 545,
+        "ruptures": 91,
+        "shell": 1
+      },
+      {
+        "acid": 2,
+        "mean_R": 30945.263736263736,
+        "n": 91,
+        "opened": 493,
+        "ruptures": 84,
+        "shell": 1
+      },
+      {
+        "acid": 0,
+        "mean_R": 35195.31506849315,
+        "n": 73,
+        "opened": 417,
+        "ruptures": 64,
+        "shell": 2
+      },
+      {
+        "acid": 1,
+        "mean_R": 36091.346153846156,
+        "n": 78,
+        "opened": 464,
+        "ruptures": 67,
+        "shell": 2
+      }
+    ],
+    "dead_cells": 2372,
+    "mature_steps": 77763,
+    "phase_total": {
+      "acid": [
+        358,
+        90
+      ],
+      "burst": [
+        0,
+        0
+      ],
+      "hard": [
+        1455,
+        1496
+      ],
+      "soft": [
+        197,
+        130
+      ],
+      "sour": [
+        1489,
+        469
+      ],
+      "sweet": [
+        2472,
+        2321
+      ]
+    },
+    "positive": 298,
+    "profitable_no_shell": 0,
+    "profitable_no_soft": 106,
+    "synthesized_internal": 6866
+  },
+  "solo": {
+    "R_from_lives_opening_no_shell": 0.0,
+    "active_steps_per_half": [
+      195517,
+      171797
+    ],
+    "born": 6931,
+    "coexist": 0,
+    "colors": [
+      {
+        "acid": 1,
+        "mean_R": 34689.6914893617,
+        "n": 94,
+        "opened": 536,
+        "ruptures": 82,
+        "shell": 0
+      },
+      {
+        "acid": 2,
+        "mean_R": 44615.09523809524,
+        "n": 84,
+        "opened": 579,
+        "ruptures": 54,
+        "shell": 0
+      },
+      {
+        "acid": 0,
+        "mean_R": 41948.818181818184,
+        "n": 88,
+        "opened": 567,
+        "ruptures": 71,
+        "shell": 1
+      },
+      {
+        "acid": 2,
+        "mean_R": 42839.333333333336,
+        "n": 81,
+        "opened": 541,
+        "ruptures": 56,
+        "shell": 1
+      },
+      {
+        "acid": 0,
+        "mean_R": 35167.38961038961,
+        "n": 77,
+        "opened": 467,
+        "ruptures": 70,
+        "shell": 2
+      },
+      {
+        "acid": 1,
+        "mean_R": 36813.306818181816,
+        "n": 88,
+        "opened": 515,
+        "ruptures": 55,
+        "shell": 2
+      }
+    ],
+    "dead_cells": 2049,
+    "mature_steps": 80932,
+    "phase_total": {
+      "acid": [
+        302,
+        86
+      ],
+      "burst": [
+        0,
+        0
+      ],
+      "hard": [
+        1585,
+        1620
+      ],
+      "soft": [
+        206,
+        128
+      ],
+      "sour": [
+        1523,
+        488
+      ],
+      "sweet": [
+        2603,
+        2485
+      ]
+    },
+    "positive": 324,
+    "profitable_no_shell": 0,
+    "profitable_no_soft": 107,
+    "synthesized_internal": 6931
+  }
+}

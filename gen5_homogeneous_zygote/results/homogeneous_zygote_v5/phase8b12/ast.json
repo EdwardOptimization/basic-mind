@@ -1,0 +1,50 @@
+{
+  "kernel.hpp": {
+    "branches": 39,
+    "calls": [
+      "Motor",
+      "ab",
+      "accumulate",
+      "attach",
+      "bound",
+      "develop",
+      "divide_cell",
+      "exchange",
+      "hi",
+      "integrate",
+      "lo",
+      "mix",
+      "operator=",
+      "peripheral",
+      "pos",
+      "receptor",
+      "remove_cell",
+      "roll",
+      "root",
+      "send",
+      "sq",
+      "squash",
+      "synchronize",
+      "upkeep"
+    ],
+    "functions": [
+      "accumulate",
+      "attach",
+      "develop",
+      "divide_cell",
+      "exchange",
+      "germ",
+      "integrate",
+      "peripheral",
+      "receptor",
+      "remove_cell",
+      "send",
+      "squash",
+      "synchronize",
+      "tick",
+      "upkeep"
+    ],
+    "nodes": 5098,
+    "violations": []
+  }
+}

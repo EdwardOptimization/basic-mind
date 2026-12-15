@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="862" viewBox="0 0 1320 862" role="img">
+<title>8B-9 决选收益来源与容量对照</title>
+<desc>决选只纳入贫瘠场和两类礁区。按出生、存活与容量分别计量。</desc>
+<rect width="1320" height="862" fill="#f6f8f5"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="40" y="44" text-anchor="start" font-size="15" font-weight="700" fill="#006d6c">V5   /   8B-9     ·     NATURAL-B</text>
+<text x="40" y="90" text-anchor="start" font-size="32" font-weight="700" fill="#162d3b">斑驳光照下的取食、存活与容量扩展</text>
+<text x="1280" y="82" text-anchor="end" font-size="20" font-weight="700" fill="#a33922">Holm 通过 58 / 71</text>
+<rect x="36" y="122" width="599" height="278" fill="white" rx="10"/>
+<rect x="653" y="122" width="631" height="278" fill="white" rx="10"/>
+<text x="59" y="158" text-anchor="start" font-size="20" font-weight="700" fill="#162d3b">高礁在主组决选中的占比</text>
+<text x="60" y="207" text-anchor="start" font-size="16" font-weight="400" fill="#162d3b">世界数</text>
+<rect x="206" y="192" width="305" height="17" fill="#d7e2e0" rx="0"/>
+<rect x="206" y="192" width="133.4375" height="17" fill="#006d6c" rx="0"/>
+<text x="605" y="207" text-anchor="end" font-size="17" font-weight="700" fill="#162d3b">43.8%</text>
+<text x="60" y="263" text-anchor="start" font-size="16" font-weight="400" fill="#162d3b">32 个候选的总 R</text>
+<rect x="206" y="248" width="305" height="17" fill="#d7e2e0" rx="0"/>
+<rect x="206" y="248" width="150.2702016260576" height="17" fill="#006d6c" rx="0"/>
+<text x="605" y="263" text-anchor="end" font-size="17" font-weight="700" fill="#162d3b">49.3%</text>
+<text x="60" y="319" text-anchor="start" font-size="16" font-weight="400" fill="#162d3b">冠军总 R</text>
+<rect x="206" y="304" width="305" height="17" fill="#d7e2e0" rx="0"/>
+<rect x="206" y="304" width="165.02151837980276" height="17" fill="#006d6c" rx="0"/>
+<text x="605" y="319" text-anchor="end" font-size="17" font-weight="700" fill="#162d3b">54.1%</text>
+<text x="59" y="375" text-anchor="start" font-size="14" font-weight="400" fill="#516674">每候选 512 生。灰色表示其余环境的合计。</text>
+<text x="675" y="158" text-anchor="start" font-size="20" font-weight="700" fill="#162d3b">容量 32   ·   每档 256 生的存活比例</text>
+<rect x="742" y="194" width="505" height="1" fill="#d7e2e0" rx="0"/>
+<text x="729" y="200" text-anchor="end" font-size="13" font-weight="400" fill="#516674">100%</text>
+<rect x="742" y="271" width="505" height="1" fill="#d7e2e0" rx="0"/>
+<text x="729" y="277" text-anchor="end" font-size="13" font-weight="400" fill="#516674">50%</text>
+<rect x="742" y="348" width="505" height="1" fill="#d7e2e0" rx="0"/>
+<text x="729" y="354" text-anchor="end" font-size="13" font-weight="400" fill="#516674">0%</text>
+<text x="1080" y="158" text-anchor="start" font-size="14" font-weight="400" fill="#006d6c">● 贫瘠</text>
+<polyline fill="none" stroke-width="3" stroke="#006d6c" points="742.00,194.00 773.56,194.00 805.12,194.00 836.69,194.00 868.25,194.00 899.81,194.00 931.38,194.00 962.94,194.00 994.50,194.00 1026.06,194.00 1057.62,194.00 1089.19,194.00 1120.75,194.00 1152.31,194.00 1183.88,194.00 1215.44,194.60 1247.00,234.91"/>
+<circle cx="742.0" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="773.5625" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="805.125" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="836.6875" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="868.25" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="899.8125" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="931.375" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="962.9375" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="994.5" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1026.0625" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1057.625" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1089.1875" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1120.75" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1152.3125" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1183.875" cy="194.00" r="3.2" fill="#006d6c"/>
+<circle cx="1215.4375" cy="194.60" r="3.2" fill="#006d6c"/>
+<circle cx="1247.0" cy="234.91" r="3.2" fill="#006d6c"/>
+<text x="1160" y="158" text-anchor="start" font-size="14" font-weight="400" fill="#a33922">● 高礁</text>
+<polyline fill="none" stroke-width="3" stroke="#a33922" points="742.00,194.00 773.56,194.00 805.12,194.00 836.69,194.00 868.25,194.00 899.81,194.60 931.38,198.81 962.94,202.42 994.50,206.03 1026.06,209.04 1057.62,216.26 1089.19,217.46 1120.75,219.27 1152.31,222.27 1183.88,224.68 1215.44,231.30 1247.00,237.91"/>
+<circle cx="742.0" cy="194.00" r="3.2" fill="#a33922"/>
+<circle cx="773.5625" cy="194.00" r="3.2" fill="#a33922"/>
+<circle cx="805.125" cy="194.00" r="3.2" fill="#a33922"/>
+<circle cx="836.6875" cy="194.00" r="3.2" fill="#a33922"/>
+<circle cx="868.25" cy="194.00" r="3.2" fill="#a33922"/>
+<circle cx="899.8125" cy="194.60" r="3.2" fill="#a33922"/>
+<circle cx="931.375" cy="198.81" r="3.2" fill="#a33922"/>
+<circle cx="962.9375" cy="202.42" r="3.2" fill="#a33922"/>
+<circle cx="994.5" cy="206.03" r="3.2" fill="#a33922"/>
+<circle cx="1026.0625" cy="209.04" r="3.2" fill="#a33922"/>
+<circle cx="1057.625" cy="216.26" r="3.2" fill="#a33922"/>
+<circle cx="1089.1875" cy="217.46" r="3.2" fill="#a33922"/>
+<circle cx="1120.75" cy="219.27" r="3.2" fill="#a33922"/>
+<circle cx="1152.3125" cy="222.27" r="3.2" fill="#a33922"/>
+<circle cx="1183.875" cy="224.68" r="3.2" fill="#a33922"/>
+<circle cx="1215.4375" cy="231.30" r="3.2" fill="#a33922"/>
+<circle cx="1247.0" cy="237.91" r="3.2" fill="#a33922"/>
+<text x="742.0" y="375" text-anchor="middle" font-size="14" font-weight="400" fill="#516674">0</text>
+<text x="868.25" y="375" text-anchor="middle" font-size="14" font-weight="400" fill="#516674">192</text>
+<text x="994.5" y="375" text-anchor="middle" font-size="14" font-weight="400" fill="#516674">384</text>
+<text x="1120.75" y="375" text-anchor="middle" font-size="14" font-weight="400" fill="#516674">576</text>
+<text x="1247.0" y="375" text-anchor="middle" font-size="14" font-weight="400" fill="#516674">768</text>
+<text x="40" y="447" text-anchor="start" font-size="21" font-weight="700" fill="#162d3b">同一份 DNA 在不同发育上限下的整生表现</text>
+<text x="1280" y="447" text-anchor="end" font-size="15" font-weight="400" fill="#516674">各行 256 个配对世界   ·   R 为每出生平均净盈余</text>
+<rect x="36" y="467" width="1248" height="303" fill="white" rx="10"/>
+<text x="361" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 1</text>
+<text x="521" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 2</text>
+<text x="681" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 4</text>
+<text x="841" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 8</text>
+<text x="1001" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 16</text>
+<text x="1161" y="503" text-anchor="middle" font-size="15" font-weight="400" fill="#516674">上限 32</text>
+<rect x="59" y="515" width="1195" height="1" fill="#d7e2e0" rx="0"/>
+<text x="60" y="549" text-anchor="start" font-size="18" font-weight="700" fill="#162d3b">贫瘠</text>
+<text x="205" y="539" text-anchor="start" font-size="14" font-weight="400" fill="#516674">平均 R</text>
+<text x="205" y="563" text-anchor="start" font-size="13" font-weight="400" fill="#006d6c">活拍胞数</text>
+<text x="361" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="361" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.00</text>
+<text x="521" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="521" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.92</text>
+<text x="681" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="681" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">3.87</text>
+<text x="841" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="841" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">7.73</text>
+<text x="1001" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="1001" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.53</text>
+<text x="1161" y="539" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="1161" y="563" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.53</text>
+<rect x="59" y="578" width="1195" height="1" fill="#d7e2e0" rx="0"/>
+<text x="60" y="612" text-anchor="start" font-size="18" font-weight="700" fill="#162d3b">低复杂</text>
+<text x="205" y="602" text-anchor="start" font-size="14" font-weight="400" fill="#516674">平均 R</text>
+<text x="205" y="626" text-anchor="start" font-size="13" font-weight="400" fill="#006d6c">活拍胞数</text>
+<text x="361" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="361" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.00</text>
+<text x="521" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">247.2</text>
+<text x="521" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.95</text>
+<text x="681" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">527.7</text>
+<text x="681" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">3.91</text>
+<text x="841" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">429.0</text>
+<text x="841" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">7.88</text>
+<text x="1001" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">941.2</text>
+<text x="1001" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.86</text>
+<text x="1161" y="602" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">941.2</text>
+<text x="1161" y="626" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.86</text>
+<rect x="59" y="641" width="1195" height="1" fill="#d7e2e0" rx="0"/>
+<text x="60" y="675" text-anchor="start" font-size="18" font-weight="700" fill="#162d3b">中礁</text>
+<text x="205" y="665" text-anchor="start" font-size="14" font-weight="400" fill="#516674">平均 R</text>
+<text x="205" y="689" text-anchor="start" font-size="13" font-weight="400" fill="#006d6c">活拍胞数</text>
+<text x="361" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">153.2</text>
+<text x="361" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.00</text>
+<text x="521" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">470.3</text>
+<text x="521" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.92</text>
+<text x="681" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">4,452.8</text>
+<text x="681" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">3.87</text>
+<text x="841" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">12,250.6</text>
+<text x="841" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">7.85</text>
+<text x="1001" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">18,134.1</text>
+<text x="1001" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.85</text>
+<text x="1161" y="665" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">18,134.1</text>
+<text x="1161" y="689" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.85</text>
+<rect x="59" y="704" width="1195" height="1" fill="#d7e2e0" rx="0"/>
+<text x="60" y="738" text-anchor="start" font-size="18" font-weight="700" fill="#162d3b">高礁</text>
+<text x="205" y="728" text-anchor="start" font-size="14" font-weight="400" fill="#516674">平均 R</text>
+<text x="205" y="752" text-anchor="start" font-size="13" font-weight="400" fill="#006d6c">活拍胞数</text>
+<text x="361" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">0.0</text>
+<text x="361" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.00</text>
+<text x="521" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">598.0</text>
+<text x="521" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">1.92</text>
+<text x="681" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">4,376.6</text>
+<text x="681" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">3.89</text>
+<text x="841" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">13,146.0</text>
+<text x="841" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">7.86</text>
+<text x="1001" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">13,084.2</text>
+<text x="1001" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.92</text>
+<text x="1161" y="728" text-anchor="middle" font-size="17" font-weight="600" fill="#162d3b">13,084.2</text>
+<text x="1161" y="752" text-anchor="middle" font-size="14" font-weight="400" fill="#006d6c">11.92</text>
+<text x="40" y="808" text-anchor="start" font-size="17" font-weight="600" fill="#162d3b">每场 512 生。主组单机 R 为 16,692.0，四人场为 12,424.7。单锥扫描与三锥覆盖见分项账本。</text>
+<text x="40" y="838" text-anchor="start" font-size="15" font-weight="400" fill="#516674">活拍胞数按全部存活拍加权，不能代替存活率。跨环境规模检验先按每生求活拍均值，再配对计算。</text>
+</g></svg>

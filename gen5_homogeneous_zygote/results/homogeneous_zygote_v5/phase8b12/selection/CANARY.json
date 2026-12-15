@@ -1,0 +1,78 @@
+{
+  "births": 27648,
+  "delta_bytes": 0,
+  "generations": [
+    0,
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224,
+    255
+  ],
+  "observed": {
+    "Natural-B": {
+      "broken_after_open": 1067,
+      "lives": 13824,
+      "max_energy": 193318,
+      "max_shells": 17,
+      "one_or_more_acid": 6074,
+      "positive": 4972,
+      "shell_hist": [
+        6780,
+        1019,
+        458,
+        321,
+        323,
+        418,
+        552,
+        723,
+        745,
+        749,
+        663,
+        489,
+        319,
+        164,
+        63,
+        30,
+        7,
+        1
+      ],
+      "survivors": 7183,
+      "with_division": 13824,
+      "with_eight_terminal_cells": 5264,
+      "with_open_and_division": 7044
+    },
+    "Unicell-Evo": {
+      "broken_after_open": 1777,
+      "lives": 13824,
+      "max_energy": 113082,
+      "max_shells": 11,
+      "one_or_more_acid": 5320,
+      "positive": 204,
+      "shell_hist": [
+        11442,
+        1004,
+        455,
+        229,
+        177,
+        160,
+        127,
+        118,
+        63,
+        34,
+        12,
+        3
+      ],
+      "survivors": 9015,
+      "with_division": 0,
+      "with_eight_terminal_cells": 0,
+      "with_open_and_division": 0
+    }
+  },
+  "site": 4,
+  "steps": 18241805,
+  "worlds": 8
+}

@@ -1,0 +1,171 @@
+{
+  "family": 70,
+  "holm_hits": 7,
+  "science_conjunction": false,
+  "sectors": {
+    "scaling": {
+      "adjacent": {
+        "high": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_16_to_32",
+              "high/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_2_to_4",
+              "high/adjacent_hard_2_to_4"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "4_8": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_4_to_8",
+              "high/adjacent_hard_4_to_8"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_8_to_16",
+              "high/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        },
+        "medium": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_16_to_32",
+              "medium/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_2_to_4",
+              "medium/adjacent_hard_2_to_4"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "4_8": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_4_to_8",
+              "medium/adjacent_hard_4_to_8"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_8_to_16",
+              "medium/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        }
+      },
+      "all": false,
+      "all_adjacent": false,
+      "joint_steps": {
+        "high": [],
+        "medium": []
+      },
+      "slopes": {
+        "all": false,
+        "missing": [
+          "medium/capacity_R",
+          "medium/capacity_shells",
+          "high/capacity_R",
+          "high/capacity_shells"
+        ],
+        "n": 5,
+        "passed": 1
+      }
+    },
+    "senses": {
+      "all": false,
+      "missing": [
+        "solo/R/Sensory-Zero",
+        "solo/R/Sensory-Permuted-Live",
+        "pvp/R/Sensory-Zero",
+        "pvp/R/Sensory-Permuted-Live"
+      ],
+      "n": 7,
+      "passed": 3
+    },
+    "spectrum": {
+      "all": false,
+      "missing": [
+        "solo/R/Monochrome-Equalized",
+        "solo/R/Spectrum-Scrambled",
+        "solo/R/Mid-Life-Spectrum-Cycle",
+        "solo/R/Plasticity-Off",
+        "solo/R/MonoRef",
+        "solo/R/LightRef",
+        "solo/R/ShallowRef",
+        "solo/R/SingleConeRef",
+        "pvp/R/Monochrome-Equalized",
+        "pvp/R/Spectrum-Scrambled",
+        "pvp/R/Mid-Life-Spectrum-Cycle",
+        "pvp/R/Plasticity-Off",
+        "pvp/R/MonoRef",
+        "pvp/R/LightRef",
+        "pvp/R/ShallowRef",
+        "pvp/R/SingleConeRef"
+      ],
+      "n": 16,
+      "passed": 0
+    },
+    "tissue": {
+      "all": false,
+      "missing": [
+        "solo/R/Unicellular-Clamp",
+        "solo/R/Unicell-Evo",
+        "solo/R/NoSynapse-Clamp",
+        "solo/R/NoSynapse-Birth",
+        "solo/R/NoDiff-Clamp",
+        "pvp/R/Unicellular-Clamp",
+        "pvp/R/Unicell-Evo",
+        "pvp/R/NoSynapse-Clamp",
+        "pvp/R/NoSynapse-Birth",
+        "pvp/R/NoDiff-Clamp"
+      ],
+      "n": 10,
+      "passed": 0
+    }
+  }
+}

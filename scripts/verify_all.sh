@@ -46,7 +46,7 @@ echo "=================================================================="
 )
 
 echo "=================================================================="
-echo "[5/24] Verifying Gen 5: gen5_homogeneous_zygote (V5 Phase 8B: 16-Byte Homogeneous Single-Zygote Universal Socket & Honest Falsification)"
+echo "[5/24] Verifying Gen 5: gen5_homogeneous_zygote (V5 Phase 8B -> 8B-12: Pure Homogeneous Single-Zygote Universal Socket & 2D Continuous Physical Foundation Positive Graduation 61/71 Holm)"
 echo "=================================================================="
 (
   cd "$ROOT_DIR/gen5_homogeneous_zygote"

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="462" viewBox="0 0 1440 462" role="img">
+<title>容量放宽后，组织扩张，全寿命存活率下滑</title>
+<rect width="1440" height="462" fill="#f3f5f7"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#17344a">
+<text x="18" y="36" text-anchor="start" fill="#17344a" font-size="24">8B-5    容量放宽后组织扩张，四个面板的平均净繁殖盈余始终为零</text>
+<text x="18" y="66" text-anchor="start" fill="#17344a" font-size="16">同一份 80 B 代表 DNA，从单卵重新生长。每档 256 个配对世界。</text>
+<text x="760" y="66" text-anchor="start" fill="#136a77" font-size="16">柱    活拍平均细胞数（左轴）</text>
+<text x="1090" y="66" text-anchor="start" fill="#ae4217" font-size="16">线    768 拍存活率（右轴）</text>
+<rect x="12" y="90" width="345" height="300" rx="9" fill="#fff"/>
+<text x="30" y="117" text-anchor="start" fill="#17344a" font-size="17">贫瘠 · 8 颗软粒</text>
+<path d="M54 329h252" stroke="#dce6e9"/>
+<text x="45" y="334" text-anchor="end" fill="#136a77" font-size="13">0</text>
+<text x="312" y="334" text-anchor="start" fill="#ae4217" font-size="13">0%</text>
+<path d="M54 239h252" stroke="#dce6e9"/>
+<text x="45" y="244" text-anchor="end" fill="#136a77" font-size="13">8</text>
+<text x="312" y="244" text-anchor="start" fill="#ae4217" font-size="13">50%</text>
+<path d="M54 149h252" stroke="#dce6e9"/>
+<text x="45" y="154" text-anchor="end" fill="#136a77" font-size="13">16</text>
+<text x="312" y="154" text-anchor="start" fill="#ae4217" font-size="13">100%</text>
+<rect x="61" y="317.75" width="28" height="11.25" fill="#77b7bb" rx="2"/>
+<text x="75" y="351" text-anchor="middle" fill="#17344a" font-size="14">1</text>
+<text x="75" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.0</text>
+<rect x="103" y="308.70" width="28" height="20.30" fill="#77b7bb" rx="2"/>
+<text x="117" y="351" text-anchor="middle" fill="#17344a" font-size="14">2</text>
+<text x="117" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.8</text>
+<rect x="145" y="291.86" width="28" height="37.14" fill="#77b7bb" rx="2"/>
+<text x="159" y="351" text-anchor="middle" fill="#17344a" font-size="14">4</text>
+<text x="159" y="375" text-anchor="middle" fill="#136a77" font-size="13">3.3</text>
+<rect x="187" y="264.02" width="28" height="64.98" fill="#77b7bb" rx="2"/>
+<text x="201" y="351" text-anchor="middle" fill="#17344a" font-size="14">8</text>
+<text x="201" y="375" text-anchor="middle" fill="#136a77" font-size="13">5.8</text>
+<rect x="229" y="223.28" width="28" height="105.72" fill="#77b7bb" rx="2"/>
+<text x="243" y="351" text-anchor="middle" fill="#17344a" font-size="14">16</text>
+<text x="243" y="375" text-anchor="middle" fill="#136a77" font-size="13">9.4</text>
+<rect x="271" y="179.19" width="28" height="149.81" fill="#77b7bb" rx="2"/>
+<text x="285" y="351" text-anchor="middle" fill="#17344a" font-size="14">32</text>
+<text x="285" y="375" text-anchor="middle" fill="#136a77" font-size="13">13.3</text>
+<polyline stroke="#ae4217" stroke-width="2.6" fill="none" points="75,149.00 117,149.00 159,156.73 201,324.08 243,325.48 285,325.48"/>
+<circle cx="75" cy="149.00" r="4" fill="#ae4217"/>
+<circle cx="117" cy="149.00" r="4" fill="#ae4217"/>
+<circle cx="159" cy="156.73" r="4" fill="#ae4217"/>
+<circle cx="201" cy="324.08" r="4" fill="#ae4217"/>
+<circle cx="243" cy="325.48" r="4" fill="#ae4217"/>
+<circle cx="285" cy="325.48" r="4" fill="#ae4217"/>
+<rect x="369" y="90" width="345" height="300" rx="9" fill="#fff"/>
+<text x="387" y="117" text-anchor="start" fill="#17344a" font-size="17">低 · 40 颗软粒</text>
+<path d="M411 329h252" stroke="#dce6e9"/>
+<text x="402" y="334" text-anchor="end" fill="#136a77" font-size="13">0</text>
+<text x="669" y="334" text-anchor="start" fill="#ae4217" font-size="13">0%</text>
+<path d="M411 239h252" stroke="#dce6e9"/>
+<text x="402" y="244" text-anchor="end" fill="#136a77" font-size="13">8</text>
+<text x="669" y="244" text-anchor="start" fill="#ae4217" font-size="13">50%</text>
+<path d="M411 149h252" stroke="#dce6e9"/>
+<text x="402" y="154" text-anchor="end" fill="#136a77" font-size="13">16</text>
+<text x="669" y="154" text-anchor="start" fill="#ae4217" font-size="13">100%</text>
+<rect x="418" y="317.75" width="28" height="11.25" fill="#77b7bb" rx="2"/>
+<text x="432" y="351" text-anchor="middle" fill="#17344a" font-size="14">1</text>
+<text x="432" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.0</text>
+<rect x="460" y="308.80" width="28" height="20.20" fill="#77b7bb" rx="2"/>
+<text x="474" y="351" text-anchor="middle" fill="#17344a" font-size="14">2</text>
+<text x="474" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.8</text>
+<rect x="502" y="292.02" width="28" height="36.98" fill="#77b7bb" rx="2"/>
+<text x="516" y="351" text-anchor="middle" fill="#17344a" font-size="14">4</text>
+<text x="516" y="375" text-anchor="middle" fill="#136a77" font-size="13">3.3</text>
+<rect x="544" y="265.13" width="28" height="63.87" fill="#77b7bb" rx="2"/>
+<text x="558" y="351" text-anchor="middle" fill="#17344a" font-size="14">8</text>
+<text x="558" y="375" text-anchor="middle" fill="#136a77" font-size="13">5.7</text>
+<rect x="586" y="225.00" width="28" height="104.00" fill="#77b7bb" rx="2"/>
+<text x="600" y="351" text-anchor="middle" fill="#17344a" font-size="14">16</text>
+<text x="600" y="375" text-anchor="middle" fill="#136a77" font-size="13">9.2</text>
+<rect x="628" y="179.47" width="28" height="149.53" fill="#77b7bb" rx="2"/>
+<text x="642" y="351" text-anchor="middle" fill="#17344a" font-size="14">32</text>
+<text x="642" y="375" text-anchor="middle" fill="#136a77" font-size="13">13.3</text>
+<polyline stroke="#ae4217" stroke-width="2.6" fill="none" points="432,149.00 474,151.11 516,167.28 558,314.94 600,314.23 642,322.67"/>
+<circle cx="432" cy="149.00" r="4" fill="#ae4217"/>
+<circle cx="474" cy="151.11" r="4" fill="#ae4217"/>
+<circle cx="516" cy="167.28" r="4" fill="#ae4217"/>
+<circle cx="558" cy="314.94" r="4" fill="#ae4217"/>
+<circle cx="600" cy="314.23" r="4" fill="#ae4217"/>
+<circle cx="642" cy="322.67" r="4" fill="#ae4217"/>
+<rect x="726" y="90" width="345" height="300" rx="9" fill="#fff"/>
+<text x="744" y="117" text-anchor="start" fill="#17344a" font-size="17">中 · 12 壳 36 酸</text>
+<path d="M768 329h252" stroke="#dce6e9"/>
+<text x="759" y="334" text-anchor="end" fill="#136a77" font-size="13">0</text>
+<text x="1026" y="334" text-anchor="start" fill="#ae4217" font-size="13">0%</text>
+<path d="M768 239h252" stroke="#dce6e9"/>
+<text x="759" y="244" text-anchor="end" fill="#136a77" font-size="13">8</text>
+<text x="1026" y="244" text-anchor="start" fill="#ae4217" font-size="13">50%</text>
+<path d="M768 149h252" stroke="#dce6e9"/>
+<text x="759" y="154" text-anchor="end" fill="#136a77" font-size="13">16</text>
+<text x="1026" y="154" text-anchor="start" fill="#ae4217" font-size="13">100%</text>
+<rect x="775" y="317.75" width="28" height="11.25" fill="#77b7bb" rx="2"/>
+<text x="789" y="351" text-anchor="middle" fill="#17344a" font-size="14">1</text>
+<text x="789" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.0</text>
+<rect x="817" y="309.92" width="28" height="19.08" fill="#77b7bb" rx="2"/>
+<text x="831" y="351" text-anchor="middle" fill="#17344a" font-size="14">2</text>
+<text x="831" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.7</text>
+<rect x="859" y="301.84" width="28" height="27.16" fill="#77b7bb" rx="2"/>
+<text x="873" y="351" text-anchor="middle" fill="#17344a" font-size="14">4</text>
+<text x="873" y="375" text-anchor="middle" fill="#136a77" font-size="13">2.4</text>
+<rect x="901" y="291.22" width="28" height="37.78" fill="#77b7bb" rx="2"/>
+<text x="915" y="351" text-anchor="middle" fill="#17344a" font-size="14">8</text>
+<text x="915" y="375" text-anchor="middle" fill="#136a77" font-size="13">3.4</text>
+<rect x="943" y="277.02" width="28" height="51.98" fill="#77b7bb" rx="2"/>
+<text x="957" y="351" text-anchor="middle" fill="#17344a" font-size="14">16</text>
+<text x="957" y="375" text-anchor="middle" fill="#136a77" font-size="13">4.6</text>
+<rect x="985" y="263.92" width="28" height="65.08" fill="#77b7bb" rx="2"/>
+<text x="999" y="351" text-anchor="middle" fill="#17344a" font-size="14">32</text>
+<text x="999" y="375" text-anchor="middle" fill="#136a77" font-size="13">5.8</text>
+<polyline stroke="#ae4217" stroke-width="2.6" fill="none" points="789,219.31 831,294.55 873,325.48 915,329.00 957,329.00 999,329.00"/>
+<circle cx="789" cy="219.31" r="4" fill="#ae4217"/>
+<circle cx="831" cy="294.55" r="4" fill="#ae4217"/>
+<circle cx="873" cy="325.48" r="4" fill="#ae4217"/>
+<circle cx="915" cy="329.00" r="4" fill="#ae4217"/>
+<circle cx="957" cy="329.00" r="4" fill="#ae4217"/>
+<circle cx="999" cy="329.00" r="4" fill="#ae4217"/>
+<rect x="1083" y="90" width="345" height="300" rx="9" fill="#fff"/>
+<text x="1101" y="117" text-anchor="start" fill="#17344a" font-size="17">高 · 14 壳 42 酸</text>
+<path d="M1125 329h252" stroke="#dce6e9"/>
+<text x="1116" y="334" text-anchor="end" fill="#136a77" font-size="13">0</text>
+<text x="1383" y="334" text-anchor="start" fill="#ae4217" font-size="13">0%</text>
+<path d="M1125 239h252" stroke="#dce6e9"/>
+<text x="1116" y="244" text-anchor="end" fill="#136a77" font-size="13">8</text>
+<text x="1383" y="244" text-anchor="start" fill="#ae4217" font-size="13">50%</text>
+<path d="M1125 149h252" stroke="#dce6e9"/>
+<text x="1116" y="154" text-anchor="end" fill="#136a77" font-size="13">16</text>
+<text x="1383" y="154" text-anchor="start" fill="#ae4217" font-size="13">100%</text>
+<rect x="1132" y="317.75" width="28" height="11.25" fill="#77b7bb" rx="2"/>
+<text x="1146" y="351" text-anchor="middle" fill="#17344a" font-size="14">1</text>
+<text x="1146" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.0</text>
+<rect x="1174" y="309.96" width="28" height="19.04" fill="#77b7bb" rx="2"/>
+<text x="1188" y="351" text-anchor="middle" fill="#17344a" font-size="14">2</text>
+<text x="1188" y="375" text-anchor="middle" fill="#136a77" font-size="13">1.7</text>
+<rect x="1216" y="300.94" width="28" height="28.06" fill="#77b7bb" rx="2"/>
+<text x="1230" y="351" text-anchor="middle" fill="#17344a" font-size="14">4</text>
+<text x="1230" y="375" text-anchor="middle" fill="#136a77" font-size="13">2.5</text>
+<rect x="1258" y="288.85" width="28" height="40.15" fill="#77b7bb" rx="2"/>
+<text x="1272" y="351" text-anchor="middle" fill="#17344a" font-size="14">8</text>
+<text x="1272" y="375" text-anchor="middle" fill="#136a77" font-size="13">3.6</text>
+<rect x="1300" y="275.21" width="28" height="53.79" fill="#77b7bb" rx="2"/>
+<text x="1314" y="351" text-anchor="middle" fill="#17344a" font-size="14">16</text>
+<text x="1314" y="375" text-anchor="middle" fill="#136a77" font-size="13">4.8</text>
+<rect x="1342" y="266.02" width="28" height="62.98" fill="#77b7bb" rx="2"/>
+<text x="1356" y="351" text-anchor="middle" fill="#17344a" font-size="14">32</text>
+<text x="1356" y="375" text-anchor="middle" fill="#136a77" font-size="13">5.6</text>
+<polyline stroke="#ae4217" stroke-width="2.6" fill="none" points="1146,234.78 1188,302.98 1230,324.78 1272,329.00 1314,329.00 1356,329.00"/>
+<circle cx="1146" cy="234.78" r="4" fill="#ae4217"/>
+<circle cx="1188" cy="302.98" r="4" fill="#ae4217"/>
+<circle cx="1230" cy="324.78" r="4" fill="#ae4217"/>
+<circle cx="1272" cy="329.00" r="4" fill="#ae4217"/>
+<circle cx="1314" cy="329.00" r="4" fill="#ae4217"/>
+<circle cx="1356" cy="329.00" r="4" fill="#ae4217"/>
+<text x="18" y="425" text-anchor="start" fill="#17344a" font-size="16">横轴为允许的细胞数上限，绿色数字为实测活拍平均细胞数。混合场早死更频繁，细胞数差异受发育时长影响。</text>
+</g></svg>

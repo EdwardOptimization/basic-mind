@@ -1,0 +1,12 @@
+from pathlib import Path
+import os,sys,subprocess,hashlib,json
+d=Path('/content/tide8b12_f501c071f86dc8')
+print(d,list(d.iterdir()))
+if not (d/'cloud').exists() and not (d/'launch.log').exists():
+    raw="\ndef islands_8b():\n    import subprocess, os, tarfile\n    from pathlib import Path\n    root=Path('/content/tide8b12_f501c071f86dc8')\n    cmd=['python3','-B','-u','evolve.py','4,5,6,7','cloud','./batch.so']\n    with subprocess.Popen(cmd,cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,\n                          env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1')) as p:\n        for line in p.stdout:print(line,flush=True,end='')\n        assert p.wait()==0\n    import numpy as np, hashlib\n    for file in (root/'cloud').glob('*.npz'):\n        with np.load(file,allow_pickle=False) as data: x=dict(data)\n        fp=hashlib.sha256(x.pop('pop').tobytes()).hexdigest()\n        z=x.pop('totals')\n        assert np.all(z==z.astype(np.int32))\n        np.savez_compressed(file,pop_hash=fp,totals=z.astype(np.int32),**x)\n    print('RESULT8B12')\nislands_8b()\n"
+    for f,h in {'EVAL_PLAN.md': '6988f0200816aacbb34700b71a8d127f3d6772420a04dc64d1d1888579edecb5', 'SELECTION.md': '653fb3da4d4f60c09ed1d5fad08b61ef7284c47839cdcd1bc8c418ab0c6cf8b2', 'base.hpp': 'b35c016154e716e493142a69429078368565023c2bd9702608e9c472b322f347', 'batch.cu': '795643bc4bb592d7a0e68ae56cdccab19456ab282ee4383841ca4c048890132d', 'cpu.cpp': '23dc848909ef853f7ce0bd66ab050900abf973f6a796bcc501ca0a073c7e1d21', 'evolve.py': 'b157a2263615a7a31d1d696c23bb96a4c8c7cfc7675bc0878370b35fd94cc6f0', 'fixtures.json': '6c599cebb3a9dbf199cd97245705380762cfb0738d5330012d313e6d3c14fc6e', 'kernel.hpp': 'e0b2e4d98b3761519835d650a1d562a68a808174a3e707881d4a155755572043', 'match.hpp': '0d0b58947d5692bb7fa57d0dd15c4791b233d3c359cb36304dcb4514626bf6e8', 'probe.py': 'a338c1b896b3983df0919939e3f35c4aebd4ef6a923dd27c0bacda76d5a9df24', 'train_pair.py': '3b1f076ca619d33345280c172c9c00e682e784bb930e72fd8c5603d6164f3a76', 'world2d.hpp': '6746d87714294866f9412136be8635c345f495e29371e9aed80a00e65b774dd8'}.items():
+        if f.endswith(('.py','.cpp','.hpp','.cu')): assert hashlib.sha256((d/f).read_bytes()).hexdigest()==h
+    with open(d/'launch.log','xb') as f:
+        p=subprocess.Popen([sys.executable,'-B','-u','-c',raw],cwd=d,stdout=f,stderr=subprocess.STDOUT,stdin=subprocess.DEVNULL,start_new_session=True)
+    print('independent exec',p.pid)
+else:print('ALREADY ACTIVE')

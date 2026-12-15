@@ -1,0 +1,33 @@
+{
+  "data_bytes": 548915200,
+  "different_bytes": 0,
+  "executions": [
+    {
+      "name": "primary",
+      "pid": 655818,
+      "seconds": 12.35340741602704,
+      "threads": 16,
+      "utc": 1797368719.9270484
+    },
+    {
+      "name": "replay1",
+      "pid": 655880,
+      "seconds": 12.706952310167253,
+      "threads": 16,
+      "utc": 1797368736.373418
+    },
+    {
+      "name": "replay2",
+      "pid": 655980,
+      "seconds": 12.805459673982114,
+      "threads": 16,
+      "utc": 1797368751.538399
+    }
+  ],
+  "ledger": "1c7c6e7c3243dec07b235c078ef88802dd237abd3c4ae83ffa1143c411804455",
+  "lives": 38656,
+  "prefix_pairs": 3584,
+  "ticks": 22358430,
+  "trajectory_sha256": "6553aeee2136cb0109dd4eea5517988eee8990b6d67c17adff83408bcd6dc8be",
+  "zero_drift_relabels": 1024
+}

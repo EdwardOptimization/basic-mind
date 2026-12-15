@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 435" width="1140" height="435" role="img">
+<title>同一份 DNA 的容量曲线</title><desc>三个复杂度分别用独立的纵轴。低中复杂度的配对趋势通过校正，高复杂度未通过。</desc>
+<rect width="1140" height="435" fill="#f5f7f9"/>
+<g font-family="Inter, Noto Sans CJK SC, sans-serif" fill="#183047">
+<text x="25" y="37" font-size="23" text-anchor="start" fill="#183047" font-weight="700">8B-3    同一份 80 字节 DNA 在三类环境中的平均净繁殖盈余</text>
+<text x="25" y="66" font-size="16" text-anchor="start" fill="#183047" font-weight="400">每档 256 个配对世界，单卵重新发育。每幅纵轴从零起，量程不同。</text>
+<rect x="18" y="88" width="360" height="303" fill="#fff" rx="8"/>
+<text x="34" y="118" font-size="17" text-anchor="start" fill="#08796a" font-weight="700">低复杂度 · 软微粒</text>
+<path d="M80 325 h276" stroke="#d6dfe6"/>
+<text x="71" y="329" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">0</text>
+<path d="M80 240 h276" stroke="#d6dfe6"/>
+<text x="71" y="244" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">7,000</text>
+<path d="M80 155 h276" stroke="#d6dfe6"/>
+<text x="71" y="159" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">14,000</text>
+<text x="88" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">1</text>
+<text x="88" y="308" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">461</text>
+<text x="139" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">2</text>
+<text x="139" y="303" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">912</text>
+<text x="190" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">4</text>
+<text x="190" y="296" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">1,484</text>
+<text x="241" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">8</text>
+<text x="241" y="248" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">5,470</text>
+<text x="292" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">16</text>
+<text x="292" y="212" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">8,429</text>
+<text x="343" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">32</text>
+<text x="343" y="161" font-size="13" text-anchor="middle" fill="#08796a" font-weight="600">12,637</text>
+<polyline stroke="#08796a" stroke-width="2.8" fill="none" points="88,319.40 139,313.93 190,306.98 241,258.57 292,222.65 343,171.54"/>
+<circle cx="88" cy="319.40" r="4.2" fill="#08796a"/>
+<circle cx="139" cy="313.93" r="4.2" fill="#08796a"/>
+<circle cx="190" cy="306.98" r="4.2" fill="#08796a"/>
+<circle cx="241" cy="258.57" r="4.2" fill="#08796a"/>
+<circle cx="292" cy="222.65" r="4.2" fill="#08796a"/>
+<circle cx="343" cy="171.54" r="4.2" fill="#08796a"/>
+<text x="34" y="378" font-size="14" text-anchor="start" fill="#183047" font-weight="400">容量上限  N</text>
+<text x="355" y="378" font-size="14" text-anchor="end" fill="#08796a" font-weight="400">趋势 Holm p = 0.00037</text>
+<rect x="390" y="88" width="360" height="303" fill="#fff" rx="8"/>
+<text x="406" y="118" font-size="17" text-anchor="start" fill="#1666a1" font-weight="700">中复杂度 · 混合物质</text>
+<path d="M452 325 h276" stroke="#d6dfe6"/>
+<text x="443" y="329" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">0</text>
+<path d="M452 240 h276" stroke="#d6dfe6"/>
+<text x="443" y="244" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">1,500</text>
+<path d="M452 155 h276" stroke="#d6dfe6"/>
+<text x="443" y="159" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">3,000</text>
+<text x="460" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">1</text>
+<text x="460" y="314" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">0</text>
+<text x="511" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">2</text>
+<text x="511" y="296" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">317</text>
+<text x="562" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">4</text>
+<text x="562" y="277" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">646</text>
+<text x="613" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">8</text>
+<text x="613" y="240" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">1,302</text>
+<text x="664" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">16</text>
+<text x="664" y="230" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">1,476</text>
+<text x="715" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">32</text>
+<text x="715" y="162" font-size="13" text-anchor="middle" fill="#1666a1" font-weight="600">2,678</text>
+<polyline stroke="#1666a1" stroke-width="2.8" fill="none" points="460,325.00 511,307.05 562,288.39 613,251.19 664,241.37 715,173.25"/>
+<circle cx="460" cy="325.00" r="4.2" fill="#1666a1"/>
+<circle cx="511" cy="307.05" r="4.2" fill="#1666a1"/>
+<circle cx="562" cy="288.39" r="4.2" fill="#1666a1"/>
+<circle cx="613" cy="251.19" r="4.2" fill="#1666a1"/>
+<circle cx="664" cy="241.37" r="4.2" fill="#1666a1"/>
+<circle cx="715" cy="173.25" r="4.2" fill="#1666a1"/>
+<text x="406" y="378" font-size="14" text-anchor="start" fill="#183047" font-weight="400">容量上限  N</text>
+<text x="727" y="378" font-size="14" text-anchor="end" fill="#1666a1" font-weight="400">趋势 Holm p = 0.00037</text>
+<rect x="762" y="88" width="360" height="303" fill="#fff" rx="8"/>
+<text x="778" y="118" font-size="17" text-anchor="start" fill="#ad4a1e" font-weight="700">高复杂度 · 遮挡与腐蚀</text>
+<path d="M824 325 h276" stroke="#d6dfe6"/>
+<text x="815" y="329" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">0</text>
+<path d="M824 240 h276" stroke="#d6dfe6"/>
+<text x="815" y="244" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">500</text>
+<path d="M824 155 h276" stroke="#d6dfe6"/>
+<text x="815" y="159" font-size="12" text-anchor="end" fill="#61738a" font-weight="400">1,000</text>
+<text x="832" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">1</text>
+<text x="832" y="279" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">208</text>
+<text x="883" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">2</text>
+<text x="883" y="295" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">112</text>
+<text x="934" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">4</text>
+<text x="934" y="285" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">168</text>
+<text x="985" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">8</text>
+<text x="985" y="207" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">631</text>
+<text x="1036" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">16</text>
+<text x="1036" y="179" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">793</text>
+<text x="1087" y="347" font-size="14" text-anchor="middle" fill="#183047" font-weight="400">32</text>
+<text x="1087" y="229" font-size="13" text-anchor="middle" fill="#ad4a1e" font-weight="600">502</text>
+<polyline stroke="#ad4a1e" stroke-width="2.8" fill="none" points="832,289.66 883,305.98 934,296.45 985,217.80 1036,190.21 1087,239.63"/>
+<circle cx="832" cy="289.66" r="4.2" fill="#ad4a1e"/>
+<circle cx="883" cy="305.98" r="4.2" fill="#ad4a1e"/>
+<circle cx="934" cy="296.45" r="4.2" fill="#ad4a1e"/>
+<circle cx="985" cy="217.80" r="4.2" fill="#ad4a1e"/>
+<circle cx="1036" cy="190.21" r="4.2" fill="#ad4a1e"/>
+<circle cx="1087" cy="239.63" r="4.2" fill="#ad4a1e"/>
+<text x="778" y="378" font-size="14" text-anchor="start" fill="#183047" font-weight="400">容量上限  N</text>
+<text x="1099" y="378" font-size="14" text-anchor="end" fill="#ad4a1e" font-weight="400">趋势 Holm p = 0.22848</text>
+<text x="25" y="420" font-size="15" text-anchor="start" fill="#183047" font-weight="400">点标示所有出生的平均值，死亡计零。每档每个体的有效胞间连线数均为 0。</text>
+</g></svg>

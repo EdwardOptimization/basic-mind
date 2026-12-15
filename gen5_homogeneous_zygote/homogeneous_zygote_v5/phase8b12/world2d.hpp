@@ -1,0 +1,257 @@
+#pragma once
+#include "base.hpp"
+namespace tide {
+// Length unit 1/6400 box. Momentum is measured per tick, mass is one.
+constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, HARD=12000, POISON=12000, BURN=1500;
+enum {SOFT,SHELL,ACID};
+struct Stone {V p; int r;};
+struct Matter {V p; int r,kind,rest,wear,coat,film;int lum;};
+struct Animal {
+    V p,v,force;
+    int e,flow,soft,hard,acid,hits,hurt,motor,rent,cracks,failed,aliveTicks,taste,sour,slips,burn,scald,fast,fresh,speed_only;
+};
+struct Patch {V grad;};
+struct Scene {
+    Stone obs[ROCKS]; Matter m[FOODS]; Animal a[4];
+    U rnd,photons; int n,nr,count,tint[3],mode;
+};
+struct Spec {int seed,mode,salt,clamp;};
+HD bool clear(const Scene &s,V p,int r,int skip){
+    for(int j=0;j<s.nr;j++) if(norm2(s.obs[j].p-p)<sq(r+s.obs[j].r+36))return false;
+    for(int j=0;j<s.n;j++) if(s.a[j].e && norm2(s.a[j].p-p)<sq(r+RAD+225))return false;
+    for(int j=0;j<s.count;j++) if(j!=skip && !s.m[j].rest && norm2(s.m[j].p-p)<sq(s.m[j].r+r+42))return false;
+    return true;
+}
+HD V point(U& r,int margin){
+    int w=BOX-2*margin;
+    int x=margin+roll(r)%w;
+    int y=margin+roll(r)%w;
+    return {x,y};
+}
+HD void grow(Scene& s,int j){
+    Matter& m=s.m[j];
+    for(int l=0;l<16;l++){
+        V v=point(s.rnd,m.r+135);
+        if(clear(s,v,m.r,j)){m.p=v;m.rest=0;m.wear=0;m.coat=0;m.film=3;m.lum=64+mix(s.photons+U(j)*0xb951943u)%193;return;}
+    }
+    m.rest=1;
+}
+// modes 0 sparse, 1 easy, 2 ordinary, 3 complex. Same contact equations.
+HD void create(Scene& s,Spec k,int n){
+    s.photons=mix(U(k.seed)^0x784ef2u);s.rnd=mix(U(k.seed)^0xbb1381U);
+    s.mode=k.mode; s.n=0;s.nr=0;s.count=0;
+    int perm=roll(s.rnd)%6;
+    s.tint[0]=perm/2;s.tint[1]=(perm/2+1+perm%2)%3;s.tint[2]=3-s.tint[0]-s.tint[1];
+    int rocks=k.mode==3?6:(k.mode==2?5:2);
+    for(int i=0;i<rocks;i++){
+        int r=244+roll(s.rnd)%184;
+        V p;
+        do {p=point(s.rnd,500+r);}while(!clear(s,p,r+316,-1));
+        s.obs[s.nr++]={p,r};
+    }
+    for(int i=0;i<n;i++){
+        V p;
+        do{p=point(s.rnd,415);}while(!clear(s,p,286,-1));
+        Animal& a=s.a[s.n++];a=Animal{};a.p=p;a.e=BIRTH;
+    }
+    int micro=k.mode==0?3:9;
+    int complex=k.mode==3?20:(k.mode==2?17:(k.mode==1?1:0));
+    s.count=micro+3*complex;
+    for(int j=0;j<s.count;j++){
+        int kind=j<micro?SOFT:1+(j-micro)%3;
+        s.m[j]={{-4096,-4096},kind==SOFT?(k.mode<2?310:154):119,kind,1,0};
+    }
+    for(int j=0;j<s.count;j++) grow(s,j);
+}
+HD bool shadow(const Scene& s,V p,V d,int rr){
+    for(int j=0;j<s.nr;j++){
+        V o=s.obs[j].p-p;
+        int pr=dot(o,d);
+        L cross=d.x*o.y-d.y*o.x;
+        if(pr>0 && pr<rr && cross*cross<L(rr)*sq(s.obs[j].r))return true;
+    }
+    return false;
+}
+// Cosine apertures on four axes with antipodal pairs. A local isotropic
+// scattering component shares the wavelength, but no material identifier.
+HD void lobes(I *q,V d,int amp,int haze=0){
+    int r=hi(1,norm(d));
+    int a=d.x*amp/r,b=d.y*amp/r;
+    int v[4]={a,(a+b)*181/256,b,(b-a)*181/256};
+    for(int k=0;k<4;k++){q[k]+=pos(v[k])+haze;q[k+4]+=pos(-v[k])+haze;}
+}
+// Symmetric bounded photon-count approximation. Independent 4-bit draws,
+// Var(noise) proportional to flux, with symmetric clipping near zero.
+HD I sample_flux(int a,U bits){
+    int n=ab(a);
+    int d=int(bits&3)-int((bits>>2)&3);
+    return a+bound(d*root(n)/2,n);
+}
+HD void see(const Scene& s,int id,Patch& film,Sense& f){
+    f=Sense{};
+    const Animal &a=s.a[id];
+    V gradient{};
+    for(int j=0;j<s.count;j++){
+        const Matter& m=s.m[j];if(m.rest)continue;
+        V d=m.p-a.p;int rr=norm2(d);
+        int c=(m.kind==SOFT?168000000:68000000)/(174000+rr);
+        gradient=gradient+scale(d,1024*c,174000+rr);
+        int amp=m.kind==SOFT?pos(9000000/(57000+rr)-20):
+           (150000000/(70000+rr))*270000/(270000+rr);
+        if(!amp)continue;
+        bool blocked=shadow(s,a.p,d,rr);
+        if(m.kind==SOFT){
+            if(!blocked)for(int k=0;k<3;k++)lobes(f.x[k],d,amp);
+        }else{
+            amp=amp*m.lum/160;
+            int diffuse=amp*24/(100+rr/1500);
+            if(!blocked||diffuse)lobes(f.x[s.tint[m.kind-1]],d,blocked?0:amp,diffuse);
+        }
+    }
+    film.grad=scale(film.grad+gradient,1,2);
+    for(int j=0;j<s.nr;j++){
+        V d=s.obs[j].p-a.p; int r=s.obs[j].r+RAD;
+        if(norm2(d)<sq(r+430))lobes(f.x[4],d,2*pos(430+r-norm(d)));
+    }
+    // First accumulate eight geometric lobes, then sample two parallel
+    // sub-apertures per lobe. Reverse traversal allows in-place expansion.
+    for(int j=7;j>=0;j--){
+        V dir=unit(j*2);
+        int ex=dir.x>0?BOX-a.p.x:a.p.x,ey=dir.y>0?BOX-a.p.y:a.p.y;
+        int wall=pos(420+RAD-ex)*ab(dir.x)+pos(420+RAD-ey)*ab(dir.y);
+        f.x[3][j]=bound(dot(film.grad,dir)/256,1536);
+        f.x[4][j]=-lo(1536,int(f.x[4][j])+wall/128);
+        f.x[5][j]=-dot(a.v,dir)/32;
+        int light=f.x[0][j]+f.x[1][j]+f.x[2][j];
+        U noise=mix(s.photons+U(8*id+j)*0x71df95abu);
+        for(int k=0;k<4;k++){
+            int val=k<3?lo(1536,(7*f.x[k][j]+4*light)/19):f.x[k][j];
+            f.x[k][2*j]=sample_flux(val,noise);
+            f.x[k][2*j+1]=sample_flux(val,noise>>4);
+            noise>>=8;
+        }
+        for(int k=4;k<6;k++)f.x[k][2*j]=f.x[k][2*j+1]=f.x[k][j];
+    }
+}
+HD void spend(Animal& a,int amount){a.e=pos(a.e-amount);}
+HD void impact(Animal& a,int impulse){
+    int damage=2*sq(pos(impulse-72));
+    a.hits+=impulse>0;a.hurt+=damage;spend(a,damage);
+}
+HD void contact(Animal &a,V n,int penetration,int bounce,int friction){
+    // n is unit outward normal Q10. Inelastic restitution and tangential loss.
+    int w=dot(a.v,n)/1024;
+    V vn=scale(n,w,1024),vt=a.v-vn;
+    int J=pos(-w)*(256+bounce)/256;
+    V df=scale(n,J,1024)-scale(vt,friction,256);
+    a.v=a.v+df; a.force=a.force+df;
+    a.p=a.p+scale(n,penetration+1,1024);
+    impact(a,J);
+}
+HD void solids(Scene& s,Animal& a){
+    if(a.p.x<RAD)contact(a,{1024,0},RAD-a.p.x,64,48);
+    if(a.p.x>BOX-RAD)contact(a,{-1024,0},a.p.x-BOX+RAD,64,48);
+    if(a.p.y<RAD)contact(a,{0,1024},RAD-a.p.y,64,48);
+    if(a.p.y>BOX-RAD)contact(a,{0,-1024},a.p.y-BOX+RAD,64,48);
+    for(int j=0;j<s.nr;j++){
+        V d=a.p-s.obs[j].p;int rr=norm2(d),r=RAD+s.obs[j].r;
+        if(rr<r*r){
+            int l=hi(1,root(rr));
+            contact(a,scale(d,1024,l),r-l,72,76);
+        }
+    }
+}
+HD void eat(Animal& a,Matter& m,V u,U& rng){
+    V d=a.p-m.p;
+    int rr=norm2(d),r=RAD+m.r;
+    if(m.rest || rr>sq(r))return;
+    if(m.kind==SOFT){a.soft++;a.e+=UNIT;}
+    else{
+        int l=hi(root(rr),1); V n=scale(d,1024,l);
+        int compress=pos(-dot(n,u)/1024);
+        int speed=pos(-dot(n,a.v)/1024);
+        V tangent{-n.y,n.x};
+        int slip=ab(dot(tangent,a.v))/1024, shear=ab(dot(tangent,u))/1024;
+        // Contact has a pressure-dependent stick region; only the unbalanced
+        // tangential load and the measured sliding motion dissipate wear.
+        const int cone=compress*43/100+8;
+        int excess=pos(shear-cone),slide=pos(slip-5);
+        contact(a,n,r-l,56,85);
+        int hold=lo(slip,pos(cone-shear)/180);
+        V arrest=scale(tangent,bound(-dot(tangent,a.v)/1024,hold),1024);
+        a.v=a.v+arrest;a.force=a.force+arrest;
+        if(!a.e)return;
+        // Finite dissolving coat. An intact viscous film absorbs the first compressive pulse.
+        bool sample=m.coat==0 && m.film>0 && speed<=56;
+        if(sample){
+            m.coat=16;--m.film;
+            if(m.kind==SHELL){a.e+=380;a.taste++;}
+            else{spend(a,550);a.sour++;}
+            return;
+        }
+        int drag=slide*95+excess*5;
+        if(m.kind!=SHELL){
+            m.wear=pos(m.wear+lo(210,pos(compress-33))-drag/16);
+            if(speed<=56 && m.wear<150)return;
+            a.fast+=speed>56; a.fresh+=speed>56&&m.coat==0&&m.film>0; a.speed_only+=speed>56&&m.wear<150;
+            a.acid++;spend(a,POISON);a.burn+=BURN;
+        }else{
+            a.cracks++;
+            int work=lo(173,pos(compress-184));
+            int loss=drag+excess*excess/160+slide*slide*2;
+            m.wear=pos(m.wear+work-loss);
+            if(drag){a.slips++;a.hurt+=drag/8;spend(a,drag/8);}
+            if(speed>56)a.failed++; // incidence only, not a removal
+            if(!a.e||m.wear<1480)return;
+            a.e+=HARD;a.hard++;
+        }
+    }
+    m.rest=m.kind==SOFT?T+1:1+roll(rng)%32;
+}
+HD void advance(Scene& s,const V *u,const int *rent){
+    s.photons+=0x9e3779b9U;int prev[4];
+    for(int i=0;i<s.n;i++){
+        Animal& a=s.a[i]; prev[i]=a.e;
+        if(!a.e)continue;
+        a.aliveTicks++;
+        int burn=lo(a.burn,100);a.burn-=burn;a.scald+=burn;
+        int mx=norm2(u[i])/41000+sq(norm2(u[i])/1024)/14800;
+        a.rent+=rent[i];a.motor+=mx;
+        spend(a,BASE+mx+rent[i]+burn);
+        if(!a.e)continue;
+        a.force={};
+        a.v=limit(scale(a.v,burn?173:222,256)+scale(u[i],1,58),114);
+        a.p=a.p+a.v;solids(s,a);
+    }
+    for(int i=0;i<s.n;i++)for(int j=0;j<i;j++){
+        Animal &a=s.a[i],&b=s.a[j];
+        V d=a.p-b.p; int rr=norm2(d);
+        if(!a.e || !b.e || rr>=sq(2*RAD))continue;
+        int l=hi(root(rr),1);V n=rr?scale(d,1024,l):V{1024,0};
+        int J=pos(-dot(a.v-b.v,n)/1024)*5/8;
+        V dp=scale(n,RAD-l/2+1,1024),dv=scale(n,J,1024);
+        a.p=a.p+dp;b.p=b.p-dp;a.v=a.v+dv;b.v=b.v-dv;
+        a.force=a.force+dv;b.force=b.force-dv;
+        impact(a,J);impact(b,J);solids(s,a);solids(s,b);
+    }
+    int first=roll(s.rnd)%s.n;
+    for(int j=0;j<s.count;j++){
+        Matter &m=s.m[j];
+        if(m.rest){if(!--m.rest)grow(s,j);continue;}
+        // Independent geometric residence times for all organically bound
+        // cysts. Same flow and detachment law across all three wavelengths.
+        // Uniform replacement uses the same clearance test as settlement.
+        if(m.kind!=SOFT && (mix(s.photons+U(j)*0xe8e8b13u)&65535u)<1260u){
+            grow(s,j);
+            continue;
+        }
+        m.coat=pos(m.coat-1);m.wear=pos(m.wear-35-m.wear/48);
+        for(int k=0;k<s.n;k++){
+            int i=(first+k)%s.n;
+            if(s.a[i].e)eat(s.a[i],m,u[i],s.rnd);
+        }
+
+    }
+    for(int i=0;i<s.n;i++) s.a[i].flow=s.a[i].e-prev[i];
+}
+}

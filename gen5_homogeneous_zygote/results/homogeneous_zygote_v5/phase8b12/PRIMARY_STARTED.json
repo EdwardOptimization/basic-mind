@@ -1,0 +1,33 @@
+{
+  "files": {
+    "homogeneous_zygote_v5/phase8b12/base.hpp": "b35c016154e716e493142a69429078368565023c2bd9702608e9c472b322f347",
+    "homogeneous_zygote_v5/phase8b12/baseline.hpp": "6e1f2ac2383d50c8b8dfe4f6750dd31175d7998dcad63a1449c87be54e2f69dd",
+    "homogeneous_zygote_v5/phase8b12/batch.cu": "795643bc4bb592d7a0e68ae56cdccab19456ab282ee4383841ca4c048890132d",
+    "homogeneous_zygote_v5/phase8b12/cpu.cpp": "23dc848909ef853f7ce0bd66ab050900abf973f6a796bcc501ca0a073c7e1d21",
+    "homogeneous_zygote_v5/phase8b12/evolve.py": "b157a2263615a7a31d1d696c23bb96a4c8c7cfc7675bc0878370b35fd94cc6f0",
+    "homogeneous_zygote_v5/phase8b12/fixtures.py": "a69af92a55dddf13452dcffbdd72f0f47be971e09e53028cc34b7254387639d9",
+    "homogeneous_zygote_v5/phase8b12/gate.py": "fbe954c436531d13bf32f17df15fe7beea141bb0b29da919a4c0740eab9913ec",
+    "homogeneous_zygote_v5/phase8b12/graduation.py": "0b670398080ceb42ff1b5ee9a68d4958f7015f49308c68900472ce3c752d8a01",
+    "homogeneous_zygote_v5/phase8b12/kernel.hpp": "e0b2e4d98b3761519835d650a1d562a68a808174a3e707881d4a155755572043",
+    "homogeneous_zygote_v5/phase8b12/match.hpp": "0d0b58947d5692bb7fa57d0dd15c4791b233d3c359cb36304dcb4514626bf6e8",
+    "homogeneous_zygote_v5/phase8b12/mature.py": "21595fad2efa75660ea7b7cd740c98e78022edca714f06edbc7fcf64ca208d2d",
+    "homogeneous_zygote_v5/phase8b12/probe.py": "a338c1b896b3983df0919939e3f35c4aebd4ef6a923dd27c0bacda76d5a9df24",
+    "homogeneous_zygote_v5/phase8b12/probes.hpp": "b025fbff88162498de9444aa1e0934e4ecd28cc7bbe583d38f29222356c29207",
+    "homogeneous_zygote_v5/phase8b12/protocol.py": "77325bc0fc7617cdd838fe72106348e83900835b7ecd4c844c32189c2690f2b6",
+    "homogeneous_zygote_v5/phase8b12/sanity.cpp": "15942ae3170b89fc6ad74fa6c43032b98a8334d7f3d3e5c882bd5f0a7590c34a",
+    "homogeneous_zygote_v5/phase8b12/seal.py": "1d3c79d00aca6c631e31e65463ee831bb72d2f317ea96ff54c1c4a47ebb4d3b3",
+    "homogeneous_zygote_v5/phase8b12/start.py": "b203ee6469a58b8f8d289cb8c6b34c8901d1a216dad20beb7dc329b490ebf0ee",
+    "homogeneous_zygote_v5/phase8b12/stats.py": "b01ab7cc69306c1a1ec1b349e958d6ae491ffbcb41524325897f66d6d14fb347",
+    "homogeneous_zygote_v5/phase8b12/train_pair.py": "3b1f076ca619d33345280c172c9c00e682e784bb930e72fd8c5603d6164f3a76",
+    "homogeneous_zygote_v5/phase8b12/trial.cpp": "b6a5fc51753d59f56aa561a2d85978ff56b804b0c9647c0bbf0879a96fd6c8eb",
+    "homogeneous_zygote_v5/phase8b12/unit.cpp": "7636d4dffcd9d6c58e6d3409d5c74fea9fd3c595778ba130509fbdab20f1cffc",
+    "homogeneous_zygote_v5/phase8b12/world2d.hpp": "6746d87714294866f9412136be8635c345f495e29371e9aed80a00e65b774dd8",
+    "results/homogeneous_zygote_v5/phase8b12/EVAL_PLAN.md": "6988f0200816aacbb34700b71a8d127f3d6772420a04dc64d1d1888579edecb5",
+    "results/homogeneous_zygote_v5/phase8b12/SELECTION.md": "653fb3da4d4f60c09ed1d5fad08b61ef7284c47839cdcd1bc8c418ab0c6cf8b2",
+    "results/homogeneous_zygote_v5/phase8b12/development.npz": "a2bfee164965739013c47535e6f65d637510b7d269f595a8cbcf023bf453346b",
+    "results/homogeneous_zygote_v5/phase8b12/development_tests.json": "874ccb724db2d15b14f4b1a9fe00443a2032718cfb127dc30033d33d3cb2a09c",
+    "results/homogeneous_zygote_v5/phase8b12/fixtures.json": "6c599cebb3a9dbf199cd97245705380762cfb0738d5330012d313e6d3c14fc6e",
+    "results/homogeneous_zygote_v5/phase8b12/upstream.before.json": "261f32ca8e5afb9523dfa01d57c1be80efab5918c97e1c478204de368d40941b"
+  },
+  "utc": 1797368048.2404377
+}

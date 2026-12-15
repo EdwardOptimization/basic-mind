@@ -1,0 +1,168 @@
+{
+  "family": 71,
+  "holm_hits": 24,
+  "science_conjunction": false,
+  "sectors": {
+    "adaptation": {
+      "all": false,
+      "missing": [
+        "solo/net_late_minus_early",
+        "solo/toxic_avoidance",
+        "pvp/net_late_minus_early",
+        "pvp/toxic_avoidance"
+      ],
+      "n": 4,
+      "passed": 0
+    },
+    "scaling": {
+      "adjacent": {
+        "high": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_16_to_32",
+              "high/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_2_to_4",
+              "high/adjacent_hard_2_to_4"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "4_8": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_4_to_8",
+              "high/adjacent_hard_4_to_8"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_8_to_16",
+              "high/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        },
+        "medium": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_16_to_32",
+              "medium/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_2_to_4",
+              "medium/adjacent_hard_2_to_4"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "4_8": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_4_to_8",
+              "medium/adjacent_hard_4_to_8"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_8_to_16",
+              "medium/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        }
+      },
+      "all": false,
+      "all_adjacent": false,
+      "joint_steps": {
+        "high": [],
+        "medium": []
+      },
+      "slopes": {
+        "all": false,
+        "missing": [
+          "medium/capacity_R",
+          "high/capacity_R",
+          "development/high_minus_sparse",
+          "development/high_minus_sparse_768"
+        ],
+        "n": 6,
+        "passed": 2
+      }
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "n": 7,
+      "passed": 7
+    },
+    "spectrum": {
+      "all": false,
+      "missing": [
+        "solo/R/Plasticity-Off",
+        "solo/R/SingleConeRef",
+        "pvp/R/Mid-Life-Spectrum-Cycle",
+        "pvp/R/Plasticity-Off",
+        "pvp/R/SingleConeRef"
+      ],
+      "n": 16,
+      "passed": 11
+    },
+    "tissue": {
+      "all": false,
+      "missing": [
+        "solo/R/Unicellular-Clamp",
+        "solo/R/Unicell-Evo",
+        "solo/R/NoSynapse-Clamp",
+        "solo/R/NoSynapse-Birth",
+        "solo/R/NoDiff-Clamp",
+        "solo/R/StopRate-Clamp",
+        "pvp/R/Unicellular-Clamp",
+        "pvp/R/Unicell-Evo",
+        "pvp/R/NoSynapse-Clamp",
+        "pvp/R/NoSynapse-Birth",
+        "pvp/R/NoDiff-Clamp",
+        "pvp/R/StopRate-Clamp"
+      ],
+      "n": 12,
+      "passed": 0
+    }
+  }
+}

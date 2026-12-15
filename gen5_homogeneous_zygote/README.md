@@ -1,4 +1,4 @@
-# `gen5_homogeneous_zygote`: V5 · Phase 8B & 8B-2 — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–1.08 µs` `p95`), Real-Time 2D Continuous Sensory-Motor Closure & First-Principles Ecological Shortcut Diagnostics
+# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–1.55 µs` `p95`), 11-Round First-Principles Ecological Physics Calibration & Full 5-Sector 2D Continuous Foundation Positive Graduation (`science_conjunction = true`, `61/71` Holm)
 
 > **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
 
@@ -64,7 +64,39 @@ Removing `Phase 8B`'s artificial 24-tick teleport resets and moving entirely int
 
 ---
 
-## 5. One-Command Verification
+## 5. `Phase 8B-3 → 8B-12`: 10-Round Open-Sourced First-Principles Ecological Physics Calibration & Full 5-Sector Positive Graduation (`science_conjunction = true`, `61/71` Holm)
+
+Following the project's strict scientific honesty rule (**zero artificial game rules, zero hidden failed rounds**), every intermediate diagnostic round from `8B-3` through `8B-11` is archived alongside its Holm statistical ledger and overview SVG:
+
+| Round | Holm Hits | Key Breakthrough & Exact Physical / Architectural Confound Isolated | Handoff & Ledger |
+| :--- | :---: | :--- | :--- |
+| **`8B-3`** | `21/37` | **First spontaneous multicellular profit** (`9.40× / 2.74×` over `Unicell-Evo`); exposed `170/174` soft-crumb grazing shortcut & `0` internal synapses | [V5_PHASE8B3_HANDOFF.md](docs/V5_PHASE8B3_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b3/overview.svg) |
+| **`8B-4`** | `17/42` | `32/32` winners cracked hard shells (`81,920` blind double-shell `= 0`); exposed `+51,000` single-shell jackpot lottery & `/8192` integer plasticity truncation | [V5_PHASE8B4_HANDOFF.md](docs/V5_PHASE8B4_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b4/overview.svg) |
+| **`8B-5`** | `7/64` | `36/36` one-shot sour reversal unit bench passed; exposed Darwinian cold-start desert (`1/2,048` positive island-gens) from `speed > 35` shell vaporization & basal-BMR negative-RPE poisoning | [V5_PHASE8B5_HANDOFF.md](docs/V5_PHASE8B5_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b5/overview.svg) |
+| **`8B-6`** | `39/68` | Solved cold-start (`2,048/2,048` positive island-gens, `35.7% / 31.1%` capture); exposed `[1,0,0]` zero-overlap laser monochromatic birth-receptor lottery (violating Rushton's Principle of Univariance) | [V5_PHASE8B6_HANDOFF.md](docs/V5_PHASE8B6_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b6/overview.svg) |
+| **`8B-7`** | `7/70` | `6:1:1` broadband cone overlap killed `SingleConeRef` (`252–389` vs `LearnRef 37,033`); exposed `137,360`-cal shallow soft-plankton hijacking (`98.15%` of selection score) & same-tick acid detonation | [V5_PHASE8B7_HANDOFF.md](docs/V5_PHASE8B7_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b7/overview.svg) |
+| **`8B-8`** | `24/71` | Unified reef foraging (`36/36` shell crackers) & `427/427` sour-mucus warning delivery; exposed constant-luminosity fixed-distance `1`-cone contact threshold (violating Mollon's 1989 dappled-illumination principle) | [V5_PHASE8B8_HANDOFF.md](docs/V5_PHASE8B8_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b8/overview.svg) |
+| **`8B-9`** | `58/71` | **Mollon dappled luminosity (`m.lum ∈ [64,256]` + `11:4:4` cones) drove `453/453` (`100%`) winners to assemble all 3 cones via internal synapses** (`105× / 460×` over `NoSynapse`, `toxic_avoidance 2/2` `241→105` / `224→107`); exposed non-Coulomb tangential shear slip | [V5_PHASE8B9_HANDOFF.md](docs/V5_PHASE8B9_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b9/overview.svg) |
+| **`8B-10`** | `60/71` | Cell-local 2-hop electrotonic Ca (`Isolate` `1,536`-tick `0`-byte leak), Coulomb friction cone (`net_late_minus_early` `+14.16 / +16.60`), & `High_768 - Barren_768 = +5.19` cells; exposed unrequested `c.fiber` muscle-ramp age confound | [V5_PHASE8B10_HANDOFF.md](docs/V5_PHASE8B10_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b10/overview.svg) |
+| **`8B-11`** | `57/71` | Removed `c.fiber` (`0/567` overspeed bursts, `senses 7/7 + spectrum 16/16 + tissue 12/12 + scaling 6/6` all green); isolated omnidirectional scalar `tone` acid-force crosstalk (`+44%`) & `c.assimilation` late naive-cell dilution | [V5_PHASE8B11_HANDOFF.md](docs/V5_PHASE8B11_HANDOFF.md) · [overview.svg](results/homogeneous_zygote_v5/phase8b11/overview.svg) |
+| **`8B-12`** | **`61/71` ✅** | **POSITIVE GRADUATION (`science_conjunction = true`)** under byte-identical `stats.py` (`b01ab7cc69306c`) & `graduation.py` (`0b670398080ceb`): pure directional Michaelis-Menten readout (`0` `fiber`, `0` `tone`, `0` `assimilation`) + symmetric natural tidal cyst turnover (`~52` ticks) | **[V5_PHASE8B12_HANDOFF.md](docs/V5_PHASE8B12_HANDOFF.md)** · **[overview.svg](results/homogeneous_zygote_v5/phase8b12/overview.svg)** · **[graduation.json](results/homogeneous_zygote_v5/phase8b12/graduation.json)** |
+
+### `Phase 8B-12` Audited Graduation Summary (`50,331,648` Dual-GPU Births, `38,656` Holdout Focus Lives, `548.9 MB` `0`-Diff `2×` 16-Thread Replays, `1.55 µs` 1-Thread `p95`)
+
+- **All 5 Required Sectors `100%` Passed (`61/71` Holm FWER `0.05`)**:
+  - **`senses` (`7/7`)**: `Natural-B = 39,291.88` (Solo) / `34,096.12` (4P-PVP) vs `Sensory-Zero` (`75.90 / 125.41`) & `Sensory-Permuted-Live` (`36.74 / 77.42`), plus `3/3` moving-source orbit tracking ($p_{\text{Holm}}=7.10\times 10^{-4}$);
+  - **`spectrum` (`16/16`)**: **`53.20% / 52.42%` learning capture** vs `LearnRef` (`73,856 / 65,042`), while `Monochrome-Equalized`, `Spectrum-Scrambled`, `SingleConeRef`, `LightRef`, `ShallowRef`, and `MonoRef` all score **`0.00`** (`Plasticity-Off`: `3.74 / 0.00`);
+  - **`tissue` (`12/12`)**: Defeats matched-budget `Unicell-Evo` (`350.94 / 537.32`) by **`112.0× / 63.5×`**, `NoSynapse-Clamp` (`61.52 / 276.84`) by **`638.7× / 123.2×`**, `NoSynapse-Birth` (`74.54 / 165.25`), `NoDiff-Clamp` (`10,890.37 / 8,967.80`), and `StopRate-Clamp` (`2,657.51 / 2,251.69`); **`622/622` (`100%`) profitable lives assemble all 3 cones with internal 3-cone pathways reaching the motor endplate**;
+  - **`adaptation` (`4/4`, all $p_{\text{Holm}}=7.10\times 10^{-4}$)**: Survivors crack **more shells** in the second half (`1,532 → 1,617` [`+85`] Solo; `1,373 → 1,487` [`+114`] 4P-PVP) while rupturing **`61%–65%` fewer acid cysts** (`185 → 72` [`-113`] Solo; `196 → 68` [`-128`] 4P-PVP; `0/836` overspeed ruptures; net gain `+12.08 / +14.77` cal/tick);
+  - **`scaling` (`6/6` slopes & habitat differences + `3/5` joint `(R, hard)` steps `1→2`, `2→4`, `4→8` in both Medium & High)**: High-reef frozen-DNA scaling climbs **`42.2 → 2,476.9 → 16,941.9 → 37,121.1 → 43,439.5`** (`16 → 32` steady at `43,439.5` with `0` collapse), and full 768-tick cell count exceeds Barren desert by **`+5.305` cells** ($p_{\text{Holm}}=7.10\times 10^{-4}$).
+- **Explicit Scientific Non-Claims & Boundaries Carried into `Phase 8C`**:
+  1. **Natural Tidal Cyst Turnover Dependency**: Both shells and acids undergo identical wavelength-blind geometric detachment (`~52`-tick mean residence); turning detachment off in dev counterfactuals flips late-vs-early net gain negative (`-30.64 / -28.44`) as static depleted patches accumulate unharvested acid cysts ([development_sensitivity.json](results/homogeneous_zygote_v5/phase8b12/development_sensitivity.json)).
+  2. **`16`-Cell Structural Plateau**: Under `24` peripheral sensory sub-apertures and `1` motor endplate (`FAN = 16`), adult homeostatic growth naturally stops at `<= 16` cells (`16` and `32` capacity rows are bit-identical), motivating multi-fiber peripheral innervation & multi-tier ecological complexity for `N = 1 → 256` scaling in `Phase 8C`.
+  3. **Synaptic-Weight vs. Gating-Rate Memory**: Mature single-step gating half-life quantiles (`P10/P50/P90 ≈ 0.135` ticks) do not form a slow-gate bimodal population; long-horizon spectral valence memory is carried primarily by plastic synaptic weights (`e.w`, `e.mu`).
+
+---
+
+## 6. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

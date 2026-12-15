@@ -444,6 +444,162 @@ def check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit() -> dict:
     }
 
 
+def check_7_phase8b12_2d_foundation_positive_graduation() -> dict:
+    src12 = ROOT / "homogeneous_zygote_v5" / "phase8b12"
+    res12 = ROOT / "results" / "homogeneous_zygote_v5" / "phase8b12"
+
+    # 1. Zero external imports, honest intermediate progression docs (8B-3..8B-12), & FROZEN.json SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    py_files = sorted(src12.rglob("*.py"))
+    for pf in py_files:
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    for k in range(3, 13):
+        doc_k = ROOT / "docs" / f"V5_PHASE8B{k}_HANDOFF.md"
+        assert doc_k.is_file() and doc_k.stat().st_size > 2000, f"Missing intermediate doc: {doc_k}"
+        if k < 12:
+            rdir_k = ROOT / "results" / "homogeneous_zygote_v5" / f"phase8b{k}"
+            assert (rdir_k / "holm.csv").is_file() and (rdir_k / "overview.svg").is_file()
+
+    # Byte-identical 71-test statistical & graduation criteria across 8B-9..8B-12
+    assert sha256_file(src12 / "stats.py").startswith("b01ab7cc69306c")
+    assert sha256_file(src12 / "graduation.py").startswith("0b670398080ceb")
+
+    # Verify absence of age/activity muscle maturation (c.fiber) and scalar cross-color tone pump
+    kernel_src = (src12 / "kernel.hpp").read_text(encoding="utf-8")
+    assert "fiber" not in kernel_src and "tone" not in kernel_src and "assimilation" not in kernel_src
+
+    frozen = json.loads((res12 / "FROZEN.json").read_text(encoding="utf-8"))
+    holdout_started = json.loads((res12 / "HOLDOUT_STARTED.json").read_text(encoding="utf-8"))
+    assert holdout_started["frozen"] == sha256_file(res12 / "FROZEN.json")
+
+    pinned_checked = 0
+    for rel_key, expected_sha in frozen["sha256"].items():
+        if rel_key.endswith(("upstream.before.json", ".npy", ".npz")):
+            continue
+        target = ROOT / rel_key
+        assert target.is_file(), f"Missing phase8b12 pinned file: {rel_key}"
+        assert sha256_file(target) == expected_sha, f"SHA-256 mismatch on {rel_key}"
+        pinned_checked += 1
+    assert pinned_checked == 47
+
+    dna_b = res12 / "selection" / "DNA_B.bin"
+    dna_u = res12 / "selection" / "DNA_Unicell.bin"
+    assert dna_b.stat().st_size == 80 and dna_u.stat().st_size == 80
+    assert sha256_file(dna_b) == "c883563d147fc59d1f5819033a457ee9e12724aa64845ebb9cfda5a29d52f19a"
+    assert sha256_file(dna_u) == "08d4e50f351cf73be42d35dd45bc528c81b7739f5e5727f3cf4ef2af1ba2304a"
+
+    # 2. Dual-GPU overlap & 50,331,648-birth provenance check
+    loc_rec = json.loads((res12 / "selection" / "local" / "receipt.json").read_text(encoding="utf-8"))
+    cld_rec = json.loads((res12 / "selection" / "cloud" / "receipt.json").read_text(encoding="utf-8"))
+    assert loc_rec["sites"] == [0, 1, 2, 3, 4] and cld_rec["sites"] == [4, 5, 6, 7]
+    assert loc_rec["probe"]["pool_sha256"] == cld_rec["probe"]["pool_sha256"]
+    overlap_s = min(loc_rec["utc_end"], cld_rec["utc_end"]) - max(loc_rec["utc_start"], cld_rec["utc_start"])
+    assert overlap_s > 300.0
+    genomes_meta = json.loads((res12 / "selection" / "GENOMES.json").read_text(encoding="utf-8"))
+    assert genomes_meta["selection_births"] == 50_331_648
+    assert genomes_meta["winners"]["DNA_B.bin"]["sum_R"] == 16_626_087
+    assert genomes_meta["winners"]["DNA_Unicell.bin"]["sum_R"] == 380_711
+
+    # 3. Live C++17 compilation & execution of phase8b12 unit.cpp (Isolate 1,536-tick 0-byte leak, 36/36 sour reversal) & latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_8b12_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        unit_bin = tmp_dir / "unit8b12"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                "-Wno-unused-variable",
+                "-I",
+                str(src12),
+                str(src12 / "unit.cpp"),
+                "-o",
+                str(unit_bin),
+            ],
+            check=True,
+        )
+        unit_json = json.loads(subprocess.check_output([str(unit_bin)], text=True).strip())
+        assert unit_json["isolation"] == 1536 and unit_json["flips"] == 36
+        assert unit_json["main"] > 10_000.0 and max(unit_json["single"], unit_json["isolate"], unit_json["fixed"]) < 500.0
+
+        lat_bin = tmp_dir / "lat8b12"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                "-Wno-misleading-indentation",
+                "-Wno-unused-parameter",
+                "-I",
+                str(src12),
+                str(src12 / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            check=True,
+        )
+        lat_lines = subprocess.check_output([str(lat_bin), str(dna_b)], text=True).strip().splitlines()
+        assert len(lat_lines) == 2
+        p95_ns = [int(ln.split()[4]) for ln in lat_lines]
+        assert all(ns < 1_500_000 for ns in p95_ns), f"Latency gate exceeded: {p95_ns}"
+
+    # 4. Verify positive graduation conjunction (science_conjunction == True, 61/71 Holm, all 5 sectors 100%) & 3x 16-thread replay parity
+    grad = json.loads((res12 / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction"] is True
+    assert grad["family"] == 71 and grad["holm_hits"] == 61
+    assert grad["sectors"]["senses"]["all"] is True and grad["sectors"]["senses"]["passed"] == 7
+    assert grad["sectors"]["spectrum"]["all"] is True and grad["sectors"]["spectrum"]["passed"] == 16
+    assert grad["sectors"]["tissue"]["all"] is True and grad["sectors"]["tissue"]["passed"] == 12
+    assert grad["sectors"]["adaptation"]["all"] is True and grad["sectors"]["adaptation"]["passed"] == 4
+    assert grad["sectors"]["scaling"]["all"] is True and grad["sectors"]["scaling"]["slopes"]["passed"] == 6
+    assert grad["sectors"]["scaling"]["joint_steps"]["medium"] == ["1_2", "2_4", "4_8"]
+    assert grad["sectors"]["scaling"]["joint_steps"]["high"] == ["1_2", "2_4", "4_8"]
+
+    with (res12 / "holm.csv").open(encoding="utf-8") as f:
+        holm_rows = list(csv.DictReader(f))
+    assert len(holm_rows) == 71
+    assert sum(r["pass"] == "True" for r in holm_rows) == 61
+
+    rep_aud = json.loads((res12 / "replay_audit.json").read_text(encoding="utf-8"))
+    assert rep_aud["different_bytes"] == 0 and rep_aud["data_bytes"] == 548_915_200 and rep_aud["lives"] == 38_656
+    recs = [json.loads((res12 / f"{k}.json").read_text(encoding="utf-8")) for k in ("primary", "replay1", "replay2")]
+    assert len({r["pid"] for r in recs}) == 3
+    assert all(r["tape"] == rep_aud["ledger"] for r in recs)
+    assert all(r["trajectory_sha256"] == rep_aud["trajectory_sha256"] for r in recs)
+
+    return {
+        "pinned_verified": pinned_checked,
+        "selection_births": 50_331_648,
+        "science_conjunction": True,
+        "holm_passed": "61/71 (senses 7/7, spectrum 16/16, tissue 12/12, adaptation 4/4, scaling 6/6 + 3 joint steps)",
+        "p95_ns": p95_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -451,7 +607,16 @@ def main() -> None:
     c4 = check_4_shard_free_audit_pytests()
     c5 = check_5_honest_falsification_and_replay_ledger()
     c6 = check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
-    summary = {"pins": c1, "pedigree": c2, "live_cpp_mujoco": c3, "pytests": c4, "ledger": c5, "phase8b2": c6}
+    c7 = check_7_phase8b12_2d_foundation_positive_graduation()
+    summary = {
+        "pins": c1,
+        "pedigree": c2,
+        "live_cpp_mujoco": c3,
+        "pytests": c4,
+        "ledger": c5,
+        "phase8b2": c6,
+        "phase8b12_graduation": c7,
+    }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 
 

@@ -41,3 +41,12 @@ def test_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit():
     assert res["selection_births"] == 37_748_736
     assert res["replay_different_bytes"] == 0
     assert max(res["p95_ns"]) < 1_500_000
+
+
+def test_phase8b12_2d_foundation_positive_graduation():
+    res = vr.check_7_phase8b12_2d_foundation_positive_graduation()
+    assert res["science_conjunction"] is True
+    assert res["selection_births"] == 50_331_648
+    assert res["replay_different_bytes"] == 0
+    assert max(res["p95_ns"]) < 1_500_000
+

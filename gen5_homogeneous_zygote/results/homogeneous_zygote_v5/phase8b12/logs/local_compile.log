@@ -1,0 +1,13 @@
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 5080, 16303 MiB, 591.86
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Tue_Dec_16_07:23:41_PM_PST_2025
+Cuda compilation tools, release 13.1, V13.1.115
+Build cuda_13.1.r13.1/compiler.37061995_0
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE' for 'sm_120'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE
+    256 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 163 registers, used 0 barriers, 256 bytes cumulative stack size, 25600 bytes smem
+ptxas info    : Compile time = 434.608 ms

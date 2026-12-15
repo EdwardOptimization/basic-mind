@@ -1,0 +1,4 @@
+{
+  "fixture_bytes": 12533888,
+  "sanitizers": "{\"main\":16480.296875,\"single\":0.000000,\"isolate\":45.468750,\"fixed\":0.000000,\"peak_N\":18,\"hard\":211,\"full_lives\":31,\"maps\":63,\"high_minus_sparse_768\":3.578593,\"high_N\":7.694397,\"barren_N\":4.115804,\"early_N\":9.687500,\"net_late_minus_early\":-2.929688,\"isolation\":1536,\"toxic_avoidance\":-0.000040690,\"opposite_min\":160,\"flips\":36,\"wiring\":768,\"sync\":768,\"coverage\":512,\"sync_means\":[42,-83]}"
+}

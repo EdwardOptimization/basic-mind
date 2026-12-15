@@ -1,0 +1,122 @@
+{
+  "high": {
+    "acid_delta_all": 0.0,
+    "both_contribution": 0.0,
+    "both_positive": 170,
+    "change": 0.0,
+    "entrants": 0,
+    "exits": 0,
+    "hard_delta_all": 0.0,
+    "lost_contribution": -0.0,
+    "new_contribution": 0.0,
+    "positive_part_components": {
+      "acid": 0.0,
+      "burn": 0.0,
+      "film": 0.0,
+      "impact": 0.0,
+      "maintenance_and_synthesis": 0.0,
+      "metabolic": 0.0,
+      "motor": 0.0,
+      "shell": 0.0,
+      "soft": 0.0
+    },
+    "rent_delta_all": 0.0
+  },
+  "medium": {
+    "acid_delta_all": 0.0,
+    "both_contribution": 0.0,
+    "both_positive": 165,
+    "change": 0.0,
+    "entrants": 0,
+    "exits": 0,
+    "hard_delta_all": 0.0,
+    "lost_contribution": -0.0,
+    "new_contribution": 0.0,
+    "positive_part_components": {
+      "acid": 0.0,
+      "burn": 0.0,
+      "film": 0.0,
+      "impact": 0.0,
+      "maintenance_and_synthesis": 0.0,
+      "metabolic": 0.0,
+      "motor": 0.0,
+      "shell": 0.0,
+      "soft": 0.0
+    },
+    "rent_delta_all": 0.0
+  },
+  "pvp": {
+    "acid_by_sour_count": {
+      "counts": [
+        196,
+        68
+      ],
+      "exposure": [
+        1084,
+        440
+      ],
+      "exposure_term": -107.9850385776585,
+      "ratio_term": -20.014961422341493,
+      "ratios": [
+        0.18081180811808117,
+        0.15454545454545454
+      ]
+    },
+    "failed_avoidance": 29,
+    "net_change": 14.7705078125,
+    "shell_by_crack_tick": {
+      "counts": [
+        1373,
+        1487
+      ],
+      "exposure": [
+        23047,
+        24747
+      ],
+      "exposure_term": 101.71270481203479,
+      "ratio_term": 12.28729518796518,
+      "ratios": [
+        0.05957391417538074,
+        0.060088091485836666
+      ]
+    },
+    "survivors": 349
+  },
+  "solo": {
+    "acid_by_sour_count": {
+      "counts": [
+        185,
+        72
+      ],
+      "exposure": [
+        1171,
+        462
+      ],
+      "exposure_term": -111.25230405802566,
+      "ratio_term": -1.7476959419743412,
+      "ratios": [
+        0.15798462852263023,
+        0.15584415584415584
+      ]
+    },
+    "failed_avoidance": 42,
+    "net_change": 12.0849609375,
+    "shell_by_crack_tick": {
+      "counts": [
+        1532,
+        1617
+      ],
+      "exposure": [
+        25124,
+        26297
+      ],
+      "exposure_term": 71.82716243763593,
+      "ratio_term": 13.172837562364064,
+      "ratios": [
+        0.060977551345327174,
+        0.06148990379130699
+      ]
+    },
+    "survivors": 360
+  }
+}

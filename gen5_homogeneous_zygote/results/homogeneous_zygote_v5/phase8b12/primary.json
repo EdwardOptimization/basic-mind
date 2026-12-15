@@ -1,0 +1,16 @@
+{
+  "data_bytes": 548915200,
+  "different_bytes": 0,
+  "jobs": "ccd34597bd315ca428a312d0df1bbd764ed7be1af8b7b242a3046dcfe1dc882e",
+  "lives": 38656,
+  "pid": 655818,
+  "prefix_pairs": 3584,
+  "program": "primary",
+  "seconds": 12.35340741602704,
+  "tape": "1c7c6e7c3243dec07b235c078ef88802dd237abd3c4ae83ffa1143c411804455",
+  "threads": 16,
+  "ticks": 22358430,
+  "trajectory_sha256": "6553aeee2136cb0109dd4eea5517988eee8990b6d67c17adff83408bcd6dc8be",
+  "utc": 1797368719.9270484,
+  "zero_drift_relabels": 1024
+}

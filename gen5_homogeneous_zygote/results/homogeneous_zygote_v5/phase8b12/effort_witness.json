@@ -1,0 +1,1807 @@
+{
+  "columns": [
+    "ticks",
+    "force",
+    "limit_sum",
+    "raw",
+    "first_raw",
+    "first_applied",
+    "shells",
+    "nearest",
+    "shells_empty",
+    "shell_work",
+    "shell_compress",
+    "shell_slide",
+    "shell_full",
+    "shell_potential",
+    "acid_work",
+    "acid_compress",
+    "acid_press",
+    "ruptures",
+    "sweet_force",
+    "sweet_n",
+    "sour_force",
+    "sour_n",
+    "fast",
+    "opened",
+    "detached_hard",
+    "detached_acid",
+    "present_acid",
+    "detached_close_hard",
+    "detached_close_acid",
+    "unrewarded_shell_observations",
+    "unrewarded_shell_input_norm",
+    "unrewarded_shell_applied",
+    "unrewarded_shell_projected",
+    "unrewarded_shell_frozen",
+    "unrewarded_shell_zero_positive_shell",
+    "unrewarded_shell_zero_negative_acid",
+    "unrewarded_shell_novelty",
+    "rewarded_shell_observations",
+    "rewarded_shell_input_norm",
+    "rewarded_shell_applied",
+    "rewarded_shell_projected",
+    "rewarded_shell_frozen",
+    "rewarded_shell_zero_positive_shell",
+    "rewarded_shell_zero_negative_acid",
+    "rewarded_shell_novelty",
+    "near_acid_observations",
+    "near_acid_input_norm",
+    "near_acid_applied",
+    "near_acid_projected",
+    "near_acid_frozen",
+    "near_acid_zero_positive_shell",
+    "near_acid_zero_negative_acid",
+    "near_acid_novelty"
+  ],
+  "counters_sha256": "40e39d18cc6ade523218c4efed76f99034ed7807744b9002818fff10cac1a1f6",
+  "fields_per_region": [
+    "observations",
+    "input_norm",
+    "applied",
+    "projected",
+    "frozen",
+    "zero_positive_shell",
+    "zero_negative_acid",
+    "novelty"
+  ],
+  "identical_rows": 2048,
+  "ledger_subset_sha256": "1482583dd91f017d6d7a52cd6d2a7e218be59aaa75710132bb947b2441964bf6",
+  "limit": 416,
+  "post_hoc": true,
+  "radius": 265,
+  "results": {
+    "pvp": {
+      "Natural-B": {
+        "all": {
+          "acid_compress": [
+            168470,
+            39207
+          ],
+          "acid_press": [
+            74984,
+            18699
+          ],
+          "acid_work": [
+            613,
+            155
+          ],
+          "detached_acid": [
+            138582,
+            118626
+          ],
+          "detached_close_acid": [
+            239,
+            74
+          ],
+          "detached_close_hard": [
+            709,
+            647
+          ],
+          "detached_hard": [
+            67753,
+            58040
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            38452,
+            0
+          ],
+          "first_raw": [
+            140232,
+            0
+          ],
+          "force": [
+            60678050,
+            47832130
+          ],
+          "limit_sum": [
+            81082144,
+            69492800
+          ],
+          "n": 512,
+          "near_acid_applied": [
+            3971948,
+            1477448
+          ],
+          "near_acid_frozen": [
+            392258,
+            -27011
+          ],
+          "near_acid_input_norm": [
+            120802702,
+            43173363
+          ],
+          "near_acid_novelty": [
+            878904,
+            256840
+          ],
+          "near_acid_observations": [
+            9977,
+            3762
+          ],
+          "near_acid_projected": [
+            -376611,
+            -249324
+          ],
+          "near_acid_zero_negative_acid": [
+            3679079,
+            1366175
+          ],
+          "near_acid_zero_positive_shell": [
+            -704029,
+            -971764
+          ],
+          "nearest": [
+            154077329,
+            132613173
+          ],
+          "opened": [
+            1455,
+            1496
+          ],
+          "present_acid": [
+            7194477,
+            6180785
+          ],
+          "raw": [
+            1294692755,
+            1109112146
+          ],
+          "rewarded_shell_applied": [
+            12744676,
+            12595151
+          ],
+          "rewarded_shell_frozen": [
+            11755261,
+            11932767
+          ],
+          "rewarded_shell_input_norm": [
+            518810635,
+            527107548
+          ],
+          "rewarded_shell_novelty": [
+            229313,
+            76319
+          ],
+          "rewarded_shell_observations": [
+            31750,
+            31092
+          ],
+          "rewarded_shell_projected": [
+            11753122,
+            11927571
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            11958804,
+            11950158
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            5317449,
+            887057
+          ],
+          "ruptures": [
+            358,
+            90
+          ],
+          "shell_compress": [
+            9969258,
+            9836066
+          ],
+          "shell_full": [
+            23600,
+            23439
+          ],
+          "shell_potential": [
+            4259490,
+            4202514
+          ],
+          "shell_slide": [
+            4828,
+            4305
+          ],
+          "shell_work": [
+            25466,
+            25107
+          ],
+          "shells": [
+            3518500,
+            3011060
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            603962,
+            187190
+          ],
+          "sour_n": [
+            1489,
+            469
+          ],
+          "sweet_force": [
+            1003648,
+            946082
+          ],
+          "sweet_n": [
+            2472,
+            2321
+          ],
+          "ticks": [
+            194909,
+            167050
+          ],
+          "unrewarded_shell_applied": [
+            446092,
+            2316
+          ],
+          "unrewarded_shell_frozen": [
+            302256,
+            2296
+          ],
+          "unrewarded_shell_input_norm": [
+            12351953,
+            19789
+          ],
+          "unrewarded_shell_novelty": [
+            3643,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            1158,
+            6
+          ],
+          "unrewarded_shell_projected": [
+            300590,
+            2296
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            428486,
+            2389
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            300619,
+            2296
+          ]
+        },
+        "survived": {
+          "acid_compress": [
+            96356,
+            30638
+          ],
+          "acid_press": [
+            41467,
+            14265
+          ],
+          "acid_work": [
+            349,
+            132
+          ],
+          "detached_acid": [
+            95014,
+            95187
+          ],
+          "detached_close_acid": [
+            177,
+            71
+          ],
+          "detached_close_hard": [
+            581,
+            640
+          ],
+          "detached_hard": [
+            46267,
+            46511
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            23782,
+            0
+          ],
+          "first_raw": [
+            85510,
+            0
+          ],
+          "force": [
+            47040635,
+            45272160
+          ],
+          "limit_sum": [
+            55750656,
+            55750656
+          ],
+          "n": 349,
+          "near_acid_applied": [
+            3004472,
+            1425707
+          ],
+          "near_acid_frozen": [
+            166508,
+            -59982
+          ],
+          "near_acid_input_norm": [
+            92582633,
+            42188385
+          ],
+          "near_acid_novelty": [
+            672615,
+            254244
+          ],
+          "near_acid_observations": [
+            7500,
+            3614
+          ],
+          "near_acid_projected": [
+            -427870,
+            -280591
+          ],
+          "near_acid_zero_negative_acid": [
+            2805440,
+            1314430
+          ],
+          "near_acid_zero_positive_shell": [
+            -778743,
+            -995965
+          ],
+          "nearest": [
+            100033726,
+            100795421
+          ],
+          "opened": [
+            1373,
+            1487
+          ],
+          "present_acid": [
+            4942764,
+            4951281
+          ],
+          "raw": [
+            1102178697,
+            1094554668
+          ],
+          "rewarded_shell_applied": [
+            11471679,
+            12470507
+          ],
+          "rewarded_shell_frozen": [
+            10745346,
+            11829349
+          ],
+          "rewarded_shell_input_norm": [
+            471577826,
+            523692585
+          ],
+          "rewarded_shell_novelty": [
+            170372,
+            60961
+          ],
+          "rewarded_shell_observations": [
+            28267,
+            30726
+          ],
+          "rewarded_shell_projected": [
+            10753836,
+            11825635
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            10905239,
+            11841148
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            4512192,
+            815037
+          ],
+          "ruptures": [
+            196,
+            68
+          ],
+          "shell_compress": [
+            9072667,
+            9729630
+          ],
+          "shell_full": [
+            21676,
+            23255
+          ],
+          "shell_potential": [
+            3882118,
+            4161678
+          ],
+          "shell_slide": [
+            4012,
+            4095
+          ],
+          "shell_work": [
+            23047,
+            24747
+          ],
+          "shells": [
+            2412518,
+            2408919
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            440061,
+            176201
+          ],
+          "sour_n": [
+            1084,
+            440
+          ],
+          "sweet_force": [
+            895874,
+            942252
+          ],
+          "sweet_n": [
+            2201,
+            2311
+          ],
+          "ticks": [
+            134016,
+            134016
+          ],
+          "unrewarded_shell_applied": [
+            329856,
+            2316
+          ],
+          "unrewarded_shell_frozen": [
+            237534,
+            2296
+          ],
+          "unrewarded_shell_input_norm": [
+            9208150,
+            19789
+          ],
+          "unrewarded_shell_novelty": [
+            722,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            823,
+            6
+          ],
+          "unrewarded_shell_projected": [
+            237660,
+            2296
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            319653,
+            2389
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            237492,
+            2296
+          ]
+        }
+      },
+      "Plasticity-Off": {
+        "all": {
+          "acid_compress": [
+            730193,
+            23705
+          ],
+          "acid_press": [
+            337459,
+            10923
+          ],
+          "acid_work": [
+            2282,
+            100
+          ],
+          "detached_acid": [
+            73937,
+            5982
+          ],
+          "detached_close_acid": [
+            174,
+            7
+          ],
+          "detached_close_hard": [
+            301,
+            11
+          ],
+          "detached_hard": [
+            36334,
+            2961
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            38452,
+            0
+          ],
+          "first_raw": [
+            140232,
+            0
+          ],
+          "force": [
+            27869623,
+            828340
+          ],
+          "limit_sum": [
+            43604288,
+            3526016
+          ],
+          "n": 512,
+          "near_acid_applied": [
+            2595417,
+            99972
+          ],
+          "near_acid_frozen": [
+            2337446,
+            74341
+          ],
+          "near_acid_input_norm": [
+            87124268,
+            1652944
+          ],
+          "near_acid_novelty": [
+            0,
+            0
+          ],
+          "near_acid_observations": [
+            7205,
+            376
+          ],
+          "near_acid_projected": [
+            2337446,
+            74341
+          ],
+          "near_acid_zero_negative_acid": [
+            2337446,
+            74341
+          ],
+          "near_acid_zero_positive_shell": [
+            2337446,
+            74341
+          ],
+          "nearest": [
+            79553492,
+            6595701
+          ],
+          "opened": [
+            566,
+            22
+          ],
+          "present_acid": [
+            3836473,
+            309978
+          ],
+          "raw": [
+            581678176,
+            10563087
+          ],
+          "rewarded_shell_applied": [
+            5045667,
+            157507
+          ],
+          "rewarded_shell_frozen": [
+            4693592,
+            154547
+          ],
+          "rewarded_shell_input_norm": [
+            172338843,
+            3554241
+          ],
+          "rewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "rewarded_shell_observations": [
+            13465,
+            391
+          ],
+          "rewarded_shell_projected": [
+            4693592,
+            154547
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            4693592,
+            154547
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            4693592,
+            154547
+          ],
+          "ruptures": [
+            1632,
+            52
+          ],
+          "shell_compress": [
+            4107507,
+            132717
+          ],
+          "shell_full": [
+            9262,
+            308
+          ],
+          "shell_potential": [
+            1736899,
+            56700
+          ],
+          "shell_slide": [
+            2676,
+            56
+          ],
+          "shell_work": [
+            10799,
+            338
+          ],
+          "shells": [
+            1891673,
+            151852
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            693010,
+            22535
+          ],
+          "sour_n": [
+            1721,
+            58
+          ],
+          "sweet_force": [
+            408541,
+            12113
+          ],
+          "sweet_n": [
+            1011,
+            30
+          ],
+          "ticks": [
+            104818,
+            8476
+          ],
+          "unrewarded_shell_applied": [
+            327164,
+            0
+          ],
+          "unrewarded_shell_frozen": [
+            304379,
+            0
+          ],
+          "unrewarded_shell_input_norm": [
+            11510093,
+            0
+          ],
+          "unrewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            837,
+            0
+          ],
+          "unrewarded_shell_projected": [
+            304379,
+            0
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            304379,
+            0
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            304379,
+            0
+          ]
+        },
+        "survived": {
+          "acid_compress": [
+            3298,
+            3549
+          ],
+          "acid_press": [
+            970,
+            1710
+          ],
+          "acid_work": [
+            20,
+            9
+          ],
+          "detached_acid": [
+            520,
+            538
+          ],
+          "detached_close_acid": [
+            2,
+            1
+          ],
+          "detached_close_hard": [
+            4,
+            1
+          ],
+          "detached_hard": [
+            268,
+            274
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            0,
+            0
+          ],
+          "first_raw": [
+            0,
+            0
+          ],
+          "force": [
+            208592,
+            236968
+          ],
+          "limit_sum": [
+            319488,
+            319488
+          ],
+          "n": 2,
+          "near_acid_applied": [
+            15014,
+            12899
+          ],
+          "near_acid_frozen": [
+            5661,
+            12695
+          ],
+          "near_acid_input_norm": [
+            282540,
+            469554
+          ],
+          "near_acid_novelty": [
+            0,
+            0
+          ],
+          "near_acid_observations": [
+            39,
+            32
+          ],
+          "near_acid_projected": [
+            5661,
+            12695
+          ],
+          "near_acid_zero_negative_acid": [
+            5661,
+            12695
+          ],
+          "near_acid_zero_positive_shell": [
+            5661,
+            12695
+          ],
+          "nearest": [
+            581030,
+            479908
+          ],
+          "opened": [
+            7,
+            10
+          ],
+          "present_acid": [
+            28251,
+            28235
+          ],
+          "raw": [
+            4934123,
+            4933032
+          ],
+          "rewarded_shell_applied": [
+            58774,
+            61592
+          ],
+          "rewarded_shell_frozen": [
+            57807,
+            60692
+          ],
+          "rewarded_shell_input_norm": [
+            2113179,
+            1966401
+          ],
+          "rewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "rewarded_shell_observations": [
+            155,
+            151
+          ],
+          "rewarded_shell_projected": [
+            57807,
+            60692
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            57807,
+            60692
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            57807,
+            60692
+          ],
+          "ruptures": [
+            4,
+            8
+          ],
+          "shell_compress": [
+            51040,
+            50189
+          ],
+          "shell_full": [
+            126,
+            121
+          ],
+          "shell_potential": [
+            21798,
+            21269
+          ],
+          "shell_slide": [
+            12,
+            11
+          ],
+          "shell_work": [
+            127,
+            125
+          ],
+          "shells": [
+            13879,
+            13948
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            2402,
+            3643
+          ],
+          "sour_n": [
+            6,
+            9
+          ],
+          "sweet_force": [
+            5307,
+            4083
+          ],
+          "sweet_n": [
+            14,
+            10
+          ],
+          "ticks": [
+            768,
+            768
+          ],
+          "unrewarded_shell_applied": [
+            1647,
+            0
+          ],
+          "unrewarded_shell_frozen": [
+            1646,
+            0
+          ],
+          "unrewarded_shell_input_norm": [
+            71375,
+            0
+          ],
+          "unrewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            4,
+            0
+          ],
+          "unrewarded_shell_projected": [
+            1646,
+            0
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            1646,
+            0
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            1646,
+            0
+          ]
+        }
+      }
+    },
+    "solo": {
+      "Natural-B": {
+        "all": {
+          "acid_compress": [
+            144327,
+            43268
+          ],
+          "acid_press": [
+            64105,
+            18930
+          ],
+          "acid_work": [
+            614,
+            181
+          ],
+          "detached_acid": [
+            138800,
+            122168
+          ],
+          "detached_close_acid": [
+            202,
+            98
+          ],
+          "detached_close_hard": [
+            731,
+            679
+          ],
+          "detached_hard": [
+            69215,
+            60537
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            41886,
+            0
+          ],
+          "first_raw": [
+            148840,
+            0
+          ],
+          "force": [
+            61653613,
+            49756679
+          ],
+          "limit_sum": [
+            81335072,
+            71467552
+          ],
+          "n": 512,
+          "near_acid_applied": [
+            4152867,
+            1518092
+          ],
+          "near_acid_frozen": [
+            331069,
+            18764
+          ],
+          "near_acid_input_norm": [
+            125123786,
+            44773325
+          ],
+          "near_acid_novelty": [
+            923778,
+            273967
+          ],
+          "near_acid_observations": [
+            10650,
+            4073
+          ],
+          "near_acid_projected": [
+            -485179,
+            -217622
+          ],
+          "near_acid_zero_negative_acid": [
+            3914769,
+            1395080
+          ],
+          "near_acid_zero_positive_shell": [
+            -940071,
+            -940081
+          ],
+          "nearest": [
+            153145383,
+            138862829
+          ],
+          "opened": [
+            1585,
+            1620
+          ],
+          "present_acid": [
+            7231375,
+            6361913
+          ],
+          "raw": [
+            1332661330,
+            1157248242
+          ],
+          "rewarded_shell_applied": [
+            13101114,
+            13185657
+          ],
+          "rewarded_shell_frozen": [
+            12325454,
+            12560896
+          ],
+          "rewarded_shell_input_norm": [
+            539774787,
+            552913503
+          ],
+          "rewarded_shell_novelty": [
+            175706,
+            63997
+          ],
+          "rewarded_shell_observations": [
+            32551,
+            32435
+          ],
+          "rewarded_shell_projected": [
+            12326146,
+            12553726
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            12357312,
+            12438716
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            5668434,
+            827692
+          ],
+          "ruptures": [
+            302,
+            86
+          ],
+          "shell_compress": [
+            10404976,
+            10363759
+          ],
+          "shell_full": [
+            25045,
+            24870
+          ],
+          "shell_potential": [
+            4452773,
+            4433942
+          ],
+          "shell_slide": [
+            4016,
+            3849
+          ],
+          "shell_work": [
+            26288,
+            26364
+          ],
+          "shells": [
+            3592872,
+            3154239
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            616130,
+            194808
+          ],
+          "sour_n": [
+            1523,
+            488
+          ],
+          "sweet_force": [
+            1060911,
+            1013093
+          ],
+          "sweet_n": [
+            2603,
+            2485
+          ],
+          "ticks": [
+            195517,
+            171797
+          ],
+          "unrewarded_shell_applied": [
+            383136,
+            7498
+          ],
+          "unrewarded_shell_frozen": [
+            310122,
+            -558
+          ],
+          "unrewarded_shell_input_norm": [
+            11120818,
+            78493
+          ],
+          "unrewarded_shell_novelty": [
+            2015,
+            8
+          ],
+          "unrewarded_shell_observations": [
+            954,
+            26
+          ],
+          "unrewarded_shell_projected": [
+            311222,
+            -559
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            349706,
+            7580
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            308737,
+            -558
+          ]
+        },
+        "survived": {
+          "acid_compress": [
+            90582,
+            36848
+          ],
+          "acid_press": [
+            39024,
+            15841
+          ],
+          "acid_work": [
+            447,
+            162
+          ],
+          "detached_acid": [
+            98069,
+            98258
+          ],
+          "detached_close_acid": [
+            170,
+            95
+          ],
+          "detached_close_hard": [
+            643,
+            674
+          ],
+          "detached_hard": [
+            48818,
+            48668
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            28434,
+            0
+          ],
+          "first_raw": [
+            98241,
+            0
+          ],
+          "force": [
+            49405449,
+            47219690
+          ],
+          "limit_sum": [
+            57507840,
+            57507840
+          ],
+          "n": 360,
+          "near_acid_applied": [
+            3304852,
+            1460472
+          ],
+          "near_acid_frozen": [
+            169286,
+            102
+          ],
+          "near_acid_input_norm": [
+            99750118,
+            44043193
+          ],
+          "near_acid_novelty": [
+            736319,
+            266100
+          ],
+          "near_acid_observations": [
+            8307,
+            3694
+          ],
+          "near_acid_projected": [
+            -486989,
+            -229640
+          ],
+          "near_acid_zero_negative_acid": [
+            3121323,
+            1359540
+          ],
+          "near_acid_zero_positive_shell": [
+            -1004137,
+            -953250
+          ],
+          "nearest": [
+            100537392,
+            106457653
+          ],
+          "opened": [
+            1532,
+            1617
+          ],
+          "present_acid": [
+            5121030,
+            5122863
+          ],
+          "raw": [
+            1184070262,
+            1145365704
+          ],
+          "rewarded_shell_applied": [
+            12451089,
+            13146126
+          ],
+          "rewarded_shell_frozen": [
+            11822841,
+            12533854
+          ],
+          "rewarded_shell_input_norm": [
+            516831847,
+            551919223
+          ],
+          "rewarded_shell_novelty": [
+            142841,
+            63632
+          ],
+          "rewarded_shell_observations": [
+            30730,
+            32276
+          ],
+          "rewarded_shell_projected": [
+            11829867,
+            12526556
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            11826022,
+            12411129
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            5271887,
+            801241
+          ],
+          "ruptures": [
+            185,
+            72
+          ],
+          "shell_compress": [
+            9955871,
+            10337526
+          ],
+          "shell_full": [
+            24012,
+            24812
+          ],
+          "shell_potential": [
+            4260986,
+            4422496
+          ],
+          "shell_slide": [
+            3724,
+            3829
+          ],
+          "shell_work": [
+            25124,
+            26297
+          ],
+          "shells": [
+            2537737,
+            2534703
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            474721,
+            184662
+          ],
+          "sour_n": [
+            1171,
+            462
+          ],
+          "sweet_force": [
+            1001723,
+            1010776
+          ],
+          "sweet_n": [
+            2456,
+            2478
+          ],
+          "ticks": [
+            138240,
+            138240
+          ],
+          "unrewarded_shell_applied": [
+            302183,
+            1784
+          ],
+          "unrewarded_shell_frozen": [
+            258645,
+            1760
+          ],
+          "unrewarded_shell_input_norm": [
+            8902229,
+            11495
+          ],
+          "unrewarded_shell_novelty": [
+            872,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            750,
+            5
+          ],
+          "unrewarded_shell_projected": [
+            258789,
+            1760
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            286999,
+            1910
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            257855,
+            1760
+          ]
+        }
+      },
+      "Plasticity-Off": {
+        "all": {
+          "acid_compress": [
+            717274,
+            21089
+          ],
+          "acid_press": [
+            334245,
+            10680
+          ],
+          "acid_work": [
+            2093,
+            55
+          ],
+          "detached_acid": [
+            71266,
+            5948
+          ],
+          "detached_close_acid": [
+            198,
+            5
+          ],
+          "detached_close_hard": [
+            282,
+            11
+          ],
+          "detached_hard": [
+            35949,
+            2962
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            41886,
+            0
+          ],
+          "first_raw": [
+            148840,
+            0
+          ],
+          "force": [
+            26363924,
+            913389
+          ],
+          "limit_sum": [
+            42299296,
+            3487328
+          ],
+          "n": 512,
+          "near_acid_applied": [
+            2579791,
+            75548
+          ],
+          "near_acid_frozen": [
+            2341309,
+            72727
+          ],
+          "near_acid_input_norm": [
+            85790973,
+            1590172
+          ],
+          "near_acid_novelty": [
+            0,
+            0
+          ],
+          "near_acid_observations": [
+            7101,
+            351
+          ],
+          "near_acid_projected": [
+            2341309,
+            72727
+          ],
+          "near_acid_zero_negative_acid": [
+            2341309,
+            72727
+          ],
+          "near_acid_zero_positive_shell": [
+            2341309,
+            72727
+          ],
+          "nearest": [
+            78039583,
+            6732625
+          ],
+          "opened": [
+            515,
+            25
+          ],
+          "present_acid": [
+            3726159,
+            307183
+          ],
+          "raw": [
+            533084234,
+            14522709
+          ],
+          "rewarded_shell_applied": [
+            4400290,
+            173678
+          ],
+          "rewarded_shell_frozen": [
+            4111055,
+            171738
+          ],
+          "rewarded_shell_input_norm": [
+            145880601,
+            4902981
+          ],
+          "rewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "rewarded_shell_observations": [
+            12406,
+            437
+          ],
+          "rewarded_shell_projected": [
+            4111055,
+            171738
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            4111055,
+            171738
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            4111055,
+            171738
+          ],
+          "ruptures": [
+            1611,
+            53
+          ],
+          "shell_compress": [
+            3627550,
+            140174
+          ],
+          "shell_full": [
+            8099,
+            339
+          ],
+          "shell_potential": [
+            1537469,
+            59512
+          ],
+          "shell_slide": [
+            2268,
+            32
+          ],
+          "shell_work": [
+            9567,
+            354
+          ],
+          "shells": [
+            1864697,
+            153465
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            692998,
+            21213
+          ],
+          "sour_n": [
+            1714,
+            54
+          ],
+          "sweet_force": [
+            367280,
+            12566
+          ],
+          "sweet_n": [
+            914,
+            31
+          ],
+          "ticks": [
+            101681,
+            8383
+          ],
+          "unrewarded_shell_applied": [
+            303793,
+            400
+          ],
+          "unrewarded_shell_frozen": [
+            287427,
+            381
+          ],
+          "unrewarded_shell_input_norm": [
+            10479447,
+            3352
+          ],
+          "unrewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            838,
+            1
+          ],
+          "unrewarded_shell_projected": [
+            287427,
+            381
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            287427,
+            381
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            287427,
+            381
+          ]
+        },
+        "survived": {
+          "acid_compress": [
+            5334,
+            4823
+          ],
+          "acid_press": [
+            2045,
+            2416
+          ],
+          "acid_work": [
+            25,
+            12
+          ],
+          "detached_acid": [
+            851,
+            869
+          ],
+          "detached_close_acid": [
+            1,
+            1
+          ],
+          "detached_close_hard": [
+            5,
+            4
+          ],
+          "detached_hard": [
+            430,
+            416
+          ],
+          "fast": [
+            0,
+            0
+          ],
+          "first_applied": [
+            336,
+            0
+          ],
+          "first_raw": [
+            1358,
+            0
+          ],
+          "force": [
+            401331,
+            370913
+          ],
+          "limit_sum": [
+            479232,
+            479232
+          ],
+          "n": 3,
+          "near_acid_applied": [
+            21521,
+            16608
+          ],
+          "near_acid_frozen": [
+            15896,
+            16516
+          ],
+          "near_acid_input_norm": [
+            875987,
+            683448
+          ],
+          "near_acid_novelty": [
+            0,
+            0
+          ],
+          "near_acid_observations": [
+            53,
+            41
+          ],
+          "near_acid_projected": [
+            15896,
+            16516
+          ],
+          "near_acid_zero_negative_acid": [
+            15896,
+            16516
+          ],
+          "near_acid_zero_positive_shell": [
+            15896,
+            16516
+          ],
+          "nearest": [
+            601738,
+            757242
+          ],
+          "opened": [
+            17,
+            13
+          ],
+          "present_acid": [
+            43666,
+            43583
+          ],
+          "raw": [
+            10853181,
+            9358209
+          ],
+          "rewarded_shell_applied": [
+            129199,
+            91423
+          ],
+          "rewarded_shell_frozen": [
+            127110,
+            90417
+          ],
+          "rewarded_shell_input_norm": [
+            5106654,
+            3487841
+          ],
+          "rewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "rewarded_shell_observations": [
+            316,
+            224
+          ],
+          "rewarded_shell_projected": [
+            127110,
+            90417
+          ],
+          "rewarded_shell_zero_negative_acid": [
+            127110,
+            90417
+          ],
+          "rewarded_shell_zero_positive_shell": [
+            127110,
+            90417
+          ],
+          "ruptures": [
+            9,
+            12
+          ],
+          "shell_compress": [
+            113994,
+            74254
+          ],
+          "shell_full": [
+            269,
+            181
+          ],
+          "shell_potential": [
+            48608,
+            31684
+          ],
+          "shell_slide": [
+            52,
+            18
+          ],
+          "shell_work": [
+            287,
+            184
+          ],
+          "shells": [
+            21603,
+            21699
+          ],
+          "shells_empty": [
+            0,
+            0
+          ],
+          "sour_force": [
+            4461,
+            4871
+          ],
+          "sour_n": [
+            11,
+            12
+          ],
+          "sweet_force": [
+            9815,
+            7340
+          ],
+          "sweet_n": [
+            24,
+            18
+          ],
+          "ticks": [
+            1152,
+            1152
+          ],
+          "unrewarded_shell_applied": [
+            2454,
+            0
+          ],
+          "unrewarded_shell_frozen": [
+            2235,
+            0
+          ],
+          "unrewarded_shell_input_norm": [
+            111135,
+            0
+          ],
+          "unrewarded_shell_novelty": [
+            0,
+            0
+          ],
+          "unrewarded_shell_observations": [
+            6,
+            0
+          ],
+          "unrewarded_shell_projected": [
+            2235,
+            0
+          ],
+          "unrewarded_shell_zero_negative_acid": [
+            2235,
+            0
+          ],
+          "unrewarded_shell_zero_positive_shell": [
+            2235,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

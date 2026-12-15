@@ -1,0 +1,137 @@
+{
+  "family": 71,
+  "holm_hits": 57,
+  "science_conjunction": false,
+  "sectors": {
+    "adaptation": {
+      "all": false,
+      "missing": [
+        "solo/net_late_minus_early",
+        "solo/toxic_avoidance",
+        "pvp/net_late_minus_early",
+        "pvp/toxic_avoidance"
+      ],
+      "n": 4,
+      "passed": 0
+    },
+    "scaling": {
+      "adjacent": {
+        "high": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_16_to_32",
+              "high/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "4_8": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "high/adjacent_R_8_to_16",
+              "high/adjacent_hard_8_to_16"
+            ],
+            "n": 2,
+            "passed": 0
+          }
+        },
+        "medium": {
+          "16_32": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_16_to_32",
+              "medium/adjacent_hard_16_to_32"
+            ],
+            "n": 2,
+            "passed": 0
+          },
+          "1_2": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_1_to_2"
+            ],
+            "n": 2,
+            "passed": 1
+          },
+          "2_4": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "4_8": {
+            "all": true,
+            "missing": [],
+            "n": 2,
+            "passed": 2
+          },
+          "8_16": {
+            "all": false,
+            "missing": [
+              "medium/adjacent_R_8_to_16"
+            ],
+            "n": 2,
+            "passed": 1
+          }
+        }
+      },
+      "all": true,
+      "all_adjacent": false,
+      "joint_steps": {
+        "high": [
+          "2_4",
+          "4_8"
+        ],
+        "medium": [
+          "2_4",
+          "4_8"
+        ]
+      },
+      "slopes": {
+        "all": true,
+        "missing": [],
+        "n": 6,
+        "passed": 6
+      }
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "n": 7,
+      "passed": 7
+    },
+    "spectrum": {
+      "all": true,
+      "missing": [],
+      "n": 16,
+      "passed": 16
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "n": 12,
+      "passed": 12
+    }
+  }
+}
