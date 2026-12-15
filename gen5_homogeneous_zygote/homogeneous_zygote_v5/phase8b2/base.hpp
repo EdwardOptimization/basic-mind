@@ -1,0 +1,49 @@
+#pragma once
+#include <stdint.h>
+#ifdef __CUDACC__
+#define HD __host__ __device__ __forceinline__
+#else
+#define HD inline
+#endif
+namespace tide {
+using U = uint32_t;
+using I = int16_t;
+using L = int64_t;
+constexpr int K=8, D=8, T=768, BIRTH=56400, BASE=84, UNIT=4250;
+HD int lo(int a,int b){return a<b?a:b;}
+HD int hi(int a,int b){return a>b?a:b;}
+HD int ab(int x){return hi(x,-x);}
+HD int bound(int x,int m){return hi(-m,lo(m,x));}
+HD int pos(int x){return hi(0,x);}
+HD int sq(int x){return x*x;}
+HD int root(int s){
+    if(!s)return 0;
+#ifdef __CUDA_ARCH__
+    int r=(int)__fsqrt_rn((float)s);
+#else
+    int r=int(__builtin_sqrtf((float)s));
+#endif
+    return r-(r*r>s)+((r+1)*(r+1)<=s);
+}
+HD U mix(U x){ x^=x>>16; x*=0x7feb352dU; x^=x>>15; x*=0x846ca68bU;return x^(x>>16); }
+HD U roll(U& r){r+=0x9e3779b9U;return mix(r);}
+struct V{int x,y;};
+HD V operator+(V a,V b){return {a.x+b.x,a.y+b.y};}
+HD V operator-(V a,V b){return {a.x-b.x,a.y-b.y};}
+HD V scale(V a,int n,int d){return {a.x*n/d,a.y*n/d};}
+HD int dot(V a,V b){return a.x*b.x+a.y*b.y;}
+HD int norm2(V a){return dot(a,a);}
+HD int norm(V a){return root(norm2(a));}
+HD V limit(V a,int m){int r=norm(a);return r>m?scale(a,m,r):a;}
+HD V unit(int i){
+    int x=ab(4-(i&7))-2,y=ab(4-((i+6)&7))-2;
+    return {x*((i&1)?181:128),y*((i&1)?181:128)};
+}
+struct Sense {I x[D][K];};
+struct Motor {I lane[K];};
+HD V thrust(const Motor& u){
+    V sum{};
+    for(int j=0;j<K;j++) sum=sum+scale(unit(j),u.lane[j],256);
+    return limit(sum,1024);
+}
+}

@@ -34,3 +34,10 @@ def test_honest_falsification_and_replay_ledger():
     assert res["holm_passed"] == "8/39"
     assert res["division_checks_all_negative"] == 856_403
     assert res["three_independent_16worker_replays_zero_diff"] is True
+
+
+def test_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit():
+    res = vr.check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
+    assert res["selection_births"] == 37_748_736
+    assert res["replay_different_bytes"] == 0
+    assert max(res["p95_ns"]) < 1_500_000

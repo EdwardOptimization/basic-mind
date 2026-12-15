@@ -1,0 +1,4 @@
+{
+  "fixture_bytes": 2293760,
+  "sanitizers": "admissible range, structural, socket, contact, occlusion and accounting checks passed. pool=7464 cell=232 edge=12 genome=80"
+}

@@ -1,0 +1,87 @@
+{
+  "by_question": {
+    "capacity": {
+      "members": [
+        "low/capacity_R",
+        "low/capacity_net_change",
+        "medium/capacity_R",
+        "medium/capacity_net_change",
+        "high/capacity_R",
+        "high/capacity_net_change"
+      ],
+      "passed": 0,
+      "total": 6
+    },
+    "in_life": {
+      "members": [
+        "solo/net_late_minus_early",
+        "solo/net_difference_in_differences",
+        "pvp/net_late_minus_early",
+        "pvp/net_difference_in_differences"
+      ],
+      "passed": 2,
+      "total": 4
+    },
+    "live_sensing": {
+      "members": [
+        "solo/R/Sensory-Zero",
+        "solo/R/Sensory-Permuted-Live",
+        "pvp/R/Sensory-Zero",
+        "pvp/R/Sensory-Permuted-Live"
+      ],
+      "passed": 4,
+      "total": 4
+    },
+    "mobile_tracking": {
+      "members": [
+        "tracking/positive",
+        "tracking/zero",
+        "tracking/live"
+      ],
+      "passed": 3,
+      "total": 3
+    },
+    "multicell": {
+      "members": [
+        "solo/R/Unicellular-Clamp",
+        "solo/R/Unicell-Evo",
+        "solo/R/NoSynapse-Clamp",
+        "solo/R/NoDiff-Clamp",
+        "pvp/R/Unicellular-Clamp",
+        "pvp/R/Unicell-Evo",
+        "pvp/R/NoSynapse-Clamp",
+        "pvp/R/NoDiff-Clamp"
+      ],
+      "passed": 0,
+      "total": 8
+    },
+    "plasticity_and_random": {
+      "members": [
+        "solo/R/Plasticity-Off",
+        "solo/R/Random-DNA",
+        "pvp/R/Plasticity-Off",
+        "pvp/R/Random-DNA"
+      ],
+      "passed": 4,
+      "total": 4
+    }
+  },
+  "encoding": {
+    "active_champion_bytes": 188,
+    "active_champion_scalars": 88,
+    "alloc_bytes": 7464,
+    "alloc_scalars": 3726,
+    "dna_bytes": 80,
+    "dna_scalars": 80
+  },
+  "expanded_blind_strict_zero": false,
+  "family": 29,
+  "holm_passed": 13,
+  "multi_scale_selection": false,
+  "physical_probes": {
+    "blind": true,
+    "differential": true,
+    "idle": true
+  },
+  "retained_experiment": "Natural-B"
+}

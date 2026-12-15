@@ -1,4 +1,4 @@
-# `gen5_homogeneous_zygote`: V5 · Phase 8B — `16-Byte` Pure Homogeneous Single-Zygote Meta-Operator, Body-Agnostic Universal Socket (`1.08 µs` `p95`) & Honest Falsification of Artificial Episode-Reset Shortcuts
+# `gen5_homogeneous_zygote`: V5 · Phase 8B & 8B-2 — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–1.08 µs` `p95`), Real-Time 2D Continuous Sensory-Motor Closure & First-Principles Ecological Shortcut Diagnostics
 
 > **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
 
@@ -46,7 +46,25 @@ The exact same **`16-byte` DNA (`03c508e740aaa65c0ffe4416cb7f61ba`)** mounts zer
 
 ---
 
-## 4. One-Command Verification
+## 4. `Phase 8B-2`: Continuous 2D Physical Arena (`0` Episode Resets), `100%` Cure of Evolutionary Sensory Blindness & Isolation of Indiscriminate-Valence / Super-Cell Bottlenecks ([V5_PHASE8B2_HANDOFF.md](docs/V5_PHASE8B2_HANDOFF.md))
+
+Removing `Phase 8B`'s artificial 24-tick teleport resets and moving entirely into a **768-tick continuous 2D Newtonian arena** (`80-byte` `int8` homogeneous single-zygote operator with local dendritic neuromodulation, ray-occluded 3-spectrum optical lobes + diffusive chemical gradients + contact reaction force, `37,748,736` Dual-GPU births, `28.44B` CPU-verified active steps, `2×` 16-thread replays `0` byte differences across `118.6 MB`, **`0.40 µs` 1-thread CPU `p95`**):
+
+| `Phase 8B-2` Question / Contrast (`2,304` Unseen Continuous 2D Worlds) | Audited Outcome | Holm $\alpha = 0.05$ |
+| :--- | :--- | :---: |
+| **Live Sensory Dependency** *(Solo & 4-Player PVP vs `Sensory-Zero` & `Sensory-Permuted-Live`)* | Solo **`80,882 → 2,714 / 2,476`** (`-96.6%`); 4-Player PVP **`73,949 → 2,500 / 2,241`** (`-96.6%`) | **`4 / 4` PASS** ($p_{\text{Holm}} \approx 1.45\times 10^{-4}$) |
+| **Dynamic Moving Physical Source Tracking** *(`256` circular-orbit moving-source worlds)* | Signed radial thrust alignment **`+0.0480` `[0.0456, 0.0504]`** vs `0.00045` (`Zero`) / `0.00016` (`Permuted`) | **`3 / 3` PASS** ($p_{\text{Holm}} \approx 1.45\times 10^{-4}$) |
+| **Online Plasticity & Evolution** *(vs `Plasticity-Off` & `Random-DNA`, Solo & PVP)* | Solo `80,882` vs `3,991` (`Plasticity-Off`) & `232` (`Random`); PVP `73,949` vs `13,875` & `140` (`NoMod`: `46,240`) | **`4 / 4` PASS** |
+| **Within-Life Late-vs-Early Net Composite Harvest** *(Solo & PVP + DiD vs `Plasticity-Off`)* | Solo `+29.03` ($p_{\text{Holm}}=0.00234$), DiD `+25.79` ($p_{\text{Holm}}=0.01105$); PVP `+12.82` (n.s.) | **`2 / 4` PASS** |
+| **Multicellular Mitosis, Internal Wiring, Differentiation & Frozen-DNA Capacity `1 → 32`** | `0` divisions across `1,024` main lives (`Unicell-Evo` leads `92,707 / 77,121`); `N_cap = 1..32` identical `R` | **`0 / 14` (`13/29` total)** |
+
+- **Two Exact First-Principles Bottlenecks Isolated Before Scaling (`Phase 8B-3` Targets)**:
+  1. **Positive Indiscriminate-Touch Expected Value (`+55,250` Shell vs `-8,500` Acid at `1:1` Abundance $\Rightarrow$ `+23,375` Blind Expected Surplus!)**: Because touching corrosive matter only cost `-8,500` and immediately removed it while cracking a shell paid `+55,250`, indiscriminate light-chasing + moderate pushing yielded huge positive surplus without learning world-specific spectral valence (`1.76` shells cracked vs `2.86` acids hit/life; averaging all 3 colors to monochrome actually *increased* `R` by **`+4,533`**!), alongside an `85/8,192` tangential-spin shell-rubbing counterexample ([counterexamples.json](results/homogeneous_zygote_v5/phase8b2/counterexamples.json)).
+  2. **`64`-Channel Omniscient Single Cell + `1/n` Motor Dilution**: Giving every single cell all `8 modalities × 8 spatial lobes` (`64` aligned channels, `2.35×` adult byte ratio), charging full `9`-bundle peripheral rent (`8,448`/life) on every daughter cell, and dividing total muscle drive by `sum[k] / n` penalized mitosis structurally.
+
+---
+
+## 5. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

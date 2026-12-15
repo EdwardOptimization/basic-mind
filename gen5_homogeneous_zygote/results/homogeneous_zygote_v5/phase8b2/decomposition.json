@@ -1,0 +1,420 @@
+{
+  "pvp": {
+    "Birth-spectrum": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    },
+    "Chemical-only": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 1536.80078125,
+      "suffix_shell": 0.04296875,
+      "suffix_soft": 7.578125,
+      "survivors": 228,
+      "unchanged_economy": 0
+    },
+    "Clear-afferent": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.31640625,
+      "suffix_soft": 13.78125,
+      "survivors": 500,
+      "unchanged_economy": 0
+    },
+    "Co-relabel": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    },
+    "Late-spectrum": {
+      "exact_matches": 0,
+      "first_position_earned": 47160,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.333984375,
+      "suffix_soft": 12.935546875,
+      "survivors": 501,
+      "unchanged_economy": 1
+    },
+    "Misregistered": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 750.07421875,
+      "suffix_shell": 0.056640625,
+      "suffix_soft": 0.873046875,
+      "survivors": 41,
+      "unchanged_economy": 0
+    },
+    "Misregistered-off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 419.517578125,
+      "suffix_shell": 0.02734375,
+      "suffix_soft": 0.66015625,
+      "survivors": 25,
+      "unchanged_economy": 0
+    },
+    "Natural-B": {
+      "exact_matches": 512,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    },
+    "No-chemistry": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 22792.712890625,
+      "suffix_shell": 1.376953125,
+      "suffix_soft": 5.3515625,
+      "survivors": 455,
+      "unchanged_economy": 0
+    },
+    "No-distal": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 0.0,
+      "suffix_shell": 0.0,
+      "suffix_soft": 0.0,
+      "survivors": 0,
+      "unchanged_economy": 0
+    },
+    "No-light": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 4924.158203125,
+      "suffix_shell": 0.11328125,
+      "suffix_soft": 11.857421875,
+      "survivors": 503,
+      "unchanged_economy": 0
+    },
+    "No-net-teaching": {
+      "exact_matches": 0,
+      "first_position_earned": 220297,
+      "prefix_R": 20643.0234375,
+      "suffix_shell": 1.251953125,
+      "suffix_soft": 13.71875,
+      "survivors": 506,
+      "unchanged_economy": 0
+    },
+    "NoDiff-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    },
+    "NoModulation": {
+      "exact_matches": 0,
+      "first_position_earned": 110673,
+      "prefix_R": 17115.123046875,
+      "suffix_shell": 0.775390625,
+      "suffix_soft": 16.19921875,
+      "survivors": 501,
+      "unchanged_economy": 0
+    },
+    "NoSynapse-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    },
+    "Plasticity-Off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 7176.1328125,
+      "suffix_shell": 0.421875,
+      "suffix_soft": 9.544921875,
+      "survivors": 372,
+      "unchanged_economy": 0
+    },
+    "Random-DNA": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 332.9140625,
+      "suffix_shell": 0.001953125,
+      "suffix_soft": 1.283203125,
+      "survivors": 51,
+      "unchanged_economy": 0
+    },
+    "Sensory-Permuted-Live": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 0.025390625,
+      "suffix_soft": 1.365234375,
+      "survivors": 261,
+      "unchanged_economy": 0
+    },
+    "Sensory-Zero": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 0.0078125,
+      "suffix_soft": 0.212890625,
+      "survivors": 314,
+      "unchanged_economy": 0
+    },
+    "Sign-flip": {
+      "exact_matches": 1,
+      "first_position_earned": 0,
+      "prefix_R": 3201.212890625,
+      "suffix_shell": 0.1328125,
+      "suffix_soft": 2.26953125,
+      "survivors": 131,
+      "unchanged_economy": 1
+    },
+    "Sign-flip-off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 1999.357421875,
+      "suffix_shell": 0.05859375,
+      "suffix_soft": 2.2109375,
+      "survivors": 95,
+      "unchanged_economy": 0
+    },
+    "Unicell-Evo": {
+      "exact_matches": 0,
+      "first_position_earned": 43214,
+      "prefix_R": 20123.341796875,
+      "suffix_shell": 1.55859375,
+      "suffix_soft": 11.794921875,
+      "survivors": 499,
+      "unchanged_economy": 0
+    },
+    "Unicellular-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 0,
+      "prefix_R": 20402.357421875,
+      "suffix_shell": 1.392578125,
+      "suffix_soft": 12.87109375,
+      "survivors": 503,
+      "unchanged_economy": 512
+    }
+  },
+  "solo": {
+    "Birth-spectrum": {
+      "exact_matches": 0,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    },
+    "Chemical-only": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 1530.974609375,
+      "suffix_shell": 0.037109375,
+      "suffix_soft": 7.220703125,
+      "survivors": 230,
+      "unchanged_economy": 0
+    },
+    "Clear-afferent": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.341796875,
+      "suffix_soft": 15.37890625,
+      "survivors": 500,
+      "unchanged_economy": 3
+    },
+    "Co-relabel": {
+      "exact_matches": 0,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    },
+    "Late-spectrum": {
+      "exact_matches": 0,
+      "first_position_earned": 15586,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.423828125,
+      "suffix_soft": 14.607421875,
+      "survivors": 496,
+      "unchanged_economy": 3
+    },
+    "Misregistered": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 713.193359375,
+      "suffix_shell": 0.03125,
+      "suffix_soft": 0.771484375,
+      "survivors": 34,
+      "unchanged_economy": 0
+    },
+    "Misregistered-off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 77.048828125,
+      "suffix_shell": 0.0078125,
+      "suffix_soft": 0.30859375,
+      "survivors": 11,
+      "unchanged_economy": 0
+    },
+    "Natural-B": {
+      "exact_matches": 512,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    },
+    "No-chemistry": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 26325.923828125,
+      "suffix_shell": 1.38671875,
+      "suffix_soft": 5.5,
+      "survivors": 436,
+      "unchanged_economy": 0
+    },
+    "No-distal": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 0.0,
+      "suffix_shell": 0.0,
+      "suffix_soft": 0.0,
+      "survivors": 0,
+      "unchanged_economy": 0
+    },
+    "No-light": {
+      "exact_matches": 0,
+      "first_position_earned": 199,
+      "prefix_R": 6880.91796875,
+      "suffix_shell": 0.10546875,
+      "suffix_soft": 11.54296875,
+      "survivors": 464,
+      "unchanged_economy": 0
+    },
+    "No-net-teaching": {
+      "exact_matches": 0,
+      "first_position_earned": 141052,
+      "prefix_R": 22291.689453125,
+      "suffix_shell": 1.30078125,
+      "suffix_soft": 15.1875,
+      "survivors": 494,
+      "unchanged_economy": 0
+    },
+    "NoDiff-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    },
+    "NoModulation": {
+      "exact_matches": 0,
+      "first_position_earned": 86465,
+      "prefix_R": 17110.322265625,
+      "suffix_shell": 0.6171875,
+      "suffix_soft": 17.01171875,
+      "survivors": 478,
+      "unchanged_economy": 0
+    },
+    "NoSynapse-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    },
+    "Plasticity-Off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 4218.6484375,
+      "suffix_shell": 0.130859375,
+      "suffix_soft": 3.5703125,
+      "survivors": 133,
+      "unchanged_economy": 0
+    },
+    "Random-DNA": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 244.115234375,
+      "suffix_shell": 0.00390625,
+      "suffix_soft": 0.5390625,
+      "survivors": 27,
+      "unchanged_economy": 0
+    },
+    "Sensory-Permuted-Live": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 0.021484375,
+      "suffix_soft": 1.541015625,
+      "survivors": 307,
+      "unchanged_economy": 0
+    },
+    "Sensory-Zero": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 0.001953125,
+      "suffix_soft": 0.20703125,
+      "survivors": 342,
+      "unchanged_economy": 1
+    },
+    "Sign-flip": {
+      "exact_matches": 3,
+      "first_position_earned": 0,
+      "prefix_R": 3717.1015625,
+      "suffix_shell": 0.103515625,
+      "suffix_soft": 1.974609375,
+      "survivors": 103,
+      "unchanged_economy": 3
+    },
+    "Sign-flip-off": {
+      "exact_matches": 0,
+      "first_position_earned": 0,
+      "prefix_R": 1571.94921875,
+      "suffix_shell": 0.017578125,
+      "suffix_soft": 1.115234375,
+      "survivors": 49,
+      "unchanged_economy": 0
+    },
+    "Unicell-Evo": {
+      "exact_matches": 0,
+      "first_position_earned": 70470,
+      "prefix_R": 22526.703125,
+      "suffix_shell": 1.697265625,
+      "suffix_soft": 13.677734375,
+      "survivors": 501,
+      "unchanged_economy": 0
+    },
+    "Unicellular-Clamp": {
+      "exact_matches": 512,
+      "first_position_earned": 15412,
+      "prefix_R": 20167.884765625,
+      "suffix_shell": 1.427734375,
+      "suffix_soft": 14.0859375,
+      "survivors": 495,
+      "unchanged_economy": 512
+    }
+  }
+}

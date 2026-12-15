@@ -317,13 +317,141 @@ def check_5_honest_falsification_and_replay_ledger() -> dict:
     }
 
 
+def check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit() -> dict:
+    src2 = ROOT / "homogeneous_zygote_v5" / "phase8b2"
+    res2 = ROOT / "results" / "homogeneous_zygote_v5" / "phase8b2"
+
+    # 1. Zero external imports & FROZEN.json pins on all packaged phase8b2 files
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    py_files = sorted(src2.rglob("*.py"))
+    for pf in py_files:
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    frozen = json.loads((res2 / "FROZEN.json").read_text(encoding="utf-8"))
+    started = json.loads((res2 / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    assert started["frozen"] == sha256_file(res2 / "FROZEN.json")
+
+    pinned_checked = 0
+    for rel_key, expected_sha in frozen["sha256"].items():
+        if rel_key.endswith(("upstream.before.json", "sanity_0.npy")) or "/island_" in rel_key:
+            continue
+        target = ROOT / rel_key
+        assert target.is_file(), f"Missing phase8b2 pinned file: {rel_key}"
+        assert sha256_file(target) == expected_sha, f"SHA-256 mismatch on {rel_key}"
+        pinned_checked += 1
+    assert pinned_checked == 31
+
+    dna_b = res2 / "selection" / "DNA_B.bin"
+    dna_u = res2 / "selection" / "DNA_Unicell.bin"
+    assert dna_b.stat().st_size == 80 and dna_u.stat().st_size == 80
+
+    # 2. Dual-GPU overlap & 37.75M-birth provenance check
+    loc_rec = json.loads((res2 / "selection" / "local" / "receipt.json").read_text(encoding="utf-8"))
+    cld_rec = json.loads((res2 / "selection" / "cloud" / "receipt.json").read_text(encoding="utf-8"))
+    assert loc_rec["sites"] == [0, 1, 2, 3, 4] and cld_rec["sites"] == [4, 5, 6, 7]
+    assert loc_rec["probe"]["pool_sha256"] == cld_rec["probe"]["pool_sha256"]
+    overlap_s = min(loc_rec["utc_end"], cld_rec["utc_end"]) - max(loc_rec["utc_start"], cld_rec["utc_start"])
+    assert overlap_s > 60.0
+    genomes_meta = json.loads((res2 / "selection" / "GENOMES.json").read_text(encoding="utf-8"))
+    assert genomes_meta["selection_births"] == 37_748_736
+    assert genomes_meta["overlap_generations"] == 384
+
+    # 3. Live C++17 compilation & execution of phase8b2 unit.cpp and latency.cpp (< 1,500,000 ns)
+    with tempfile.TemporaryDirectory(prefix="gen5_8b2_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        unit_bin = tmp_dir / "unit8b2"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-I",
+                str(src2),
+                str(src2 / "unit.cpp"),
+                "-o",
+                str(unit_bin),
+            ],
+            check=True,
+        )
+        unit_out = subprocess.check_output([str(unit_bin)], text=True).strip()
+        assert "admissible range, structural, socket, contact, occlusion and accounting checks passed" in unit_out
+
+        lat_bin = tmp_dir / "lat8b2"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-I",
+                str(src2),
+                str(src2 / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            check=True,
+        )
+        lat_lines = subprocess.check_output([str(lat_bin), str(dna_b)], text=True).strip().splitlines()
+        assert len(lat_lines) == 2
+        p95_ns = [int(ln.split()[4]) for ln in lat_lines]
+        assert all(ns < 1_500_000 for ns in p95_ns), f"Latency gate exceeded: {p95_ns}"
+
+    # 4. Verify 13/29 Holm family (4/4 live sensing + 3/3 mobile tracking + 0/8 multicell + 0/6 capacity) & 3x replay parity
+    verdict = json.loads((res2 / "verdict.json").read_text(encoding="utf-8"))
+    assert verdict["family"] == 29 and verdict["holm_passed"] == 13
+    assert verdict["by_question"]["live_sensing"]["passed"] == 4
+    assert verdict["by_question"]["mobile_tracking"]["passed"] == 3
+    assert verdict["by_question"]["plasticity_and_random"]["passed"] == 4
+    assert verdict["by_question"]["multicell"]["passed"] == 0
+    assert verdict["by_question"]["capacity"]["passed"] == 0
+    assert verdict["expanded_blind_strict_zero"] is False
+
+    rep_aud = json.loads((res2 / "replay_audit.json").read_text(encoding="utf-8"))
+    assert rep_aud["different_bytes"] == 0 and rep_aud["lives"] == 29_184
+    recs = [json.loads((res2 / f"{k}.json").read_text(encoding="utf-8")) for k in ("primary", "replay1", "replay2")]
+    assert len({r["pid"] for r in recs}) == 3
+    assert all(r["tape"] == rep_aud["ledger"] for r in recs)
+    assert all(r["trajectory_sha256"] == rep_aud["trajectory_sha256"] for r in recs)
+
+    doc2 = ROOT / "docs" / "V5_PHASE8B2_HANDOFF.md"
+    assert doc2.is_file() and doc2.stat().st_size > 5000
+
+    return {
+        "pinned_verified": pinned_checked,
+        "selection_births": 37_748_736,
+        "holm_passed": "13/29 (4/4 live sensing, 3/3 mobile tracking, 0/8 multicell)",
+        "p95_ns": p95_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
     c3 = check_3_live_cpp17_kernel_latency_and_mujoco_apparatus()
     c4 = check_4_shard_free_audit_pytests()
     c5 = check_5_honest_falsification_and_replay_ledger()
-    summary = {"pins": c1, "pedigree": c2, "live_cpp_mujoco": c3, "pytests": c4, "ledger": c5}
+    c6 = check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
+    summary = {"pins": c1, "pedigree": c2, "live_cpp_mujoco": c3, "pytests": c4, "ledger": c5, "phase8b2": c6}
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 
 

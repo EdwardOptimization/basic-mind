@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮池观测台 · Phase 8B-2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,"Noto Sans CJK SC","Noto Serif CJK SC",sans-serif;background:#f1f2eb;color:#103634;font-variant-numeric:tabular-nums}
+header{background:#0d3231;color:#f3f4ea}.wrap{width:min(1190px,94%);margin:auto}.head,nav,.row,.chips{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.head{padding:17px 0;justify-content:space-between}.brand{font-weight:800;letter-spacing:2px}.brand i{color:#85d8b3;font-style:normal}button,select{font:inherit;background:#fffef9;border:1px solid #c0d3cd;border-radius:7px;padding:.45em .85em;cursor:pointer;color:inherit}nav button{border:0;color:#accac8;background:transparent}nav button.on{color:#143332;background:#b5efcf}nav{gap:4px}main{padding:22px 0 50px}h1,h2,p{margin:.45em 0}h1{font-size:clamp(22px,3.3vw,38px);line-height:1.25;letter-spacing:-.4px}h2{font-size:21px}.dim,small{color:#57716e}.dim{font-size:15px}
+.card{border:1px solid #dbe3db;background:#fffef9;border-radius:14px;padding:20px;margin:15px 0}.grid{display:grid;grid-template-columns:1.14fr 1fr;gap:16px}canvas{max-width:100%;height:auto;display:block}#sea{background:#112f32;border-radius:10px}#map{width:min(100%,580px);margin:auto}
+#plots svg{width:100%;height:auto}.row{justify-content:space-between}input[type=range]{min-width:85px;flex:1;accent-color:#127e72}
+label{font-size:14px;font-weight:550}select{max-width:100%}.chips span{font-size:15px}.dot{color:var(--c)}.tag{color:#03746d;font-weight:800;font-size:13px;letter-spacing:1px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.stats div{background:#eef3ec;border-radius:9px;padding:10px}.stats strong{font-size:22px;display:block}.scroller{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}td,th{padding:9px 12px;border-bottom:1px solid #dce5dd}td:first-child,th:first-child{text-align:left}tr:hover{background:#e9f2e8}th{background:#eff3ea;color:#476260}.pass{color:#007163;font-weight:bold}.negative{color:#9e4c25}summary{cursor:pointer}p{max-width:80ch}#age{min-width:6.8em}.note{padding:14px 18px;background:#fdf4df;border-left:3px solid #c46431;margin:16px 0}.line{height:1px;background:#dfe7e2;margin:15px 0}.bar{height:9px;background:#17897b;border-radius:3px}.metric{padding:7px 0}.muted{color:#536769}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.err{color:#b23425}@media (max-width:830px){.grid{grid-template-columns:1fr;gap:0}.head{gap:7px}nav button{padding:6px 9px}nav{font-size:14px}.card{padding:13px}.stats strong{font-size:18px}.dim{font-size:14px}#plots{overflow:auto}#plots svg{width:780px}}
+</style>
+<header><div class="wrap head"><div class="brand"><i>◉</i> 潮池观测台 <i> / 8B-2</i></div><nav><button class="on">轨迹显微镜</button><button>发育与容量</button><button>配对检验</button><button>压力测试</button></nav></div></header>
+<main class="wrap">
+<section><span class="tag">01   /   LIVE RECORDING     ·     本地逐拍实录</span>
+<h1>能跟着信号转向，一颗细胞就够了吗？</h1>
+<p class="dim">回放预先指定的各面板首个世界。绿色轨迹为焦点个体，白线为当拍推力。色块由观察器标注物质种类，控制器只收到下方八束连续读数。</p>
+<div class="grid"><div class="card"><div class="row" style="margin-bottom:12px"><label>实录　<select id="choice"></select></label><span id="age"></span></div>
+<div id="map"><canvas width="880" height="880" id="sea"></canvas></div>
+<div class="row" style="margin-top:12px"><button id="play">播放</button><input id="time" aria-label="物理拍" type="range" min="0" max="767" value="160"><select id="speed" aria-label="速度"><option>12</option><option selected>32</option><option>72</option></select></div>
+<div class="chips"><span><b style="color:#1c925b">●</b> 微粒</span><span><b style="color:#b38512">◎</b> 壳</span><span><b style="color:#db3457">×</b> 腐蚀物</span><span>灰圈 岩石</span><span>蓝点 同场个体</span></div></div>
+<div class="card"><div class="row"><b id="badge" class="tag">解码中</b><span class="dim" id="end"></span></div><div class="stats" id="stats"></div><h2>外周采样与肌力</h2><canvas id="input" width="760" height="368"></canvas><p class="dim">每行是一个传入束，最下行为肌力。每列对应一个周身斑点，青为正，橙为负。采样发生在当拍推进前。</p>
+<div class="line"></div><div class="row"><h2>细胞与有向内边</h2><button id="random">看随机对照分裂</button></div>
+<canvas width="740" height="230" id="graph"></canvas><div id="cellnote" class="dim"></div></div></div>
+<div class="note">主组在两个完整面板均未分裂。切断实时输入后仍可能有正盈余，因为前 192 拍共享真实感官。观察同一时点，比较主组与中途归零后的运动轨迹。</div></section>
+<section hidden><div id="plots"></div><div class="card"><div class="row"><h2>从一颗细胞到寿终</h2><select aria-label="面板" id="morph"></select></div><canvas id="curves" width="1100" height="260"></canvas><p id="spectrum" class="dim"></p>
+<h2>末四分之一中的门速谱</h2><p class="dim">横轴为动态更新率 α，纵轴按出现次数归一。这里的半衰期冻结瞬时门速，仅描述直接遗留项。</p><canvas id="rates" width="1100" height="170"></canvas></div></section>
+<section hidden><span class="tag">03   /   ALL 29 TESTS</span><h1>同一世界里，改变一件事</h1>
+<div class="card"><div class="row"><h2>盈余与行为</h2><select aria-label="竞技面板" id="panel"><option>solo</option><option>pvp</option><option>orbit</option></select></div><div class="scroller" id="scores"></div><p class="dim">后半生净额变化按计划拍计算，硬壳摄入扣除腐蚀损失。追踪读数为发令在源方向上的平均投影占满推力比例。</p></div>
+<div class="card"><div class="row"><h2>单侧配对与全族 Holm 校正</h2><button id="filter">只看未通过</button></div><div class="scroller" id="tests"></div><p class="dim">表中区间为逐项 95% 世界配对重抽。容量指标按有序档位比较；中、高层净额趋势的原浮点差在 2.28×10⁻¹⁴ 以内，以精确整数核算 256/256 平局，校正结论相同。</p></div></section>
+<section hidden><span class="tag">04   /   FALSIFICATION</span><h1>指定探针全零，扩大搜索后仍有漏网</h1><div class="card"><h2>独立新世界上的盲推复核</h2><div id="challenge"></div></div><div class="card"><h2>辨物与运动控制的分界</h2><p class="dim">同一 2,048 个开发世界的独立重复，括号为相对原 DNA 的配对差 95% 区间。此处是事后机制检验，不并入正式 Holm 判定。</p><div id="color" class="scroller"></div></div></section>
+<small>V5　/　PHASE 8B-2　　离线证据面板 · 2026-12-15　　所有数据均来自冻结账本及独立开发诊断。</small>
+</main>
+<script>
+const D=__JSON__, $=id=>document.getElementById(id), P=Math.PI*2;
+let tape,playing=false,t0=0,hide=false;
+const fmt=(v,n=1)=>v===null?'—':v.toLocaleString('en-US',{maximumFractionDigits:n}), bar=(c,x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)}, dot=(c,x,y,r,color,border)=>{c.beginPath();c.arc(x,y,r,0,P);c.fillStyle=color;c.fill();if(border){c.lineWidth=2.4;c.strokeStyle=border;c.stroke()}}, line=(c,x,y,a,b,color,w=1)=>{c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.strokeStyle=color;c.lineWidth=w;c.stroke()}, txt=(c,x,y,v,color='#294b4a',size=18)=>{c.fillStyle=color;c.font=size+'px Arial,"Noto Serif CJK SC",sans-serif';c.fillText(v,x,y)};
+for(const [j,b] of [...document.querySelectorAll('nav button')].entries()) b.onclick=()=>{pause();document.querySelectorAll('section').forEach((s,i)=>s.hidden=i!==j);document.querySelectorAll('nav button').forEach((a,i)=>a.classList.toggle('on',i===j))};
+$('plots').innerHTML=D.hero;
+const menu=(id,names)=>$(id).innerHTML=names.map(v=>'<option>'+v+'</option>').join('');
+menu('choice',D.names);$('choice').selectedIndex=D.names.indexOf('pvp/Natural-B');
+function pause(){playing=false;$('play').textContent='播放'}
+function frame(i,t){let off=(i*768+t)*578;return tape.subarray(off,off+578)}
+function draw(){
+ if(!tape)return;let t=+$('time').value,i=$('choice').selectedIndex,f=frame(i,t),x=$('sea').getContext('2d');
+ $('age').textContent=(t+1)+' / 768 拍';$('badge').textContent=f[6]?'●　存活':'○　死亡吸收态';
+ $('end').textContent='寿终 R　'+fmt(Math.max(0,frame(i,767)[6]-56400),0);
+ const k=880/6400;bar(x,0,0,880,880,'#102e33');
+ for(let j=0;j<880;j+=88){line(x,j,0,j,880,'#1b3b3f');line(x,0,j,880,j,'#1b3b3f')}
+ const circle=(a,b,r,...args)=>dot(x,k*a,880-b*k,r*k,...args);
+ for(let j=191;j<218;j+=3)if(f[j+2])circle(f[j],f[j+1],f[j+2],'#3b5358','#779096');
+ for(let j=15;j<15+4*f[12];j+=4){
+ let a=f[j]*k,b=880-f[j+1]*k,h=f[j+2];
+ if(h===0)dot(x,a,b,7.3,'#84dd9e');if(h===1){dot(x,a,b,14,'#583e20','#ffc443');dot(x,a,b,4+7*f[j+3]/1980,'#ffd773')}
+ if(h===2){line(x,a-9,b-9,a+9,b+9,'#ff7586',5);line(x,a+9,b-9,a-9,b+9,'#ff7586',5)}}
+ for(let j=183;j<191;j+=2)if(f[j])circle(f[j],f[j+1],86,'#6699ce','#adcbea');
+ if(f[13]){circle(f[13],f[14],145,'#baaafa55','#ccacff');circle(f[13],f[14],66,'#f2d6ff')}
+ for(let j=Math.max(1,t-138);j<=t;j++){let p=frame(i,j-1),q=frame(i,j);line(x,p[0]*k,880-p[1]*k,q[0]*k,880-q[1]*k,'rgba(76,223,204,'+(1-(t-j)/140)+')',4)}
+ circle(f[0],f[1],86,f[6]?'#20d2bb':'#f68565','#fff');line(x,f[0]*k,880-f[1]*k,f[0]*k+f[4]*.06,880-f[1]*k-f[5]*.06,'#fff',4);
+ $('stats').innerHTML=['能量','活胞','内边','微粒','开壳','腐蚀接触'].map((l,j)=>'<div><small>'+l+'</small><strong>'+fmt(j>0&&j<3&&!f[6]?0:f[j+6],0)+'</strong></div>').join('');
+ let c=$('input').getContext('2d');c.clearRect(0,0,760,368);
+ for(let j=0;j<9;j++){
+ txt(c,0,27+j*41,['光谱 1','光谱 2','光谱 3','化学梯度','浓度','近壁','阻尼','接触','肌力'][j],'#1c4d48',20);
+ for(let z=0;z<8;z++){let v=f[506+8*j+z];
+ bar(c,114+z*80,4+41*j,76,36,'#f0f1ec');
+ bar(c,114+z*80,4+41*j,76,36,(v<0?'rgba(219,115,55,':'rgba(31,169,147,')+Math.min(.85,Math.abs(v)/1050)+')');txt(c,122+80*z,30+41*j,v,'#102e33',19)}}
+ let g=$('graph').getContext('2d');g.clearRect(0,0,740,230);
+ let xy=a=>f[7]===1?[370,110]:[370+280*Math.cos(a*P/f[7]),111+78*Math.sin(a*P/f[7])];
+ for(let j=0;j<f[7];j++)for(let n=0;n<6;n++){let h=f[314+6*j+n];if(h){let [a,b]=xy(j),[r,s]=xy(h-1);line(g,r,s,a,b,'#86a6a0',2);dot(g,.73*a+.27*r,.73*b+.27*s,5,'#0d7167')}}
+ for(let j=0;j<f[7];j++){let [a,b]=xy(j);dot(g,a,b,28,'#126f66');txt(g,a-6,b+7,j+1,'white',20);txt(g,a+32,b-9,'α '+(f[219+3*j]/2048).toFixed(2),'#143b37',18)}
+ $('cellnote').textContent=(f[6]?'':'已停止更新。')+'节点编号仅用于记录，圆点靠近接收端。当前内边 '+f[8]+' 条。';
+}
+function cycle(ts){if(!playing)return;if(ts-t0>=1000/(+$('speed').value)){t0=ts;$('time').value=(+$('time').value+1)%768;draw()}requestAnimationFrame(cycle)}
+$('play').onclick=()=>{if(playing)return pause();playing=true;$('play').textContent='暂停';requestAnimationFrame(cycle)};
+$('choice').onchange=$('time').oninput=draw;
+$('random').onclick=()=>{pause();const i=D.names.indexOf('solo/Random-DNA');$('choice').selectedIndex=i;let z=0;for(let t=0;t<768;t++)if(frame(i,t)[7]>frame(i,z)[7])z=t;$('time').value=z;draw()};
+const table=(h,rows)=>'<table><thead><tr>'+h.map(a=>'<th>'+a+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(a=>'<td>'+a+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function scores(){let d=D.details[$('panel').value];$('scores').innerHTML=table(['臂','R','存活 %','微粒','壳','腐蚀','后半净额变化','追踪'],Object.entries(d).map(([n,r])=>[n,...[r.R,r.alive*100,r.soft,r.hard,r.acid,r.late_minus_early,r.pursuit].map(v=>fmt(v,4))]))}
+function tests(){$('tests').innerHTML=table(['指标','差值','95% 区间','赢 / 平 / 负','Holm p','结论'],D.tests.filter(r=>!hide||!r.pass).map(r=>{let same=r.name.includes('capacity_net');return [r.name,fmt(same?0:r.mean,5),same?'0 至 0':fmt(r.lo,4)+' 至 '+fmt(r.hi,4),same?'0 / 256 / 0':[r.win,r.tie,r.loss].join(' / '),fmt(r.holm,7),r.pass?'<b class="pass">通过</b>':'未通过']}))}
+$('filter').onclick=()=>{hide=!hide;$('filter').textContent=hide?'全部检验':'只看未通过';tests()};
+$('panel').onchange=scores;scores();tests();
+let morph={};for(let [k,v] of Object.entries(D.details))for(let [j,r] of Object.entries(v))morph[k+' / '+j]=r;
+menu('morph',Object.keys(morph));
+function traces(){
+ let r=morph[$('morph').value],v=r.timeline,c=$('curves').getContext('2d'),q=$('rates').getContext('2d');
+ c.clearRect(0,0,1100,260);q.clearRect(0,0,1100,170);
+ let top=Math.max(2,Math.ceil(Math.max(...v.map(t=>Math.max(t.cells,t.links)))));
+ for(let j=0;j<=4;j++){let y=214-j*42;line(c,65,y,1064,y,'#c8d8cf');txt(c,5,y+6,fmt(j*top/4,2));txt(c,48+j*245,249,192*j+' 拍')}
+ for(let j=0;j<2;j++){let a=['cells','links'][j],col=j?'#c16b34':'#0f877b';txt(c,67+105*j,22,j?'内边':'活胞',col);
+ v.forEach((t,k)=>{if(t[a]===null)return;let x=65+k*61.25,y=214-168*t[a]/top;if(k)line(c,x-61.25,214-168*v[k-1][a]/top,x,y,col,3);dot(c,x,y,4,col)})}
+ let ar=r.mass_by_rate,max=Math.max(1,...ar);for(let j=0;j<256;j++){let h=ar[j]/max*125;bar(q,25+4*j,130-h,4,h,'#097b70')}
+ line(q,25,130,1049,130,'#6d8d84');for(let k=0;k<=4;k++)txt(q,17+256*k,160,k/4);
+ $('spectrum').textContent='存活者条件均值。寿终存活 '+v[16].alive+' / '+r.n+'。分量半衰期 P10 / P50 / P90 为 '+(r.tau_late.n?r.tau_late.p10_p50_p90.map(x=>fmt(x,3)).join(' / ')+' 拍':'无末窗样本')+'。';
+}
+$('morph').onchange=traces;traces();
+let ch=D.challenge;$('challenge').innerHTML=table(['策略','获利生数','平均 R','最大 R'],['sweep576','flux768'].map((k,j)=>[j?'能量变向 768':'匀转 576',ch[k].positive+' / 8192',fmt(ch[k].R,2),fmt(ch[k].maximum)]));
+$('color').innerHTML=table(['条件','R','变化与区间','每生开壳','腐蚀'],Object.entries(ch).filter(([k,v])=>v.interval).map(([k,v])=>[k,fmt(v.surplus),fmt(v.diff)+' ('+v.interval.map(x=>fmt(x)).join(', ')+')',fmt(v.hard,3),fmt(v.acid,3)]));
+async function load(){let b=Uint8Array.from(atob('__TAPE__'),c=>c.charCodeAt(0));tape=new Int32Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer());draw();document.body.dataset.loaded='yes'}
+load().catch(e=>{$('badge').textContent=e.message;console.error(e)})
+</script></html>

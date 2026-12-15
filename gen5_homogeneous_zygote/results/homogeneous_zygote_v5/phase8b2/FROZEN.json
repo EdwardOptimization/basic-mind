@@ -1,0 +1,377 @@
+{
+  "design": {
+    "high": {
+      "arms": [
+        [
+          "Natural-B",
+          1
+        ],
+        [
+          "Natural-B",
+          4
+        ],
+        [
+          "Natural-B",
+          8
+        ],
+        [
+          "Natural-B",
+          16
+        ],
+        [
+          "Natural-B",
+          32
+        ]
+      ],
+      "first": 55000000,
+      "last": 55000255,
+      "mode": 3,
+      "players": 1
+    },
+    "low": {
+      "arms": [
+        [
+          "Natural-B",
+          1
+        ],
+        [
+          "Natural-B",
+          4
+        ],
+        [
+          "Natural-B",
+          8
+        ],
+        [
+          "Natural-B",
+          16
+        ],
+        [
+          "Natural-B",
+          32
+        ]
+      ],
+      "first": 53000000,
+      "last": 53000255,
+      "mode": 1,
+      "players": 1
+    },
+    "medium": {
+      "arms": [
+        [
+          "Natural-B",
+          1
+        ],
+        [
+          "Natural-B",
+          4
+        ],
+        [
+          "Natural-B",
+          8
+        ],
+        [
+          "Natural-B",
+          16
+        ],
+        [
+          "Natural-B",
+          32
+        ]
+      ],
+      "first": 54000000,
+      "last": 54000255,
+      "mode": 2,
+      "players": 1
+    },
+    "orbit": {
+      "arms": [
+        [
+          "Natural-B",
+          32
+        ],
+        [
+          "Sensory-Zero",
+          32
+        ],
+        [
+          "Sensory-Permuted-Live",
+          32
+        ],
+        [
+          "No-light",
+          32
+        ],
+        [
+          "No-chemistry",
+          32
+        ],
+        [
+          "Chemical-only",
+          32
+        ]
+      ],
+      "first": 52000000,
+      "last": 52000255,
+      "mode": 1,
+      "players": 1
+    },
+    "pvp": {
+      "arms": [
+        [
+          "Natural-B",
+          32
+        ],
+        [
+          "Sensory-Zero",
+          32
+        ],
+        [
+          "Sensory-Permuted-Live",
+          32
+        ],
+        [
+          "Unicellular-Clamp",
+          1
+        ],
+        [
+          "Unicell-Evo",
+          1
+        ],
+        [
+          "NoSynapse-Clamp",
+          32
+        ],
+        [
+          "NoDiff-Clamp",
+          32
+        ],
+        [
+          "Plasticity-Off",
+          32
+        ],
+        [
+          "Random-DNA",
+          32
+        ],
+        [
+          "NoModulation",
+          32
+        ],
+        [
+          "Co-relabel",
+          32
+        ],
+        [
+          "Misregistered",
+          32
+        ],
+        [
+          "Sign-flip",
+          32
+        ],
+        [
+          "No-light",
+          32
+        ],
+        [
+          "No-chemistry",
+          32
+        ],
+        [
+          "Late-spectrum",
+          32
+        ],
+        [
+          "Birth-spectrum",
+          32
+        ],
+        [
+          "No-net-teaching",
+          32
+        ],
+        [
+          "Clear-afferent",
+          32
+        ],
+        [
+          "Misregistered-off",
+          32
+        ],
+        [
+          "Sign-flip-off",
+          32
+        ],
+        [
+          "No-distal",
+          32
+        ],
+        [
+          "Chemical-only",
+          32
+        ]
+      ],
+      "first": 51000000,
+      "last": 51000511,
+      "mode": 2,
+      "players": 4
+    },
+    "solo": {
+      "arms": [
+        [
+          "Natural-B",
+          32
+        ],
+        [
+          "Sensory-Zero",
+          32
+        ],
+        [
+          "Sensory-Permuted-Live",
+          32
+        ],
+        [
+          "Unicellular-Clamp",
+          1
+        ],
+        [
+          "Unicell-Evo",
+          1
+        ],
+        [
+          "NoSynapse-Clamp",
+          32
+        ],
+        [
+          "NoDiff-Clamp",
+          32
+        ],
+        [
+          "Plasticity-Off",
+          32
+        ],
+        [
+          "Random-DNA",
+          32
+        ],
+        [
+          "NoModulation",
+          32
+        ],
+        [
+          "Co-relabel",
+          32
+        ],
+        [
+          "Misregistered",
+          32
+        ],
+        [
+          "Sign-flip",
+          32
+        ],
+        [
+          "No-light",
+          32
+        ],
+        [
+          "No-chemistry",
+          32
+        ],
+        [
+          "Late-spectrum",
+          32
+        ],
+        [
+          "Birth-spectrum",
+          32
+        ],
+        [
+          "No-net-teaching",
+          32
+        ],
+        [
+          "Clear-afferent",
+          32
+        ],
+        [
+          "Misregistered-off",
+          32
+        ],
+        [
+          "Sign-flip-off",
+          32
+        ],
+        [
+          "No-distal",
+          32
+        ],
+        [
+          "Chemical-only",
+          32
+        ]
+      ],
+      "first": 50000000,
+      "last": 50000511,
+      "mode": 2,
+      "players": 1
+    },
+    "sparse": {
+      "arms": [
+        [
+          "Natural-B",
+          32
+        ]
+      ],
+      "first": 56000000,
+      "last": 56000255,
+      "mode": 0,
+      "players": 1
+    }
+  },
+  "sha256": {
+    "homogeneous_zygote_v5/phase8b2/ast_gate.py": "cd99244442dfc3e81bdd2453bbd225cf8ba1da134d57b81d4a1b93b726f4c9fa",
+    "homogeneous_zygote_v5/phase8b2/base.hpp": "6c131d8bc3a107aa01c718e5f80b5eca67288c9d638f87389094345d7e201b27",
+    "homogeneous_zygote_v5/phase8b2/batch.cu": "795643bc4bb592d7a0e68ae56cdccab19456ab282ee4383841ca4c048890132d",
+    "homogeneous_zygote_v5/phase8b2/cpu.cpp": "23dc848909ef853f7ce0bd66ab050900abf973f6a796bcc501ca0a073c7e1d21",
+    "homogeneous_zygote_v5/phase8b2/evolve.py": "07e74408a0970bdff23337d93b8d968d86995f5167f2387f8575eebf7623acd4",
+    "homogeneous_zygote_v5/phase8b2/extra_cpu.py": "4208ee7fabc738da316675fccaa4f0d3cf55a664a7872cb8e1d4571f7ba857fc",
+    "homogeneous_zygote_v5/phase8b2/fixtures.py": "261a7cb5f4c39c7943a0b69da0d802e8958c561b20ef8e8bc610c7fbfe4283ee",
+    "homogeneous_zygote_v5/phase8b2/kernel.hpp": "cbc0cf4e0651a1597510b19b45e7470776fc8d81a46aa76d27c84e0d3606c991",
+    "homogeneous_zygote_v5/phase8b2/match.hpp": "0d0b58947d5692bb7fa57d0dd15c4791b233d3c359cb36304dcb4514626bf6e8",
+    "homogeneous_zygote_v5/phase8b2/pedigree.py": "187f42022e3bdcafcc8f273b8653688a60d2deef2d688d16ab7a1e193f06a5c8",
+    "homogeneous_zygote_v5/phase8b2/pin.py": "ec74dfb8dcb1cc1a04a47fab7437f8deda8df9d409e2276e9891222921dad1fa",
+    "homogeneous_zygote_v5/phase8b2/probe.py": "bc5d596af1efedc5ad1cb3fd73608dad6c27db55b15cb7cbcca875b362aa248a",
+    "homogeneous_zygote_v5/phase8b2/protocol.py": "ee2c796a64108efd4f028147562e2f8bd9e3d6c933e41154ce9154baa2dd7deb",
+    "homogeneous_zygote_v5/phase8b2/sanity.cpp": "75f6acfae0890c421c3f8ced62028974a610a456366810436bb6522033921659",
+    "homogeneous_zygote_v5/phase8b2/seal.py": "b713524f81bb3cf05cf04361e747d5435f4a90bf5388f7b58a038352a128b350",
+    "homogeneous_zygote_v5/phase8b2/stats.py": "c0cd520858587e8a01ebe05564a7c8a6b7a730888865d5635376be17ba5afb3f",
+    "homogeneous_zygote_v5/phase8b2/train_pair.py": "19858faa60bd152fad33cff3520b204465d20cde2ad1486c7be54be94c723d22",
+    "homogeneous_zygote_v5/phase8b2/trial.cpp": "15f14a033cf82c4b729326e483817d4aa13311c7f25d05b3d5219ded54d070a1",
+    "homogeneous_zygote_v5/phase8b2/unit.cpp": "ace0d18404d4c0065cfc33d3ff95872949ef6024bcda5e255469342e6c50489d",
+    "homogeneous_zygote_v5/phase8b2/world2d.hpp": "e760d4881654ebb3ebb9f378ff101fdd21b77049d9ece8e2c1ec35dc0a1a0369",
+    "results/homogeneous_zygote_v5/phase8b2/DIAGNOSTICS.md": "27b26272514eca402496c9435fabb23a818de51ff4ba6d548fb7201dc6e0dda5",
+    "results/homogeneous_zygote_v5/phase8b2/EVAL_PLAN.md": "ad99286d72643ca6f04df0f3caa1fd410d31023dc1bee379390c25efb60fa5f7",
+    "results/homogeneous_zygote_v5/phase8b2/SELECTION.md": "00554c00e0c9ce777371b4aa268a45090b8710f30cf098a8e04c57eee48d1fec",
+    "results/homogeneous_zygote_v5/phase8b2/fixtures.json": "50863153d19959707fb3de2da7d258f9fe729e5ad870fe953a1a094ded162fae",
+    "results/homogeneous_zygote_v5/phase8b2/sanity_0.npy": "8489e697f9462e927e9d20b8b7467b24425166f76674e2f7b0c4cb8bdbae1278",
+    "results/homogeneous_zygote_v5/phase8b2/selection/CANARY.json": "4f7c0d86abb9d409ae061562c72779a1279151e1baed7673ca888aac623f2e10",
+    "results/homogeneous_zygote_v5/phase8b2/selection/DNA_B.bin": "99e420684ea27aa664e87b7c5cccc7544796c10141960a9bae2b6d071a04f54f",
+    "results/homogeneous_zygote_v5/phase8b2/selection/DNA_Unicell.bin": "aee2fe8ed80db690d0192ebf67d8f1c7130874101542307efe950a677f70e1f9",
+    "results/homogeneous_zygote_v5/phase8b2/selection/GENOMES.json": "a33e4301dd8e922e27e4dd888d746222b32b0cec096d1a34e249671cc7d421d5",
+    "results/homogeneous_zygote_v5/phase8b2/selection/INPUTS.json": "47e8b10031d3e187b5c73c8b997c1d2727abb1751a2d27f8d876e64caa4d1949",
+    "results/homogeneous_zygote_v5/phase8b2/selection/cloud/island_4.npz": "b0c0e92a20672819869616013cea8c6976a4835240c14664d5c18073db5882f2",
+    "results/homogeneous_zygote_v5/phase8b2/selection/cloud/island_5.npz": "2968f4ae30af68494aaedbca895bda930ab7004a8ec922366bd8e01d0481e0de",
+    "results/homogeneous_zygote_v5/phase8b2/selection/cloud/island_6.npz": "77bd4c15d2956f127a9e18639641371e95888ddbf5701a329610259dd77018c6",
+    "results/homogeneous_zygote_v5/phase8b2/selection/cloud/island_7.npz": "61e18aaa49fd5a1b8c5e147e6d32058d2aaeae8176864d3f40652edece9f69b1",
+    "results/homogeneous_zygote_v5/phase8b2/selection/cloud/receipt.json": "7cc8455a83c6da8c8cf376445ef425cf3d7a8ceae772743851d68e97223d01c3",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/island_0.npz": "f9d9021003e29f76588d64dd53a1f872deebbd52e7f98e50b6077ea505978ce6",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/island_1.npz": "eba35256c8c3ef016a2a198049d98c290c687cfb2f812e8b9104150900ee05ab",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/island_2.npz": "9a05e015ee83f8f56804ffb1c3f482735994f9ed8a4bc2046bbfa56f6f911677",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/island_3.npz": "2ec66144a84da889aee566c73d981fae46f844d6c6d0e71c9e6d63d22d80ab99",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/island_4.npz": "b0c0e92a20672819869616013cea8c6976a4835240c14664d5c18073db5882f2",
+    "results/homogeneous_zygote_v5/phase8b2/selection/local/receipt.json": "659b074285c0612156cb98a0a179bb9653c6ba9a08673b6cf4da88b70239e0a6",
+    "results/homogeneous_zygote_v5/phase8b2/upstream.before.json": "15279d78e4714fa30560d42ded5e07c9f02f2c824fc64017e965a67f6941fd7a"
+  },
+  "utc": 1797342020.580537
+}

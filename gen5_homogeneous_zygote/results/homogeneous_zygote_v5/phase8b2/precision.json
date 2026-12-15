@@ -1,0 +1,26 @@
+{
+  "high": {
+    "R_worlds_changed": 0,
+    "difference": 2.2737367544323207e-14,
+    "losses": 0,
+    "state_worlds_changed": 0,
+    "ties": 256,
+    "wins": 0
+  },
+  "low": {
+    "R_worlds_changed": 0,
+    "difference": 0.0,
+    "losses": 0,
+    "state_worlds_changed": 2,
+    "ties": 256,
+    "wins": 0
+  },
+  "medium": {
+    "R_worlds_changed": 0,
+    "difference": 2.2737367544323207e-14,
+    "losses": 0,
+    "state_worlds_changed": 0,
+    "ties": 256,
+    "wins": 0
+  }
+}

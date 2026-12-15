@@ -1,0 +1,37 @@
+{
+  "kernel.hpp": {
+    "branches": 14,
+    "calls": [
+      "Motor",
+      "ab",
+      "activity_gate",
+      "bound",
+      "develop",
+      "integrate",
+      "mix",
+      "normsig",
+      "operator=",
+      "plastic",
+      "pos",
+      "remove_cell",
+      "roll",
+      "send",
+      "squash"
+    ],
+    "functions": [
+      "activity_gate",
+      "develop",
+      "germ",
+      "integrate",
+      "normsig",
+      "plastic",
+      "polarity",
+      "remove_cell",
+      "send",
+      "squash",
+      "tick"
+    ],
+    "nodes": 2806,
+    "violations": []
+  }
+}
