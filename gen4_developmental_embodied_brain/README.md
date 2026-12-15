@@ -1,4 +1,4 @@
-# `gen4_developmental_embodied_brain`: Native Embodied Brain V4 (`Phase 7C-bis → 7D-1 → 7D-2 → 7D-3 → 7D-4`) — Three Bidirectional `A ↔ B` Meta-Genome Reforge Cycles Lifting Unmodified 3D MuJoCo 100-World Blind Performance from `2/100 → 77/100` (`26 → 5` Breakages, `3,389×` `32-Byte` `G3D` Genomic Bottleneck)
+# `gen4_developmental_embodied_brain`: Native Embodied Brain V4 (`Phase 7C-bis → 7D-4` + `Phase 8A` Fresh `264`-World Causal Finale) — Three Bidirectional `A ↔ B` Meta-Genome Reforge Cycles Lifting Unmodified 3D MuJoCo 100-World Blind Performance from `2/100 → 77/100` (`26 → 5` Breakages, `3,389×` `32-Byte` `G3D` Genomic Bottleneck) & Zero-Retraining `2×2` Acquisition × Exploitation Dissection
 
 > **Generation 4 / Route B 3D MuJoCo 4.0 Convergence Milestone ([North Star 2.0 §6.1–6.2](../docs/NORTH_STAR_V2_DIGITAL_GENOME.md))**: Across five generations evaluated on the **`0`-byte-modified `Phase 7C-bis` 100-world 3D MuJoCo 4.0 blind exam** (`seeds 8100..8104`: `30 Suite A` disguised-mass/fragile picks + `30 Suite B` visually occluded 3-stage cup-clear/hidden-pad/drawer worlds + `40 Suite C` randomized blind-chamfer peg & hidden-interlock high/low-inertia drawer worlds, under **`9/9 + 9/9` automated anti-crutch hard gates**, **`3,384` symmetric training episodes per arm**, **`(0, 0, 0, 0)` branch-free AST across all `42` online functions**, **`0.994 ms` 1-thread CPU `p95`**, **`60/60` bit-exact post-growth trajectory preservation**, and **2× independent 16-thread `weights_only=True` replays at `0 / 3,703` digest & `0 / 121,718` float64 leaf differences across `829,080` physical substeps**), transplanting Darwinian-graduated local cellular operators from **`Continuous Meta-Genome c4 → c7 → c9 → c10`** lifts `Full` from **`2 / 100` (`26` breakages) to `77 / 100` (`5` breakages — `12.83×` `Static_VLA 6/100`, $p_{\text{Holm}} = 2.96 \times 10^{-21}$)** and **for the first time defeats every baseline and ablation arm (`G0 74/100`, `PriorOnly 71/100`, `Flat 66/100`, `Unconstrained 61/100`, `OpenLoop 57/100`, `Static_VLA 6/100`)**!
 
@@ -48,7 +48,31 @@ All four trained arms (`Full`, `Flat`, `Unconstrained`, `Static_VLA`) consume **
 
 ---
 
-## 4. One-Command Verification
+## 4. `Phase 8A` Zero-Retraining `264`-World Stratified `2×2` Causal Dissection ([V4_PHASE8A_HANDOFF.md](docs/V4_PHASE8A_HANDOFF.md))
+
+To close the `V4` era without ever re-optimizing on `seeds 8100..8104`, `Phase 8A` freezes `v4_7d4_models.pt` (`0` retraining, `0` hyperparameter edits) and evaluates **`144` brand-new 6-stratum balanced `Suite C` worlds (`seeds 18100..18123`: `24` each across `Push-Drawer / Side-Interlock / Blind-Peg` × `Low / High Inertia`) + `120` brand-new `Suite A/B` worlds (`seeds 18200..18209`)** across **2× independent 16-thread replays (`2,496` real episodes / `898,560` real substeps + `6,048` shadow episodes / `1,088,640` shadow substeps, `0` byte differences)**:
+
+| `Phase 8A` `Suite C` Arm (`144` Fresh Worlds) | Attempt-1 Policy | Attempt-2 Policy | Standard Attempt-2 Solved | Attempt-2 Broken | **Single-Life Unbroken (`Joint`)** | Any-Cycle Damaged |
+| :--- | :---: | :---: | ---: | ---: | ---: | ---: |
+| `00` (`G0 → G0`) | `G0` (`17` broken) | `G0` | `106 / 144` | `16` | `94 / 144` | `31` |
+| **`03` (`G0 → G3D` Hybrid)** | `G0` (`17` broken) | **`G3D`** | **`114 / 144` (`79.2%`)** | `14` | **`100 / 144` (`69.4%`)** | **`30`** |
+| `30` (`G3D → G0`) | `G3D` (`34` broken) | `G0` | `104 / 144` | **`8`** | `78 / 144` | `41` |
+| `33` (`G3D → G3D`, Full `7D-4`) | `G3D` (`34` broken) | `G3D` | `112 / 144` (`77.8%`) | `15` | `91 / 144` (`63.2%`) | `42` |
+| `0P0` (`G0` `PriorOnly`, no search) | `G0` (`17` broken) | `G0` `PriorOnly` | `87 / 144` | `13` | `78 / 144` | `28` |
+| `3P3` (`G3D` `PriorOnly`, no search) | `G3D` (`34` broken) | `G3D` `PriorOnly` | `97 / 144` | `19` | `70 / 144` | `49` |
+| `X03` *(same-cue permuted donor experience)* | `G0` (`17` broken) | `G3D` (mismatched) | **`47 / 144`** | `18` | `43 / 144` | `30` |
+| `X33` *(same-cue permuted donor experience)* | `G3D` (`34` broken) | `G3D` (mismatched) | **`49 / 144`** | `19` | `35 / 144` | `45` |
+
+1. **World-Specific Contact Experience & Planning Proven on Unseen Seeds (`4 / 7` Pre-Registered Contrasts Pass Both World-Level & 12-Cluster Holm $\alpha = 0.05$)**:
+   - **Matched vs. Same-Cue Mismatched Experience (`H4: 03 vs X03` & `H5: 33 vs X33`)**: Swapping Attempt-1 contact history with a same-instruction donor world collapses Attempt-2 from **`114 → 47` (`+67` worlds, $p_{\text{Holm}} = 2.07 \times 10^{-13}$, 12-cluster $p_{\text{Holm}} = 0.00171$)** and **`112 → 49` (`+63` worlds, $p_{\text{Holm}} = 1.63 \times 10^{-11}$, 12-cluster $p_{\text{Holm}} = 0.00171$)** — including a **`48/48 → 0/48` (`33`) / `47/48 → 0/48` (`03`) collapse on Blind Peg (`QL+QH`)** (`+29` from `BlindPrior` sign decoding + `+18..+19` additional from `DreamPlanner` search reaching `47/48` sign alignment!).
+   - **Planning Gain Under Safe Acquisition (`H2 & H3: 03 vs 0P0`)**: Beats `PriorOnly` by **`+27` worlds (`114 vs 87`, $p_{\text{Holm}} = 0.000355$, 12-cluster $p_{\text{Holm}} = 0.00610$)** on Attempt-2 and **`+22` worlds (`100 vs 78`, $p_{\text{Holm}} = 0.00188$, 12-cluster $p_{\text{Holm}} = 0.0293$)** on single-life unbroken completion (`03 vs 0P3` pure search gain holding `G3D` execution fixed: `+23` worlds, `114 vs 91`).
+2. **Exact Ceiling of `V4`'s Hand-Modularized Architecture Quantified (Motivating Post-`V4` Pure Homogeneous Single-Zygote Meta-Operators)**:
+   - **`2×` Freerider Attempt-1 Damage**: `G3D` breaks **`34 / 144`** worlds on Attempt-1 vs **`17 / 144`** for `G0` ($p = 0.00948$, 12-cluster $p = 0.0361$; acquisition main effect **`-8.68 pp`**, exploitation main effect **`+6.60 pp`** on single-life success), and `G0` edges `G3D` **`90/120 vs 88/120`** with nearly half the damage (`7 vs 13`) on `120` fresh `Suite A/B` worlds (`Static_VLA`: `10/120`, `36` broken).
+   - **Side-Interlock Search Regression & Within-Stratum Risk `AUC = 0.475`**: While search helps `Push-Drawer` (`+9..+12`) and `Blind-Peg` (`+18`), it *regresses* `Side-Interlock` vs `BlindPrior` (`44/48 → 34/48` on `33`), and removing cross-stratum Simpson's-paradox pooling drops predicted risk `AUC` from **`0.841` (pooled) to `0.475` (within-stratum)**, admitting `15/15` high-inertia overloads.
+
+---
+
+## 5. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

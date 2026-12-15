@@ -33,3 +33,10 @@ def test_five_generation_scoreboard_replays_and_honest_lifecycle_ledger():
     res = vr.check_5_five_generation_scoreboard_replays_and_honest_lifecycle_ledger()
     assert res["replay_digests_zero_diff"] == 3703
     assert res["honest_attempt1_audit_present"] is True
+
+
+def test_phase8a_fresh_264world_causal_dissection():
+    res = vr.check_6_phase8a_fresh_264world_causal_dissection()
+    assert res["fresh_worlds"] == 264
+    assert res["blind_peg_matched_vs_mismatched"] == "48/48 -> 0/48"
+    assert res["replay_zero_diff_substeps"] == 898560

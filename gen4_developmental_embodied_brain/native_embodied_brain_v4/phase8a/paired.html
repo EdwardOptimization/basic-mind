@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8A · 经验交换实验</title>
+<style>
+body{margin:0;background:#f5f4ef;color:#192f36;font:15px/1.6 system-ui,"Noto Sans SC",sans-serif}
+main{max-width:1120px;margin:26px auto;padding:0 18px}h1{margin:0;font-size:clamp(26px,4vw,36px);letter-spacing:-.03em}
+h2{font-size:18px;margin:10px 0}header{border-top:4px solid #135e62;padding:17px 0}small,footer{color:#506469}
+label{font-size:13px;display:grid;gap:4px;min-width:0}
+.controls,.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+select,button{font:inherit;background:#fff;color:inherit;border:1px solid #c2d0cb;border-radius:6px;padding:9px;cursor:pointer}
+button:hover,button:focus-visible,select:focus{outline:2px solid #076560}
+.box{background:white;border-radius:11px;border:1px solid #dfe5e1;padding:15px 20px;margin-bottom:16px}
+.cards b{font-size:27px;display:block;font-variant-numeric:tabular-nums}.cards{margin-top:16px}
+.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.cells{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.cell{padding:3px 0;border:0;border-radius:4px;font:13px/1.8 system-ui}
+.w{color:white;background:#086e65}.l{color:white;background:#aa4929}.t{color:#385858;background:#deebe8}.f{color:#63595d;background:#e9e5e2}
+#legend span{display:inline-block;padding:2px 9px;border-radius:4px;margin-right:4px;font-size:12px}
+#summary{font-weight:600;margin:0 0 10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;white-space:nowrap;padding:6px;border-bottom:1px solid #e8efeb}td:first-child,th:first-child{text-align:left}
+h3{margin:2px 0 6px;font-size:15px}strong{color:#076560}.active{outline:3px solid #123049;outline-offset:1px}
+#detail{overflow-x:auto}#matrix{margin-top:15px}p{margin:5px 0 12px}footer{margin:18px 0}
+@media(max-width:740px){.panel,.controls{grid-template-columns:1fr}.box{padding:12px 10px}.cards{gap:5px}.cards b{font-size:20px}main{margin-top:10px;padding:0 10px}.cell{font-size:12px}body{font-size:14px}}
+</style></head><body><main>
+<header><small>PHASE 8A　/　冻结 7D-4　·　144 个未见世界</small>
+<h1>同一世界，换一段经验会怎样？</h1>选择两种流程。格内数字为种子末两位，点击可查两次试验和峰值所在物理子步。</header>
+<section class="box"><div class="controls">
+<label>甲组<select id="a"></select></label><label>乙组<select id="b"></select></label>
+<label>核算方式<select id="basis"><option value="1">单命无损通过</option><option value="0">标准二试通过</option></select></label></div>
+<small>0 代表 G0，3 代表 G3D。X 为同指令错配，P 为只用先验。标有 † 的四臂仅用于机制诊断。</small></section>
+<div class="cards" id="cards"></div>
+<section class="box">
+<p id="summary"></p><div id="legend"><span class="w">仅甲通过</span><span class="l">仅乙通过</span><span class="t">都通过</span><span class="f">都没过</span></div>
+<div id="matrix" class="panel"></div></section>
+<section class="box"><h2 id="case"></h2><div id="detail"></div>
+<small>峰值为二试机器人接触力。拍和子步均从 0 起。风险上界为无量纲预测，实流风险是事后从 119 段感官转移计算的读数。先验臂采用同组搜索时对该先验的预测。</small></section>
+<footer>本地离线查看，不重新运行或选择模型。严格口径始终计入受体首试损伤。颜色表示通过与否，不表示显著性。正式推断见 paired_tests.csv 的七项预登记检验。</footer>
+</main><script>
+const d=__BUNDLE__, $=id=>document.getElementById(id);
+const names=['G0 → G0','G0 → G3D','G3D → G0','G3D → G3D','G0 → 先验 · G0','G3D → 先验 · G3D','错配 G0 → G3D','错配 G3D → G3D','† G0 → G3D 规划 · G0 执行','† G0 → 先验 · G3D','† 错配 G0 → 先验 · G3D','† 错配 G3D → 先验 · G3D'];
+const groups=['推压 · 低惯量','推压 · 高惯量','侧栓 · 低惯量','侧栓 · 高惯量','盲孔 · 低惯量','盲孔 · 高惯量'];
+for(const id of ['a','b']) d.arms.forEach((k,i)=>$(id).add(new Option(k+'　'+names[i],k)));
+$('a').value='03';$('b').value='33';
+let picked='18101-PH';
+function render(){
+const a=$('a').value,b=$('b').value,h=+$('basis').value,W=d.worlds;
+const sum=(set,k,j)=>set.reduce((s,r)=>s+r.a[k][j],0);
+const da=sum(W,a,h),db=sum(W,b,h);
+$('cards').innerHTML=[['甲 · '+a,da+' / 144'],['乙 · '+b,db+' / 144'],['甲减乙',((da-db)*100/144).toFixed(2)+' pp']].map(v=>'<div class="box">'+v[0]+'<b>'+v[1]+'</b></div>').join('');
+const cls=r=>r.a[a][h]?(r.a[b][h]?'t':'w'):(r.a[b][h]?'l':'f');
+$('summary').textContent='配对胜 / 负 / 平　'+W.filter(r=>cls(r)=='w').length+' / '+W.filter(r=>cls(r)=='l').length+' / '+W.filter(r=>['t','f'].includes(cls(r))).length+'　　'+(h?'任一试':'二试')+'受损　甲 '+sum(W,a,h+2)+'　乙 '+sum(W,b,h+2);
+$('matrix').innerHTML=d.layers.map((g,i)=>{let set=W.filter(r=>r.s==g);return '<div><h3>'+groups[i]+'　'+sum(set,a,h)+' 对 '+sum(set,b,h)+' / 24</h3><div class="cells">'+set.map(r=>'<button title="'+r.k+'" data-key="'+r.k+'" class="cell '+cls(r)+(r.k==picked?' active':'')+'">'+r.k.slice(3,5)+'</button>').join('')+'</div></div>'}).join('');
+let r=W.find(r=>r.k===picked);
+$('case').textContent='世界 '+r.k+'　'+groups[d.layers.indexOf(r.s)]+'　'+['推压','推压','正侧','负侧','孔位 ++','孔位 −+','孔位 −−','孔位 +−'][r.i];
+const row=(v,i)=>[v[15],v[4]?'受损':(v[5]?'完好通过':'完好未过'),v[6]?'采用新方案':'采用先验',v[2]?'受损':(v[0]?'通过':'未过'),v[1]?'通过':'未过',v[7].toFixed(2)+' / '+v[8]+' N',v[9]+' / '+v[10],v[11].toFixed(3)+' / '+v[12].toFixed(3),v[13].toFixed(3)][i];
+$('detail').innerHTML='<table><tr><th>读数</th><th>甲 '+a+'</th><th>乙 '+b+'</th></tr>'+['经验来源','目标首试','二试决策','二试结果','单命结果','峰值 / 上限','峰值拍 / 子步','预测上界 / 实流','实流冲量残差'].map((n,i)=>'<tr><td>'+n+'</td><td>'+row(r.a[a],i)+'</td><td>'+row(r.a[b],i)+'</td></tr>').join('')+'</table>';
+}
+$('matrix').onclick=ev=>{if(ev.target.dataset.key){picked=ev.target.dataset.key;render()}};
+for(let id of ['a','b','basis'])$(id).onchange=render;render();
+</script></body></html>

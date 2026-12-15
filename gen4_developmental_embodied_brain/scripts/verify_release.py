@@ -45,6 +45,7 @@ if str(ROOT) not in sys.path:
 
 RES_7CBIS = ROOT / "results" / "native_embodied_brain_v4" / "phase7c_bis"
 RES_7D4 = ROOT / "results" / "native_embodied_brain_v4" / "phase7d4"
+RES_8A = ROOT / "results" / "native_embodied_brain_v4" / "phase8a"
 EXPECTED_7D4_MODEL_SHA256 = "432e375db6ab3ffbd9d7a723df13ed2eecf98f8dd7759ce97a3961313dfc0431"
 EXPECTED_G3D_GENES = [
     -32, 29, 41, -66, 17, -27, 49, -14, 10, 56, -33, -95, 19, -96, -75, -36,
@@ -202,6 +203,21 @@ def check_3_gate_and_transfer_pytest_suites() -> dict:
                     "-k",
                     ShardDepExpr,
                     str(ROOT / "native_embodied_brain_v4/phase7d4/tests/test_phase7d4_transfer.py"),
+                ],
+            ),
+            (
+                "8a_audit_shard_free",
+                [
+                    "-k",
+                    (
+                        "test_no_learning_or_oracle_access or "
+                        "test_stratified_native_world_indices_and_reorder or "
+                        "test_derangement_and_reciprocal_prior or "
+                        "test_non_reversible_scoring_including_collateral or "
+                        "test_sign_randomization_exact_small_null or "
+                        "test_measurement_auc_and_absent_classes"
+                    ),
+                    str(ROOT / "native_embodied_brain_v4/phase8a/tests/test_phase8a_audit.py"),
                 ],
             ),
         ]
@@ -433,6 +449,7 @@ def check_5_five_generation_scoreboard_replays_and_honest_lifecycle_ledger() -> 
         "V4_PHASE7D2_HANDOFF.md",
         "V4_PHASE7D3_HANDOFF.md",
         "V4_PHASE7D4_HANDOFF.md",
+        "V4_PHASE8A_HANDOFF.md",
     ):
         p = ROOT / "docs" / doc_name
         assert p.is_file() and p.stat().st_size > 2000, f"Missing handoff report: {doc_name}"
@@ -447,13 +464,129 @@ def check_5_five_generation_scoreboard_replays_and_honest_lifecycle_ledger() -> 
     }
 
 
+def check_6_phase8a_fresh_264world_causal_dissection() -> dict:
+    from native_embodied_brain_v4.phase7d4.checkpoint import safe
+    from native_embodied_brain_v4.phase7d4.genome import DEFAULT
+    from native_embodied_brain_v4.phase8a.evaluation import Run
+    from native_embodied_brain_v4.phase8a.panel import FROZEN, LAYERS, MODEL, START, verify
+
+    # 1. Verify pre-registration & immutable network tensor hash
+    proto = verify()
+    started = json.loads(START.read_text(encoding="utf-8"))
+    assert started["frozen"] == sha256_file(FROZEN)
+    assert proto["checkpoint"] == EXPECTED_7D4_MODEL_SHA256
+    blob = safe(MODEL)
+    runner = Run(blob)
+    assert runner.check == proto["tensors"] and proto["gene"] == blob["gene"].tolist()
+    assert np.array_equal(runner.ag["0"].core.genome.numpy(), DEFAULT)
+    for k, v in runner.ag["3"].core.state_dict().items():
+        assert torch.equal(v, blob["full"]["core"][k])
+        assert torch.equal(v, runner.ag["0"].core.state_dict()[k]) == (k != "genome")
+
+    # 2. Reconstruct 84-row scorecard algebraically from 1,728-row worlds.csv (144 fresh Suite C worlds x 12 arms)
+    with (RES_8A / "worlds.csv").open(encoding="utf-8") as f:
+        world_rows = list(csv.DictReader(f))
+    assert len(world_rows) == 1728
+    with (RES_8A / "scorecard.csv").open(encoding="utf-8") as f:
+        scorecard = {(r["layer"], r["arm"]): r for r in csv.DictReader(f)}
+    assert len(scorecard) == 84
+
+    count_fields = (
+        "solved",
+        "broken",
+        "joint",
+        "any_broken",
+        "first_solved",
+        "first_broken",
+        "first_only",
+        "both_broken",
+        "lost",
+        "rescued",
+        "plan_change",
+        "donor_joint",
+        "donor_any_broken",
+    )
+    for (layer, arm), sc in scorecard.items():
+        sub = [
+            r
+            for r in world_rows
+            if r["arm"] == arm and (layer == "ALL" or r["layer"] == layer)
+        ]
+        assert len(sub) == int(sc["n"])
+        for col in count_fields:
+            assert sum(int(r[col]) for r in sub) == int(sc[col]), (layer, arm, col)
+
+    # 3. Verify 2x2 factorial headline numbers, freerider Attempt-1 tax, and blind-peg mismatch collapse
+    expected_2x2 = {
+        "00": (106, 94, 31, 17),
+        "03": (114, 100, 30, 17),
+        "30": (104, 78, 41, 34),
+        "33": (112, 91, 42, 34),
+        "0P0": (87, 78, 28, 17),
+        "3P3": (97, 70, 49, 34),
+        "X03": (47, 43, 30, 17),
+        "X33": (49, 35, 45, 34),
+    }
+    for arm, (solved, joint, any_br, first_br) in expected_2x2.items():
+        sc = scorecard[("ALL", arm)]
+        assert (
+            int(sc["solved"]),
+            int(sc["joint"]),
+            int(sc["any_broken"]),
+            int(sc["first_broken"]),
+        ) == (solved, joint, any_br, first_br), (arm, sc)
+
+    peg_03 = int(scorecard[("QL", "03")]["solved"]) + int(scorecard[("QH", "03")]["solved"])
+    peg_x03 = int(scorecard[("QL", "X03")]["solved"]) + int(scorecard[("QH", "X03")]["solved"])
+    peg_33 = int(scorecard[("QL", "33")]["solved"]) + int(scorecard[("QH", "33")]["solved"])
+    peg_x33 = int(scorecard[("QL", "X33")]["solved"]) + int(scorecard[("QH", "X33")]["solved"])
+    assert peg_03 == 47 and peg_x03 == 0
+    assert peg_33 == 48 and peg_x33 == 0
+
+    # 4. Verify 7-contrast Holm family & 2x independent 16-thread replays (2,496 real + 6,048 shadow episodes)
+    pairs = {(r["id"], r["block"]): r for r in json.loads((RES_8A / "paired_tests.json").read_text(encoding="utf-8"))}
+    assert len(pairs) == 28
+    for cid in ("H2", "H3", "H4", "H5"):
+        assert pairs[(cid, "world")]["holm_one"] < 0.005
+        assert pairs[(cid, "component")]["holm_one"] < 0.05
+    assert pairs[("H1", "world")]["diff"] == 15 and 0.05 < pairs[("H1", "world")]["holm_one"] < 0.10
+
+    with (RES_8A / "ab_scorecard.csv").open(encoding="utf-8") as f:
+        ab_sc = {(r["suite"], r["panel"], r["arm"]): r for r in csv.DictReader(f)}
+    assert int(ab_sc[("A", "all", "G3D")]["solved"]) + int(ab_sc[("B", "all", "G3D")]["solved"]) == 88
+    assert int(ab_sc[("A", "all", "G0")]["solved"]) + int(ab_sc[("B", "all", "G0")]["solved"]) == 90
+    assert int(ab_sc[("A", "all", "Static_VLA")]["solved"]) + int(ab_sc[("B", "all", "Static_VLA")]["solved"]) == 10
+
+    with (RES_8A / "conditional_auc.csv").open(encoding="utf-8") as f:
+        cond_auc = {(r["arm"], r["score"]): r for r in csv.DictReader(f)}
+    assert abs(float(cond_auc[("33", "upper")]["pooled"]) - 0.8408268733850129) < 1e-12
+    assert abs(float(cond_auc[("33", "upper")]["within"]) - 0.4749034749034749) < 1e-12
+
+    rep8a = json.loads((RES_8A / "replay_audit.json").read_text(encoding="utf-8"))
+    assert rep8a["per_run"]["real_episodes"] == 2496
+    assert rep8a["per_run"]["physics_substeps"] == 898560
+    assert rep8a["per_run"]["shadow_substeps"] == 1088640
+    assert not any(rep8a[k] for k in rep8a if k.endswith("_mismatches"))
+
+    return {
+        "fresh_worlds": 264,
+        "factorial_03_vs_33_joint": "100/144 vs 91/144",
+        "attempt1_breaks_g0_vs_g3d": "17/144 vs 34/144",
+        "blind_peg_matched_vs_mismatched": "48/48 -> 0/48",
+        "holm_passed": "4/7 (H2, H3, H4, H5)",
+        "within_stratum_risk_auc_33": round(float(cond_auc[("33", "upper")]["within"]), 4),
+        "replay_zero_diff_substeps": rep8a["per_run"]["physics_substeps"],
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_code_pins()
     c2 = check_2_checkpoints_g3d_compression_and_dual_gpu_ancestry()
     c3 = check_3_gate_and_transfer_pytest_suites()
     c4 = check_4_live_mujoco_world_model_and_closed_loop_shadow_parity()
     c5 = check_5_five_generation_scoreboard_replays_and_honest_lifecycle_ledger()
-    summary = {"pins": c1, "meta": c2, "pytests": c3, "live_parity": c4, "ledger": c5}
+    c6 = check_6_phase8a_fresh_264world_causal_dissection()
+    summary = {"pins": c1, "meta": c2, "pytests": c3, "live_parity": c4, "ledger": c5, "phase8a": c6}
     print("[gen4_developmental_embodied_brain] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 
 
