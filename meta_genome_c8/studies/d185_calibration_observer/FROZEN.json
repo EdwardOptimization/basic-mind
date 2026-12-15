@@ -1,0 +1,48 @@
+{
+  "coverage": [
+    295003024590,
+    205108409353
+  ],
+  "differences": 0,
+  "grid0_sha256": {
+    "h0_1": "91e9798464467c44ad9024c646e7c3c7ca93d7edc949ca9bceb1b1a0830cc2eb",
+    "h0_4": "75602dbb40e0b0fa8a133644bfb428db74de799a44d2a6edd4f1b411ff95314b",
+    "h1_1": "4bae6d90df63c111c16829c22c0bc0f272e6130a2457c5501e72717da4f825fd",
+    "h1_4": "8d1f8d6d9118b2116b5ab76427b1bfba106ee44c77faa0c437a33e568607087a"
+  },
+  "hashes": {
+    "GRID.md": "18a5df9c7ffb89fd985d96e8483230219db9b5989b8beb1b6357039c5b88fe2a",
+    "c8.i8": "3853338e1c1a63e466b86429fa16f1add9817981b1e5a333e6e88f636b8da85c",
+    "grid.csv": "2541cfca21470df80c89293e008c428c112d46c67038d1a5ec684d6b049a90fa",
+    "modes.npy": "6100556d3167bb2091ce4d82105e9cd72bb1a055137656e213ab2e87f65f0620",
+    "observer/OBSERVER.md": "35ad3b6f6b1c44354875b1542430c93546407228e519ba117fd9442199f551a2",
+    "observer/c8.i8": "3853338e1c1a63e466b86429fa16f1add9817981b1e5a333e6e88f636b8da85c",
+    "observer/cmg8_shadow.py": "a0919ecc163c952e00418e4d241e7d5cd42c01d182f516fee81569716277bb49",
+    "observer/dev.z": "bc50c671b093a971d6c8d252537afd7c4fcb521b0147553e9686cb52c9b8d867",
+    "observer/scalar.h": "8cc816d42c6eca27b5e3d7ad5e41fbb4ed17c414d5998f75871611b4a1572ab0",
+    "observer/shadow.cc": "69ea95222f6f3c28ebc26580e5be44eb64b5f5f717614145945ea902ce4c0642",
+    "observer/wire.h": "87848d6170327537c75b6e5390ead47eed55c3cf9c07c4979bd71d73dacd571a",
+    "programs.npy": "052407d5b49744fb1447bdd8ffa83c06c013deee9f8a42a984ddf455cc34c118"
+  },
+  "manual": "160282764a5888ef2d44b6417b3d37efe41fb81fed8f8df3f37a8061ec3761f7",
+  "parents": "a3218317352c5374316f534ab52a405c642b5c098089ab3b7252070371f6b4c3",
+  "programs": [
+    16,
+    10,
+    156
+  ],
+  "roles": [
+    "main",
+    "sham",
+    "unicell",
+    "nosynapse",
+    "nodiff",
+    "singlespine",
+    "private",
+    "neutral",
+    "blank",
+    "tuned"
+  ],
+  "scored_births": 33554432,
+  "time_utc": "2026-12-15T02:54:11Z"
+}
