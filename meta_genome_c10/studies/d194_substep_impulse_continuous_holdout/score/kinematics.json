@@ -1,0 +1,1824 @@
+{
+  "pvp": {
+    "all_contact": {
+      "calibrated": {
+        "auc": 0.46426635889118156,
+        "mean_negative": 4321.418707386364,
+        "mean_positive": 5305.964353266405,
+        "pairs": 483859200,
+        "ties": 286578,
+        "wins": 224496260
+      },
+      "impulse": {
+        "auc": 0.7252521446321575,
+        "mean_negative": 15.453011363636364,
+        "mean_positive": 23.069838498472283,
+        "pairs": 483859200,
+        "ties": 16490371,
+        "wins": 342674737
+      },
+      "negative": 70400,
+      "positive": 6873,
+      "skin": {
+        "auc": 0.2457955031133024,
+        "mean_negative": 73.68779829545454,
+        "mean_positive": 7.876327658955333,
+        "pairs": 483859200,
+        "ties": 2613993,
+        "wins": 117623419
+      }
+    },
+    "all_skin_zero_early_tool": 2,
+    "clusters": [
+      {
+        "calibrated": {
+          "auc": 0.9961582874400426,
+          "mean_negative": 3307.7557736720555,
+          "mean_positive": 25151.102564102563,
+          "pairs": 67548,
+          "ties": 1,
+          "wins": 67288
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 11.088337182448036,
+          "mean_positive": 76.76923076923077,
+          "pairs": 67548,
+          "ties": 0,
+          "wins": 67548
+        },
+        "negative": 1732,
+        "positive": 39,
+        "skin": {
+          "auc": 0.0,
+          "mean_negative": 96.29561200923787,
+          "mean_positive": 1.4871794871794872,
+          "pairs": 67548,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.44429651286770894,
+          "mean_negative": 3134.456834532374,
+          "mean_positive": 3330.285491419657,
+          "pairs": 712792,
+          "ties": 558,
+          "wins": 316412
+        },
+        "impulse": {
+          "auc": 0.6803822152886115,
+          "mean_negative": 11.423561151079136,
+          "mean_positive": 15.198127925117005,
+          "pairs": 712792,
+          "ties": 53630,
+          "wins": 458156
+        },
+        "negative": 1112,
+        "positive": 641,
+        "skin": {
+          "auc": 0.0026873197230047477,
+          "mean_negative": 99.57643884892086,
+          "mean_positive": 4.1934477379095165,
+          "pairs": 712792,
+          "ties": 117,
+          "wins": 1857
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.8076281726472891,
+          "mean_negative": 3522.5552075176192,
+          "mean_positive": 10517.664705882353,
+          "pairs": 434180,
+          "ties": 2,
+          "wins": 350655
+        },
+        "impulse": {
+          "auc": 0.873638813395366,
+          "mean_negative": 11.960454189506656,
+          "mean_positive": 39.51764705882353,
+          "pairs": 434180,
+          "ties": 10019,
+          "wins": 374307
+        },
+        "negative": 2554,
+        "positive": 170,
+        "skin": {
+          "auc": 0.0,
+          "mean_negative": 99.87157400156617,
+          "mean_positive": 4.341176470588235,
+          "pairs": 434180,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 1.0,
+          "mean_negative": 3628.768576709797,
+          "mean_positive": 16439.433333333334,
+          "pairs": 162300,
+          "ties": 0,
+          "wins": 162300
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 12.115711645101664,
+          "mean_positive": 58.43333333333333,
+          "pairs": 162300,
+          "ties": 0,
+          "wins": 162300
+        },
+        "negative": 2705,
+        "positive": 60,
+        "skin": {
+          "auc": 0.032852741836105974,
+          "mean_negative": 99.13974121996303,
+          "mean_positive": 8.183333333333334,
+          "pairs": 162300,
+          "ties": 16,
+          "wins": 5324
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9988091649080495,
+          "mean_negative": 2832.5423387096776,
+          "mean_positive": 33626.588785046726,
+          "pairs": 265360,
+          "ties": 0,
+          "wins": 265044
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 9.858467741935485,
+          "mean_positive": 89.20560747663552,
+          "pairs": 265360,
+          "ties": 0,
+          "wins": 265360
+        },
+        "negative": 2480,
+        "positive": 107,
+        "skin": {
+          "auc": 0.5255125113053964,
+          "mean_negative": 98.11774193548388,
+          "mean_positive": 67.46728971962617,
+          "pairs": 265360,
+          "ties": 2580,
+          "wins": 138160
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9934950839283712,
+          "mean_negative": 3222.3147033533965,
+          "mean_positive": 20119.956521739132,
+          "pairs": 53498,
+          "ties": 0,
+          "wins": 53150
+        },
+        "impulse": {
+          "auc": 0.9999813077124379,
+          "mean_negative": 11.741186586414445,
+          "mean_positive": 68.0,
+          "pairs": 53498,
+          "ties": 2,
+          "wins": 53496
+        },
+        "negative": 1163,
+        "positive": 46,
+        "skin": {
+          "auc": 0.16898762570563386,
+          "mean_negative": 96.85898538263113,
+          "mean_positive": 25.5,
+          "pairs": 53498,
+          "ties": 167,
+          "wins": 8957
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9781238482537183,
+          "mean_negative": 3480.7433862433863,
+          "mean_positive": 14258.049586776859,
+          "pairs": 320166,
+          "ties": 28,
+          "wins": 313148
+        },
+        "impulse": {
+          "auc": 0.999942217474685,
+          "mean_negative": 11.962207105064248,
+          "mean_positive": 57.20661157024794,
+          "pairs": 320166,
+          "ties": 33,
+          "wins": 320131
+        },
+        "negative": 2646,
+        "positive": 121,
+        "skin": {
+          "auc": 0.0,
+          "mean_negative": 99.29969765684051,
+          "mean_positive": 5.066115702479339,
+          "pairs": 320166,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9899775358562295,
+          "mean_negative": 3217.0487299118713,
+          "mean_positive": 22119.833333333332,
+          "pairs": 173610,
+          "ties": 0,
+          "wins": 171870
+        },
+        "impulse": {
+          "auc": 0.9976499049593918,
+          "mean_negative": 10.893208916537066,
+          "mean_positive": 68.35555555555555,
+          "pairs": 173610,
+          "ties": 138,
+          "wins": 173133
+        },
+        "negative": 1929,
+        "positive": 90,
+        "skin": {
+          "auc": 0.21562409999423995,
+          "mean_negative": 99.05598755832037,
+          "mean_positive": 32.355555555555554,
+          "pairs": 173610,
+          "ties": 1403,
+          "wins": 36733
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.996461553416934,
+          "mean_negative": 3406.1067366579177,
+          "mean_positive": 28837.0,
+          "pairs": 51435,
+          "ties": 0,
+          "wins": 51253
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 10.034995625546806,
+          "mean_positive": 72.82222222222222,
+          "pairs": 51435,
+          "ties": 0,
+          "wins": 51435
+        },
+        "negative": 1143,
+        "positive": 45,
+        "skin": {
+          "auc": 0.2847477398658501,
+          "mean_negative": 99.14523184601924,
+          "mean_positive": 41.24444444444445,
+          "pairs": 51435,
+          "ties": 916,
+          "wins": 14188
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.35927427731662354,
+          "mean_negative": 2463.66869037294,
+          "mean_positive": 2101.4597828495457,
+          "pairs": 10406978,
+          "ties": 16595,
+          "wins": 3730662
+        },
+        "impulse": {
+          "auc": 0.7691800636073219,
+          "mean_negative": 10.412836079791848,
+          "mean_positive": 14.751606470197208,
+          "pairs": 10406978,
+          "ties": 144484,
+          "wins": 7932598
+        },
+        "negative": 2306,
+        "positive": 4513,
+        "skin": {
+          "auc": 0.0006647462884998893,
+          "mean_negative": 98.87033824804857,
+          "mean_positive": 5.077332151562154,
+          "pairs": 10406978,
+          "ties": 0,
+          "wins": 6918
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9511953574869485,
+          "mean_negative": 3882.4784029038115,
+          "mean_positive": 14519.407407407407,
+          "pairs": 223155,
+          "ties": 4,
+          "wins": 212262
+        },
+        "impulse": {
+          "auc": 0.9982321704644753,
+          "mean_negative": 13.482395644283121,
+          "mean_positive": 56.370370370370374,
+          "pairs": 223155,
+          "ties": 479,
+          "wins": 222521
+        },
+        "negative": 2755,
+        "positive": 81,
+        "skin": {
+          "auc": 0.03550446998722861,
+          "mean_negative": 98.9568058076225,
+          "mean_positive": 8.91358024691358,
+          "pairs": 223155,
+          "ties": 146,
+          "wins": 7850
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9620336404763226,
+          "mean_negative": 3661.687102371313,
+          "mean_positive": 14483.013698630137,
+          "pairs": 126217,
+          "ties": 0,
+          "wins": 121425
+        },
+        "impulse": {
+          "auc": 0.9883098156349779,
+          "mean_negative": 12.774436090225564,
+          "mean_positive": 56.6986301369863,
+          "pairs": 126217,
+          "ties": 347,
+          "wins": 124568
+        },
+        "negative": 1729,
+        "positive": 73,
+        "skin": {
+          "auc": 0.027321993075417734,
+          "mean_negative": 96.35627530364373,
+          "mean_positive": 7.328767123287672,
+          "pairs": 126217,
+          "ties": 5,
+          "wins": 3446
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9956172598763499,
+          "mean_negative": 3447.3081855903433,
+          "mean_positive": 18748.389830508473,
+          "pairs": 312818,
+          "ties": 0,
+          "wins": 311447
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 12.210486608826859,
+          "mean_positive": 65.87288135593221,
+          "pairs": 312818,
+          "ties": 0,
+          "wins": 312818
+        },
+        "negative": 2651,
+        "positive": 118,
+        "skin": {
+          "auc": 0.1339389037715221,
+          "mean_negative": 98.95888344021124,
+          "mean_positive": 20.533898305084747,
+          "pairs": 312818,
+          "ties": 215,
+          "wins": 41791
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.7362462282074207,
+          "mean_negative": 3175.6289673670094,
+          "mean_positive": 6423.39375,
+          "pairs": 1431680,
+          "ties": 636,
+          "wins": 1053751
+        },
+        "impulse": {
+          "auc": 0.8299647966025928,
+          "mean_negative": 10.594546267322306,
+          "mean_positive": 22.2796875,
+          "pairs": 1431680,
+          "ties": 54494,
+          "wins": 1160997
+        },
+        "negative": 2237,
+        "positive": 640,
+        "skin": {
+          "auc": 0.027551198591864105,
+          "mean_negative": 99.70138578453286,
+          "mean_positive": 7.9859375,
+          "pairs": 1431680,
+          "ties": 1671,
+          "wins": 38609
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9941198501872659,
+          "mean_negative": 3154.760299625468,
+          "mean_positive": 27841.475,
+          "pairs": 213600,
+          "ties": 0,
+          "wins": 212344
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 10.390636704119851,
+          "mean_positive": 78.3125,
+          "pairs": 213600,
+          "ties": 0,
+          "wins": 213600
+        },
+        "negative": 2670,
+        "positive": 80,
+        "skin": {
+          "auc": 0.43420880149812735,
+          "mean_negative": 98.1808988764045,
+          "mean_positive": 55.775,
+          "pairs": 213600,
+          "ties": 1982,
+          "wins": 91756
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.996124102206139,
+          "mean_negative": 3930.265076507651,
+          "mean_positive": 15772.673469387755,
+          "pairs": 108878,
+          "ties": 0,
+          "wins": 108456
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 12.761926192619262,
+          "mean_positive": 61.204081632653065,
+          "pairs": 108878,
+          "ties": 0,
+          "wins": 108878
+        },
+        "negative": 2222,
+        "positive": 49,
+        "skin": {
+          "auc": 0.0,
+          "mean_negative": 98.83393339333934,
+          "mean_positive": 4.469387755102041,
+          "pairs": 108878,
+          "ties": 0,
+          "wins": 0
+        }
+      }
+    ],
+    "counts": {
+      "available": 77273,
+      "bypassed": 0,
+      "contact": 77275,
+      "glide": 34034,
+      "matched": 565846,
+      "nonterminal": 565848,
+      "observed": 6873,
+      "observed_glide": 34034,
+      "overload": 6874
+    },
+    "decomposition": {
+      "axial_static_count": 5549,
+      "calibrated_above_raw_clusters": 0,
+      "cluster_coverage": 16,
+      "compression": {
+        "clusters": [
+          11,
+          622,
+          158,
+          58,
+          35,
+          32,
+          85,
+          63,
+          23,
+          4492,
+          44,
+          47,
+          95,
+          583,
+          35,
+          38
+        ],
+        "count": 6421,
+        "lives": 121,
+        "medians": {
+          "I": 13.0,
+          "approach": 0.0,
+          "risk": 1664.0,
+          "skin": 5.0,
+          "weight": 0.0
+        },
+        "most_in_life": 1934
+      },
+      "glide": {
+        "clusters": [
+          1732,
+          1112,
+          2554,
+          2705,
+          2480,
+          1163,
+          2646,
+          1929,
+          1143,
+          2306,
+          2755,
+          1729,
+          2651,
+          2237,
+          2670,
+          2222
+        ],
+        "count": 34034,
+        "lives": 140,
+        "medians": {
+          "I": 11.0,
+          "approach": 84.0,
+          "risk": 2800.0,
+          "skin": 99.0,
+          "weight": 14.0
+        },
+        "most_in_life": 651
+      },
+      "impact": {
+        "clusters": [
+          28,
+          19,
+          12,
+          2,
+          72,
+          14,
+          36,
+          27,
+          22,
+          21,
+          37,
+          26,
+          23,
+          57,
+          45,
+          11
+        ],
+        "count": 452,
+        "lives": 97,
+        "medians": {
+          "I": 88.5,
+          "approach": 159.0,
+          "risk": 30745.0,
+          "skin": 7.0,
+          "weight": 12.0
+        },
+        "most_in_life": 19
+      },
+      "longest": {
+        "cal": 41.2,
+        "ends": [
+          {
+            "approach": 37,
+            "balance": -60,
+            "blocked": 0,
+            "body": 1,
+            "cluster": 2,
+            "cmd": -19,
+            "kin_x": 13,
+            "kin_y": 0,
+            "old_gain": 24,
+            "panel": 4,
+            "phase": 6,
+            "pressure": 224,
+            "risk": 3393,
+            "row": 2,
+            "tactile": 5,
+            "tick": 11109,
+            "v0": 0,
+            "v1": 0,
+            "world": 2244020000
+          },
+          {
+            "approach": 0,
+            "balance": -60,
+            "blocked": 0,
+            "body": 1,
+            "cluster": 2,
+            "cmd": -22,
+            "kin_x": 12,
+            "kin_y": 3,
+            "old_gain": 26,
+            "panel": 4,
+            "phase": 0,
+            "pressure": 128,
+            "risk": 2784,
+            "row": 2,
+            "tactile": 4,
+            "tick": 11174,
+            "v0": 0,
+            "v1": 0,
+            "world": 2244020000
+          }
+        ],
+        "length": 66
+      },
+      "no_prior_closure": 5368
+    },
+    "direct": {
+      "calibrated": {
+        "auc": 0.20648631491932723,
+        "pairs": 64949745,
+        "ties": 3047,
+        "wins": 13409710
+      },
+      "harm": 4753,
+      "skin": {
+        "auc": 0.01035104140901554,
+        "pairs": 64949745,
+        "ties": 12613,
+        "wins": 665991
+      },
+      "smooth": 13665
+    },
+    "early_hidden_tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 16246.917355371901,
+        "pairs": 4118114,
+        "ties": 0,
+        "wins": 4118114
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 65.19834710743801,
+        "pairs": 4118114,
+        "ties": 0,
+        "wins": 4118114
+      },
+      "negative": 34034,
+      "positive": 121,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 6.603305785123967,
+        "pairs": 4118114,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "early_tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 16229.811475409837,
+        "pairs": 4152148,
+        "ties": 0,
+        "wins": 4152148
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 65.15573770491804,
+        "pairs": 4152148,
+        "ties": 0,
+        "wins": 4152148
+      },
+      "negative": 34034,
+      "positive": 122,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 6.590163934426229,
+        "pairs": 4152148,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "fast_only": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 30771.909292035398,
+        "pairs": 15383368,
+        "ties": 0,
+        "wins": 15383368
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 88.15929203539822,
+        "pairs": 15383368,
+        "ties": 0,
+        "wins": 15383368
+      },
+      "negative": 34034,
+      "positive": 452,
+      "skin": {
+        "auc": 0.3896847881426226,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 51.424778761061944,
+        "pairs": 15383368,
+        "ties": 143261,
+        "wins": 5923034
+      }
+    },
+    "gain_no_trace": {
+      "auc": 0.5405651960521398,
+      "pairs": 233915682,
+      "ties": 832155,
+      "wins": 126030599
+    },
+    "high_skin": {
+      "calibrated": {
+        "auc": 0.34743155014292715,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 5305.964353266405,
+        "pairs": 233915682,
+        "ties": 72472,
+        "wins": 81233452
+      },
+      "impulse": {
+        "auc": 0.7791477849697995,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 23.069838498472283,
+        "pairs": 233915682,
+        "ties": 12777287,
+        "wins": 175866242
+      },
+      "negative": 34034,
+      "positive": 6873,
+      "skin": {
+        "auc": 0.025627458786623807,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 7.876327658955333,
+        "pairs": 233915682,
+        "ties": 143261,
+        "wins": 5923034
+      }
+    },
+    "low_skin_early_tool": 122,
+    "overlap": {
+      "at_overlapping_impulse": 5616,
+      "detached": 190,
+      "harm_skin_zero": 132,
+      "overlapping_bins": 18,
+      "zero_gain_on_harm": 4519,
+      "zero_impulse": 0
+    },
+    "paired": {
+      "acted_both": 140,
+      "alive_both": 140,
+      "cancel": 0,
+      "changed": 140,
+      "dyn_change": 137,
+      "first_diff_nonzero": 140,
+      "guard": 137,
+      "phase": 140,
+      "prior_harm": 0
+    },
+    "peak_substep": [
+      5659,
+      495,
+      719
+    ],
+    "pressure_only": {
+      "calibrated": {
+        "auc": 0.3014946338782648,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 3513.314125525619,
+        "pairs": 218532314,
+        "ties": 72472,
+        "wins": 65850084
+      },
+      "impulse": {
+        "auc": 0.7636011098111559,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 18.487930228936303,
+        "pairs": 218532314,
+        "ties": 12777287,
+        "wins": 160482874
+      },
+      "negative": 34034,
+      "positive": 6421,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 4.810777137517521,
+        "pairs": 218532314,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "primary": {
+      "calibrated": {
+        "auc": 0.34743155014292715,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 5305.964353266405,
+        "pairs": 233915682,
+        "ties": 72472,
+        "wins": 81233452
+      },
+      "impulse": {
+        "auc": 0.7791477849697995,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 23.069838498472283,
+        "pairs": 233915682,
+        "ties": 12777287,
+        "wins": 175866242
+      },
+      "negative": 34034,
+      "positive": 6873,
+      "skin": {
+        "auc": 0.025627458786623807,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 7.876327658955333,
+        "pairs": 233915682,
+        "ties": 143261,
+        "wins": 5923034
+      }
+    },
+    "samples": 144,
+    "servo": {
+      "calibrated": {
+        "auc": 0.6600659344527431,
+        "pairs": 43182280,
+        "ties": 26350,
+        "wins": 28489977
+      },
+      "harm": 2120,
+      "skin": {
+        "auc": 0.059805283556125334,
+        "pairs": 43182280,
+        "ties": 68335,
+        "wins": 2548361
+      },
+      "smooth": 20369
+    },
+    "tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3355.926573426573,
+        "mean_positive": 17179.653631284917,
+        "pairs": 6092086,
+        "ties": 0,
+        "wins": 6092086
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.54375036727978,
+        "mean_positive": 68.1731843575419,
+        "pairs": 6092086,
+        "ties": 0,
+        "wins": 6092086
+      },
+      "negative": 34034,
+      "positive": 179,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.67282717282717,
+        "mean_positive": 4.4916201117318435,
+        "pairs": 6092086,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "trace_no_gain": {
+      "auc": 0.3701196976609717,
+      "pairs": 233915682,
+      "ties": 578489,
+      "wins": 86287557
+    },
+    "within_life_equal_weight": {
+      "lives": 128,
+      "mean": {
+        "calibrated": 0.9419560593019192,
+        "impulse": 0.9751746916080073,
+        "skin": 0.12078586059399576
+      },
+      "total": 140
+    }
+  },
+  "solo": {
+    "all_contact": {
+      "calibrated": {
+        "auc": 0.6279838053197158,
+        "mean_negative": 3371.274551295321,
+        "mean_positive": 5140.622710977618,
+        "pairs": 1346178351,
+        "ties": 1038487,
+        "wins": 844858960
+      },
+      "impulse": {
+        "auc": 0.7946733170276633,
+        "mean_negative": 12.687374933873082,
+        "mean_positive": 21.40674353260343,
+        "pairs": 1346178351,
+        "ties": 51702495,
+        "wins": 1043920768
+      },
+      "negative": 130431,
+      "positive": 10321,
+      "skin": {
+        "auc": 0.16168320775498787,
+        "mean_negative": 86.33694443805537,
+        "mean_positive": 8.311403933727352,
+        "pairs": 1346178351,
+        "ties": 4949538,
+        "wins": 215179665
+      }
+    },
+    "all_skin_zero_early_tool": 2,
+    "clusters": [
+      {
+        "calibrated": {
+          "auc": 0.5971558085599832,
+          "mean_negative": 3284.072156862745,
+          "mean_positive": 9319.161290322581,
+          "pairs": 711450,
+          "ties": 833,
+          "wins": 424430
+        },
+        "impulse": {
+          "auc": 0.856213367067257,
+          "mean_negative": 11.11921568627451,
+          "mean_positive": 32.9426523297491,
+          "pairs": 711450,
+          "ties": 24522,
+          "wins": 596892
+        },
+        "negative": 2550,
+        "positive": 279,
+        "skin": {
+          "auc": 0.07071895424836601,
+          "mean_negative": 98.02,
+          "mean_positive": 12.870967741935484,
+          "pairs": 711450,
+          "ties": 604,
+          "wins": 50011
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.6123920328012155,
+          "mean_negative": 3104.629966491144,
+          "mean_positive": 4996.361739130435,
+          "pairs": 1201175,
+          "ties": 1756,
+          "wins": 734712
+        },
+        "impulse": {
+          "auc": 0.7878344121381148,
+          "mean_negative": 10.99186213499282,
+          "mean_positive": 19.53913043478261,
+          "pairs": 1201175,
+          "ties": 82972,
+          "wins": 904841
+        },
+        "negative": 2089,
+        "positive": 575,
+        "skin": {
+          "auc": 0.0253684933502612,
+          "mean_negative": 98.49736716132121,
+          "mean_positive": 8.906086956521738,
+          "pairs": 1201175,
+          "ties": 1108,
+          "wins": 29918
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.5047638385605397,
+          "mean_negative": 3608.996215704825,
+          "mean_positive": 8374.759433962265,
+          "pairs": 448168,
+          "ties": 832,
+          "wins": 225803
+        },
+        "impulse": {
+          "auc": 0.7405760786133772,
+          "mean_negative": 12.75922421948912,
+          "mean_positive": 32.886792452830186,
+          "pairs": 448168,
+          "ties": 30685,
+          "wins": 316560
+        },
+        "negative": 2114,
+        "positive": 212,
+        "skin": {
+          "auc": 0.04557442744685029,
+          "mean_negative": 98.03926206244087,
+          "mean_positive": 10.127358490566039,
+          "pairs": 448168,
+          "ties": 428,
+          "wins": 20211
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.991738746690203,
+          "mean_negative": 3625.7199029126214,
+          "mean_positive": 15238.309090909092,
+          "pairs": 113300,
+          "ties": 0,
+          "wins": 112364
+        },
+        "impulse": {
+          "auc": 0.9998631950573699,
+          "mean_negative": 12.424271844660193,
+          "mean_positive": 56.72727272727273,
+          "pairs": 113300,
+          "ties": 25,
+          "wins": 113272
+        },
+        "negative": 2060,
+        "positive": 55,
+        "skin": {
+          "auc": 0.0,
+          "mean_negative": 97.86893203883496,
+          "mean_positive": 4.109090909090909,
+          "pairs": 113300,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.7331887094215924,
+          "mean_negative": 3207.7646188008885,
+          "mean_positive": 11682.0,
+          "pairs": 605248,
+          "ties": 258,
+          "wins": 443632
+        },
+        "impulse": {
+          "auc": 0.8884102054034049,
+          "mean_negative": 11.373056994818652,
+          "mean_positive": 39.14732142857143,
+          "pairs": 605248,
+          "ties": 14105,
+          "wins": 530656
+        },
+        "negative": 2702,
+        "positive": 224,
+        "skin": {
+          "auc": 0.10274713836311727,
+          "mean_negative": 99.13101406365655,
+          "mean_positive": 17.272321428571427,
+          "pairs": 605248,
+          "ties": 2043,
+          "wins": 61166
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.6761826551919936,
+          "mean_negative": 3403.7556120288014,
+          "mean_positive": 6993.459970887919,
+          "pairs": 1622007,
+          "ties": 1076,
+          "wins": 1096235
+        },
+        "impulse": {
+          "auc": 0.8798445382788114,
+          "mean_negative": 11.377806014400678,
+          "mean_positive": 25.621542940320232,
+          "pairs": 1622007,
+          "ties": 25092,
+          "wins": 1414568
+        },
+        "negative": 2361,
+        "positive": 687,
+        "skin": {
+          "auc": 0.0459381494654462,
+          "mean_negative": 98.26344769165608,
+          "mean_positive": 10.915574963609899,
+          "pairs": 1622007,
+          "ties": 1878,
+          "wins": 73573
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9864385248048615,
+          "mean_negative": 3568.311728395062,
+          "mean_positive": 18441.772277227723,
+          "pairs": 229068,
+          "ties": 1,
+          "wins": 225961
+        },
+        "impulse": {
+          "auc": 0.999993451726125,
+          "mean_negative": 12.311287477954144,
+          "mean_positive": 63.83168316831683,
+          "pairs": 229068,
+          "ties": 3,
+          "wins": 229065
+        },
+        "negative": 2268,
+        "positive": 101,
+        "skin": {
+          "auc": 0.12017828767003684,
+          "mean_negative": 99.32671957671958,
+          "mean_positive": 18.782178217821784,
+          "pairs": 229068,
+          "ties": 484,
+          "wins": 27287
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9903262814031267,
+          "mean_negative": 3268.3931127012524,
+          "mean_positive": 21448.489130434784,
+          "pairs": 205712,
+          "ties": 10,
+          "wins": 203717
+        },
+        "impulse": {
+          "auc": 0.9966968382982033,
+          "mean_negative": 11.187388193202146,
+          "mean_positive": 68.59782608695652,
+          "pairs": 205712,
+          "ties": 145,
+          "wins": 204960
+        },
+        "negative": 2236,
+        "positive": 92,
+        "skin": {
+          "auc": 0.20209564828498094,
+          "mean_negative": 98.85644007155635,
+          "mean_positive": 28.608695652173914,
+          "pairs": 205712,
+          "ties": 1227,
+          "wins": 40960
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 1.0,
+          "mean_negative": 3112.1605275125057,
+          "mean_positive": 25268.763440860213,
+          "pairs": 204507,
+          "ties": 0,
+          "wins": 204507
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 8.91450659390632,
+          "mean_positive": 66.86021505376344,
+          "pairs": 204507,
+          "ties": 0,
+          "wins": 204507
+        },
+        "negative": 2199,
+        "positive": 93,
+        "skin": {
+          "auc": 0.18544841985848895,
+          "mean_negative": 97.9581628012733,
+          "mean_positive": 26.989247311827956,
+          "pairs": 204507,
+          "ties": 1117,
+          "wins": 37367
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.31931747406864436,
+          "mean_negative": 2630.1564905079526,
+          "mean_positive": 2263.8526292532038,
+          "pairs": 8821174,
+          "ties": 394,
+          "wins": 2816558
+        },
+        "impulse": {
+          "auc": 0.6056029503555876,
+          "mean_negative": 11.238070805541303,
+          "mean_positive": 14.965753424657533,
+          "pairs": 8821174,
+          "ties": 1025452,
+          "wins": 4829403
+        },
+        "negative": 1949,
+        "positive": 4526,
+        "skin": {
+          "auc": 0.008374452198766287,
+          "mean_negative": 98.24628014366341,
+          "mean_positive": 5.663941670349094,
+          "pairs": 8821174,
+          "ties": 569,
+          "wins": 73588
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.7392152502627961,
+          "mean_negative": 3442.031626506024,
+          "mean_positive": 10678.302013422819,
+          "pairs": 395744,
+          "ties": 6,
+          "wins": 292537
+        },
+        "impulse": {
+          "auc": 0.902527896822188,
+          "mean_negative": 12.231927710843374,
+          "mean_positive": 41.22818791946309,
+          "pairs": 395744,
+          "ties": 8534,
+          "wins": 352903
+        },
+        "negative": 2656,
+        "positive": 149,
+        "skin": {
+          "auc": 0.023788105441901835,
+          "mean_negative": 98.82680722891567,
+          "mean_positive": 7.328859060402684,
+          "pairs": 395744,
+          "ties": 258,
+          "wins": 9285
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.46523980201399556,
+          "mean_negative": 3773.451612903226,
+          "mean_positive": 6028.157142857143,
+          "pairs": 878850,
+          "ties": 644,
+          "wins": 408554
+        },
+        "impulse": {
+          "auc": 0.7063383967685043,
+          "mean_negative": 12.40063719633612,
+          "mean_positive": 22.94,
+          "pairs": 878850,
+          "ties": 73421,
+          "wins": 584055
+        },
+        "negative": 2511,
+        "positive": 350,
+        "skin": {
+          "auc": 0.018920179780394834,
+          "mean_negative": 98.55436081242533,
+          "mean_positive": 6.805714285714286,
+          "pairs": 878850,
+          "ties": 246,
+          "wins": 16505
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.9970890623064537,
+          "mean_negative": 3362.2344853214418,
+          "mean_positive": 24736.81111111111,
+          "pairs": 242190,
+          "ties": 0,
+          "wins": 241485
+        },
+        "impulse": {
+          "auc": 1.0,
+          "mean_negative": 11.233742103307321,
+          "mean_positive": 73.33333333333333,
+          "pairs": 242190,
+          "ties": 0,
+          "wins": 242190
+        },
+        "negative": 2691,
+        "positive": 90,
+        "skin": {
+          "auc": 0.2967339691977373,
+          "mean_negative": 98.35674470457079,
+          "mean_positive": 39.68888888888889,
+          "pairs": 242190,
+          "ties": 1290,
+          "wins": 71221
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.5575227241893909,
+          "mean_negative": 3108.077635327635,
+          "mean_positive": 9678.09090909091,
+          "pairs": 648648,
+          "ties": 436,
+          "wins": 361418
+        },
+        "impulse": {
+          "auc": 0.9099588682922016,
+          "mean_negative": 11.240384615384615,
+          "mean_positive": 37.696969696969695,
+          "pairs": 648648,
+          "ties": 13532,
+          "wins": 583477
+        },
+        "negative": 2808,
+        "positive": 231,
+        "skin": {
+          "auc": 0.04977275810609144,
+          "mean_negative": 98.56766381766381,
+          "mean_positive": 10.575757575757576,
+          "pairs": 648648,
+          "ties": 1034,
+          "wins": 31768
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.705970269064153,
+          "mean_negative": 3184.3323029366306,
+          "mean_positive": 11142.077464788732,
+          "pairs": 734992,
+          "ties": 331,
+          "wins": 518717
+        },
+        "impulse": {
+          "auc": 0.8641406981300477,
+          "mean_negative": 11.087712519319938,
+          "mean_positive": 35.7112676056338,
+          "pairs": 734992,
+          "ties": 27489,
+          "wins": 621392
+        },
+        "negative": 2588,
+        "positive": 284,
+        "skin": {
+          "auc": 0.11211142434203365,
+          "mean_negative": 99.7210200927357,
+          "mean_positive": 18.450704225352112,
+          "pairs": 734992,
+          "ties": 3312,
+          "wins": 80745
+        }
+      },
+      {
+        "calibrated": {
+          "auc": 0.6518499873831355,
+          "mean_negative": 3068.292209963223,
+          "mean_positive": 4125.278550358196,
+          "pairs": 7097643,
+          "ties": 6645,
+          "wins": 4623276
+        },
+        "impulse": {
+          "auc": 0.8431679361726139,
+          "mean_negative": 9.940822467402207,
+          "mean_positive": 15.894226717235567,
+          "pairs": 7097643,
+          "ties": 331600,
+          "wins": 5818705
+        },
+        "negative": 2991,
+        "positive": 2373,
+        "skin": {
+          "auc": 0.014633449442300776,
+          "mean_negative": 97.76763624205951,
+          "mean_positive": 6.711335861778339,
+          "pairs": 7097643,
+          "ties": 3114,
+          "wins": 102306
+        }
+      }
+    ],
+    "counts": {
+      "available": 140752,
+      "bypassed": 6,
+      "contact": 140754,
+      "glide": 38773,
+      "matched": 651856,
+      "nonterminal": 651858,
+      "observed": 10321,
+      "observed_glide": 38773,
+      "overload": 10321
+    },
+    "decomposition": {
+      "axial_static_count": 8795,
+      "calibrated_above_raw_clusters": 0,
+      "cluster_coverage": 16,
+      "compression": {
+        "clusters": [
+          239,
+          543,
+          187,
+          50,
+          181,
+          638,
+          75,
+          56,
+          71,
+          4456,
+          133,
+          333,
+          56,
+          188,
+          221,
+          2320
+        ],
+        "count": 9747,
+        "lives": 131,
+        "medians": {
+          "I": 13.0,
+          "approach": 0.0,
+          "risk": 2352.0,
+          "skin": 5.0,
+          "weight": 7.0
+        },
+        "most_in_life": 1546
+      },
+      "glide": {
+        "clusters": [
+          2550,
+          2089,
+          2114,
+          2060,
+          2702,
+          2361,
+          2268,
+          2236,
+          2199,
+          1949,
+          2656,
+          2511,
+          2691,
+          2808,
+          2588,
+          2991
+        ],
+        "count": 38773,
+        "lives": 139,
+        "medians": {
+          "I": 11.0,
+          "approach": 82.0,
+          "risk": 2816.0,
+          "skin": 98.0,
+          "weight": 15.0
+        },
+        "most_in_life": 661
+      },
+      "impact": {
+        "clusters": [
+          40,
+          32,
+          25,
+          5,
+          43,
+          49,
+          26,
+          36,
+          22,
+          70,
+          16,
+          17,
+          34,
+          43,
+          63,
+          53
+        ],
+        "count": 574,
+        "lives": 101,
+        "medians": {
+          "I": 101.0,
+          "approach": 166.5,
+          "risk": 37052.0,
+          "skin": 108.0,
+          "weight": 12.0
+        },
+        "most_in_life": 24
+      },
+      "longest": {
+        "cal": 43.46666666666667,
+        "ends": [
+          {
+            "approach": 36,
+            "balance": 96,
+            "blocked": 0,
+            "body": 1,
+            "cluster": 9,
+            "cmd": 140,
+            "kin_x": 14,
+            "kin_y": 2,
+            "old_gain": 0,
+            "panel": 0,
+            "phase": 6,
+            "pressure": 256,
+            "risk": 2296,
+            "row": 0,
+            "tactile": 5,
+            "tick": 3805,
+            "v0": 0,
+            "v1": 0,
+            "world": 2240090000
+          },
+          {
+            "approach": 0,
+            "balance": 96,
+            "blocked": 0,
+            "body": 1,
+            "cluster": 9,
+            "cmd": 137,
+            "kin_x": 13,
+            "kin_y": 3,
+            "old_gain": 0,
+            "panel": 0,
+            "phase": 0,
+            "pressure": 160,
+            "risk": 1664,
+            "row": 0,
+            "tactile": 4,
+            "tick": 3870,
+            "v0": 0,
+            "v1": 0,
+            "world": 2240090000
+          }
+        ],
+        "length": 66
+      },
+      "no_prior_closure": 8507
+    },
+    "direct": {
+      "calibrated": {
+        "auc": 0.5049170559432169,
+        "pairs": 58247151,
+        "ties": 45450,
+        "wins": 29387255
+      },
+      "harm": 4299,
+      "skin": {
+        "auc": 0.02296052213781237,
+        "pairs": 58247151,
+        "ties": 28750,
+        "wins": 1323010
+      },
+      "smooth": 13549
+    },
+    "early_hidden_tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 16158.38679245283,
+        "pairs": 4109938,
+        "ties": 0,
+        "wins": 4109938
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 65.63207547169812,
+        "pairs": 4109938,
+        "ties": 0,
+        "wins": 4109938
+      },
+      "negative": 38773,
+      "positive": 106,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 6.679245283018868,
+        "pairs": 4109938,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "early_tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 16147.60909090909,
+        "pairs": 4265030,
+        "ties": 0,
+        "wins": 4265030
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 65.53636363636363,
+        "pairs": 4265030,
+        "ties": 0,
+        "wins": 4265030
+      },
+      "negative": 38773,
+      "positive": 110,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 6.609090909090909,
+        "pairs": 4265030,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "fast_only": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 32971.25087108014,
+        "pairs": 22255702,
+        "ties": 0,
+        "wins": 22255702
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 92.32926829268293,
+        "pairs": 22255702,
+        "ties": 0,
+        "wins": 22255702
+      },
+      "negative": 38773,
+      "positive": 574,
+      "skin": {
+        "auc": 0.5203976266396809,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 67.29268292682927,
+        "pairs": 22255702,
+        "ties": 274347,
+        "wins": 11444641
+      }
+    },
+    "gain_no_trace": {
+      "auc": 0.618624548256105,
+      "pairs": 400176133,
+      "ties": 2102077,
+      "wins": 246507741
+    },
+    "high_skin": {
+      "calibrated": {
+        "auc": 0.4275087952334229,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 5140.622710977618,
+        "pairs": 400176133,
+        "ties": 275869,
+        "wins": 170940882
+      },
+      "impulse": {
+        "auc": 0.7756563158153162,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 21.40674353260343,
+        "pairs": 400176133,
+        "ties": 23870178,
+        "wins": 298464056
+      },
+      "negative": 38773,
+      "positive": 10321,
+      "skin": {
+        "auc": 0.029032204926624148,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 8.311403933727352,
+        "pairs": 400176133,
+        "ties": 275251,
+        "wins": 11480370
+      }
+    },
+    "low_skin_early_tool": 110,
+    "overlap": {
+      "at_overlapping_impulse": 8856,
+      "detached": 159,
+      "harm_skin_zero": 125,
+      "overlapping_bins": 21,
+      "zero_gain_on_harm": 4540,
+      "zero_impulse": 0
+    },
+    "paired": {
+      "acted_both": 139,
+      "alive_both": 139,
+      "cancel": 0,
+      "changed": 139,
+      "dyn_change": 135,
+      "first_diff_nonzero": 139,
+      "guard": 135,
+      "phase": 139,
+      "prior_harm": 0
+    },
+    "peak_substep": [
+      8648,
+      751,
+      922
+    ],
+    "pressure_only": {
+      "calibrated": {
+        "auc": 0.3937948369348679,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 3501.679388529804,
+        "pairs": 377920431,
+        "ties": 275869,
+        "wins": 148685180
+      },
+      "impulse": {
+        "auc": 0.7624447353575335,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 17.23012208884785,
+        "pairs": 377920431,
+        "ties": 23870178,
+        "wins": 276208354
+      },
+      "negative": 38773,
+      "positive": 9747,
+      "skin": {
+        "auc": 9.57370838730865e-05,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 4.838001436339386,
+        "pairs": 377920431,
+        "ties": 904,
+        "wins": 35729
+      }
+    },
+    "primary": {
+      "calibrated": {
+        "auc": 0.4275087952334229,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 5140.622710977618,
+        "pairs": 400176133,
+        "ties": 275869,
+        "wins": 170940882
+      },
+      "impulse": {
+        "auc": 0.7756563158153162,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 21.40674353260343,
+        "pairs": 400176133,
+        "ties": 23870178,
+        "wins": 298464056
+      },
+      "negative": 38773,
+      "positive": 10321,
+      "skin": {
+        "auc": 0.029032204926624148,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 8.311403933727352,
+        "pairs": 400176133,
+        "ties": 275251,
+        "wins": 11480370
+      }
+    },
+    "samples": 144,
+    "servo": {
+      "calibrated": {
+        "auc": 0.3742601396107285,
+        "pairs": 151898928,
+        "ties": 81850,
+        "wins": 56808789
+      },
+      "harm": 6022,
+      "skin": {
+        "auc": 0.03338308615318207,
+        "pairs": 151898928,
+        "ties": 125248,
+        "wins": 5008231
+      },
+      "smooth": 25224
+    },
+    "tool": {
+      "calibrated": {
+        "auc": 1.0,
+        "mean_negative": 3297.233126144482,
+        "mean_positive": 17115.127071823204,
+        "pairs": 7017913,
+        "ties": 0,
+        "wins": 7017913
+      },
+      "impulse": {
+        "auc": 1.0,
+        "mean_negative": 11.342067933871508,
+        "mean_positive": 69.40331491712708,
+        "pairs": 7017913,
+        "ties": 0,
+        "wins": 7017913
+      },
+      "negative": 38773,
+      "positive": 181,
+      "skin": {
+        "auc": 0.0,
+        "mean_negative": 98.51050989090346,
+        "mean_positive": 4.016574585635359,
+        "pairs": 7017913,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "trace_no_gain": {
+      "auc": 0.3543224240712027,
+      "pairs": 400176133,
+      "ties": 820961,
+      "wins": 141380897
+    },
+    "within_life_equal_weight": {
+      "lives": 136,
+      "mean": {
+        "calibrated": 0.8972434660054103,
+        "impulse": 0.9517710372925057,
+        "skin": 0.11536978846996046
+      },
+      "total": 139
+    }
+  }
+}

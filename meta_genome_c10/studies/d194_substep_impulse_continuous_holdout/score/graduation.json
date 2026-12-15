@@ -1,0 +1,59 @@
+{
+  "passed": 31,
+  "pvp_tuned_5pct": true,
+  "pvp_tuned_win": true,
+  "required": 31,
+  "science_conjunction": true,
+  "tests": {
+    "impulse_R": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "impulse_safety": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "memory": {
+      "failed": [],
+      "passed": 4,
+      "total": 4
+    },
+    "memory_cuts": {
+      "failed": [],
+      "passed": 6,
+      "total": 6
+    },
+    "mixed_effort": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "pain_safety": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "prebrake_R": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "prebrake_safety": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "pvp": {
+      "failed": [],
+      "passed": 3,
+      "total": 3
+    },
+    "servo": {
+      "failed": [],
+      "passed": 6,
+      "total": 6
+    }
+  }
+}
