@@ -1,0 +1,22 @@
+[
+  {
+    "result": "zygote, reset, signed equivariance, 24 mounts x 288, DNA=16, growth=7 apoptosis=6 prune=603 internal=34733, cuts, billing, absorbing death OK\n",
+    "sanitized": false,
+    "test": "unit"
+  },
+  {
+    "result": "zygote, reset, signed equivariance, 24 mounts x 288, DNA=16, growth=7 apoptosis=6 prune=603 internal=34733, cuts, billing, absorbing death OK\n",
+    "sanitized": true,
+    "test": "unit"
+  },
+  {
+    "result": "H1 fixtures=64 goal_zero_input=0 feasible=64 overload=64 contact_trials=1280 gravity=64 coupling=64\nH2 fixtures=64 goal_zero_input=0 feasible=63 overload=64 contact_trials=1280 gravity=0 coupling=0\nH3 fixtures=64 goal_zero_input=0 feasible=64 overload=14 contact_trials=0 gravity=0 coupling=0\n",
+    "sanitized": false,
+    "test": "apparatus"
+  },
+  {
+    "result": "H1 fixtures=64 goal_zero_input=0 feasible=64 overload=64 contact_trials=1280 gravity=64 coupling=64\nH2 fixtures=64 goal_zero_input=0 feasible=63 overload=64 contact_trials=1280 gravity=0 coupling=0\nH3 fixtures=64 goal_zero_input=0 feasible=64 overload=14 contact_trials=0 gravity=0 coupling=0\n",
+    "sanitized": true,
+    "test": "apparatus"
+  }
+]

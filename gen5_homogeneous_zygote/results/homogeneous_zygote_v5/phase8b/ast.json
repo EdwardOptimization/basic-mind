@@ -1,0 +1,74 @@
+{
+  "kernel.hpp": {
+    "branches": 31,
+    "calls": [
+      "",
+      "Bill",
+      "absq",
+      "birth",
+      "clear",
+      "clip",
+      "cycle",
+      "dev",
+      "edit",
+      "local",
+      "mix",
+      "operator[]",
+      "pool",
+      "remove",
+      "send",
+      "unit"
+    ],
+    "functions": [
+      "absq",
+      "act",
+      "birth",
+      "birth",
+      "clear",
+      "clip",
+      "cycle",
+      "dev",
+      "edit",
+      "feedback",
+      "local",
+      "mix",
+      "operator[]",
+      "pool",
+      "remove",
+      "send",
+      "tax",
+      "unit"
+    ],
+    "local_interpolation": [
+      "VarDecl",
+      "UnexposedExpr",
+      "DeclRefExpr",
+      "UnexposedExpr",
+      "DeclRefExpr"
+    ],
+    "nodes": 2971,
+    "violations": []
+  },
+  "scratch.hpp": {
+    "branches": 4,
+    "calls": [
+      "",
+      "lrint",
+      "mix",
+      "normal",
+      "rand01",
+      "sqrt",
+      "tanh"
+    ],
+    "functions": [
+      "act",
+      "birth",
+      "explore",
+      "normal",
+      "rand01",
+      "settle"
+    ],
+    "nodes": 349,
+    "violations": []
+  }
+}

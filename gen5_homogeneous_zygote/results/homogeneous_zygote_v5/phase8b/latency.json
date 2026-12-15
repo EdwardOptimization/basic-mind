@@ -1,0 +1,38 @@
+[
+  {
+    "bundles": 19,
+    "cells": 1,
+    "checksum": 329895,
+    "p50_us": 1.039,
+    "p95_us": 1.079,
+    "p99_us": 1.089,
+    "setting": 0
+  },
+  {
+    "bundles": 16,
+    "cells": 1,
+    "checksum": 344402,
+    "p50_us": 0.887,
+    "p95_us": 0.918,
+    "p99_us": 0.938,
+    "setting": 1
+  },
+  {
+    "bundles": 23,
+    "cells": 1,
+    "checksum": 311136,
+    "p50_us": 1.241,
+    "p95_us": 1.29,
+    "p99_us": 1.301,
+    "setting": 2
+  },
+  {
+    "bundles": 296,
+    "cells": 8,
+    "checksum": 4294951982,
+    "p50_us": 15.167,
+    "p95_us": 15.348,
+    "p99_us": 24.616,
+    "setting": 3
+  }
+]

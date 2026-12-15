@@ -109,6 +109,32 @@ jobs:
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py
 
+  verify-gen5:
+    name: "Gen 5 (V5 Phase 8B): 16-Byte Pure Homogeneous Single-Zygote Meta-Operator & Universal Socket"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gen5_homogeneous_zygote
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends g++ libssl-dev
+          python -m pip install --upgrade pip
+          pip install "mujoco>=4.0.0" "numpy>=2.0.0" "pytest>=8.0.0"
+      - name: Run Gen 5 (V5 Phase 8B) live C++17/MuJoCo 4.0 verification & pytest
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
+
   verify-meta-genome-v1:
     name: "Meta-Genome v1: 200-Byte Evolved Digital Genome"
     runs-on: ubuntu-latest

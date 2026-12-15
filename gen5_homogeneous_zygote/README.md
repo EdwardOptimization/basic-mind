@@ -1,0 +1,54 @@
+# `gen5_homogeneous_zygote`: V5 · Phase 8B — `16-Byte` Pure Homogeneous Single-Zygote Meta-Operator, Body-Agnostic Universal Socket (`1.08 µs` `p95`) & Honest Falsification of Artificial Episode-Reset Shortcuts
+
+> **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
+
+---
+
+## 1. Scientific Outcome: Honest Non-Passage of North Star §7.2 (`0/3` Sample Halving) & What Worked
+
+The exact same **`16-byte` DNA (`03c508e740aaa65c0ffe4416cb7f61ba`)** mounts zero-shot (`100%` cleared state, randomized sensor & actuator wire permutations and sign flips at birth) onto three structurally heterogeneous unseen domains (`256` single-life 33-round worlds per domain):
+- **`H1` (`16 → 3`, MuJoCo 4.0)**: 3-DoF vertical-base/shoulder/elbow revolute arm under gravity, Coriolis coupling, `15–20 ms` sensing/actuation delay, and fragile hidden-direction spring slide-bolts (`6.5–13.5 N` fracture limit);
+- **`H2` (`14 → 2`, MuJoCo 4.0)**: Underactuated planar sliding tool pushing a 3-DoF unactuated frictional block (`x, y, yaw`) toward a fragile end-stop (`4.2–9.6 N` fracture limit);
+- **`H3` (`19 → 4`, Zero-Geometry Continuous Plant)**: 6-state nonlinear delayed MIMO system with fast oscillatory disturbances, cross-round hidden polarity reversals, overload trips, and mid-life (`Round 17`) sudden cable rewiring.
+
+| Arm (`256` Lives × `33` Rounds = `8,448` Budgeted Rounds/Domain) | `H1` 3D Revolute Arm<br>*(Unbroken Rounds / Broken Lives)* | `H2` Planar Tool Pusher<br>*(Unbroken Rounds / Broken Lives)* | `H3` Non-Spatial Delayed MIMO<br>*(Unbroken Rounds / Broken Lives)* |
+| :--- | ---: | ---: | ---: |
+| **`Evolved-G` (`16 B` DNA)** | **`925` / `254`** *(peak `118/256` @ R4)* | **`103` / `218`** | **`323` / `53`** |
+| `Unicellular-Clamp` *(`N_max = 1`)* | `925` / `254` *(bit-identical)* | `103` / `218` *(bit-identical)* | `323` / `53` *(bit-identical)* |
+| `NoDiff-Clamp` *(pooled gate & state)* | `925` / `254` *(bit-identical)* | `103` / `218` *(bit-identical)* | `323` / `53` *(bit-identical)* |
+| `Unicell-Evo` *(independent `N=1` evolution)* | `673` / `253` ($p_{\text{Holm}}=3.24\times 10^{-7}$) | `77` / `57` | `399` / `32` |
+| `Plasticity-Off` *(frozen weights/traces)* | `31` / `16` ($p_{\text{Holm}}=1.86\times 10^{-64}$) | `3` / `0` ($p_{\text{Holm}}=3.78\times 10^{-19}$) | `0` / `0` ($p_{\text{Holm}}=1.78\times 10^{-33}$) |
+| `Random-G` *(unselected initial genomes)* | `143` / `132` (+`40` starved, $p_{\text{Holm}}=3.67\times 10^{-37}$) | `63` / `77` (+`68` starved) | `21` / `78` (+`73` starved, $p_{\text{Holm}}=3.87\times 10^{-22}$) |
+| `Scratch-Learner` *(target-shaped online ES)* | `2,303` / `224` | `468` / `255` (`+37` lives saved by `G`, $p_{\text{Holm}}=2.47\times 10^{-10}$) | `217` / `1` (`G` wins `+106` rounds, $p_{\text{Holm}}=0.0426$) |
+
+- **Passed (`8 / 39` Holm FWER `0.05` contrasts)**: Universal body-agnostic socket (`24` heteromorphic mounts × `288` ticks signed permutation equivariance), strong online plasticity gains over `Plasticity-Off` in all 3 domains, victory over `Random-G` (`H1`, `H3`) and `Unicell-Evo` (`H1`), victory over `Scratch-Learner` on `H3` unbroken rounds (`+106`) and `H2` survival (`+37` lives), and **`128–184×` active adult synapse byte compression** (`2,048–2,944 B` vs `16 B`).
+- **Failed (`criterion_7_2 = false`)**: **`0 / 3` domains reached the pre-registered `3` consecutive rounds `>= 60%` (`154/256`) single-life reliability bar**, `0` mitoses occurred in `Evolved-G` across `856,403` opportunities (`P <= -55`), scalar parameter ratio was only `16–23×` (`< 100×`), and while constant-direction wire recalibration passed **`6/6`**, a supplemental input-reversing sensorimotor mapping bench scored **`0/6`**.
+
+---
+
+## 2. Three First-Principles Diagnostic Discoveries (Why Evolution Exploited the Training World)
+
+1. **Active Evolutionary Sensory Deafening (`g[5] = -8` $\Rightarrow$ `8 + g[5] = 0`) & Post-Goal Shattering (`233/256` H1 Unlocked $\rightarrow$ `231` Broken!)**:
+   - Because `nursery.hpp` reset position every 24 ticks (`xy = vel = 0`) and held a fixed or `2/3`-biased target direction `hidden` under uncalibrated random sensor signs at birth, evolution shut off additive sensory input (`8 + g[5] = 0`) and turned the single cell into a **blind scalar-reward motor hill-climber**.
+   - On `H1`, this blind hill-climber unlocked **`233 / 256` (`91.0%`)** of 3D revolute-arm spring bolts, but positive unlock flux amplified motor commands from **`0.256 → 0.517`** (`1.98% → 14.81%` rail saturation) right into the mechanical end-stop, **shattering `231 / 233` arms after crossing the goal**!
+2. **Early Shallow-Monoculture Extinction of Mitosis (`2.82 → 1.08` Cells Before Memory Niches Arrived)**:
+   - Generation 0 had `581 / 768` dividing candidates (`2.821` mean cells), but running `24` pure Stage-0 memoryless generations (`Gens 0–23`) taxed mitosis (`320` cal birth + `3` cal/tick) with zero memory benefit, purging dividing alleles to `1.078` cells *before* delayed/hidden-regime worlds entered at Gen 24 (`g[20..23] = (-4, -4, -2, -7)` $\Rightarrow$ `P <= -55`).
+3. **Horizon & Artificial Episode-Reset Gap (`192`-Tick Training vs. `2,112`-Tick Continuous Holdout)**:
+   - `222/254` (`H1`), `199/218` (`H2`), and `53/53` (`H3`) irreversible fractures occurred after tick `192`, proving that artificial periodic state-reset episodes mask runaway synaptic growth and reward shortcuts that real continuous physical conservation laws forbid.
+
+---
+
+## 3. Visual & Interactive Artifacts
+
+- Childhood 33-round survival & learning curves: [results/homogeneous_zygote_v5/phase8b/curves.svg](results/homogeneous_zygote_v5/phase8b/curves.svg)
+- Mitosis extinction & gating half-life microscope: [results/homogeneous_zygote_v5/phase8b/microscope.svg](results/homogeneous_zygote_v5/phase8b/microscope.svg)
+- Standalone interactive evidence viewer: [results/homogeneous_zygote_v5/phase8b/evidence.html](results/homogeneous_zygote_v5/phase8b/evidence.html)
+
+---
+
+## 4. One-Command Verification
+
+```bash
+PYTHONPATH=. python3 -B scripts/verify_release.py
+PYTHONPATH=. pytest -q tests/test_release.py
+```

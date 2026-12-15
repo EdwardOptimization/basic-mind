@@ -1,0 +1,30 @@
+{
+  "label": "replay1",
+  "records": {
+    "panel.bin": {
+      "bytes": 95158272,
+      "sha256": "1dd886015c91cbdf961fa704a8e9d935bcc2a08367b09eafd6a962ee7763b7fe"
+    },
+    "socket.csv": {
+      "bytes": 843873,
+      "sha256": "c507e7492ee07c5ee17560a269ec4b37f860ec60b2dc833516c15b105d6f099a"
+    }
+  },
+  "runs": [
+    {
+      "binary": "examine",
+      "finished": 1797337017.4551952,
+      "pid": 568026,
+      "started": 1797337014.629791,
+      "stdout": "MuJoCo 4.0.0 workers 16\n185856 records 512 bytes/record\n"
+    },
+    {
+      "binary": "socket_test",
+      "finished": 1797337018.016232,
+      "pid": 568042,
+      "started": 1797337017.455203,
+      "stdout": ""
+    }
+  ],
+  "workers": 16
+}

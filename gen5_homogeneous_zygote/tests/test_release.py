@@ -1,0 +1,36 @@
+"""Pytest wrapper for `gen5_homogeneous_zygote` isolated release verification."""
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts import verify_release as vr
+
+
+def test_no_external_imports_and_frozen_pins():
+    res = vr.check_1_no_external_imports_and_frozen_pins()
+    assert res["pinned_inputs_verified"] == 40 and res["g_bytes"] == 16
+
+
+def test_dual_gpu_pedigree_and_overlap_replay():
+    res = vr.check_2_dual_gpu_pedigree_and_overlap_replay()
+    assert res["selection_births"] == 12_582_912
+    assert res["overlap_births"] == 1_572_864
+
+
+def test_live_cpp17_kernel_latency_and_mujoco_apparatus():
+    res = vr.check_3_live_cpp17_kernel_latency_and_mujoco_apparatus()
+    assert res["unit_ok"] and res["mujoco_apparatus_ok"]
+    assert max(res["p95_us"]) < 1500.0
+
+
+def test_honest_falsification_and_replay_ledger():
+    res = vr.check_5_honest_falsification_and_replay_ledger()
+    assert res["criterion_7_2"] is False
+    assert res["holm_passed"] == "8/39"
+    assert res["division_checks_all_negative"] == 856_403
+    assert res["three_independent_16worker_replays_zero_diff"] is True

@@ -1,0 +1,187 @@
+{
+  "conditional_measures": {
+    "H1": {
+      "birth_ever_had_motor_absent": 0,
+      "break_ratio_max": 2.573848887043777,
+      "burst_after_success": 26,
+      "issued_ticks": 112153,
+      "last_observed_clock_at_max": 0,
+      "loss_in_round_with_goal": 215,
+      "max_realized_age": 2112,
+      "maximum_gate_tau": 177.0988785574338,
+      "mean_entropy": 0.0,
+      "median_broken_limit": 9.946677048341371,
+      "median_broken_peak": 12.72769877092835,
+      "median_realized_age": 390.5,
+      "regime_at_birth_direction_count": [
+        149,
+        107
+      ],
+      "total_mitoses": 0,
+      "trace_matches": {
+        "Evolved-G": 256,
+        "NoDiff-Clamp": 256,
+        "Plasticity-Off": 0,
+        "Random-G": 0,
+        "Scratch-Learner": 0,
+        "Unicell-Evo": 0,
+        "Unicellular-Clamp": 256
+      }
+    },
+    "H2": {
+      "birth_ever_had_motor_absent": 0,
+      "break_ratio_max": 6.648501666818481,
+      "burst_after_success": 35,
+      "issued_ticks": 260120,
+      "last_observed_clock_at_max": 45,
+      "loss_in_round_with_goal": 181,
+      "max_realized_age": 2112,
+      "maximum_gate_tau": 177.0988785574338,
+      "mean_entropy": 0.0,
+      "median_broken_limit": 7.00726204267703,
+      "median_broken_peak": 10.909278011101714,
+      "median_realized_age": 801.5,
+      "regime_at_birth_direction_count": [
+        133,
+        123
+      ],
+      "total_mitoses": 0,
+      "trace_matches": {
+        "Evolved-G": 256,
+        "NoDiff-Clamp": 256,
+        "Plasticity-Off": 0,
+        "Random-G": 0,
+        "Scratch-Learner": 0,
+        "Unicell-Evo": 0,
+        "Unicellular-Clamp": 256
+      }
+    },
+    "H3": {
+      "birth_ever_had_motor_absent": 0,
+      "break_ratio_max": 1.1849736109139082,
+      "burst_after_success": 2,
+      "issued_ticks": 484898,
+      "last_observed_clock_at_max": 151,
+      "loss_in_round_with_goal": 2,
+      "max_realized_age": 2112,
+      "maximum_gate_tau": 177.0988785574338,
+      "mean_entropy": 0.0,
+      "median_broken_limit": 1.3662403575726785,
+      "median_broken_peak": 1.4319318509936472,
+      "median_realized_age": 2112.0,
+      "regime_at_birth_direction_count": [
+        123,
+        133
+      ],
+      "total_mitoses": 0,
+      "trace_matches": {
+        "Evolved-G": 256,
+        "NoDiff-Clamp": 256,
+        "Plasticity-Off": 0,
+        "Random-G": 0,
+        "Scratch-Learner": 0,
+        "Unicell-Evo": 0,
+        "Unicellular-Clamp": 256
+      }
+    },
+    "pasture": {
+      "birth_ever_had_motor_absent": 0,
+      "break_ratio_max": 0.0,
+      "burst_after_success": 0,
+      "issued_ticks": 540672,
+      "last_observed_clock_at_max": 0,
+      "loss_in_round_with_goal": 0,
+      "max_realized_age": 2112,
+      "maximum_gate_tau": 177.0988785574338,
+      "mean_entropy": 0.0,
+      "median_broken_limit": null,
+      "median_broken_peak": null,
+      "median_realized_age": 2112.0,
+      "regime_at_birth_direction_count": [
+        0,
+        0
+      ],
+      "total_mitoses": 0,
+      "trace_matches": {
+        "Evolved-G": 256
+      }
+    }
+  },
+  "note": "Observational diagnostics only; not used for selection or primary tests.",
+  "programs": {
+    "G.bin": {
+      "hex": "03c508e740aaa65c0ffe4416cb7f61ba",
+      "nibbles": [
+        -5,
+        -8,
+        -3,
+        4,
+        0,
+        -8,
+        -1,
+        6,
+        -8,
+        -4,
+        2,
+        2,
+        -2,
+        2,
+        4,
+        -3,
+        7,
+        -8,
+        6,
+        7,
+        -4,
+        -4,
+        -2,
+        -7,
+        3,
+        4,
+        7,
+        -1,
+        -7,
+        -2,
+        2,
+        3
+      ]
+    },
+    "Unicell.bin": {
+      "hex": "e4f90f26af7aa84f5fefe947985fc191",
+      "nibbles": [
+        -4,
+        6,
+        1,
+        7,
+        7,
+        -8,
+        -2,
+        -6,
+        7,
+        2,
+        2,
+        -1,
+        0,
+        2,
+        7,
+        -4,
+        7,
+        -3,
+        7,
+        6,
+        1,
+        6,
+        -1,
+        -4,
+        0,
+        1,
+        7,
+        -3,
+        -7,
+        4,
+        -7,
+        1
+      ]
+    }
+  }
+}

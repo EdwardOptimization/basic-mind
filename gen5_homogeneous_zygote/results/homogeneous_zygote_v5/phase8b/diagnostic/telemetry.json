@@ -1,0 +1,87 @@
+{
+  "domains": {
+    "H1": {
+      "before_or_at_first_hit": {
+        "at_limit": 0.01979082469934112,
+        "count": 204135,
+        "mean_abs": 0.2563725636527298
+      },
+      "commands": 112153,
+      "eligibility_nonzero": 0.9998843544407895,
+      "eligible_ticks": 111897,
+      "max_cell_mean": 714,
+      "min_cell_mean": -19,
+      "nonzero_input": 0.9561670218362416,
+      "nonzero_synapse_bytes_per_DNA": 151.9892578125,
+      "peak_pressure": -55,
+      "positive_ticks": 0,
+      "quantized_nonzero": 0.9864437705592105,
+      "rate_floor": 0.1466467682540815,
+      "strictly_after_first_hit": {
+        "at_limit": 0.14813639249115806,
+        "count": 132324,
+        "mean_abs": 0.5169353342694825
+      },
+      "weights_nonzero": 0.9999743009868421,
+      "weights_per_birth": 304.0
+    },
+    "H2": {
+      "before_or_at_first_hit": {
+        "at_limit": 0.0009277983094313894,
+        "count": 516276,
+        "mean_abs": 0.23008984580800773
+      },
+      "commands": 260120,
+      "eligibility_nonzero": 0.99920654296875,
+      "eligible_ticks": 259864,
+      "max_cell_mean": 769,
+      "min_cell_mean": 82,
+      "nonzero_input": 0.964874625172997,
+      "nonzero_synapse_bytes_per_DNA": 127.93359375,
+      "peak_pressure": -55,
+      "positive_ticks": 0,
+      "quantized_nonzero": 0.9825897216796875,
+      "rate_floor": 0.8241369367984007,
+      "strictly_after_first_hit": {
+        "at_limit": 0.09712411705348133,
+        "count": 3964,
+        "mean_abs": 0.37410917003027244
+      },
+      "weights_nonzero": 0.999755859375,
+      "weights_per_birth": 256.0
+    },
+    "H3": {
+      "commands": 484898,
+      "eligibility_nonzero": 0.9997983186141305,
+      "eligible_ticks": 484642,
+      "max_cell_mean": 769,
+      "min_cell_mean": 106,
+      "nonzero_input": 0.9665691289714538,
+      "nonzero_synapse_bytes_per_DNA": 183.98046875,
+      "peak_pressure": -55,
+      "positive_ticks": 0,
+      "quantized_nonzero": 0.990128226902174,
+      "rate_floor": 0.8312953188093166,
+      "weights_nonzero": 0.9999893851902174,
+      "weights_per_birth": 368.0
+    },
+    "pasture": {
+      "commands": 540672,
+      "eligibility_nonzero": 0.799169921875,
+      "eligible_ticks": 540416,
+      "max_cell_mean": 455,
+      "min_cell_mean": 119,
+      "nonzero_input": 0.8712951197768702,
+      "nonzero_synapse_bytes_per_DNA": 31.9833984375,
+      "peak_pressure": -81,
+      "positive_ticks": 0,
+      "quantized_nonzero": 0.484716796875,
+      "rate_floor": 0.0,
+      "weights_nonzero": 0.8,
+      "weights_per_birth": 80.0
+    }
+  },
+  "note": "Additional read-only observation of the original main trial, no intervention or reselection.",
+  "panel_bytes": 95158272,
+  "panel_sha256": "1dd886015c91cbdf961fa704a8e9d935bcc2a08367b09eafd6a962ee7763b7fe"
+}

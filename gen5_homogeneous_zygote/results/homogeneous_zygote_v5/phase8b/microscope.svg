@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 912" width="1380" height="912" role="img" aria-label="Phase 8B 发育与门控半衰期分布"><title>Phase 8B 发育与门控半衰期分布</title>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif;font-variant-numeric:tabular-nums} .label{letter-spacing:2px}</style>
+<rect x="0" y="0" width="1380" height="912" fill="#f7faf9" rx="0"/>
+<rect x="0" y="0" width="1380" height="7" fill="#00756a" rx="0"/>
+<text x="45" y="48" text-anchor="start" font-size="15" font-weight="700" fill="#00756a" class="label">PHASE 8B    /    02     MORPHOLOGY</text>
+<text x="45" y="95" text-anchor="start" font-size="34" font-weight="700" fill="#172f37" >选育允许分裂，冠军在终验中始终保持单胞</text>
+<text x="45" y="132" text-anchor="start" font-size="17" font-weight="400" fill="#4c646c" >终验主组与两项同基因结构切除的全部实流摘要重合。不同世界间的门速变化无法说明同一生命里发生了快慢分工。</text>
+<rect x="34" y="162" width="1312" height="259" fill="white" rx="14"/>
+<text x="62" y="201" text-anchor="start" font-size="19" font-weight="700" fill="#172f37" >选育期间每生末次观测的平均细胞数</text>
+<text x="817" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#00756a" >自由生长线全群体</text>
+<text x="1044" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#b74520" >按净盈余前四</text>
+<rect x="109.0" y="222" width="224.88188976377955" height="149" fill="#eff6ec" rx="0"/>
+<text x="221.44094488188978" y="246" text-anchor="middle" font-size="14" font-weight="500" fill="#4c646c" >浅层</text>
+<rect x="333.88188976377955" y="222" width="374.80314960629914" height="149" fill="#ebf4f5" rx="0"/>
+<text x="521.2834645669291" y="246" text-anchor="middle" font-size="14" font-weight="500" fill="#4c646c" >中层为主</text>
+<rect x="708.6850393700787" y="222" width="590.3149606299213" height="149" fill="#f5f1fa" rx="0"/>
+<text x="1003.8425196850394" y="246" text-anchor="middle" font-size="14" font-weight="500" fill="#4c646c" >深层竞争为主</text>
+<text x="85" y="376" text-anchor="end" font-size="14" font-weight="400" fill="#4c646c" >1</text>
+<line x1="109" y1="370" x2="1299" y2="370" stroke="#d6e2e2" stroke-width="1" />
+<text x="85" y="305" text-anchor="end" font-size="14" font-weight="400" fill="#4c646c" >2</text>
+<line x1="109" y1="299" x2="1299" y2="299" stroke="#d6e2e2" stroke-width="1" />
+<text x="85" y="234" text-anchor="end" font-size="14" font-weight="400" fill="#4c646c" >3</text>
+<line x1="109" y1="228" x2="1299" y2="228" stroke="#d6e2e2" stroke-width="1" />
+<polyline stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#00756a" stroke-width="2.7" stroke-dasharray="" points="109.00,240.69 118.37,308.48 127.74,321.19 137.11,326.33 146.48,337.26 155.85,344.63 165.22,343.25 174.59,350.49 183.96,357.03 193.33,358.88 202.70,356.87 212.07,363.14 221.44,364.13 230.81,362.20 240.18,362.05 249.55,363.17 258.92,363.94 268.29,364.15 277.66,363.71 287.03,366.32 296.40,365.41 305.77,364.86 315.14,364.78 324.51,364.47 333.88,366.29 343.25,365.72 352.62,366.48 361.99,367.20 371.36,366.48 380.73,366.73 390.10,366.77 399.47,366.15 408.84,365.81 418.21,363.90 427.58,364.65 436.95,365.58 446.32,367.63 455.69,366.71 465.06,365.88 474.43,365.14 483.80,366.44 493.17,368.36 502.54,367.52 511.91,365.92 521.28,366.07 530.65,364.20 540.02,365.34 549.39,364.91 558.76,365.89 568.13,366.86 577.50,366.35 586.87,367.46 596.24,366.13 605.61,367.44 614.98,367.71 624.35,366.90 633.72,365.90 643.09,367.57 652.46,367.05 661.83,366.78 671.20,366.31 680.57,365.78 689.94,365.19 699.31,364.94 708.69,367.32 718.06,365.17 727.43,365.13 736.80,365.26 746.17,366.03 755.54,365.87 764.91,366.76 774.28,364.37 783.65,364.76 793.02,366.06 802.39,367.39 811.76,365.23 821.13,366.83 830.50,367.66 839.87,365.60 849.24,366.93 858.61,367.34 867.98,366.84 877.35,367.62 886.72,367.38 896.09,366.35 905.46,368.00 914.83,367.18 924.20,365.86 933.57,366.98 942.94,367.29 952.31,366.15 961.68,365.15 971.05,367.57 980.42,363.88 989.79,366.44 999.16,367.62 1008.53,365.90 1017.90,366.94 1027.27,365.89 1036.64,366.31 1046.01,367.10 1055.38,364.80 1064.75,366.79 1074.12,365.13 1083.49,366.81 1092.86,366.25 1102.23,366.28 1111.60,368.02 1120.97,368.98 1130.34,368.33 1139.71,367.22 1149.08,367.83 1158.45,367.40 1167.82,366.52 1177.19,367.21 1186.56,366.62 1195.93,367.55 1205.30,365.36 1214.67,365.70 1224.04,366.74 1233.41,365.96 1242.78,364.90 1252.15,366.57 1261.52,366.02 1270.89,363.97 1280.26,364.74 1289.63,366.52 1299.00,364.70"/>
+<polyline stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#b74520" stroke-width="2.7" stroke-dasharray="" points="109.00,345.63 118.37,359.88 127.74,363.48 137.11,364.25 146.48,364.18 155.85,366.88 165.22,368.68 174.59,368.93 183.96,369.45 193.33,369.20 202.70,369.48 212.07,369.48 221.44,369.62 230.81,369.55 240.18,369.79 249.55,369.51 258.92,369.55 268.29,369.31 277.66,369.90 287.03,369.06 296.40,369.03 305.77,369.17 315.14,369.86 324.51,369.51 333.88,369.45 343.25,369.76 352.62,370.00 361.99,369.13 371.36,369.79 380.73,369.69 390.10,369.79 399.47,369.76 408.84,370.00 418.21,369.97 427.58,369.79 436.95,369.97 446.32,369.86 455.69,369.86 465.06,369.58 474.43,369.97 483.80,369.93 493.17,369.97 502.54,369.65 511.91,369.86 521.28,369.55 530.65,369.90 540.02,369.62 549.39,369.65 558.76,369.51 568.13,369.69 577.50,369.72 586.87,369.76 596.24,369.79 605.61,369.90 614.98,369.79 624.35,369.76 633.72,369.83 643.09,369.97 652.46,369.83 661.83,369.90 671.20,369.90 680.57,369.72 689.94,369.86 699.31,369.62 708.69,369.72 718.06,369.86 727.43,369.83 736.80,369.97 746.17,369.93 755.54,369.79 764.91,369.97 774.28,369.97 783.65,369.90 793.02,369.90 802.39,369.90 811.76,369.79 821.13,369.86 830.50,369.93 839.87,368.54 849.24,369.86 858.61,369.97 867.98,369.93 877.35,369.86 886.72,369.86 896.09,369.93 905.46,369.65 914.83,369.90 924.20,369.55 933.57,370.00 942.94,369.48 952.31,369.69 961.68,369.69 971.05,369.97 980.42,369.79 989.79,369.45 999.16,369.72 1008.53,369.86 1017.90,369.69 1027.27,369.69 1036.64,369.55 1046.01,369.72 1055.38,369.76 1064.75,369.86 1074.12,369.62 1083.49,369.76 1092.86,369.83 1102.23,369.83 1111.60,369.83 1120.97,369.93 1130.34,369.93 1139.71,369.93 1149.08,369.79 1158.45,369.90 1167.82,369.97 1177.19,368.99 1186.56,369.97 1195.93,370.00 1205.30,369.90 1214.67,369.93 1224.04,369.83 1233.41,369.97 1242.78,369.86 1252.15,370.00 1261.52,368.93 1270.89,369.90 1280.26,370.00 1289.63,370.00 1299.00,369.10"/>
+<text x="109.0" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >0</text>
+<text x="183.96062992125985" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >8</text>
+<text x="333.88188976377955" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >24</text>
+<text x="558.7637795275591" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >48</text>
+<text x="708.6850393700787" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >64</text>
+<text x="858.6062992125984" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >80</text>
+<text x="1008.5275590551181" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >96</text>
+<text x="1158.4488188976377" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >112</text>
+<text x="1299.0" y="395" text-anchor="middle" font-size="13" font-weight="400" fill="#4c646c" >127</text>
+<rect x="34" y="442" width="1312" height="360" fill="white" rx="14"/>
+<text x="61" y="483" text-anchor="start" font-size="20" font-weight="700" fill="#172f37" >末次可观测状态 · 每域 256 个出生</text>
+<text x="61" y="515" text-anchor="start" font-size="15" font-weight="400" fill="#4c646c" >包含破损拍的门速。横线为 5%–95%，粗线为四分位区间，圆点为中位数。</text>
+<text x="62" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >考场</text>
+<text x="207" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >均值胞数</text>
+<text x="324" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >内连线</text>
+<text x="431" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >投射熵</text>
+<text x="542" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >细胞门控半衰期分布（拍，对数刻度）</text>
+<text x="1230" y="555" text-anchor="start" font-size="15" font-weight="600" fill="#4c646c" >中位数</text>
+<line x1="546.0" y1="571" x2="546.0" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="546.0" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >0.125</text>
+<line x1="663.2727272727273" y1="571" x2="663.2727272727273" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="663.2727272727273" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >0.5</text>
+<line x1="780.5454545454545" y1="571" x2="780.5454545454545" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="780.5454545454545" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >2</text>
+<line x1="897.8181818181818" y1="571" x2="897.8181818181818" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="897.8181818181818" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >8</text>
+<line x1="1015.090909090909" y1="571" x2="1015.090909090909" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="1015.090909090909" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >32</text>
+<line x1="1132.3636363636365" y1="571" x2="1132.3636363636365" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="1132.3636363636365" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >128</text>
+<line x1="1191.0" y1="571" x2="1191.0" y2="755" stroke="#d6e2e2" stroke-width="1" />
+<text x="1191.0" y="777" text-anchor="middle" font-size="12" font-weight="400" fill="#4c646c" >256</text>
+<text x="62" y="592" text-anchor="start" font-size="16" font-weight="600" fill="#00756a" >安逸</text>
+<text x="215" y="592" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >1.00</text>
+<text x="332" y="592" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<text x="441" y="592" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<line x1="901.3212245436932" y1="586" x2="905.6751688898478" y2="586" stroke="#00756a" stroke-width="2" />
+<line x1="902.5882976697505" y1="586" x2="904.5618423183405" y2="586" stroke="#00756a" stroke-width="8" />
+<circle cx="903.592887807863" cy="586" r="6.3" fill="#172f37"><title></title></circle>
+<text x="1230" y="592" text-anchor="start" font-size="15" font-weight="600" fill="#172f37" >8.57</text>
+<text x="62" y="629" text-anchor="start" font-size="16" font-weight="600" fill="#00756a" >H1 旋转臂</text>
+<text x="215" y="629" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >1.00</text>
+<text x="332" y="629" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<text x="441" y="629" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<line x1="835.28224679563" y1="623" x2="1052.1070020482261" y2="623" stroke="#00756a" stroke-width="2" />
+<line x1="841.8262465970046" y1="623" x2="856.0314431583149" y2="623" stroke="#00756a" stroke-width="8" />
+<circle cx="847.5589363057181" cy="623" r="6.3" fill="#172f37"><title></title></circle>
+<text x="1230" y="629" text-anchor="start" font-size="15" font-weight="600" fill="#172f37" >4.42</text>
+<text x="62" y="666" text-anchor="start" font-size="16" font-weight="600" fill="#00756a" >H2 推控</text>
+<text x="215" y="666" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >1.00</text>
+<text x="332" y="666" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<text x="441" y="666" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<line x1="876.2903415752578" y1="660" x2="1159.8295697070064" y2="660" stroke="#00756a" stroke-width="2" />
+<line x1="960.5620250542266" y1="660" x2="1140.7799624609775" y2="660" stroke="#00756a" stroke-width="8" />
+<circle cx="1104.5818180538693" cy="660" r="6.3" fill="#172f37"><title></title></circle>
+<text x="1230" y="666" text-anchor="start" font-size="15" font-weight="600" fill="#172f37" >92.17</text>
+<text x="62" y="703" text-anchor="start" font-size="16" font-weight="600" fill="#00756a" >H3 隐模态</text>
+<text x="215" y="703" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >1.00</text>
+<text x="332" y="703" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<text x="441" y="703" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.00</text>
+<line x1="938.8776664160373" y1="697" x2="1159.829569707008" y2="697" stroke="#00756a" stroke-width="2" />
+<line x1="1141.6533663655596" y1="697" x2="1159.8295697070064" y2="697" stroke="#00756a" stroke-width="8" />
+<circle cx="1159.8295697070064" cy="697" r="6.3" fill="#172f37"><title></title></circle>
+<text x="1230" y="703" text-anchor="start" font-size="15" font-weight="600" fill="#172f37" >177.1</text>
+<text x="62" y="740" text-anchor="start" font-size="16" font-weight="600" fill="#8159ae" >H3 随机基因</text>
+<text x="215" y="740" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >4.01</text>
+<text x="332" y="740" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >13.21</text>
+<text x="441" y="740" text-anchor="start" font-size="16" font-weight="400" fill="#172f37" >0.73</text>
+<line x1="549.2530882050033" y1="734" x2="1140.380515935065" y2="734" stroke="#8159ae" stroke-width="2" />
+<line x1="652.6975669850797" y1="734" x2="803.6103154970501" y2="734" stroke="#8159ae" stroke-width="8" />
+<circle cx="711.1352361184386" cy="734" r="6.3" fill="#172f37"><title></title></circle>
+<text x="1230" y="740" text-anchor="start" font-size="15" font-weight="600" fill="#172f37" >0.88</text>
+<text x="45" y="844" text-anchor="start" font-size="16" font-weight="400" fill="#4c646c" >门控半衰期是冻结输入的局部衰减代理，极慢端约为 177.1 拍。H3 有 151/256 个末次观测贴近该边界。</text>
+<text x="45" y="879" text-anchor="start" font-size="16" font-weight="400" fill="#4c646c" >内连线按 16 分量的有向束计，投射熵以 nat 计。紫色为等体制随机出生对照，只作形态参照。</text>
+</svg>

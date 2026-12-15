@@ -1,0 +1,95 @@
+{
+  "active_adult_synapse_bytes_100x": true,
+  "adult_dynamic_scalars_100x": false,
+  "any_main_division": false,
+  "calibrated_sockets": true,
+  "criterion_7_2": false,
+  "evaluated_steps": 7157461,
+  "family_size": 39,
+  "halving_domains": [],
+  "paired_rejections": 8,
+  "sample_halving": {
+    "H1": {
+      "comparisons": {
+        "Random-G": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "grown_round": null,
+      "grown_steps": null,
+      "passed": false
+    },
+    "H2": {
+      "comparisons": {
+        "Random-G": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "grown_round": null,
+      "grown_steps": null,
+      "passed": false
+    },
+    "H3": {
+      "comparisons": {
+        "Random-G": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "known": false,
+          "passed": false,
+          "reference_round": null,
+          "reference_steps": null,
+          "round_lower_if_censored": null,
+          "round_ratio": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "grown_round": null,
+      "grown_steps": null,
+      "passed": false
+    }
+  },
+  "substeps_mujoco": 14348908
+}

@@ -1,0 +1,22 @@
+{
+  "binary64_fields": 11151360,
+  "byte_mismatch": 0,
+  "independent_replays": 2,
+  "processes": [
+    567993,
+    568026,
+    568066
+  ],
+  "records": {
+    "panel.bin": {
+      "bytes": 95158272,
+      "sha256": "1dd886015c91cbdf961fa704a8e9d935bcc2a08367b09eafd6a962ee7763b7fe"
+    },
+    "socket.csv": {
+      "bytes": 843873,
+      "sha256": "c507e7492ee07c5ee17560a269ec4b37f860ec60b2dc833516c15b105d6f099a"
+    }
+  },
+  "trajectory_slots": 185856,
+  "workers_each": 16
+}
