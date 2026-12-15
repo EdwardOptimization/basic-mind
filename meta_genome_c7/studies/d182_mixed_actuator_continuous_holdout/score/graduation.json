@@ -1,0 +1,32 @@
+{
+  "pvp_tuned_5pct": true,
+  "pvp_tuned_win": true,
+  "science_conjunction": true,
+  "tests": {
+    "memory": {
+      "failed": [],
+      "passed": 4,
+      "total": 4
+    },
+    "memory_cuts": {
+      "failed": [],
+      "passed": 6,
+      "total": 6
+    },
+    "mixed_effort": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "pvp": {
+      "failed": [],
+      "passed": 2,
+      "total": 2
+    },
+    "servo": {
+      "failed": [],
+      "passed": 6,
+      "total": 6
+    }
+  }
+}
