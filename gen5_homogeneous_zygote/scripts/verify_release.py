@@ -766,6 +766,124 @@ def check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale() -> dict:
     }
 
 
+def check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy() -> dict:
+    src8d = ROOT / "homogeneous_zygote_v5" / "phase8d"
+    res8d = ROOT / "results" / "homogeneous_zygote_v5" / "phase8d"
+    res8c = ROOT / "results" / "homogeneous_zygote_v5" / "phase8c"
+
+    # 1. Zero external imports, zero genome updates, & exact FROZEN.json SHA-256 pins onto untouched 8B plants.hpp & 8C DNA_*.bin
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    py_files = sorted(src8d.rglob("*.py"))
+    for pf in py_files:
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    doc8d = ROOT / "docs" / "V5_PHASE8D_HANDOFF.md"
+    assert doc8d.is_file() and doc8d.stat().st_size > 4000
+
+    frozen = json.loads((res8d / "FROZEN.json").read_text(encoding="utf-8"))
+    assert frozen["genome_updates"] == 0
+    holdout_started = json.loads((res8d / "HOLDOUT_STARTED.json").read_text(encoding="utf-8"))
+    assert holdout_started["frozen"] == sha256_file(res8d / "FROZEN.json")
+
+    pinned_checked = 0
+    for rel_key, expected_sha in frozen["pinned"].items():
+        if rel_key in {"libmujoco.so.4.0.0"} or rel_key.endswith(("panel.bin", "upstream.before.json")):
+            continue
+        target = ROOT / rel_key
+        assert target.is_file(), f"Missing phase8d pinned file: {rel_key}"
+        assert sha256_file(target) == expected_sha, f"SHA-256 mismatch on {rel_key}"
+        pinned_checked += 1
+    assert pinned_checked == 23
+
+    # 2. Live C++17 compilation & execution of phase8d unit.cpp (24 signed pin permutations x 512 ticks bit-exact to 8C kernel + 1536-tick Isolate 0-leak) & 256-cell latency.cpp
+    dna_b = res8c / "DNA_B.bin"
+    dna_a = res8c / "DNA_A.bin"
+    dna_u = res8c / "DNA_Unicell.bin"
+    with tempfile.TemporaryDirectory(prefix="gen5_8d_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        unit_bin = tmp_dir / "unit8d"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src8d / "unit.cpp"),
+                "-lm",
+                "-o",
+                str(unit_bin),
+            ],
+            check=True,
+        )
+        unit_json = json.loads(
+            subprocess.check_output([str(unit_bin), str(dna_b), str(dna_a), str(dna_u)], text=True).strip()
+        )
+        assert unit_json["signed_maps"] == 24 and unit_json["pool_comparisons"] == 12_288
+        assert unit_json["native_tick_diff"] == 0 and unit_json["isolate_ticks"] == 1536 and unit_json["isolate_diff"] == 0
+
+        lat_bin = tmp_dir / "lat8d"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src8d / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            check=True,
+        )
+        lat_parts = subprocess.check_output([str(lat_bin), str(dna_b)], text=True).strip().split()
+        p95_ns = int(lat_parts[3])
+        assert p95_ns < 1_500_000, f"Phase 8D 256-cell socket p95 exceeded 1.5 ms: {p95_ns}"
+
+    # 3. Verify honest cross-physics ledger (criterion_7_2 == False, 4/213 Holm, 13,152,265 MuJoCo substeps, 50/59 H1 stop-fork & 50/84 H2 pipeline-delay anatomy, 3x 16-thread 0-diff replay)
+    grad = json.loads((res8d / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["criterion_7_2"] is False and grad["halving_domains"] == []
+    assert grad["tests"] == 213 and grad["holm_pass"] == 4
+    assert grad["mujoco_substeps"] == 13_152_265 and grad["factual_bytes"] == 303_090_864
+
+    bounds = json.loads((res8d / "score" / "boundaries.json").read_text(encoding="utf-8"))
+    assert bounds["H1"]["later_than_delay"] == 59 and bounds["H1"]["persisted_past_delay"] == 9
+    assert bounds["H2"]["already_queued"] == 50
+
+    rep = json.loads((res8d / "replay_audit.json").read_text(encoding="utf-8"))
+    assert rep["byte_differences"] == [0, 0] and len({r["pid"] for r in rep["runs"]}) == 3
+    assert all(r["records"] == rep["runs"][0]["records"] for r in rep["runs"])
+
+    return {
+        "pinned_verified": pinned_checked,
+        "criterion_7_2": False,
+        "holm_passed": "4/213 (honest falsification & B->A 4-gap causal anatomy)",
+        "mujoco_substeps": 13_152_265,
+        "h1_stop_fork_saved": "50/59",
+        "h2_queued_in_delay_pipeline": "50/84",
+        "p95_256cell_ns": p95_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -775,6 +893,7 @@ def main() -> None:
     c6 = check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
     c7 = check_7_phase8b12_2d_foundation_positive_graduation()
     c8 = check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale()
+    c9 = check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -784,6 +903,7 @@ def main() -> None:
         "phase8b2": c6,
         "phase8b12_graduation": c7,
         "phase8c_256cell_scaling": c8,
+        "phase8d_cross_physics_anatomy": c9,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

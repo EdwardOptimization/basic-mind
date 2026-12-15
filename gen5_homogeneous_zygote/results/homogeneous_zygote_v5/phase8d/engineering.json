@@ -1,0 +1,62 @@
+{
+  "ast": {
+    "socket.hpp": {
+      "branches": 0,
+      "calls": [
+        "Frame",
+        "Motor",
+        "__builtin_cos",
+        "__builtin_lrint",
+        "__builtin_sin",
+        "ab",
+        "bound",
+        "decode",
+        "encode",
+        "fill",
+        "germ",
+        "hi",
+        "lo",
+        "mix",
+        "observed",
+        "operator=",
+        "pos",
+        "roll",
+        "root",
+        "sq",
+        "units"
+      ],
+      "functions": [
+        "act",
+        "birth",
+        "decode",
+        "encode",
+        "feedback",
+        "fill",
+        "units"
+      ],
+      "nodes": 901,
+      "violations": []
+    }
+  },
+  "latency": {
+    "checksum": -49532,
+    "nonzero": 2048,
+    "p50_ns": 102470,
+    "p95_ns": 116734,
+    "p99_ns": 131790,
+    "samples": 2048
+  },
+  "sanitizers": "ASan+UBSan PASS",
+  "unit": {
+    "isolate_diff": 0,
+    "isolate_ticks": 1536,
+    "max_test_n": 256,
+    "native_tick_diff": 0,
+    "pasture_nonzero": 2095,
+    "pasture_ticks": 2112,
+    "pool_comparisons": 12288,
+    "push_pull_nonzero": 56,
+    "signed_maps": 24,
+    "single_active_axes": 28
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "b256_ticks": 266502,
+  "bench_pass": 0,
+  "commands": 7751825,
+  "criterion_7_2": false,
+  "factual_bytes": 303090864,
+  "halving_domains": [],
+  "holm_pass": 4,
+  "legacy_rows": 25344,
+  "mimo_ticks": 4284020,
+  "mujoco_substeps": 13152265,
+  "neutral_substeps": 35098,
+  "new_rows": 405504,
+  "sample_halving": {
+    "H1": {
+      "commands": null,
+      "comparisons": {
+        "Random-80B": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "rounds": null
+    },
+    "H2": {
+      "commands": null,
+      "comparisons": {
+        "Random-80B": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "rounds": null
+    },
+    "H3": {
+      "commands": null,
+      "comparisons": {
+        "Random-80B": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        },
+        "Scratch-Learner": {
+          "commands": null,
+          "lower_rounds_if_censored": null,
+          "passed": false,
+          "round_ratio": null,
+          "rounds": null,
+          "status": "main_not_reliable",
+          "step_ratio": null
+        }
+      },
+      "rounds": null
+    }
+  },
+  "scratch_active_hashes": 15294,
+  "scratch_matched": 25344,
+  "scratch_only": [],
+  "tests": 213,
+  "trace_count": 126760
+}

@@ -1,4 +1,4 @@
-# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 → 8C — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–268 µs` `p95`), 2D Continuous Foundation Graduation (`61/71` Holm), Cross-Magnitude `1 → 256`-Cell Frozen-DNA Scaling Law & `Natural-B vs. MultiScale-A` Direct Victory (`58/58` Required Gates, `216×` Adult Compression)
+# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 → 8C → 8D — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–268 µs` `p95`), 2D Foundation Graduation (`61/71` Holm), Cross-Magnitude `1 → 256`-Cell Frozen-DNA Scaling Law (`58/58` Gates, `216×` Compression) & Zero-Shot 3D MuJoCo Cross-Physics `B → A` Causal Anatomy
 
 > **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
 
@@ -115,7 +115,20 @@ Expanding the homogeneous single-zygote pool to **`CAP = 256`** (`160` fine-aper
 
 ---
 
-## 7. One-Command Verification
+## 7. `Phase 8D`: Zero-Retuning Cross-Physics Blind Transfer (`8C` Frozen `80 B` DNA $\rightarrow$ Untouched `MuJoCo 4.0` `H1 / H2 / H3`) & 4-Gap `B → A` Reforge Anatomy ([V5_PHASE8D_HANDOFF.md](docs/V5_PHASE8D_HANDOFF.md))
+
+Mounting `Phase 8C`'s untouched `80 B` genomes (`DNA_B.bin`, `DNA_A.bin`, `DNA_Unicell.bin`; `0` genome updates, `100%` cleared memory, `24`-permutation × `512`-tick bit-exact native `tick()` parity, `110.7–116.7 µs` `256`-cell `p95`) onto `Phase 8B`'s unmodified `libmujoco.so.4.0.0` `H1` (`16→3` 3D revolute arm), `H2` (`14→2` planar underactuated tool), and `H3` (`19→4` delayed MIMO) benchmark (`3.42s` primary + `3.51s / 3.45s` replays, **`0`-byte diff across `303,090,864 B` and `13,152,265` MuJoCo substeps**):
+
+- **What Transferred Zero-Shot**: Unlike `Phase 8B`'s `0`-division single-cell collapse, `B256` **spontaneously grew multicellular networks in `217/256` (`H1`), `242/256` (`H2`), and `236/256` (`H3`) lives**, reaching mean peak sizes of **`58.72`, `81.66`, and `140.47` cells** (**`126.41×` active byte compression** on `H3`).
+- **Honest Non-Passage of North Star §7.2 (`criterion_7_2 = false`, `0/3` domains, `4/213` Holm) & Four Counterfactual-Proven `B → A` Source-World Gaps ([boundaries.json](results/homogeneous_zygote_v5/phase8d/score/boundaries.json) · [overview.svg](results/homogeneous_zygote_v5/phase8d/overview.svg))**:
+  1. **Missing Brittle Over-Force End-Stop Physics (`50 / 59` `H1` Post-Goal Fractures Saved by Stopping!)**: `8C`'s 2D shells never fractured from over-compression, whereas `H1` pays positive flux (`35/59` ticks, median pre-fracture peak `2.03 N`) right before an instantaneous `16.21 N` hard-stop collision; shadow neutral-command forks after goal-crossing prevent **`50 / 59` (`84.7%`)** `H1` fractures ([neutral_forks.csv](results/homogeneous_zygote_v5/phase8d/score/neutral_forks.csv)).
+  2. **Missing Transport Delay & Anticipatory Payload Braking (`50 / 84` `H2` Fractures Already Queued in `1–4` Tick Pipeline!)**: `8C`'s 2D ocean had `0`-tick delay, whereas on `H2` **`50 / 84` post-goal fractures were already in flight in the actuator delay queue at goal crossing** ([delay.csv](results/homogeneous_zygote_v5/phase8d/score/delay.csv)).
+  3. **Tied 4-Pole Bundle Gain vs. Arbitrary Unknown `(ns → na)` Cross-Axis Routing**: One shared scalar weight `w` per 4-pole bundle cannot decouple arbitrary permuted/inverted cross-axis wiring (`0/6` on `switch.cpp` input-reversal bench; `957/1,622` inverted effective drive vectors after `H3` Round-17 rewiring; `2 × endplates < na` on `66.9%` `H1` and `79.0%` `H3` active ticks).
+  4. **Cross-Ecosystem Bioenergetic Tariff Mismatch**: `8C`'s `140`-cell body evolved under `SPLIT = 10` consumed `78,067 / 131,072` (`60%`) external `8B` tariff calories on `H3`, exhausting `156/256` lives before Round 17 ([price_sensitivity.csv](results/homogeneous_zygote_v5/phase8d/score/price_sensitivity.csv)).
+
+---
+
+## 8. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

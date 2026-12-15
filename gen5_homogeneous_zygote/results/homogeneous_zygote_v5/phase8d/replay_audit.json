@@ -1,0 +1,63 @@
+{
+  "byte_differences": [
+    0,
+    0
+  ],
+  "runs": [
+    {
+      "end_ns": 1797375873430419904,
+      "exe": "c8bfafb1e50c5d5ae8c6e052b12fb7b95beff0da86fab37cd6fe550e5caefbb2",
+      "pid": 677196,
+      "records": {
+        "panel.bin": {
+          "bytes": 249790464,
+          "sha256": "d0516c4d0a0ff70fc0550900ba9583705cf4bddbac00e7506bbcda1957bbb48b"
+        },
+        "telemetry.bin": {
+          "bytes": 53300400,
+          "sha256": "98789cc11689fa6b20a230461356dca16ddd0ab3db4fa104dd36c973e66b7ee8"
+        }
+      },
+      "seconds": 3.422108687,
+      "start_ns": 1797375870008311217,
+      "stdout": "MuJoCo 4.0.0 16 threads\n405504 rows 616 B 200 B telemetry\n"
+    },
+    {
+      "end_ns": 1797375877069751681,
+      "exe": "c8bfafb1e50c5d5ae8c6e052b12fb7b95beff0da86fab37cd6fe550e5caefbb2",
+      "pid": 677214,
+      "records": {
+        "panel.bin": {
+          "bytes": 249790464,
+          "sha256": "d0516c4d0a0ff70fc0550900ba9583705cf4bddbac00e7506bbcda1957bbb48b"
+        },
+        "telemetry.bin": {
+          "bytes": 53300400,
+          "sha256": "98789cc11689fa6b20a230461356dca16ddd0ab3db4fa104dd36c973e66b7ee8"
+        }
+      },
+      "seconds": 3.510025409,
+      "start_ns": 1797375873559726272,
+      "stdout": "MuJoCo 4.0.0 16 threads\n405504 rows 616 B 200 B telemetry\n"
+    },
+    {
+      "end_ns": 1797375880737868355,
+      "exe": "c8bfafb1e50c5d5ae8c6e052b12fb7b95beff0da86fab37cd6fe550e5caefbb2",
+      "pid": 677232,
+      "records": {
+        "panel.bin": {
+          "bytes": 249790464,
+          "sha256": "d0516c4d0a0ff70fc0550900ba9583705cf4bddbac00e7506bbcda1957bbb48b"
+        },
+        "telemetry.bin": {
+          "bytes": 53300400,
+          "sha256": "98789cc11689fa6b20a230461356dca16ddd0ab3db4fa104dd36c973e66b7ee8"
+        }
+      },
+      "seconds": 3.450302808,
+      "start_ns": 1797375877287565547,
+      "stdout": "MuJoCo 4.0.0 16 threads\n405504 rows 616 B 200 B telemetry\n"
+    }
+  ],
+  "scope": "all trial floats, substep SHA-256, final pools, shadow digests and B256 steps"
+}

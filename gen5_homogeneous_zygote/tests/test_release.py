@@ -59,3 +59,12 @@ def test_phase8c_256cell_scaling_law_and_natural_vs_multiscale():
     assert max(res["p95_256cell_ns"]) < 1_500_000
 
 
+def test_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy():
+    res = vr.check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy()
+    assert res["criterion_7_2"] is False
+    assert res["mujoco_substeps"] == 13_152_265
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_256cell_ns"] < 1_500_000
+
+
+
