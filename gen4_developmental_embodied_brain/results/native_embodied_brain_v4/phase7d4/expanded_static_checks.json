@@ -1,0 +1,122 @@
+{
+  "checked": [
+    "__init__.py",
+    "budget.py",
+    "calibrate.py",
+    "checkpoint.py",
+    "collect.py",
+    "contact_tape.py",
+    "deliver.py",
+    "develop.py",
+    "genome.py",
+    "grounding.py",
+    "interoception.py",
+    "meta_export.py",
+    "meta_verify.py",
+    "meta_worker.py",
+    "pack_contacts.py",
+    "planner.py",
+    "protocol.py",
+    "readout_audit.py",
+    "recheck_7d4.py",
+    "refine.py",
+    "sensory.py",
+    "train_vla.py",
+    "transfer_diagnostics.py",
+    "upstream.py",
+    "v4_7d4_brain_agent.py",
+    "v4_7d4_ledger.py",
+    "v4_7d4_trainer.py",
+    "validate_dream.py",
+    "validation_lock.py",
+    "world_model.py"
+  ],
+  "torch_load_calls": [
+    {
+      "source": "budget.py",
+      "line": 32
+    },
+    {
+      "source": "checkpoint.py",
+      "line": 33
+    },
+    {
+      "source": "contact_tape.py",
+      "line": 58
+    },
+    {
+      "source": "meta_export.py",
+      "line": 133
+    },
+    {
+      "source": "meta_verify.py",
+      "line": 40
+    },
+    {
+      "source": "meta_worker.py",
+      "line": 371
+    },
+    {
+      "source": "pack_contacts.py",
+      "line": 24
+    },
+    {
+      "source": "refine.py",
+      "line": 18
+    },
+    {
+      "source": "v4_7d4_trainer.py",
+      "line": 47
+    },
+    {
+      "source": "v4_7d4_trainer.py",
+      "line": 607
+    },
+    {
+      "source": "world_model.py",
+      "line": 218
+    },
+    {
+      "source": "world_model.py",
+      "line": 201
+    }
+  ],
+  "all_weights_only": true,
+  "excluded_eval": [
+    "evaluation.py",
+    "audit_execution.py",
+    "audit_results.py",
+    "run_phase7d4_benchmark.py"
+  ],
+  "forbidden_properties": [
+    "Renderer",
+    "_check_success",
+    "_contact_forces_all_scene_3d",
+    "_worlds",
+    "att1_damaged",
+    "att1_success",
+    "block_pos",
+    "body_mode",
+    "collateral_fragile_broken",
+    "damage_force_limit",
+    "damaged",
+    "damaged_t",
+    "high_inertia",
+    "is_fragile",
+    "latch_mode",
+    "progress_metric",
+    "push_thresh_range",
+    "qpos",
+    "side_thresh_range",
+    "socket_offset",
+    "spec",
+    "stage1_cleared",
+    "success",
+    "suite",
+    "target_pos",
+    "world_id",
+    "xmat",
+    "xpos"
+  ],
+  "scope": "Frozen top-level phase7d4 Python modules. Static attribute and direct torch.load calls only. Separate from the nine gates."
+}

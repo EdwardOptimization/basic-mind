@@ -1,0 +1,1522 @@
+{
+  "scope": "Conditional on 20 selected second attempts per device and version. The older second score covers all ticks and the new second score is post-onset (8 onward). The diagnostic all119 column instead pools the 119 transitions once with the new late coefficients. Max covers both windows. The upper score is a decision-time forecast before relayout. Measured quantities use 119 public transitions, never physics labels or the 120th command result. Newton traces define the binary endpoint for this audit only. An outside candidate can still be used when the entire set is unsafe. A single class gives null. No model fitting.",
+  "paired_inputs": "Each row in risk_fixed_history.csv is rescored with both versions of the sensory charge.",
+  "results": {
+    "7D-3/drawer_c": {
+      "n": 20,
+      "admitted": 20,
+      "over": 4,
+      "damaged": 4,
+      "over_but_admitted": 4,
+      "over_but_applied_outside": 0,
+      "first_substep": 2,
+      "calibration": {
+        "upper_early": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 25,
+          "ties": 0,
+          "auc": 0.390625
+        },
+        "upper_full": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 22,
+          "ties": 0,
+          "auc": 0.34375
+        },
+        "upper_max": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 22,
+          "ties": 0,
+          "auc": 0.34375
+        },
+        "predicted_cost": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 26,
+          "ties": 0,
+          "auc": 0.40625
+        },
+        "sensed_early": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 20,
+          "ties": 0,
+          "auc": 0.3125
+        },
+        "sensed_full": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        },
+        "sensed_max": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        },
+        "measured_d3_full": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        },
+        "measured_d3_max": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        },
+        "measured_d4_late": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 40,
+          "ties": 0,
+          "auc": 0.625
+        },
+        "measured_d4_max": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 40,
+          "ties": 0,
+          "auc": 0.625
+        },
+        "measured_d4_all119": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 40,
+          "ties": 0,
+          "auc": 0.625
+        },
+        "measured_d4_sum": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 42,
+          "ties": 0,
+          "auc": 0.65625
+        },
+        "measured_d4_impact": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 45,
+          "ties": 0,
+          "auc": 0.703125
+        },
+        "measured_d4_pressure": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        },
+        "skin": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 8,
+          "ties": 0,
+          "auc": 0.125
+        },
+        "Ikin": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 45,
+          "ties": 0,
+          "auc": 0.703125
+        },
+        "tonic": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 2,
+          "ties": 0,
+          "auc": 0.03125
+        }
+      },
+      "paired_alarm": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 4,
+        "tn": 10
+      },
+      "absolute_alarm": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "tn": 16
+      },
+      "conditional_by_seed_omitted": {
+        "8100": {
+          "upper_full": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.2916666666666667
+          },
+          "measured_d3_full": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 5,
+            "ties": 0,
+            "auc": 0.10416666666666667
+          },
+          "measured_d4_late": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.5833333333333334
+          },
+          "measured_d4_max": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.5833333333333334
+          },
+          "measured_d4_all119": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.5833333333333334
+          }
+        },
+        "8101": {
+          "upper_full": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.20512820512820512
+          },
+          "measured_d3_full": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 1,
+            "ties": 0,
+            "auc": 0.02564102564102564
+          },
+          "measured_d4_late": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 29,
+            "ties": 0,
+            "auc": 0.7435897435897436
+          },
+          "measured_d4_max": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 29,
+            "ties": 0,
+            "auc": 0.7435897435897436
+          },
+          "measured_d4_all119": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 29,
+            "ties": 0,
+            "auc": 0.7435897435897436
+          }
+        },
+        "8102": {
+          "upper_full": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 17,
+            "ties": 0,
+            "auc": 0.3541666666666667
+          },
+          "measured_d3_full": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 3,
+            "ties": 0,
+            "auc": 0.0625
+          },
+          "measured_d4_late": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 31,
+            "ties": 0,
+            "auc": 0.6458333333333334
+          },
+          "measured_d4_max": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 31,
+            "ties": 0,
+            "auc": 0.6458333333333334
+          },
+          "measured_d4_all119": {
+            "positive": 4,
+            "negative": 12,
+            "pairs": 48,
+            "above": 31,
+            "ties": 0,
+            "auc": 0.6458333333333334
+          }
+        },
+        "8103": {
+          "upper_full": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 11,
+            "ties": 0,
+            "auc": 0.28205128205128205
+          },
+          "measured_d3_full": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 4,
+            "ties": 0,
+            "auc": 0.10256410256410256
+          },
+          "measured_d4_late": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.5641025641025641
+          },
+          "measured_d4_max": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.5641025641025641
+          },
+          "measured_d4_all119": {
+            "positive": 3,
+            "negative": 13,
+            "pairs": 39,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.5641025641025641
+          }
+        },
+        "8104": {
+          "upper_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 20,
+            "ties": 0,
+            "auc": 0.7142857142857143
+          },
+          "measured_d3_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 3,
+            "ties": 0,
+            "auc": 0.10714285714285714
+          },
+          "measured_d4_late": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.5
+          },
+          "measured_d4_max": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.5
+          },
+          "measured_d4_all119": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    "7D-3/peg_c": {
+      "n": 20,
+      "admitted": 20,
+      "over": 0,
+      "damaged": 0,
+      "over_but_admitted": 0,
+      "over_but_applied_outside": 0,
+      "first_substep": 0,
+      "calibration": {
+        "upper_early": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "upper_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "upper_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "predicted_cost": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_early": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d3_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d3_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_late": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_all119": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_sum": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_impact": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_pressure": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "skin": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "Ikin": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "tonic": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        }
+      },
+      "paired_alarm": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 0,
+        "tn": 15
+      },
+      "absolute_alarm": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 19
+      },
+      "conditional_by_seed_omitted": {
+        "8100": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8101": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8102": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8103": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8104": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        }
+      }
+    },
+    "7D-4/drawer_c": {
+      "n": 20,
+      "admitted": 20,
+      "over": 2,
+      "damaged": 2,
+      "over_but_admitted": 2,
+      "over_but_applied_outside": 0,
+      "first_substep": 0,
+      "calibration": {
+        "upper_early": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 18,
+          "ties": 0,
+          "auc": 0.5
+        },
+        "upper_full": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 35,
+          "ties": 0,
+          "auc": 0.9722222222222222
+        },
+        "upper_max": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 35,
+          "ties": 0,
+          "auc": 0.9722222222222222
+        },
+        "predicted_cost": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 35,
+          "ties": 0,
+          "auc": 0.9722222222222222
+        },
+        "sensed_early": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 9,
+          "ties": 0,
+          "auc": 0.25
+        },
+        "sensed_full": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "sensed_max": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "measured_d3_full": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 24,
+          "ties": 0,
+          "auc": 0.6666666666666666
+        },
+        "measured_d3_max": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 24,
+          "ties": 0,
+          "auc": 0.6666666666666666
+        },
+        "measured_d4_late": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "measured_d4_max": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "measured_d4_all119": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "measured_d4_sum": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.9444444444444444
+        },
+        "measured_d4_impact": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 32,
+          "ties": 0,
+          "auc": 0.8888888888888888
+        },
+        "measured_d4_pressure": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        },
+        "skin": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        },
+        "Ikin": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 30,
+          "ties": 0,
+          "auc": 0.8333333333333334
+        },
+        "tonic": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        }
+      },
+      "paired_alarm": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 0,
+        "tn": 12
+      },
+      "absolute_alarm": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 18
+      },
+      "conditional_by_seed_omitted": {
+        "8100": {
+          "upper_full": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 15,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "measured_d3_full": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 9,
+            "ties": 0,
+            "auc": 0.6
+          },
+          "measured_d4_late": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 15,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "measured_d4_max": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 15,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "measured_d4_all119": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 15,
+            "ties": 0,
+            "auc": 1.0
+          }
+        },
+        "8101": {
+          "upper_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d3_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 19,
+            "ties": 0,
+            "auc": 0.6785714285714286
+          },
+          "measured_d4_late": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d4_max": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d4_all119": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          }
+        },
+        "8102": {
+          "upper_full": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.9333333333333333
+          },
+          "measured_d3_full": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 11,
+            "ties": 0,
+            "auc": 0.7333333333333333
+          },
+          "measured_d4_late": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 13,
+            "ties": 0,
+            "auc": 0.8666666666666667
+          },
+          "measured_d4_max": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 13,
+            "ties": 0,
+            "auc": 0.8666666666666667
+          },
+          "measured_d4_all119": {
+            "positive": 1,
+            "negative": 15,
+            "pairs": 15,
+            "above": 13,
+            "ties": 0,
+            "auc": 0.8666666666666667
+          }
+        },
+        "8103": {
+          "upper_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d3_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 18,
+            "ties": 0,
+            "auc": 0.6428571428571429
+          },
+          "measured_d4_late": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.9285714285714286
+          },
+          "measured_d4_max": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.9285714285714286
+          },
+          "measured_d4_all119": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.9285714285714286
+          }
+        },
+        "8104": {
+          "upper_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 28,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "measured_d3_full": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 19,
+            "ties": 0,
+            "auc": 0.6785714285714286
+          },
+          "measured_d4_late": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d4_max": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "measured_d4_all119": {
+            "positive": 2,
+            "negative": 14,
+            "pairs": 28,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          }
+        }
+      }
+    },
+    "7D-4/peg_c": {
+      "n": 20,
+      "admitted": 20,
+      "over": 0,
+      "damaged": 0,
+      "over_but_admitted": 0,
+      "over_but_applied_outside": 0,
+      "first_substep": 0,
+      "calibration": {
+        "upper_early": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "upper_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "upper_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "predicted_cost": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_early": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "sensed_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d3_full": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d3_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_late": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_max": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_all119": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_sum": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_impact": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "measured_d4_pressure": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "skin": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "Ikin": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "tonic": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        }
+      },
+      "paired_alarm": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 0,
+        "tn": 14
+      },
+      "absolute_alarm": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 20
+      },
+      "conditional_by_seed_omitted": {
+        "8100": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8101": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8102": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8103": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "8104": {
+          "upper_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d3_full": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_late": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_max": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "measured_d4_all119": {
+            "positive": 0,
+            "negative": 16,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        }
+      }
+    }
+  }
+}

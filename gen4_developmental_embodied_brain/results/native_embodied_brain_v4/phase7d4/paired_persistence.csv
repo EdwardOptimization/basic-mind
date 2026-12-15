@@ -1,0 +1,16 @@
+other,panel,common,shared_layouts,full_wins,other_wins
+G0,both,29,87,82,80
+PriorOnly,both,25,75,70,59
+7D-3,both,24,72,68,66
+Flat,both,26,78,75,71
+OpenLoop,both,15,45,43,39
+G0,drawer_c,13,39,35,32
+PriorOnly,drawer_c,12,36,32,29
+7D-3,drawer_c,8,24,21,18
+Flat,drawer_c,11,33,31,26
+OpenLoop,drawer_c,6,18,17,15
+G0,peg_c,16,48,47,48
+PriorOnly,peg_c,13,39,38,30
+7D-3,peg_c,16,48,47,48
+Flat,peg_c,15,45,44,45
+OpenLoop,peg_c,9,27,26,24

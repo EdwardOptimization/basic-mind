@@ -1,0 +1,319 @@
+{
+  "inputs": {
+    "v4_7cbis_benchmark_results.json": "7a2a75fc0cd5d9e57403b7f7556ac01612f5e03d8873f8b695434932ceea3ce4",
+    "v4_7d1_benchmark_results.json": "a2a2512becc6198e96389be8288864fd3566cfa7feed908139b407f54485c0f9",
+    "v4_7d2_benchmark_results.json": "a56770c284fa3f6308ffe50b34e240f515598479f17b28fe6b76d82b82f06a28",
+    "v4_7d3_benchmark_results.json": "4bfee1c33b5c9d43d3ee16ff78db8c6ba210f596219ab5811df47c758b74cb7a",
+    "v4_7d4_benchmark_results.json": "2728777e9a6d533dbfa61637707b78067c87d1a677ebf9045be4061428cb92fa"
+  },
+  "tests": {
+    "all_vs_7d3": {
+      "n": 100,
+      "wins": 12,
+      "losses": 3,
+      "ties": 85,
+      "delta": 9,
+      "by_seed": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "exact_p_greater": 0.017578125,
+      "seed_signflip_p": 0.03125,
+      "holm_p": 0.087890625,
+      "seed_holm_p": 0.21875
+    },
+    "all_vs_7d2": {
+      "n": 100,
+      "wins": 10,
+      "losses": 2,
+      "ties": 88,
+      "delta": 8,
+      "by_seed": [
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "exact_p_greater": 0.019287109375,
+      "seed_signflip_p": 0.0625,
+      "holm_p": 0.087890625,
+      "seed_holm_p": 0.25
+    },
+    "all_vs_7d1": {
+      "n": 100,
+      "wins": 36,
+      "losses": 1,
+      "ties": 63,
+      "delta": 35,
+      "by_seed": [
+        6,
+        6,
+        6,
+        9,
+        8
+      ],
+      "exact_p_greater": 2.764863893389702e-10,
+      "seed_signflip_p": 0.03125,
+      "holm_p": 1.6589183360338211e-09,
+      "seed_holm_p": 0.21875
+    },
+    "all_vs_static": {
+      "n": 100,
+      "wins": 71,
+      "losses": 0,
+      "ties": 29,
+      "delta": 71,
+      "by_seed": [
+        13,
+        14,
+        14,
+        19,
+        11
+      ],
+      "exact_p_greater": 4.235164736271502e-22,
+      "seed_signflip_p": 0.03125,
+      "holm_p": 2.964615315390051e-21,
+      "seed_holm_p": 0.21875
+    },
+    "all_vs_G0": {
+      "n": 100,
+      "wins": 6,
+      "losses": 3,
+      "ties": 91,
+      "delta": 3,
+      "by_seed": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "exact_p_greater": 0.25390625,
+      "seed_signflip_p": 0.25,
+      "holm_p": 0.375,
+      "seed_holm_p": 0.375
+    },
+    "drawer_vs_flat": {
+      "n": 30,
+      "wins": 4,
+      "losses": 1,
+      "ties": 25,
+      "delta": 3,
+      "by_seed": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "exact_p_greater": 0.1875,
+      "seed_signflip_p": 0.1875,
+      "holm_p": 0.375,
+      "seed_holm_p": 0.375
+    },
+    "rehearsal_vs_prior": {
+      "n": 40,
+      "wins": 10,
+      "losses": 4,
+      "ties": 26,
+      "delta": 6,
+      "by_seed": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "exact_p_greater": 0.08978271484375,
+      "seed_signflip_p": 0.125,
+      "holm_p": 0.26934814453125,
+      "seed_holm_p": 0.375
+    }
+  },
+  "damage_reductions": {
+    "all_vs_7d3": {
+      "n": 100,
+      "wins": 5,
+      "losses": 4,
+      "ties": 91,
+      "delta": 1,
+      "by_seed": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "exact_p_greater": 0.5,
+      "seed_signflip_p": 0.5,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "b_vs_no_impulse": {
+      "n": 30,
+      "wins": 0,
+      "losses": 1,
+      "ties": 29,
+      "delta": -1,
+      "by_seed": [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "exact_p_greater": 1.0,
+      "seed_signflip_p": 1.0,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "c2_vs_no_impulse": {
+      "n": 40,
+      "wins": 3,
+      "losses": 1,
+      "ties": 36,
+      "delta": 2,
+      "by_seed": [
+        0,
+        0,
+        -1,
+        3,
+        0
+      ],
+      "exact_p_greater": 0.3125,
+      "seed_signflip_p": 0.5,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "all_vs_7d2": {
+      "n": 100,
+      "wins": 6,
+      "losses": 1,
+      "ties": 93,
+      "delta": 5,
+      "by_seed": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "exact_p_greater": 0.0625,
+      "seed_signflip_p": 0.125,
+      "holm_p": 0.625,
+      "seed_holm_p": 1.0
+    },
+    "b_vs_no_prebrake": {
+      "n": 30,
+      "wins": 1,
+      "losses": 1,
+      "ties": 28,
+      "delta": 0,
+      "by_seed": [
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "exact_p_greater": 0.75,
+      "seed_signflip_p": 0.75,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "b_vs_no_local": {
+      "n": 30,
+      "wins": 1,
+      "losses": 1,
+      "ties": 28,
+      "delta": 0,
+      "by_seed": [
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "exact_p_greater": 0.75,
+      "seed_signflip_p": 0.75,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "b_vs_raw": {
+      "n": 30,
+      "wins": 0,
+      "losses": 2,
+      "ties": 28,
+      "delta": -2,
+      "by_seed": [
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "exact_p_greater": 1.0,
+      "seed_signflip_p": 1.0,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "c2_vs_prior": {
+      "n": 40,
+      "wins": 2,
+      "losses": 1,
+      "ties": 37,
+      "delta": 1,
+      "by_seed": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "exact_p_greater": 0.5,
+      "seed_signflip_p": 0.5,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "c2_vs_no_prebrake": {
+      "n": 40,
+      "wins": 2,
+      "losses": 1,
+      "ties": 37,
+      "delta": 1,
+      "by_seed": [
+        0,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "exact_p_greater": 0.5,
+      "seed_signflip_p": 0.5,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    },
+    "c2_vs_raw": {
+      "n": 40,
+      "wins": 1,
+      "losses": 1,
+      "ties": 38,
+      "delta": 0,
+      "by_seed": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "exact_p_greater": 0.75,
+      "seed_signflip_p": 0.75,
+      "holm_p": 1.0,
+      "seed_holm_p": 1.0
+    }
+  }
+}

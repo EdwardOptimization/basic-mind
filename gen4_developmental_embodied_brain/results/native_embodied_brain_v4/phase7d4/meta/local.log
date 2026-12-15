@@ -1,0 +1,45 @@
+{'device': 'NVIDIA GeForce RTX 5080', 'capability': [12, 0], 'torch': '2.11.0+cu130', 'numpy': '2.4.3', 'python': '3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:25:55) [GCC 14.3.0]', 'input_hash': '80094124b5860171a8d49e193d46a99bea18d6a83edf4ae0a6a872db786269e2', 'lineages': [0, 1, 2, 3, 4, 5, 6], 'start': 1797326388.7936175, 'generation_count': 32, 'population': 32, 'ensemble': 5, 'horizon': 120, 'scale': 10000}
+control probe [6778, 6728, 6690, 6902, 6806, 6673, 6784, 6722, 6794, 6812, 6790, 6796, 6679, 6720, 6798, 6790, 6661, 6806, 6605, 6549, 6710, 6726, 6734, 6664, 6813, 6595, 6596, 6881, 6788, 6710, 6732, 6753]
+generation 0 0 5478 5314.25
+generation 0 7 5843 5666.78125
+generation 0 15 5970 5923.09375
+generation 0 23 6944 6898.625
+generation 0 31 6703 6569.53125
+island 0 done d1f0b227d1ee7cbd6bc2bbb81bc23569078d7594fb2e84e51b74f49f520cf058 seconds 36.329
+generation 1 0 5507 5316.1875
+generation 1 7 5494 5279.5
+generation 1 15 5578 5530.625
+generation 1 23 7285 7227.46875
+generation 1 31 6112 6004.15625
+island 1 done 114c8d5d6e69a4242c3cf091fce05a241d1c07070c028fef5959352b2d4be05a seconds 36.521
+generation 2 0 5464 5297.25
+generation 2 7 5814 5681.0625
+generation 2 15 5953 5805.875
+generation 2 23 7107 7024.1875
+generation 2 31 6322 6286.75
+island 2 done 10f1c93a6d0dda7d1a572f378ddd597236cdd07f2e2292b3bb480698ac8d8098 seconds 36.569
+generation 3 0 5510 5317.90625
+generation 3 7 5689 5518.84375
+generation 3 15 5815 5754.40625
+generation 3 23 6986 6928.09375
+generation 3 31 6555 6476.96875
+island 3 done 51383b8ce8d1918daa55e50065ea8430da967320c4c7f01dd7ec1d79c93d1cdb seconds 36.555
+generation 4 0 5502 5325.71875
+generation 4 7 5947 5835.9375
+generation 4 15 5845 5747.75
+generation 4 23 7112 7048.65625
+generation 4 31 6413 6319.28125
+island 4 done 8f054d62d723d4be1670199f46663b789cc8a27b78a8ab08ab455cb66116dc41 seconds 36.504
+generation 5 0 5571 5338.46875
+generation 5 7 6013 5888.46875
+generation 5 15 5909 5850.1875
+generation 5 23 7024 6916.28125
+generation 5 31 6613 6551.5625
+island 5 done 015786a2b3caa73c1dde7de5502f32c2b15131f65e3fc9c24896400e573cc8eb seconds 36.619
+generation 6 0 5449 5321.375
+generation 6 7 5951 5837.5
+generation 6 15 6100 6010.65625
+generation 6 23 7128 7062.5
+generation 6 31 6797 6778.28125
+island 6 done cb06e6cf193fd366353455aa0d0db92165dc095fb63a2f00f16eddbbbb9854aa seconds 36.611
+DONE {'device': 'NVIDIA GeForce RTX 5080', 'capability': [12, 0], 'torch': '2.11.0+cu130', 'numpy': '2.4.3', 'python': '3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:25:55) [GCC 14.3.0]', 'input_hash': '80094124b5860171a8d49e193d46a99bea18d6a83edf4ae0a6a872db786269e2', 'lineages': [0, 1, 2, 3, 4, 5, 6], 'start': 1797326388.7936175, 'generation_count': 32, 'population': 32, 'ensemble': 5, 'horizon': 120, 'scale': 10000, 'seconds': 256.9950158596039, 'end': 1797326645.7886343, 'population_rolls': 477, 'peak_bytes': 827950080}

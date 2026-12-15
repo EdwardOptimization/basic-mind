@@ -83,6 +83,32 @@ jobs:
           pytest -q tests/test_release.py
           python3 -B scripts/generate_figures.py
 
+  verify-gen4:
+    name: "Gen 4 (V4): Myelinated Fast-Slow Cortex, Closed-Loop Dreaming & 32B G3D Meta-Genome"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gen4_developmental_embodied_brain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install "mujoco>=4.0.0" "numpy>=2.0.0" "scipy>=1.11.0" "pytest>=8.0.0"
+      - name: Run Gen 4 (V4 Phase 7C-bis -> 7D-4) release verification & pytest
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
+
   verify-meta-genome-v1:
     name: "Meta-Genome v1: 200-Byte Evolved Digital Genome"
     runs-on: ubuntu-latest
@@ -464,5 +490,77 @@ jobs:
           PYTHONDONTWRITEBYTECODE: "1"
         run: |
           python3 -I -B observer/cmg7_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
+
+  verify-meta-genome-c8:
+    name: "Continuous Meta-Genome c8: 156-Byte Hold-Relative Pre-Impact Antagonist Braking (26/27)"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_c8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "pytest>=8.0.0"
+      - name: Run Continuous Meta-Genome c8 observer & 158-assertion pre-brake parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -I -B observer/cmg8_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
+
+  verify-meta-genome-c9:
+    name: "Continuous Meta-Genome c9: 156-Byte Second B->A Regraduation 27/27 Clean Sweep"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_c9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "pytest>=8.0.0"
+      - name: Run Continuous Meta-Genome c9 observer & 170-assertion mechanical-impact specificity parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -I -B observer/cmg9_shadow.py
+          python3 -B scripts/verify_release.py
+          pytest -q tests/test_release.py
+
+  verify-meta-genome-c10:
+    name: "Continuous Meta-Genome c10: 160-Byte Third B->A Regraduation 31/31 & Dual-Arena Tuned Victory"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meta_genome_c10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "pytest>=8.0.0"
+      - name: Run Continuous Meta-Genome c10 observer & 177-assertion substep-impulse parity
+        env:
+          PYTHONPATH: "."
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -I -B observer/cmg10_shadow.py
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py

@@ -1,0 +1,21 @@
+{
+  "primary": {
+    "time": 1797326938.4617856,
+    "model": "432e375db6ab3ffbd9d7a723df13ed2eecf98f8dd7759ce97a3961313dfc0431",
+    "frozen": "8b5430ad3774321d9a04ae3d5650090a73a0d5cfecb98199f1c551a4f6a99168"
+  },
+  "frozen_at": 1797326917.3492033,
+  "source_files": 51,
+  "training_files": 157,
+  "meta_files": 35,
+  "upstream": "64cb38a08b47f4be0df3a038f4a19a502eaba8ea457e079d2966df4f5a537f75",
+  "release": "17362d3b31f924764276f708e3fd080c0db49e4f",
+  "complete_hashes": 693,
+  "manifests": 204,
+  "validated": {
+    "phase7d": 102,
+    "phase7d2": 231,
+    "phase7d3": 298
+  },
+  "plan": "49f9c7b37efe4b776dc09009d5f52512df820025edc110a4d7cf688dfe0a5a7d"
+}

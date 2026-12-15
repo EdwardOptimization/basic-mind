@@ -1,0 +1,79 @@
+{
+  "scope": "AUC across worlds and direction across choices on identical worlds are distinct questions. Use the larger early or late decision-time upper bound. Compare actual switched attempts to the matched deployed PriorOnly using the same layout, side-effect model and first history. Only changed plans contribute to concordance. No physical labels from unexecuted proposals.",
+  "panels": {
+    "drawer_c": {
+      "all": 20,
+      "replaced": 16,
+      "higher_upper": 15,
+      "higher_peak": 11,
+      "paired_direction": {
+        "peak_delta": {
+          "different_outcome": 16,
+          "same_order": 12,
+          "reversed_order": 4,
+          "tied_comparison": 0
+        },
+        "broke_delta": {
+          "different_outcome": 3,
+          "same_order": 1,
+          "reversed_order": 2,
+          "tied_comparison": 0
+        }
+      },
+      "selected_auc": {
+        "positive": 2,
+        "negative": 18,
+        "pairs": 36,
+        "above": 35,
+        "ties": 0,
+        "auc": 0.9722222222222222
+      },
+      "prior_auc": {
+        "positive": 3,
+        "negative": 17,
+        "pairs": 51,
+        "above": 30,
+        "ties": 0,
+        "auc": 0.5882352941176471
+      },
+      "mean_delta_N": -9.601037148393925
+    },
+    "peg_c": {
+      "all": 20,
+      "replaced": 20,
+      "higher_upper": 9,
+      "higher_peak": 11,
+      "paired_direction": {
+        "peak_delta": {
+          "different_outcome": 20,
+          "same_order": 14,
+          "reversed_order": 6,
+          "tied_comparison": 0
+        },
+        "broke_delta": {
+          "different_outcome": 0,
+          "same_order": 0,
+          "reversed_order": 0,
+          "tied_comparison": 0
+        }
+      },
+      "selected_auc": {
+        "positive": 0,
+        "negative": 20,
+        "pairs": 0,
+        "above": 0,
+        "ties": 0,
+        "auc": null
+      },
+      "prior_auc": {
+        "positive": 0,
+        "negative": 20,
+        "pairs": 0,
+        "above": 0,
+        "ties": 0,
+        "auc": null
+      },
+      "mean_delta_N": -0.10415458458518918
+    }
+  }
+}

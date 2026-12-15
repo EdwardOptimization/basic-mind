@@ -1,0 +1,88 @@
+{
+  "domain": "training only. Common 16 validation draws, used for selection. Endpoints and model channels can repeat.",
+  "source": "3c6d7082df97df5fce88c569f7793539e1fa7501852e002bf9e95998e9d5789d",
+  "finalist_index": 12,
+  "order": [
+    "infant",
+    "A",
+    "B",
+    "C",
+    "diagnostic_replacement_rate"
+  ],
+  "returns_G0": [
+    0.7388456908576496,
+    0.7144896017798638,
+    -0.9755979088578938,
+    1.9909243374080272,
+    0.115625
+  ],
+  "returns_winner": [
+    0.7396602415662542,
+    0.8796120172288198,
+    -0.46170215626848965,
+    2.0215325578570376,
+    0.22812500000000002
+  ],
+  "marginal_deltas": [
+    0.0008145507086047971,
+    0.165122415448956,
+    0.5138957525894041,
+    0.03060822044901075,
+    0.11250000000000002
+  ],
+  "combined_gain": 0.1776102347989939,
+  "draws_positive": 16,
+  "all_gains": [
+    0.21790445819704043,
+    0.24032989807336777,
+    0.1815389470864913,
+    0.25722404681686584,
+    0.2672959706410868,
+    0.06018660362948791,
+    0.05781036651338897,
+    0.038941710784218875,
+    0.2036956681026922,
+    0.22538653302432024,
+    0.08913129079925111,
+    0.16062797603627732,
+    0.3890575968173076,
+    0.16781020150661005,
+    0.028853591243361204,
+    0.2559688975121349
+  ],
+  "tied_lineages": [
+    11
+  ],
+  "population_steps": 470016000,
+  "unique_lineage_generation_slots": 12288,
+  "total_slots_with_overlap": 14336,
+  "measured_weight_agreement": {
+    "0": {
+      "decision_disagreements": 0,
+      "genomes": 1024,
+      "linf": 4.348743587456738e-12
+    },
+    "6": {
+      "decision_disagreements": 0,
+      "genomes": 1024,
+      "linf": 1.6038281813735011e-12
+    }
+  },
+  "aggregate_measure": "Bounded influence around each candidate panel median, with a 20% worst-delta penalty.",
+  "selection_points": [
+    7050,
+    7815,
+    7685,
+    7665,
+    7837,
+    7684,
+    7824,
+    7873,
+    7744,
+    7902,
+    7859,
+    7826,
+    7907
+  ],
+  "winner_gain": 857
+}

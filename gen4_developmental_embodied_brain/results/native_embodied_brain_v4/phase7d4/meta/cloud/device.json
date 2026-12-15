@@ -1,0 +1,30 @@
+{
+  "device": "NVIDIA A100-SXM4-80GB",
+  "capability": [
+    8,
+    0
+  ],
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "input_hash": "80094124b5860171a8d49e193d46a99bea18d6a83edf4ae0a6a872db786269e2",
+  "lineages": [
+    0,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "start": 1797326401.2746627,
+  "generation_count": 32,
+  "population": 32,
+  "ensemble": 5,
+  "horizon": 120,
+  "scale": 10000,
+  "seconds": 150.38582038879395,
+  "end": 1797326551.6604846,
+  "population_rolls": 477,
+  "peak_bytes": 825851904
+}

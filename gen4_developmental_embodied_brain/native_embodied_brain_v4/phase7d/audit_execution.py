@@ -1,0 +1,145 @@
+"""Optional second, passive CPU audit of the exact frozen replay, on CPython 3.12+.
+
+Only PY_RETURN notifications are observed. All observations are reduced to
+per-rollout measurements outside the policy. No replacement of class functions,
+no frame-local reads, no callbacks into a controller, no new or altered layouts.
+"""
+
+import json
+import sys
+import numpy as np
+
+from .audit_results import OUT, compare_replay
+from .checkpoint import MODEL
+from .collect import RESULTS
+from .evaluation import Transcript, CountedMultiObjArenaEnv7CBis
+from .budget import protect_rng
+from .run_phase7d1_benchmark import run_benchmark
+
+
+class ContactWitness:
+    def __init__(self):
+        cls = CountedMultiObjArenaEnv7CBis
+        self.streams = {}
+        self.block = ""
+        self.forces = []
+        self.conditions = []
+        self.shadow = 0
+        self.hooks = {
+            Transcript.group.__code__: self.new_group,
+            cls._contact_forces_all_scene_3d.__code__: self.forces.append,
+            cls._check_success.__code__: self.conditions.append,
+            cls.rollout_opaque.__code__: self.after_episode,
+            cls.shadow_rollout_empty_hand.__code__: self.after_shadow,
+            cls.shadow_rollout_empty_hand_policy.__code__: self.after_shadow,
+        }
+
+    def new_group(self, value):
+        self.block = value.label
+        assert self.block not in self.streams
+        self.streams[self.block] = []
+
+    def after_shadow(self, value):
+        self.shadow += 1
+
+    def after_episode(self, out):
+        assert len(self.forces) == 360 and len(self.conditions) == 121
+        loads = np.array(self.forces).reshape(120, 3, 4)
+
+        def first(mask):
+            return int(mask.argmax()) if mask.any() else -1
+
+        steps = np.asarray(self.conditions[:120])
+        measures = dict(
+            first_clear=first(steps[:, 2]), first_physical_goal=first(steps[:, 0])
+        )
+        # Thresholds are all reported for ALL records, and linked to the
+        # appropriate sensor only after the locked evaluation returns.
+        for label, index, bound in (
+            ("glass", 1, 18.5),
+            ("robot18", 0, 18.5),
+            ("robot45", 0, 45.0),
+            ("robot85", 0, 85.0),
+        ):
+            substep = first(loads[:, :, index].ravel() > bound)
+            if substep < 0:
+                continue
+            t = substep // 3
+            tr = out.obs_seq[:, :22]
+            tactile = tr[:, [10, 11, 21]].max(-1)
+            recent = tactile[max(0, t - 4) : t + 1]
+            measures[label] = dict(
+                frame0=t,
+                substep0=substep % 3,
+                peak_N=float(loads[:, :, index].max()),
+                before=float(tactile[t]),
+                last5_max=float(recent.max()),
+                first_substep_force_N=float(loads[t, substep % 3, index]),
+                after=float(tactile[t + 1]) if t < 119 else None,
+                command=out.act_seq[t].tolist(),
+            )
+        self.streams[self.block].append(measures)
+        self.forces.clear()
+        self.conditions.clear()
+
+    def observe(self, code, offset, value):
+        self.hooks[code](value)
+
+    def run(self, dest):
+        m = sys.monitoring
+        slot = next(i for i in (3, 4) if m.get_tool(i) is None)
+        m.use_tool_id(slot, "7d1-contact-audit")
+        m.register_callback(slot, m.events.PY_RETURN, self.observe)
+        try:
+            for code in self.hooks:
+                m.set_local_events(slot, code, m.events.PY_RETURN)
+            return protect_rng(run_benchmark, 16, MODEL, dest)
+        finally:
+            for code in self.hooks:
+                m.set_local_events(slot, code, 0)
+            m.register_callback(slot, m.events.PY_RETURN, None)
+            m.free_tool_id(slot)
+
+
+def main():
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--name", default="witness")
+    cfg = parser.parse_args()
+    assert cfg.name.isidentifier()
+    dest = RESULTS / (cfg.name + "_replay.json")
+    receipt = RESULTS / (cfg.name + "_contacts.json")
+    if dest.exists() or receipt.exists():
+        raise FileExistsError(dest)
+    witness = ContactWitness()
+    replay = witness.run(dest)
+    raw = {
+        **replay["raw_transcripts"],
+        **replay["mechanism_controls"]["raw_transcripts"],
+    }
+    assert {k: len(v["real"]) for k, v in raw.items()} == {
+        k: len(v) for k, v in witness.streams.items()
+    }
+    audit = compare_replay(OUT, dest)
+    assert witness.shadow == audit["shadow"]
+    count = sum(map(len, witness.streams.values()))
+    with receipt.open("x") as fp:
+        json.dump(
+            dict(
+                comparison=audit,
+                real=count,
+                shadow=witness.shadow,
+                contact_samples=360 * count,
+                frame_origin=0,
+                streams=witness.streams,
+            ),
+            fp,
+            indent=2,
+            allow_nan=False,
+        )
+    print(receipt, flush=True)
+
+
+if __name__ == "__main__":
+    main()

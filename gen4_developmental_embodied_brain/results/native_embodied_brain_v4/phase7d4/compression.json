@@ -1,0 +1,26 @@
+{
+  "online_parameter_scalars": {
+    "motor_cortex": 108445,
+    "spatial_vision": 40240,
+    "ensemble": 408140,
+    "prior": 7052,
+    "open_prior": 7052,
+    "context": 0
+  },
+  "parameter_bytes": {
+    "motor_cortex": 433780,
+    "spatial_vision": 160960,
+    "ensemble": 1632560,
+    "prior": 28208,
+    "open_prior": 28208,
+    "context": 0
+  },
+  "numerator": "Full core parameters only, including protected and dormant synapses. No sensory/filter or WM credits.",
+  "denominator": "32 signed int8 loci. The learned synapses, fixed anatomy, genome decoder and developmental data are still required.",
+  "gene_bytes": 32,
+  "expressed_f32_bytes": 128,
+  "expressed_ratio": 3388.90625,
+  "scalar_ratio": 3388.90625,
+  "raw_bytes_ratio": 13555.625,
+  "actual_checkpoint_bytes": 6656887
+}

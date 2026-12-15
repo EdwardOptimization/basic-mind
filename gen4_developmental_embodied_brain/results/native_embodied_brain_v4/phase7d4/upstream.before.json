@@ -1,0 +1,1521 @@
+{
+  "archives": {
+    "fast_track/embodied_cell_evolution/development/cmg1": [
+      365,
+      "b494d5661c169f195bca52cea01444dbf325a85330e7ffec9e9b407bbd708c4d"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg10": [
+      365,
+      "7aa7aaa78d4d88baeb1dbee9bcf5118555ecbe028954fc2a60c3a2cadf28700d"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg2": [
+      365,
+      "b6b73c4b24a1d0ab323b2c997abe097100f8cb52f58bacd359be3c9a9d84e234"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg3": [
+      365,
+      "f2e6624126731f5accff4de9b6eef9c41a0b2e3eeb23e86a51dd4a8b450dc322"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg4": [
+      365,
+      "9fe287e9df5f5a581d0e90cb7050e44746f1f665d069270fc8a135c982c0dfd9"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg5": [
+      365,
+      "f84482ab24c4f0e282816313f1aaba6813fcda8ca7c505bacfda02c3257eab27"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg6": [
+      365,
+      "43b949a9d66f5aba20a63b5537d952c45c6c7998a41783007f7927e7f9326e93"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg7": [
+      365,
+      "8634b7c26c3a14f565d3933f2ddad9328801a7132651bc4603ab6e69ec25f1f1"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg8": [
+      365,
+      "4180a0ee03be8621a0d6890585da9db2fc26590fcc692adf69931aa87cce8dc6"
+    ],
+    "fast_track/embodied_cell_evolution/development/cmg9": [
+      365,
+      "1a367a267abdf3b28daa85e505361159509af4bc819f9aeefc1b5a012aee66e6"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d100_20261213_1155": [
+      493,
+      "0485ee2d80e730581924454942a921d9989216f4188dfb902a2b9928374b7503"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d101_20261213_1159": [
+      493,
+      "bc1db63a7af7e356e05a7ac4484430a7a1e5011733b0c96cf39646c2d4d0c836"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d102_20261213_1202": [
+      493,
+      "68a7535ff163bdf4f069434517d6c4c4e9e3be618e9b68c18ec2b9588b018bd3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d103_20261213_1209": [
+      493,
+      "9288930e2ee62feaf8928806722b32fd901c0275919335a865f584ad9b5a56f7"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d104_20261213_1214": [
+      493,
+      "7e2f6bb5655b1f63dccd5fa76a76560759af2c9ee37b66317fcf09ef28c2ef08"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d105_20261213_1220": [
+      493,
+      "5cd00fa40005e6bf1492bfcd07696f02b6283a3055d751ddc6494614d531da61"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d106_20261213_1221": [
+      493,
+      "8ddbe607dbe2eb15eb146c3bf3f23f0ba1c3151cc18b90aed658d0fc8b12ba1b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d107_20261213_1226": [
+      493,
+      "331b48216f07b9309c73fd183ef86202150a8d02a85bff00baafc4c7e4da72c0"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d108_20261213_1240": [
+      493,
+      "117fde377eed6e2b3e9a9408bf421c285b7329b985536fd395c83e93593fb89f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d109_20261213_1247": [
+      493,
+      "4af6363b6b3eaf1807edcbe0803b58fc822fcc3b5d241f72fdedc571ea1115f3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d10_20261212_2337": [
+      493,
+      "a81622e9b2ddab5d7935bf7efcb97d19d9db4fb97771f295eeb556d55f96c165"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d110_20261213_1252": [
+      493,
+      "c2afb0d82f56e1e7176a81fc63320b0f77c0556e0695c7ca5f1674ed21e16cd5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d111_20261213_1257": [
+      493,
+      "29955fdd19f2415401d7464dcb3d7becb79b11388438b329a344334cfba3461c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d112_20261213_1303": [
+      493,
+      "8d43d89919ed190c0870287d8885f0c2df9d2c351513f164a919eb04acf56d37"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d113_20261213_1309": [
+      493,
+      "cdc3121aaf6bd1e97aec6a4d0e2d563f526c689b6b06fb997acd6684d5859881"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d114_20261213_1329": [
+      493,
+      "179cea3377656d53033ad43ef518a37db4934f3d625d0af7fc512fbae90112b6"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d115_20261213_1335": [
+      493,
+      "65d4210a9769dbb9576e018f2cd9a0a740286316a5fa88e807ef1327c5d8d162"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d116_20261213_1405": [
+      493,
+      "264ff590069287a9d79c626ff0db1287faaf9a9e61e87390edcd79374fa9dea0"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d117_20261213_1512": [
+      365,
+      "7e5b5a5e1ff1a4b71a87dac01c79c1bc5640350617f7de1b10c58b1ccf1e10a1"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d118_20261213_1552": [
+      365,
+      "43bbcd35108c0b7735a60c7a3d691ac72a01e414cdf83c808934152fb9e85738"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d119_20261213_1644": [
+      365,
+      "488a60eb5d03d2daa1d0761606cc2a17a36fd6726e9e613c2bd9f5b0571e222c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d11_20261212_2352": [
+      493,
+      "ecd9a55b899571e58d33b9fe91a07a0ad7ef5d6c38f8d1584266ed9dc11edd00"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d120_20261213_v2": [
+      365,
+      "a8a603e70595773102e07917e81dd9ba81cbed5f6454a1b0456e5f5e957541d3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d121_20261213_v2": [
+      365,
+      "2d94ca6f00ed007cf80944b779b5db0c42520e1400ccaa7851e3045dd88e99b5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d122_20261213_v2": [
+      365,
+      "f3556ec26116b90f492be9bb436395757c33969d4f5c841440e593b8456106ae"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d123_20261213_v3": [
+      365,
+      "a6968a704daca0b2ec65d011aad2e034b6bd5dfe3f6fcf45196b468bf29e671c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d124_20261213_v3": [
+      365,
+      "939bf05a62e863716a5e0e37598eeef6653d472e49a9317db74ed3eb9097c321"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d125_20261213_v3": [
+      365,
+      "029611ce5109ac8c65818fe1d10f14c99dd261e914886aad0c1f2fd04e84580b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d126_20261213_v3": [
+      365,
+      "e6f09826d8e22e8379194031051de68a42b16d24804f651d3b5b3188ca1f1e2c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d127_20261213_v4": [
+      365,
+      "f8eaea545a61c0b2186c34f4c07ce5b59690fff1530c1954738757f93ca9aa66"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d128_20261213_v4": [
+      365,
+      "89e586a6ae2a919aea19ecf5519c47e7a6576cf2a621bf8b228299d629297d02"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d129_20261213_v4": [
+      365,
+      "a87519bdce0c51f9085c684b2dc528bfffa61826e6b1b31966c0fadfd4388738"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d12_20261213_0012": [
+      493,
+      "25220eda4cb94cbd176a8c1d32857d489370d5dd4eb9b8e99349ae158d3243fd"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d130_20261213_v4": [
+      365,
+      "b998033fe6274c85292e33f9b93add2575185e414dccf16309d09274e5e906f1"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d131_20261214_v5": [
+      365,
+      "b006d1d992555d9f4a1592883a81cf15a56bed0a9045e957adddb5d6fab3b922"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d132_20261214_v5": [
+      365,
+      "462d1f0d348f5db2cdc1f48619c1b954c23d2e58a6e384f29e46e908bc583346"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d133_20261214_v5": [
+      365,
+      "36a944413a3d75dca66a00771193b1fe9943463005e84393908fc4ac7c2090c3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d134_20261214_v5": [
+      365,
+      "ec0989e72ced30fd57949305a021c13f74acf172bebfd94361f9af898d28a5f4"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d135_20261214_v6": [
+      365,
+      "bc3058a83dfca79ac0309a87463ddd4831097b8b48e70e95f6af1180d8bc6d11"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d136_20261214_v6": [
+      365,
+      "52f70ce54baffd8f7e0c851f0b480632d5fcf7119a363a9fd488d429d55aeafc"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d137_20261214_v6": [
+      365,
+      "044b9f8040aadb05a4a61556be42e633be639f95fbfd306c0efde5d0bd33e88a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d138_20261214_v6": [
+      365,
+      "c04bcff90c98473f5dc76d09aaa262e1faf09c66ade350a5022d877e3374ef48"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d139_20261214_v7": [
+      365,
+      "2408f9d5f39a92179cc921c75e148b0a2fc3d3af42343d7b02082e2c32ee6d19"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d13_20261213_0027": [
+      493,
+      "015373c897d302d71254ba09014ae8b37f8eb306446ddb144991f4a4881bc677"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d140_20261214_v7": [
+      365,
+      "2c8e3c8b1d538070ac320e5eac9d4977ae3b4703ac540ced471177eee8c891a3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d141_20261214_v7": [
+      365,
+      "d0b79ebcbf769a1607cae650d6ff507d2aaa607f2dd3d6c4f2b35b7576d59b44"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d142_20261214_v7": [
+      365,
+      "74a0116dbd0ef096696cae7f0d8a3c0b1175f66b84a4c68ca2c7abb3f3696749"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d143_20261214_v8": [
+      365,
+      "61061c4ba1d50b2acb17a232e422d83fb940209c0d9e6c3b27b79db3497c2e20"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d144_20261214_v8": [
+      365,
+      "bef6fb3670cec28c69385307644646b33914bb3dedc0d1631ff35181b0fd3ef7"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d145_20261214_v8": [
+      365,
+      "f32eabe0aa6dee31a80eecf3fbb39b79783bcbc6749026da2601826af08cfb09"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d146_20261214_v8": [
+      365,
+      "ea89d3285c57c83e37dac35a0a2edc6e833ad0b5dfb5b011428c9706b58b6037"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d147_20261214_v9": [
+      365,
+      "319413fd1dc53374b6ce47d05704fcae8d4488bf2f039ef5847a4ab8bea6ccf5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d148_20261214_v9": [
+      365,
+      "267bf6cb4309f4ed7ddf270d376736109347cce1a1a1b66008f8c6730d1cbcbd"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d149_20261214_v9": [
+      365,
+      "c49f8ac98e05389897121ffc6a456ca7661f19000103fe07fdc94e4f2e134983"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d14_20261213_0046": [
+      493,
+      "de14864a6d10d5f2154f6eef1bee2fe0f50dd7f24a875bcb1c8f344b75af1f5f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d150_20261214_v9": [
+      365,
+      "33299b300d540546bcef19de1207910871a9a5509e9a5b408ceab9a2d92aac8e"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d151_20261214_v10": [
+      365,
+      "9f6786ad74175aadab5ea6595d3a6712ce3faf53b1e97930cf40de240c1b01e5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d152_20261214_v10": [
+      365,
+      "1cdc91e75f37328e940fd9fc11470ad3b650c4319045c3c602c252854d4ba972"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d153_20261214_v10": [
+      365,
+      "3374b7ad4c0d0c7089c140847258ec8b39b4f422fff62fec9146842f92d1ae30"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d154_20261214_v10": [
+      365,
+      "225b5b8eda0bbaeb5ea135c24f44a7a42ed2c3a824b122f4becb2c4e8d472f9f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d155_20261214_c1": [
+      365,
+      "73b6cb858ac4aff4aaeac764fd95071341a203c0a693de506818b3f8ed25de6b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d156_20261214_c1": [
+      365,
+      "ddc04fab239833b83e5b28fd17b907286a04f17ec374ed4c15e069ad8d4aeabf"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d157_20261214_c1": [
+      365,
+      "b5abf0ee7ee3c373f464ba452b176ee3721e0ab68dcaa9b24ebde744de865193"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d158_20261214_c1": [
+      365,
+      "cb1e1fb58ba829eb92ff8688b91fcd70509147d2662fc895c2013a5745f4c554"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d159_20261214_c2": [
+      365,
+      "f3b7b6a879a835dffb7dda339f63a00208ef93a2d8918875a99c61c0313055b0"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d15_20261213_0110": [
+      493,
+      "b6bc65dab5d46110bd6d69f42ed216fbff47c8c2e39a2718bfc22edb2b5f0c61"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d160_20261214_c2": [
+      365,
+      "7e7990c289cf4051e14f49f29872cae817618d9544163c151696eed24a531fdd"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d161_20261214_c2": [
+      365,
+      "855a43f8ce272ab9abe7df7e4e7946d738e6509575a20c8f6f779af8903818de"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d162_20261214_c2": [
+      365,
+      "84c78b3ea6e845601830932da5f7537d5469be8e6839f0d14157f4b7de15d9c1"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d163_20261215_c3": [
+      365,
+      "df565bddae5f2f683f21b59214a7418ec952634f3840207474e970b1da86061c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d164_20261215_c3": [
+      365,
+      "02e0c75b54ae14360e285c9cbda38975b7790b8a15f624af018ef26250418dae"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d165_20261215_c3": [
+      365,
+      "a2a4f60a93e0a1023a8d1b11fc179853c3c077eb8376ca21e88ddcd5e6df14c2"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d166_20261215_c3": [
+      365,
+      "3238f8c20c58ab7f559174db496bb6874dbe978162643abee11a564f54550d3c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d167_20261215_c4": [
+      365,
+      "69f14068eef92cc1a463ad757d9d3d62c870003532f1b3e6ff85183c593a5323"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d168_20261215_c4": [
+      365,
+      "07b6020cf4a029a56330b832f1d6911727de93938ddb44488e52f363e334a70c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d169_20261215_c4": [
+      365,
+      "065a8c02c83b3647e7f37da6d6218e8cf9dcac78026a79b92b56b394958a0b08"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d16_20261213_0123": [
+      493,
+      "aefac01fec85cdfcde084466cdd319ae6fb8cd23f904960dbb5e440984c22400"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d170_20261215_c4": [
+      365,
+      "3d7e7e25ee152977f089295c301e02865d84e5851112f1d3454734a37727ed31"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d171_20261215_c5": [
+      365,
+      "4fda8c053ec4373dae4895b4ff9b66feefe247a2647c56043bbb5e35609bd711"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d172_20261215_c5": [
+      365,
+      "c7a95b6bbe59e9714c117057341c56c09f7b052afc814dddf25561c60789f4bf"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d173_20261215_c5": [
+      365,
+      "bd30d62e5f92c603af7f39a950f3b190d6b08e94922a566192fdc19a65f8ee6d"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d174_20261215_c5": [
+      365,
+      "fe7bdd036fd2c1ba0242c2e2113189a04df20ccce79bd48e8429ed65d1ca62c5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d175_20261215_c6": [
+      365,
+      "6297a4d4b31c8712c990c9b03ed01006d2212826c1490ab38410b71a5774fcda"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d176_20261215_c6": [
+      365,
+      "894b0cff1b55bc76de8829a33b774105fb9292b5bb5269c0148d12edaa692429"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d177_20261215_c6": [
+      365,
+      "5b386e7eca808510e3cb5f5e522391ab8436e46a3d1292caadebade011f613ba"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d178_20261215_c6": [
+      365,
+      "e63f3f3a12dfd030fa32d681e62de9a794f0a110d26afeaa06fc7c58cffb5c92"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d179_20261215_c7": [
+      365,
+      "ab684a2557406307a10838495b52e9bab36f7310fbdd8434891897288f7cdf38"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d17_20261213_0139": [
+      493,
+      "46f854115d7310876abf13806bfcfd365e0d9ad6db5ebc71c961e1b092cabade"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d180_20261215_c7": [
+      365,
+      "d6aa80da5bffd32feb6d89d6f708e44c82ffdb7dcc101b8208ed698855c8a002"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d181_20261215_c7": [
+      365,
+      "f322019487db06b02054b92fed4b8f58ddaacdd3940d056d185629def1622db8"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d182_20261215_c7": [
+      365,
+      "b4c91fac510bf9c0a1aea5b18d580fddf8e36dc61b7038130f486b8fd06378ed"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d183_20261215_c8": [
+      365,
+      "7ca4ab3530ae4562ba95d3b77f02e990e5959fb337ffba933caef8913a8528da"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d184_20261215_c8": [
+      365,
+      "bffae01884d74c68390f8f13eb75a18ac2f8f3ccffe5dd2929a59afe4cab4d32"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d185_20261215_c8": [
+      365,
+      "b82f8f8bd4e0c7996784a681ceb0ecd624519ef5fb40b3e50458d11012e7de97"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d186_20261215_c8": [
+      365,
+      "eec31c9aee88f883b0f69a4b275bac156814dca872bba299baca2ea4ddbc59fd"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d187_20261215_c9": [
+      365,
+      "7c21b8efab741e48c9028b7819e76ece4fac0ce6afa0718b43f023fc2afed88f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d188_20261215_c9": [
+      365,
+      "c1ccf5aa3fc87e7c369b753e257785ad204d0917a627d1e1a425adca736af7a9"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d189_20261215_c9": [
+      365,
+      "d5b3e188a0b2482352f57273ad1b3de92014bc4b4a0efd604ff7db937faa9b6c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d18_20261213_0149": [
+      493,
+      "42381a522b0a1b7c07a8b7885301cee25edab45bd10d2d15cb11ff83800065a5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d190_20261215_c9": [
+      365,
+      "61025aa1ef67fa2bf7d14459f8ad7df4e3bb4c85485dc045462a91ce85fee70e"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d191_20261215_c10": [
+      365,
+      "a978698f5671621345f258c840d9d97598f3794219af4726f6c022eb274e3040"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d192_20261215_c10": [
+      365,
+      "e8defafec209b1ab3f0541d6d17b9919f5d82ac3a2b6b78d2e81227e829d3db7"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d193_20261215_c10": [
+      365,
+      "f42bb008afa7a880d2d5e2156052ef7ed21fa2949c9b904ffc130ca9402c4588"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d194_20261215_c10": [
+      365,
+      "4ddfcf2f1bdc6ee44d4adfb8e262be488333406f71404dc95f2240c57619f150"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d19_20261213_0151": [
+      493,
+      null
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d1_20261212_2130": [
+      493,
+      "71ade30a1d8145f3131aab6aeab7e729052656c2c28226ec3201f95a4c0bc096"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d20_20261213_0156": [
+      493,
+      "4357614b7d315ec160700c183b15d9654c2d1722e2c1d7fc4555e18131d90313"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d21_20261213_0159": [
+      493,
+      "0111a4163f18cfc3b6213fcb47c5af6cd7a99a3ef54acf6b71cf9b98db4e11c8"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d22_20261213_0201": [
+      493,
+      "0604e396cbdac8b907533c8881a92f86e7dec0b97f9b0723dbf150af14e01ede"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d23_20261213_0206": [
+      493,
+      "c4faf622196191359025519a86ee27d4fabc0b614275188cc2a250ccfcdcdfb4"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d24_20261213_0210": [
+      493,
+      "c638cf663158d306d8cacc71af1fe59559bdeb94f7cc25e3a71269fceab4b5fc"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d25_20261213_0218": [
+      493,
+      "118a516f31518607cbca2eb4fc016795a3b7d6393b41f480de6f64b60fa36136"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d26_20261213_0235": [
+      493,
+      "ab4df67ee3bec27379fa6ffc551bf5269b11dc1d129abf18e4a523907ab34cff"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d27_20261213_0238": [
+      493,
+      "6d70fed99a9069cc9b242150102b4910d6a200ed627847bb7579f5771cd76667"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d28_20261213_0243": [
+      493,
+      "b0d35469eb4ef2aa5648144688c040e93da3674f8bae2f8febdbdd07a3507b03"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d29_20261213_0251": [
+      493,
+      "d6b7e093c36abfe9c2aa1238fd0f9f00ff43137866dca79c123071032e0926e1"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d2_20261212_2141": [
+      493,
+      "53736d1c6aaf718c9827978aac619625f09373fdf3726d9eec720dd9be60693c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d30_20261213_0259": [
+      493,
+      "0cf50282cf7643c01adc3243597b6fe482253624e08f2f15db872704bfecf606"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d31_20261213_0307": [
+      493,
+      "cdeb8bf40c631363043ce925fcd2a64e2884b865a83125e012199ed46c330d31"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d32_20261213_0315": [
+      493,
+      "43393b746fd7ea227b2a9d53e22bc5865c5364f614c6bbf4903f4dbb5c2bc970"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d33_20261213_0325": [
+      493,
+      "f8f52d6a302b9316e9d1d3ee43275d596071a5978fb1570adeb99a9dfce5355a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d34_20261213_0331": [
+      493,
+      "09f01fac781cbd7688ad66ecfade9c68ef2691cf300266c4bd11a85d37274694"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d35_20261213_0339": [
+      493,
+      "247bd926363b14b7f90f05cad56562a5a59eb848b61735d4c0e315e4ea0b469b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d36_20261213_0346": [
+      493,
+      "08f115ff0e34206c5ee0ea490822b4d39b6ed33b9bced2dd13407f589d9aac99"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d37_20261213_0357": [
+      493,
+      "2685ef6764787d10945a8801dd2fdf55c7d3220f112944bb3941bc3376290fbf"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d38_20261213_0402": [
+      493,
+      "20b62a53d3a5ae16d3c7c0b2ef3e7668563388e2678023deeeec3f16ac908134"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d39_20261213_0408": [
+      493,
+      "7ce876cb0053eac1811fd08ab3ada977fcdee0dabf227ecfec3bdb681e8ebfd6"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d3_20261212_2157": [
+      493,
+      "70549e61475508556342861418e4d85bc50467d15f9884bb6b9598a89ae91cca"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d40_20261213_0413": [
+      493,
+      "6f1eb531d9a1705862adb01c0c4b66fcfe80ad4fb3a1dd01068bf1e1bff8f96b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d41_20261213_0420": [
+      493,
+      "5b4a8fd25ef0ec903b13d19adbfa3a0e95024fd1c786ef031d58fb9bdf46eb7c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d42_20261213_0424": [
+      493,
+      "e4f6227eb702ef855dafa976e4b30968b3fd62d428cd90a8413cb3b7788a8840"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d43_20261213_0435": [
+      493,
+      "a59b404fcdd1e92b88fe2b89b0b4c348dc501c1342e9f0a005a866767566fb94"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d44_20261213_0444": [
+      493,
+      "4dd523430847a7f049eac32ec93b051a71fdc11fbb7ce306fc648cf0781d389f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d45_20261213_0450": [
+      493,
+      "7ee2566189649f0e30265f07d1f9f0957579a5fbec7e04a8e0f809878c04c089"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d46_20261213_0458": [
+      493,
+      "40448d37b8d5afc4be34d02cbd04badbc8741481ae3488cebbc275717f7232a5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d47_20261213_0502": [
+      493,
+      "ab4700a4a4e4e97f9ca58dbfbf57744f8bb1d61750fc59c50ba87328760e2a91"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d48_20261213_0507": [
+      493,
+      "b707c3334f8308f95f89d6e0894af28706a125f450d4fdd30bdf969e063f0608"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d49_20261213_0512": [
+      493,
+      "fe6eacaf8b135a85cb7c05ba918fc28e233c71862e302942607adc46c772e67d"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d4_20261212_2207": [
+      493,
+      "7221c2eece29ec90597cc72fbbce07bb7e77fa750dee82273335ea5d87c6c752"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d50_20261213_0519": [
+      493,
+      "c9ad3ba168b2b763d60607cef24c853ab005006ca2847a8f07a7018c96a15586"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d51_20261213_0527": [
+      493,
+      "110d63c390b91afb70589dbb04c245cd9bf6d368195efede750f6fd2c39cbe9c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d52_20261213_0648": [
+      493,
+      "f1759e3b702f276837774e3d50a5ffbf4332887f44b8fdc6437bc1e63c624ce8"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d53_20261213_0701": [
+      493,
+      "99f99cd5f37b81f5d10a6e9d78e550eac45c2df4461623e11758b2c6ad462e0e"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d54_20261213_0710": [
+      493,
+      "5b31bf7a76f6afc200e16d16db71752e0e61416a9aff55aef072137bac1502bb"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d55_20261213_0724": [
+      493,
+      "2408d731c22f431bb64071bf170aa09d183f6d9414ad83e045d4dab67555e17d"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d56_20261213_0732": [
+      493,
+      "0c648738b7c04594fd4afa82fe4865b9d72287c8df79fcd0be3b474f743896ed"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d57_20261213_0743": [
+      493,
+      "3bfdba914dedb4c97056b6f486cd8daeebddb6fbac3f73538f9e81d7843b5a86"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d58_20261213_0757": [
+      493,
+      "0820177c27b4ae3409be692e7a763261b0b5c7de5387798a2811b4d59ff5bf2a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d59_20261213_0803": [
+      493,
+      "119d8a3ccb286fac16f4e5e95dbdabd18885333a9d4a5b6e83af7607afdf2f77"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d5_20261212_2213": [
+      493,
+      "1751fe10abf22e7ca2a10d9ca0039ec73b96a21757c8150de33f9d6b5f474c9e"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d60_20261213_0811": [
+      493,
+      "5e7877c33d1aa4f9b029b9a6a6bd75ab8af2530b55bce57517388e6bda71b5ce"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d61_20261213_0821": [
+      493,
+      "c0c3e378fd294803323162802d019632bbc7ab44b648052e30739f3f69775e2a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d62_20261213_0831": [
+      493,
+      "d76979d36079a94f23d2c26ca952cc8250d1d27e6190c55e26acc9ffba802c0f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d63_20261213_0839": [
+      493,
+      "47e47139a242791a08f394e1c1a561852aaedd34d3a1ca34098d21ac526f1388"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d64_20261213_0844": [
+      493,
+      "123d46c4dcd3ad57a80955654827b823fdf3fe5c0bafd2f2b140c6df42ebee96"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d65_20261213_0853": [
+      493,
+      "bddc8a934aee4be4186288c94a369bc3641c156ca2bff51af193067de6e202b2"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d66_20261213_0856": [
+      493,
+      "7e9cff636ce2eb8f93486325a38b78337f9781510cb0bd397af9a3477907c73a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d67_20261213_0909": [
+      493,
+      "42ac98fed21d9bb06efd09866bf8d4a19558bd84095c473664eb005ab4bf6989"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d68_20261213_0917": [
+      493,
+      "336b505f994534a4c87b744a87ec9609f2f913fd94713b9fbeb17ba85753b757"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d69_20261213_0921": [
+      493,
+      "0615a1e54fe4c3e3eb4e4055ddbba31aa09cf9f6288d2d869c7da0f074168fa1"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d6_20261212_2226": [
+      493,
+      "67a3d20c5d305686fbe388da57b0aa655f2f6445bbbe875805ce6445c7547c95"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d70_20261213_0926": [
+      493,
+      "c16b1d5336358353b7cd80301812e43410bab5278cf1c1583031bb437c63a691"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d71_20261213_0931": [
+      493,
+      "a9b7ee7ecfb9539a146959dbfb634fff60fe30a68a41df0d1b85eeb14117f157"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d72_20261213_0936": [
+      493,
+      "39d731650f73dafcd8da6a5c5f79fcd706fc7ae6167ab376545b2c6fe2ebeb6a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d73_20261213_0943": [
+      493,
+      "0b66bb4f9988368baa34f4293bf4d0089ed1f39581125ea74e0187e894ab5b98"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d74_20261213_0950": [
+      493,
+      "8ac924d253b0e7aa5511297ef1b0f834b5ac4c863fa9370e7a47cef0d79c6d4f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d75_20261213_0955": [
+      493,
+      "f983ae32e4e7e887d82c7fe6b394776ad8494c47375a9e9d2879842e29b6188a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d76_20261213_0959": [
+      493,
+      "63abc75a2a5f45a52ddbb4f94dc1ad8c35440ab1e926dfba98779935d67f6c6f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d77_20261213_1003": [
+      493,
+      "7a80f6963d0df8f8180611b589bfea767844bbf1368fb15df3140b0e5e24dee4"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d78_20261213_1006": [
+      493,
+      "209503e726d333606ef6936dc60b48f4bee2afbf5c05bb00f171dc9c5349e317"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d79_20261213_1015": [
+      493,
+      "08b74ee28df8b4db1128bac5223926e663387cceb483e972aee698ac7cf3a6b6"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d7_20261212_2241": [
+      493,
+      "517daaff4e8497c671ea4f2afa17fce2e5cff42769692892003ef6be1997cfc6"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d80_20261213_1020": [
+      493,
+      "b2027d98d22752a06b9b5ed1225dadbb2e7c29ed2d347f65ea851a6831042f0c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d81_20261213_1025": [
+      493,
+      "5cab03882a1aa90d3cf1a1a30ffe471bdef1d2df23f4c559a63721c4a6e9627f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d82_20261213_1028": [
+      493,
+      "2d580e057edfd7609ea345395cd7be41abe19a0d1a4381b86d4f46b4dc6d803c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d83_20261213_1033": [
+      493,
+      "a327dacd8ce450faf8b38fafd06cc375f0211fd2ce650ccd4959084bb1d9255a"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d84_20261213_1038": [
+      493,
+      "e23d8b714ad53a31d6749e3461b5b0c0253b3de8b13393aa408825ab0353328b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d85_20261213_1041": [
+      493,
+      "45590186568058b8f3598f71282ccde2b150c2c6fa9ccb34b64d05c94ea21d58"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d86_20261213_1044": [
+      493,
+      "43e9d9c0cc9305edece44e90d9a800c18b4d750b47e975cb64f369a6486f9ca5"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d87_20261213_1049": [
+      493,
+      "fb2223fe504f2be024b77d159f1204aefd95bea5fb26e27eeb6e68f294a1d314"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d88_20261213_1051": [
+      493,
+      "5523396647950924fcd286a26a2b5096f429a22fa1ddb3dc62c14b59856cb903"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d89_20261213_1055": [
+      493,
+      "3081f21dbac21e0752d4efd7a1126e303a6d35531bedd61a6b3d45896648e4b9"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d8_20261212_2302": [
+      493,
+      "7a201a933342d593fcb6f4479abc646b9c0347d4f646b1435ad1b92e2d09c881"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d90_20261213_1102": [
+      493,
+      "490218effd7b5d81cf710fcb5af2c28e1075c52c649e90f065548b980006ad4f"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d91_20261213_1108": [
+      493,
+      "8915f7087a929632611cc25b94f4ea064da7a2c745c599311eb8d17892d54060"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d92_20261213_1121": [
+      493,
+      "efaf3f063411f941eee5e9614ee63e68a8cf2cb4e0b28967949b8a4c404d3d07"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d93_20261213_1128": [
+      493,
+      "baac166af416907dfcc58fa4c801280623aa4bfcf0f5d65e217d4eaf24042d6c"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d94_20261213_1131": [
+      493,
+      "962ec15163b24a652dd0157348509985bd7f95c9ff305e3b60500d6830c5235b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d95_20261213_1134": [
+      493,
+      "05abc42a18f5d051ab929ffb28bae7d6814828d90ff95ce2eafab8ab0d9f8f25"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d96_20261213_1138": [
+      493,
+      "a92d8bd665223528f325907576a69293863794ea987ee2a394191d1b0bd69bfb"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d97_20261213_1142": [
+      493,
+      "40d8254efd9b943a0954ca8a2f9f1bc73610fb8aff18726bccb246d6868c56ad"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d98_20261213_1147": [
+      493,
+      "a4fcea3b74954e365395cd5209667c134d538c3bb4f1c0631d96b6aa1d6629f3"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d99_20261213_1152": [
+      493,
+      "821e54d2b76163b6fa10d65a88680459f57e5af262207c8d308f03e4a453fc7b"
+    ],
+    "results/fast_track/embodied_cell_evolution/development_d9_20261212_2319": [
+      493,
+      "45f8d885b7476fcbf886d2c77f88b0d6e72f5b1395892c6d3ceb15fb9ea82e0f"
+    ]
+  },
+  "files": {
+    "docs/CONTINUOUS_META_GENOME_C10_HANDOFF.md": "cecac5a67cdaa18cf9e4feafbe380a787d2cad7dd3ce7e2a2f509f9616fa97c3",
+    "docs/CONTINUOUS_META_GENOME_C9_HANDOFF.md": "639cf656bf71afafce022ee221309d395145c76c82cf3b7c090e09ae585a6cbd",
+    "docs/NATIVE_EMBODIED_BRAIN_V4_PHASE7C_BIS_REPORT.md": "3f39e6be6b63c54949a5932f8d1bca8bf67a590fc5bc6554eb4b33609890f3a3",
+    "docs/NORTH_STAR_V2_DIGITAL_GENOME.md": "4f94668cea06202dfd40ad79c0e5354c4746f40acd140f5a725d93610fea5124",
+    "docs/V4_PHASE7D1_HANDOFF.md": "59714a94669920567add142ac7a1b7d0ca470869b5907c7f9e8cd0bc0cc5bb4d",
+    "docs/V4_PHASE7D2_HANDOFF.md": "6638647e3771f13c3e0c23286129f3a8164743ab894cc2afec579d4304dad6d9",
+    "docs/V4_PHASE7D3_HANDOFF.md": "38ca3c9693dc0338eb1542507e24f55385657346af4a1c9e985c85d230b83898",
+    "native_embodied_brain_v4/__init__.py": "b493c520c80fe956b2560ec193b8fb33f2e5ca24ec726be9910c875fec868e60",
+    "native_embodied_brain_v4/__pycache__/__init__.cpython-312.pyc": "4925aa8434d6ed9747a8c6e01310aca1ed3fc13c4d3fdf90516290427b320203",
+    "native_embodied_brain_v4/phase7b/__init__.py": "cea9be99949c982d441f7b7b7969c9e382cde582a91555ead4933260d04ed23e",
+    "native_embodied_brain_v4/phase7b/run_phase7b_benchmark.py": "668f1b67e2cb74c448063ebd59830d4d9344b01a081f46ae98870919ab544e65",
+    "native_embodied_brain_v4/phase7b/v4_brain_agent.py": "c3aeaa93a77932ab099bea11ffacf8183a8e75a65a23997ee3ed8643a8e340be",
+    "native_embodied_brain_v4/phase7b/v4_dreaming_planner.py": "e85b301abcda1dae294edfa17ef402cbc8a711f1e821af4513fd8aac7d60a230",
+    "native_embodied_brain_v4/phase7b/v4_env.py": "25f3b60ae7b810bf48a6cdb5023e26c24095715af129c6071c5b1576f0ef28ac",
+    "native_embodied_brain_v4/phase7b/v4_learned_modules.py": "689ff0a4f946af7be25610d3f1ae9babba2dac142de4918c4991d8f97455dbf1",
+    "native_embodied_brain_v4/phase7b/v4_ledger.py": "04301604967b4183c40cff08e849136170fd3763bfb06355da5be4649a1bc8b9",
+    "native_embodied_brain_v4/phase7c/__init__.py": "bf49cbb3415d96d80b5395f41c7eeb17736c00c635494fadc317096f418a43c5",
+    "native_embodied_brain_v4/phase7c/__pycache__/__init__.cpython-312.pyc": "872f67018fb025618ce49d142cbabcf37ac623b8e759eba0eb8a930651496fc2",
+    "native_embodied_brain_v4/phase7c/__pycache__/run_phase7c_benchmark.cpython-312.pyc": "f6debcb9b93140bebf279f8fed87ff6181dc6b746f8067a52ec23e9602aae2a4",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_brain_agent.cpython-312.pyc": "534fa620129750a00f838a42238d0ffa777724ebb6a45d1998a9b165c4433aca",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_dream_planner.cpython-312.pyc": "c58dfcca7919978b85427cf2e900e03f3e54fa2ceea99d81615cdd4b0c45d419",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_ledger.cpython-312.pyc": "5aef0725286f1e2ff1b83a0da53b2c0d909d2bfc8f0d94a4a91ca129d9c4df81",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_trainer.cpython-312.pyc": "cace48465644aa8e817bc3921d444b3df75e387263d131ab768b7fe36d7f0cfe",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_vision_wm.cpython-312.pyc": "5240612d6699a893163ba9096c9440a69eaebf251d279c428dd2b0696712594f",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_7c_vla_baseline.cpython-312.pyc": "65150fd14430582151c63375166c9254acf84baeafaf24db64af5de28f0cd5ee",
+    "native_embodied_brain_v4/phase7c/__pycache__/v4_multiobj_arena_env.cpython-312.pyc": "d2c07439776e9274f7aae693997eb47736696a876c0e6663d3ff28cff2c9ae12",
+    "native_embodied_brain_v4/phase7c/run_phase7c_benchmark.py": "dbce957660ba0899005a45cabdb2edf7a8a9136396d7765e393222caa6c06178",
+    "native_embodied_brain_v4/phase7c/tests/__pycache__/test_phase7c_gates.cpython-312-pytest-9.0.2.pyc": "3e51ace77bb79149789818e6e6542139eb4bcd917e6b30590c5f70a837b6d891",
+    "native_embodied_brain_v4/phase7c/tests/test_phase7c_gates.py": "9a0ff7d57e4692af8f4e04d9d8686c7d2051703f90025c1d5e0e94862ea56c4d",
+    "native_embodied_brain_v4/phase7c/v4_7c_brain_agent.py": "e219544038f406d3f4c1eb7d8f8670a00eb204e29fd1fb5693012a1aedcfee3f",
+    "native_embodied_brain_v4/phase7c/v4_7c_dream_planner.py": "0e942b4c148ec3ed8fc15311ee4913d932615782b1d5cd2eb7dfb5253e74850e",
+    "native_embodied_brain_v4/phase7c/v4_7c_ledger.py": "f981c26c5c3cd390985159e6da0e8e5bdd70f0a04bbf8a067e5f3f819570152f",
+    "native_embodied_brain_v4/phase7c/v4_7c_trainer.py": "21bebb42538deac7d923b9812dd7a3f107705c90b01e4690204eacccacfed8a0",
+    "native_embodied_brain_v4/phase7c/v4_7c_vision_wm.py": "f05ebea7b15f4926c83b451ba78753c1ec51c70eedda5fc76db917e095ee89ba",
+    "native_embodied_brain_v4/phase7c/v4_7c_vla_baseline.py": "6cd82c46963f0a4d73f43fe22e31f97832f97c5f40e56c398b583560c801723b",
+    "native_embodied_brain_v4/phase7c/v4_multiobj_arena_env.py": "573832354fe929bb9ad4e56b4f59c10bb8fd04ec2582e5ffdadf36081f9d48b5",
+    "native_embodied_brain_v4/phase7c_bis/__init__.py": "ee6c6712f6d40d13eb174aabae3a5783467ab143d628ed0a413f35f14a81f129",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/__init__.cpython-312.pyc": "6ead01ca091b691aa3c53252e8560b682c3e085ba1f0e0430addcaec794f4c08",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/run_phase7cbis_benchmark.cpython-312.pyc": "47aacff8f34fcef994cb6027a89bcd81ebe04199013920104392dc63179154f7",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_arena_env.cpython-312.pyc": "63aa93524f134eb5dba076bc3d0924902fab4173316c86c13cd229b814aca91d",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_brain_agent.cpython-312.pyc": "946ffa9fb0f29d7b9984e47e91f8b6c7c156d6f7856778e147980df83886533a",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_dream_planner.cpython-312.pyc": "54c3365587d3c08e7dec11a82948e6455afe25c425fefe14053c2fffbdbf33e9",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_ledger.cpython-312.pyc": "95c6831761c9ee9c4085ce236f8589090bc77b630c165ef798b593f8b08da0be",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_trainer.cpython-312.pyc": "b697a4e1e447b05994d4975915158b7d656d51f37fe766bc3fa2b55abcc1e9d8",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_vision_wm.cpython-312.pyc": "dd627969f924094901748c31c5a3eca6458e81e09123776fca765ce2f8598e9b",
+    "native_embodied_brain_v4/phase7c_bis/__pycache__/v4_7cbis_vla_baseline.cpython-312.pyc": "5741b93331803619649000136dbdd94c69dd196eecda18e2d7736890890b05b6",
+    "native_embodied_brain_v4/phase7c_bis/run_phase7cbis_benchmark.py": "e427cb57c1f50db317f0185336eceba7141bcad4833899c1b340d24cb5102734",
+    "native_embodied_brain_v4/phase7c_bis/tests/__pycache__/test_phase7cbis_gates.cpython-312-pytest-9.0.2.pyc": "0de6642d534025cd6cb9bdf056ecd2b9e0cf8240e34ee31c7457b4aecde17cb2",
+    "native_embodied_brain_v4/phase7c_bis/tests/test_phase7cbis_gates.py": "0f564d693d30dd84676b960aef989111f029f019efda72def75303acaf5dddbb",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_arena_env.py": "32da9989e587132829f1ebf991c558750bda7e7c07bf103759ec53629e133d49",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_brain_agent.py": "cd5e4f6b7a404a3fa9ede8f0dffbf12ab7ef2e0b1b8e2eaac2768aa52afa9c9c",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_dream_planner.py": "6f1f55c2cb1ef2dc3a5155874eedfd50be3feb01ff1ffb1d2659f11d6352ebe8",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_ledger.py": "2c070ef6358ae26dfd96a1cc0edf6bdd0773187723c2963051d79653d8820c3b",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_trainer.py": "b243b676a6e27664dd5980fe1ac7b089da486f05c2b36732a867927e200f9cb0",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_vision_wm.py": "93d1d7f61f6f20eba34e71de7f0f09e258d14504a286f7d43ef2b40170131c32",
+    "native_embodied_brain_v4/phase7c_bis/v4_7cbis_vla_baseline.py": "27f230d94019623995f3f0180ef2ecf67662bd648c3620f9b2dc803ffb15922f",
+    "native_embodied_brain_v4/phase7d/README.md": "f3ad73178556bfaa5895e96ea569ae0fdc9ba090e0b1b8ee67423358d0543e2b",
+    "native_embodied_brain_v4/phase7d/__init__.py": "bdf7f094b15742ff914db22bbe722faec2dcd36e35cfb342f1fbc74eb92a2dd9",
+    "native_embodied_brain_v4/phase7d/audit_execution.py": "3209d91433182d60dc3563a309175f870513c62386e9c816573debeb3f74417f",
+    "native_embodied_brain_v4/phase7d/audit_results.py": "6ff3257e495ae754ca59bf6f0a82c961bf30cde57d497c63009774dc12d431d7",
+    "native_embodied_brain_v4/phase7d/budget.py": "ee5d9a38586c8112d785151f13d55c181afed1137ec833318c1c8b734ecb5072",
+    "native_embodied_brain_v4/phase7d/calibrate.py": "af948ead1a6edae08b42353141dcec2ca5644714a5b62c74c0196d6ebee58e62",
+    "native_embodied_brain_v4/phase7d/check_alignment.py": "fca6a31e58dffc05b70ed2dc403862999cee1ba5e1ad9a2ab6c9e005574c06a2",
+    "native_embodied_brain_v4/phase7d/checkpoint.py": "14b93db56114a151987fd3e622e6a02e4c6b167ade5de14cfaa94d4fadab0dd7",
+    "native_embodied_brain_v4/phase7d/collect.py": "55ddcfc3856da17a8936a03d46e54e3c77402c64c5b2f7b8611865d801bbf1a0",
+    "native_embodied_brain_v4/phase7d/develop.py": "1b9a9b5bb6770584aa4dcce5022903ac3447c35c7500e80fe9a3a78916aded18",
+    "native_embodied_brain_v4/phase7d/evaluation.py": "ca61925ca2b839722e268bbf8e6fc8535c16da9bc3fcd763973f9ce3fc639737",
+    "native_embodied_brain_v4/phase7d/grounding.py": "2c1986fb24e5cdf6948c3c81d430d242d8a41abf20875a6b29faff8265b22a6a",
+    "native_embodied_brain_v4/phase7d/refine.py": "8e9bd65c7fbd5f9b22a7ac9293dcbb4e3d1a887da722037b4506c9de59e77257",
+    "native_embodied_brain_v4/phase7d/run_phase7d1.sh": "931201457d69bb934f9641b44ef6faceceb8db3b98bfa5d2cea1ffbb93290fa1",
+    "native_embodied_brain_v4/phase7d/run_phase7d1_benchmark.py": "6f4b8cf050f23b3a70e9659e8f7784794163fc35072b2fede0267e2ed3dccef3",
+    "native_embodied_brain_v4/phase7d/stability.py": "5c509fdc007f94d223ad4199df414b01f2b5611bf11532321361db1b409cedc2",
+    "native_embodied_brain_v4/phase7d/tests/__init__.py": "8f1e594d9a3b3d51799d69ca3895eb726784d23e322b5a19b1f2f88288fae652",
+    "native_embodied_brain_v4/phase7d/tests/test_phase7d_gates.py": "7d527000971adaa1190447efe14eca2f81d25d98b8ca8aa588f3dff173a2e978",
+    "native_embodied_brain_v4/phase7d/tests/test_phase7d_transfer.py": "a8f1f594159f5ec73d879bffbccaf362ff7382f9b4aa06ce5730542decd344c6",
+    "native_embodied_brain_v4/phase7d/train_vla.py": "537533f57d4d86109ec4a62516c065dd6db62d2648c9b003bb373a7eaa968b0c",
+    "native_embodied_brain_v4/phase7d/transfer_diagnostics.py": "35cd8b47de86d0b398f539ae6e2b5fada848cd590d875e3d2ff5d6f72a2b6f50",
+    "native_embodied_brain_v4/phase7d/upstream.py": "c10c7b375531e7effc9f53f78459b572c6fe30e795e35d16dc2580dfb1700d67",
+    "native_embodied_brain_v4/phase7d/v4_7d1_brain_agent.py": "433a47a1db47206986d6474bfe27d945116618b4bfa52b01d7fc3364bca38f8b",
+    "native_embodied_brain_v4/phase7d/v4_7d1_ledger.py": "42fbfedfc40736a7eb3eefef98b668db51196a2448ab70b1f8406ff6c4cd160e",
+    "native_embodied_brain_v4/phase7d/v4_7d1_trainer.py": "d3e82a41d394960ce69600dc38cfac404df2370dba1e386aa40529051eaf3ecc",
+    "native_embodied_brain_v4/phase7d/world_model.py": "933ef05db8d32ac94b9e961874291e5187b2d148d234a3a286318d956da4d968",
+    "native_embodied_brain_v4/phase7d2/README.md": "db9771af74939ec4a92f3dc287b6ba7b7eee4c057a3a86d37a5d695d5f6a39e6",
+    "native_embodied_brain_v4/phase7d2/__init__.py": "1afb629bdf5a8fa48df4fbbce17e384868c6189b265c745a20f477515b6d59ed",
+    "native_embodied_brain_v4/phase7d2/audit_execution.py": "7a77206ca6b7a94ca29da8d38e77a689205749ec35d61a2814117f8662e3947d",
+    "native_embodied_brain_v4/phase7d2/audit_results.py": "232c5d92d96cde9d5b3d666854471d55a88d3414ac0b4737096a4f69a3805d89",
+    "native_embodied_brain_v4/phase7d2/budget.py": "ee5d9a38586c8112d785151f13d55c181afed1137ec833318c1c8b734ecb5072",
+    "native_embodied_brain_v4/phase7d2/calibrate.py": "af948ead1a6edae08b42353141dcec2ca5644714a5b62c74c0196d6ebee58e62",
+    "native_embodied_brain_v4/phase7d2/checkpoint.py": "af63afe58904f39ab378796829ba0ea0e0ecd3bb9a993225a555849da89d4151",
+    "native_embodied_brain_v4/phase7d2/collect.py": "d9ca8e342725d407f31ed2f8e6a032530c7176ce7fa9578a4fb07b24a0da9ed6",
+    "native_embodied_brain_v4/phase7d2/collect_common.sh": "ee41eb51415b5dc4c6c9792d074e290ba55f2c2dff1a81fadd026d73b4776343",
+    "native_embodied_brain_v4/phase7d2/collect_contact.sh": "ca72d7d2a17067427ded2dd360087187c04df15df69487c04cba10d246ff5cb6",
+    "native_embodied_brain_v4/phase7d2/contact_tape.py": "64c7f2dbb3a2816bc83cd31a7a781f90c39970ebfce18cfea0fb5eaef77a4595",
+    "native_embodied_brain_v4/phase7d2/develop.py": "ba13f81c51c7d16832ceea0445ad8506552800d8d88e8dd8f21a503f38dd45e1",
+    "native_embodied_brain_v4/phase7d2/evaluation.py": "18d0b2e2475cb86d1c600f6f0348b43259b7d40784b73ae6eb69ffbc13054f24",
+    "native_embodied_brain_v4/phase7d2/grounding.py": "7dd0841d65b69179360eec0863c7e96ed5f9f85be2855d293a56ffe789de25d8",
+    "native_embodied_brain_v4/phase7d2/pack_contacts.py": "98c03e027a1c184a1b8a42ff628b7a46c8a9412d6c104cffa52de37f4ace0bf3",
+    "native_embodied_brain_v4/phase7d2/planner.py": "c71a11a2a1db59f653b3879e3417c0dc313446525155cb58abb570324c5e376c",
+    "native_embodied_brain_v4/phase7d2/readout_audit.py": "204e87ff6dfcdac1cb7160b9abe9683fdda0633672399a53f659ed0bf67ada1a",
+    "native_embodied_brain_v4/phase7d2/refine.py": "0eb6d11e8e8a02acd25e98e75d3f23059ea0daad4077cde913bcf8b1091332e4",
+    "native_embodied_brain_v4/phase7d2/run_phase7d2_benchmark.py": "7bc41e52700686054e4e43e31cb4ad87d25c11a0bd6ae179c341bbb32795437e",
+    "native_embodied_brain_v4/phase7d2/sensory.py": "3cfa072dd10a17a148dc1895ee0510647dc688410d9fda41fd9809bc9375f7a5",
+    "native_embodied_brain_v4/phase7d2/tests/__init__.py": "f83a1aea8a7d9e91aa26fe8f636dc98ddb5f6a4200955e786075b2ee75b8fbb8",
+    "native_embodied_brain_v4/phase7d2/tests/test_phase7d2_gates.py": "0d8812a019583c5b2b13519301c150775153b70d8522624a4c222e91d1b58bc9",
+    "native_embodied_brain_v4/phase7d2/tests/test_phase7d2_transfer.py": "4f43c0de8d7d9bd7a4756e37e96d0d2af5f4486e080293b8655ae664349e50e3",
+    "native_embodied_brain_v4/phase7d2/train_vla.py": "7d4de7552e0a1cdf6d92b6a5ef18f9da01f8979a8f9591104b1134fcd5997a6e",
+    "native_embodied_brain_v4/phase7d2/transfer_diagnostics.py": "0e584dbf8e64975734091aaf4c070e0c8298c9a45deaf9f2daa7e149c8ca2796",
+    "native_embodied_brain_v4/phase7d2/upstream.py": "15da7ad9607917c22bd61ee6db8fde8df28e306f3b2c5aebb94bb3092ca02318",
+    "native_embodied_brain_v4/phase7d2/v4_7d2_brain_agent.py": "cd7be544181ab98eb69296c2bf1bf4985edbf446de21446d375c0eea26d90b07",
+    "native_embodied_brain_v4/phase7d2/v4_7d2_ledger.py": "c37319bf13ee1ae266d6a29562308ab50f2d29d3b01cebc6d6f6af33d5e2851e",
+    "native_embodied_brain_v4/phase7d2/v4_7d2_trainer.py": "27352267c2b74783c40002a77e06db86966a583aedc800b4bd0564ec8fbe2052",
+    "native_embodied_brain_v4/phase7d2/validate_dream.py": "7718c8c494c6b3d805ec8ab8e0e04a38616f972af2ad83e43896a3edd56cf523",
+    "native_embodied_brain_v4/phase7d2/world_model.py": "2350824b82578243d3fb1fcde26886970b02593368293fdb1a301dffddf3eb01",
+    "native_embodied_brain_v4/phase7d3/README.md": "1d6bf8542f9d2de21ece6c6cc36fa794919f4a4752195f71ad933429a05e7666",
+    "native_embodied_brain_v4/phase7d3/__init__.py": "d0704d818d86c6e9125cbb793ab9b52434ef6de707882f3e15094f5a96b8302f",
+    "native_embodied_brain_v4/phase7d3/audit_execution.py": "96a84799b240bdc8992c275078597003912065a4f56ab8f09cb2bf7f83c46195",
+    "native_embodied_brain_v4/phase7d3/audit_results.py": "66ecd6bb6902422eea0b7aa848c01b29a0268799f67f3caae2734b92036cb9b8",
+    "native_embodied_brain_v4/phase7d3/budget.py": "ee5d9a38586c8112d785151f13d55c181afed1137ec833318c1c8b734ecb5072",
+    "native_embodied_brain_v4/phase7d3/calibrate.py": "af948ead1a6edae08b42353141dcec2ca5644714a5b62c74c0196d6ebee58e62",
+    "native_embodied_brain_v4/phase7d3/checkpoint.py": "9321649bf1f377425eee813c53e1f6ac71607ea196d61d70524fc67496a063d4",
+    "native_embodied_brain_v4/phase7d3/collect.py": "f1d0b3b6c28e126ddfc7e8e131587be269b426ffb988ee1c7787ea4f1c414556",
+    "native_embodied_brain_v4/phase7d3/collect_common.sh": "055bc107cf97ba4d31ccd0b6a10b2d392e90a9f10f8bad72feb93db967750134",
+    "native_embodied_brain_v4/phase7d3/collect_contact.sh": "cc9196a9c2f8221999c8c7654490260c56476453193989425dbeed20677336cc",
+    "native_embodied_brain_v4/phase7d3/contact_tape.py": "8669a1f590e0435d7ad6439395af3adf20dbfa2ffaf3c595d0b06d403b49e1b2",
+    "native_embodied_brain_v4/phase7d3/deliver.py": "8c6932b63ae774d7c037e04199221660f5b9b5210014f251521410191e9669da",
+    "native_embodied_brain_v4/phase7d3/develop.py": "6a09d05103de76bab9bacdac9fe185be7dfcc3c960ae230fa86c6ff843b12ea1",
+    "native_embodied_brain_v4/phase7d3/evaluation.py": "41ed144f051ed29c4062f5470ca0f38d997b408a7b73381718378c96acc80973",
+    "native_embodied_brain_v4/phase7d3/evidence/__init__.py": "93ba703d48d84552c71e2268e78130333583ddc9ad0b86e77b0f93e52630e8d5",
+    "native_embodied_brain_v4/phase7d3/evidence/ancestry.py": "edc763ecd967a3c68bc4c87f994b346115d0a29367606d70db7d29bb19a92042",
+    "native_embodied_brain_v4/phase7d3/evidence/calibration.py": "3de2f9247bbed0ccf7fa81ed51611a310c5f59e7a1b2e5f96653398ba6b2c570",
+    "native_embodied_brain_v4/phase7d3/evidence/figure.py": "6d746bd32a3767d1d68d740626feeda121d8a91554c5fc5a1b2e82c700e737ca",
+    "native_embodied_brain_v4/phase7d3/evidence/history.py": "81ddbc8c578c50e8ebe32a0a329fd0e03808f0d3e7cfc996e4b4e6033a3d1092",
+    "native_embodied_brain_v4/phase7d3/evidence/meta_attribution.py": "deb3b5a61b171e5b8bde6ff8c0f6ff3b478958ab97e0b1e5a0a6e8957fcec8c3",
+    "native_embodied_brain_v4/phase7d3/evidence/summarize.py": "0931d82418bb81660caaf5cf44bb2fb4016ddc42697f19cbc8bf779a17aba961",
+    "native_embodied_brain_v4/phase7d3/evidence/transient.py": "48ea416d2a2c3b767781c35b8b02ae90bd102beeb40055a2b20a1018c966c1d7",
+    "native_embodied_brain_v4/phase7d3/genome.py": "4ce71a823dd89ee56a215b62d728e8b28feda99fd30aa10fab7d908b131c9a7f",
+    "native_embodied_brain_v4/phase7d3/grounding.py": "7dd0841d65b69179360eec0863c7e96ed5f9f85be2855d293a56ffe789de25d8",
+    "native_embodied_brain_v4/phase7d3/launch_dual.sh": "896e0c0d87c8dc3aaf1713944e44b6f77039ca49368f0ed32a9d71cb5ff40407",
+    "native_embodied_brain_v4/phase7d3/meta_export.py": "7c2759102d5d2200e7ff319848c71ab8040eb8fac90a4ecec545b7803b4b9725",
+    "native_embodied_brain_v4/phase7d3/meta_verify.py": "1dccaf2e8013dd3615ed0ca031c4eba46c7be2c4d437250c79b530791e11aa4e",
+    "native_embodied_brain_v4/phase7d3/meta_worker.py": "091955309072561553c9c958053f1e76767aac6175471318774f27f6bc6bac78",
+    "native_embodied_brain_v4/phase7d3/pack_contacts.py": "a5d00e856faa0de0b1e9f495e767b82f8359c0a25c11aac4fadbbed2f25f3a03",
+    "native_embodied_brain_v4/phase7d3/planner.py": "4bb1c82aeb4908e0307f11e187fa82f3e42edc1b93bf0767c34a46cc99ab0f24",
+    "native_embodied_brain_v4/phase7d3/readout_audit.py": "e660252a8544d79d4e40604d5c6c1430f1038d887229e2fb868def20be3093c4",
+    "native_embodied_brain_v4/phase7d3/recheck_7d3.py": "6c9fdcb69bfb0394c80fba5d64e1da31935ad1fdb94afe8ecb1329f9f54e00da",
+    "native_embodied_brain_v4/phase7d3/refine.py": "ff64e816f4de653280d6b681249d319b91573de99665d9ce076f8df979a8dd79",
+    "native_embodied_brain_v4/phase7d3/run_phase7d3_benchmark.py": "d7ba0d80a921d50acc5483a0ab20d5bd594c54d1e163d4dc0af3647bd5e8a80e",
+    "native_embodied_brain_v4/phase7d3/sensory.py": "8f9875907cf2ddc76a7f0b8a747c450f51b9c568027863c54eb31a535208c8bc",
+    "native_embodied_brain_v4/phase7d3/tests/__init__.py": "2190d0a792006ba695369d964697b1e29b888fe8a299ce9628cee7f88e47c6f3",
+    "native_embodied_brain_v4/phase7d3/tests/test_phase7d3_gates.py": "114831748fa05ff593e451f6ac76fac65ab7f3351adfe50ad7b41126957fceaf",
+    "native_embodied_brain_v4/phase7d3/tests/test_phase7d3_transfer.py": "237a12ba9fd84db155e886baa0133e033de092febad02308fd6bbcf963bbd6fc",
+    "native_embodied_brain_v4/phase7d3/train_vla.py": "7d4de7552e0a1cdf6d92b6a5ef18f9da01f8979a8f9591104b1134fcd5997a6e",
+    "native_embodied_brain_v4/phase7d3/transfer_diagnostics.py": "4bd5e044cb082596664f6c3bc0bffde5ed558cbf8834087a65d115fbd61123bf",
+    "native_embodied_brain_v4/phase7d3/upstream.py": "ada8dd02c2f68156c2a52097aee2104a412f22fd98bf1dad9ad5026d6baa650a",
+    "native_embodied_brain_v4/phase7d3/v4_7d3_brain_agent.py": "005012ab9a9182811b7091f1c2666a4f9438fbc0bc554a0e81d9511adbea250e",
+    "native_embodied_brain_v4/phase7d3/v4_7d3_ledger.py": "0ff563ff8590d2e707bb6aeadbc61ba405f79a21d1e4e4d52ea4d1d2b3bdb2b6",
+    "native_embodied_brain_v4/phase7d3/v4_7d3_trainer.py": "e95105ecb8899bb1384bde7b94dda50afbdeeca45f7b3332e3770157615d6f9a",
+    "native_embodied_brain_v4/phase7d3/validate_dream.py": "06ec1f58061eda49f07515653fbb049e9dc58dfd69a9c32903d3d15153faa595",
+    "native_embodied_brain_v4/phase7d3/world_model.py": "2350824b82578243d3fb1fcde26886970b02593368293fdb1a301dffddf3eb01",
+    "results/native_embodied_brain_v4/phase7b/v4_7b_benchmark_results.json": "3f8e72a2df89d669164117cd1af554f2de0e83a46940e46da44e5dc6cba082d4",
+    "results/native_embodied_brain_v4/phase7b/v4_7b_models.pt": "89efc70a9b1798a884938db678509b1532932efdab959af6625a1f65802fea9e",
+    "results/native_embodied_brain_v4/phase7c/v4_7c_benchmark_results.json": "9bc7b97ba9a22c2dbba2edea043e75099084268d7eb078c913bd519ed8470ff4",
+    "results/native_embodied_brain_v4/phase7c/v4_7c_models.pt": "39e7d970cb28c933dd1b79549be4ef0ead4b55268f5a2d13cdd917332ad84558",
+    "results/native_embodied_brain_v4/phase7c_bis/v4_7cbis_benchmark_results.json": "7a2a75fc0cd5d9e57403b7f7556ac01612f5e03d8873f8b695434932ceea3ce4",
+    "results/native_embodied_brain_v4/phase7c_bis/v4_7cbis_models.pt": "fd2c72ad3c8901d7fc42c57c04da40a6a84df9f3ea349f1b14957a6a891d2b7d",
+    "results/native_embodied_brain_v4/phase7d/EVAL_PLAN.md": "7866483a8dde7b1053e824207b6c1bf20205c03e07144b0f967dcfc35609dcf6",
+    "results/native_embodied_brain_v4/phase7d/FROZEN.json": "542c6d5bdfa781f4b27d4d1505da608ac76c8bf2a510298afa486135b46f1722",
+    "results/native_embodied_brain_v4/phase7d/SHA256SUMS": "c79be9637c40eb657486c1f2cafb8f58f124e622e932aa7529afede76398995b",
+    "results/native_embodied_brain_v4/phase7d/logs/benchmark.log": "400373530440b45379aed6345352fef5a21c3e822418b57513a1598f964be6a3",
+    "results/native_embodied_brain_v4/phase7d/logs/calibration.log": "9cf9950536f3b58ea5765b93db73531eaeafa8673f157c1084506a07c6c1c620",
+    "results/native_embodied_brain_v4/phase7d/logs/cli_tests.log": "65f9eae7c4ff4d9ca39158b87ec3e33377d37fa9b7c040201898b664776cb5b3",
+    "results/native_embodied_brain_v4/phase7d/logs/collect_NativeBrain_V4_7D1_Full.log": "8490fcb68eaaac0236523646f813b9f223f2511cffc81ee8104231dec6efcdb4",
+    "results/native_embodied_brain_v4/phase7d/logs/collect_Static_ActionChunk_VLA_Baseline.log": "169061037125562195cc50c09ef9d1191b333b3eb529e1bc7768665d79e3ac26",
+    "results/native_embodied_brain_v4/phase7d/logs/collect_V4_Flat_NoSlowCortex_Abl.log": "2d607ab227dd623fc39047ca749af30b79ab1ae19050580e00c224882d68fb89",
+    "results/native_embodied_brain_v4/phase7d/logs/collect_V4_Unconstrained_NoInnate_Abl.log": "11d72e93f49f88e7aa142a1336dcb70845211a92b9cc4374521c3eb67a474584",
+    "results/native_embodied_brain_v4/phase7d/logs/collect_shared.log": "74188e246c1df4dad6a731e45bf61d0ea9c536ec61530e6629932456ae3d6c0b",
+    "results/native_embodied_brain_v4/phase7d/logs/final_verification.log": "e26397d9cda8104c6072bcb42502acb9d7c2830241f03482d801f4095fb98ec1",
+    "results/native_embodied_brain_v4/phase7d/logs/phase7d_gates.txt": "dcb02563445a412976cbbbed280bbd1cf494cd7fcec80f0d4a9019d53aa44d55",
+    "results/native_embodied_brain_v4/phase7d/logs/phase7d_transfer.txt": "93e530399127b0b66491fab4e86bd5c496b39d407c8b25efde6ab90d8bb6804e",
+    "results/native_embodied_brain_v4/phase7d/logs/refine_NativeBrain_V4_7D1_Full.log": "a69ba24595823171e50ccb124da2318cba729262ac8e131a2ea3421c35d8bb2c",
+    "results/native_embodied_brain_v4/phase7d/logs/refine_V4_Flat_NoSlowCortex_Abl.log": "eb37e3b48e7c7b8151e352be53b6e06f962e53e307630066545c624214a4c32c",
+    "results/native_embodied_brain_v4/phase7d/logs/refine_V4_Unconstrained_NoInnate_Abl.log": "2f16325300f3e7c4828b19ac85519feb4de96eab41616b1e5806069a31a7caa6",
+    "results/native_embodied_brain_v4/phase7d/logs/replay.log": "7478d08b262e8e3ad8a4cd4d7862a94421d2ef76e86f05fae618f077cbea43e2",
+    "results/native_embodied_brain_v4/phase7d/logs/tangent_initial.log": "1f0e4727936a0f97bc974750c0bac43fa7be6a40ef5602a695d52c9d354614dc",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage1_flat.log": "40bf3c103d0f8e174c6e9ea0ec68235704dff7782065947573b020439a30f325",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage1_full.log": "6e6efc1b92a42150311ba94fc526938f0eb9402120af10a7e6b71bf953d3dab4",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage1_unconstrained.log": "5da1f8b76946c1fe4059b7d48ec2ebf389b78bad6695adcafc73d7fcff2c786b",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage2_flat.log": "7fb87c2c7a342205e1c5a5f956587028e64b4fac96f272cd617304b802c9544b",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage2_full.log": "b5d0a0572b4005d997893c569094a913f86ed61f1769a21f1090e2ed65757b4a",
+    "results/native_embodied_brain_v4/phase7d/logs/train_stage2_unconstrained.log": "0651758b9e1ff3a6288e52d6a40d9ab3ce7488abe959c7534c2bc6a2cc8fdfb6",
+    "results/native_embodied_brain_v4/phase7d/logs/train_vla.log": "6b6559550f1babb239807ee70b5c4c60b092760a403bcc4684ebca2bd81bd584",
+    "results/native_embodied_brain_v4/phase7d/logs/upstream.after.json": "f499b8d3f831c26363bb3ffb3a93238f34d20c1ccf481d00d7acab03678dcbb7",
+    "results/native_embodied_brain_v4/phase7d/logs/upstream.before.json": "f499b8d3f831c26363bb3ffb3a93238f34d20c1ccf481d00d7acab03678dcbb7",
+    "results/native_embodied_brain_v4/phase7d/logs/upstream_final.txt": "b9eff78e3fcefebbfe9dfe17458bf853c67a3dcf51ffd2acf48ce3ecec6ba46d",
+    "results/native_embodied_brain_v4/phase7d/logs/upstream_pytest.txt": "1cd625789edc799aef05a0d4e8e496d8f8037ae371699cb7daca93b8b3bc5865",
+    "results/native_embodied_brain_v4/phase7d/logs/witness.log": "78b4aa81d40d1d422cad85daea59751bb9be0e8547ded9199448f8ce3c6b7113",
+    "results/native_embodied_brain_v4/phase7d/logs/world_model.log": "56585d5d629e27eab971c65bfe33b1a2234de4060e71ebc2a89cc10f6e69f798",
+    "results/native_embodied_brain_v4/phase7d/replay_audit.json": "d192c98c4afae46d7af27f97b4aa8209902d689967e0598c39b9747342da204a",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/first_sleep.pt": "682fdc00db23949bb0770bbe129f858e9ea793a37b4f02e11718b63a69cdd9f7",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/learner.pt": "c2693ac7e5fccca3836eb21f4da8e8feca276f4c5e3b665c8143494c19098fec",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/ledger.json": "e210ed06b04526d823e83066e824b63c5ff38e2e96d40d6003e7b4f15ebd4718",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/refine.json": "1c7c15f9760f3239e6585ef5cd46e408ead99b919fe356cc8c6cdcc4c2d91e94",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/refine.npz": "6dbb2df0298ac199333e9e9a1920c85fcc97681642070a7ff603682e9c2956fa",
+    "results/native_embodied_brain_v4/phase7d/training_shards/NativeBrain_V4_7D1_Full/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d/training_shards/Static_ActionChunk_VLA_Baseline/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d/training_shards/Static_ActionChunk_VLA_Baseline/learner.pt": "e86760923316bbc959ece2b3efb935818abdc2a8305136a4d419e9641e778da7",
+    "results/native_embodied_brain_v4/phase7d/training_shards/Static_ActionChunk_VLA_Baseline/ledger.json": "952af9d09e9593a5758ca65c8cbecdf96b49cdee6de19572ec11be42aa5ccfe2",
+    "results/native_embodied_brain_v4/phase7d/training_shards/Static_ActionChunk_VLA_Baseline/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d/training_shards/Static_ActionChunk_VLA_Baseline/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/first_sleep.pt": "13be8f416be291299bb261b23dbfb8b34f9315c33cca09bf30fa68d264c1705a",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/learner.pt": "5bf98eb335a96339314dfe27e2fd2451460a2bd0e33824ba3e24d01a4ce8af74",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/ledger.json": "973e9956a98f3fa88b1930daadfa081c81f82dbc6b9970a3b1f15041ca31facf",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/refine.json": "f65bf52be689343a38f9464fb101a319463c508821483a72f7032ec81887b5b7",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/refine.npz": "8f52c32e194b803fa15c250b9209108a920aac8a3a3b6340e501e4aa570a80a2",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Flat_NoSlowCortex_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/first_sleep.pt": "3d8dff59bb4bf6b989925b89c0778e7af9ed53e00464a5f0aebe546aabab5179",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/learner.pt": "d1272e00ddb8817fce31a677e23c0322e3a2b4a0c300cceec4fd436e6167e086",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/ledger.json": "3aa2821e7a1b846b14a2e63a433a871638574c01533f40885296b5d73bf35644",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/refine.json": "291c1bfb46b2f6f5666add33e8f3fe66b333673e05b99cc00ae3a4d99e2d6f4f",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/refine.npz": "7d2ad42f4e84779e583ea20db1a2fc827891767dc2179d0f964949b809830811",
+    "results/native_embodied_brain_v4/phase7d/training_shards/V4_Unconstrained_NoInnate_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d/training_shards/shared/ledger.json": "a3560d1deb98ae0e86b1ad9ec42b4ac334ae0b042df608560dadb8e9af35fe12",
+    "results/native_embodied_brain_v4/phase7d/training_shards/shared/probe.npz": "04bb591bbba188ef9cd0c8a4bbcc4df83c1e5a817ed2c33f8453a0b88bd82082",
+    "results/native_embodied_brain_v4/phase7d/training_shards/shared/vision.pt": "6cbe54d421f10254d02cfbddcdc8df943fcdf12362190206458cd552385fe68b",
+    "results/native_embodied_brain_v4/phase7d/training_shards/shared/wm.pt": "8ffed129ff6d8ae48093235ff52592b1a52774935ce1ade8df992337ce097866",
+    "results/native_embodied_brain_v4/phase7d/transfer_diagnostics.json": "974299047d5d0ab704c3068c257fde8eb3f34e1eb03d0582ee4cac6954b29351",
+    "results/native_embodied_brain_v4/phase7d/v4_7d1_benchmark_results.json": "a2a2512becc6198e96389be8288864fd3566cfa7feed908139b407f54485c0f9",
+    "results/native_embodied_brain_v4/phase7d/v4_7d1_models.pt": "f9b7527a9bbdbb12ee4305b7e2c3453009c87d439c5bd72f0cd4493a53a1652b",
+    "results/native_embodied_brain_v4/phase7d/v4_7d1_replay.json": "82855bc65e805b4c507b9190f6e9035d45b42bb862ce1f0457ffff8c36feb263",
+    "results/native_embodied_brain_v4/phase7d/witness_audit.json": "0d186cf78cf86ea52b431cc7d4cd00bb3a33f495fe115741a179f501a9919d71",
+    "results/native_embodied_brain_v4/phase7d/witness_contacts.json": "3410939855df674e329e9c889756e47ff3e029a3e0a91391ffedda46137032c7",
+    "results/native_embodied_brain_v4/phase7d/witness_replay.json": "dbeef778b51e076b42fee99aeccb5c2ead44e03d67ff3bda8b56ce26302aaf62",
+    "results/native_embodied_brain_v4/phase7d2/EVAL_PLAN.md": "e25ffc1192df915f145b1fd564eba8c3d3d05386a7365f484b4528f251e969ca",
+    "results/native_embodied_brain_v4/phase7d2/FROZEN.json": "efd05251e039ffe14c1b7e3f8f4cff1b6b9eb90b5a4df20e9199235ae0ca3512",
+    "results/native_embodied_brain_v4/phase7d2/PRIMARY_STARTED.json": "f19ae57f08be8319c8acb4b19c4175ea825dac91b304f96ee7c3fafabd3d8903",
+    "results/native_embodied_brain_v4/phase7d2/SHA256SUMS": "6233bdb25e5e73b35d39a0ad2693d5f6f2e58e32384b7a4de30cfd6b38f6515b",
+    "results/native_embodied_brain_v4/phase7d2/bit_comparison.json": "867270549bd3dd501f2280c924eea8b78d4705db324be59fb1808e735fa3f2bd",
+    "results/native_embodied_brain_v4/phase7d2/contact_panels.json": "bb9df0df0ccf319a3b426a8254975c2dcf2179fda4865854bc6760c6ce93c5c1",
+    "results/native_embodied_brain_v4/phase7d2/damage_readout.json": "f11f71da7e1fbf7558c70dcef1842f4468e9e21310c0af29ed19049e6bb43f2c",
+    "results/native_embodied_brain_v4/phase7d2/dream_decomposition.json": "9702da0fec5d5845b5e0bb6f56cc3a586081d9aaa378a3844feaa0b223f9e48f",
+    "results/native_embodied_brain_v4/phase7d2/dream_development.json": "9f477515ed02e72669c924db888365d4bff14840faf8b46365d78e693216c0ec",
+    "results/native_embodied_brain_v4/phase7d2/force_threshold_audit.json": "96c22918bf310af70c6f8a2883e36745d32211a3c621ba9d32136834eb12abaf",
+    "results/native_embodied_brain_v4/phase7d2/frozen_vision_audit.json": "477e48df5dda91aa8f23bbd715a2dd5778a58e7dd42e2d7c5e5e9fb41e7e50ba",
+    "results/native_embodied_brain_v4/phase7d2/impact_alignment.json": "b92d70ae2ba71b33345eb23834e174f7a11129c4f908d9f804ea09eac98e51f3",
+    "results/native_embodied_brain_v4/phase7d2/independent_statistics.json": "c0237f67c071c5fde6a7dad1c2d78cf235c15fe64b1bc445bb5e18d692b0fd70",
+    "results/native_embodied_brain_v4/phase7d2/logs/calibration.log": "eb9a5a0a141dd014fb9f5a18a5fd22b0231043f0298fc1331bad66a2f67e5c48",
+    "results/native_embodied_brain_v4/phase7d2/logs/collect_NativeBrain_V4_7D2_Full.log": "61efc7c3ae28a7a8bb2dc0d7c6a1d0154883ceb71c298034a43855a3de6ec021",
+    "results/native_embodied_brain_v4/phase7d2/logs/collect_Static_ActionChunk_VLA_Baseline.log": "fd87a14a39a39a7f6aaaf946b29ba498a94e45462d3b9104d97229f7df08413b",
+    "results/native_embodied_brain_v4/phase7d2/logs/collect_V4_Flat_NoSlowCortex_Abl.log": "9fc025b31b08ad7883ed98139d3ecd0b2511a75f71aefb07d214eef0cf15776c",
+    "results/native_embodied_brain_v4/phase7d2/logs/collect_V4_Unconstrained_NoInnate_Abl.log": "5a9df87b0d99ef39a6dcafb498a83eaf363fbe3684c1d96efca4955ba7b18491",
+    "results/native_embodied_brain_v4/phase7d2/logs/collect_shared.log": "f00827e740438744cff91091d4211250fb12b0f3cc685a60f76a5fce4ef96121",
+    "results/native_embodied_brain_v4/phase7d2/logs/control_shape.log": "e57efc73230d8d266ddea6633f43fa4695e3998f124663feaa7cfea46ad303ee",
+    "results/native_embodied_brain_v4/phase7d2/logs/dev_servo.log": "bdeb1ac8a99ad26329547396e36f91b844403a41da1f2fd3c4db2b46f6ad0dde",
+    "results/native_embodied_brain_v4/phase7d2/logs/dev_versions.sha256": "76ef1c9461546082957531a0baecea3ffe446cffd135c59f37ad43fc06692a76",
+    "results/native_embodied_brain_v4/phase7d2/logs/dynamics_approach.log": "e84ff1ec4bdd1827cb3ca6b5dba67722c5cc8498f4c31f799cef29536f3f420c",
+    "results/native_embodied_brain_v4/phase7d2/logs/dynamics_dev.log": "e4b30c111246dacc4eaaf4de5690ec732ee0d5805105e6f2d47a7bdbf9f8552a",
+    "results/native_embodied_brain_v4/phase7d2/logs/freeze.log": "35a81a1358e441d37b6bc431f1a43a3d83e0e3634fdbb0716619db34fa5c8012",
+    "results/native_embodied_brain_v4/phase7d2/logs/gates_development.log": "1e298a75ae65e7e3718131eabad6a740e2b10b7350358ce9c527dcfdefe7ee43",
+    "results/native_embodied_brain_v4/phase7d2/logs/gates_final.log": "266e3bad8251669c67fc7069c27c22fa70e6a8f37c66b2e8840e687e5b43455e",
+    "results/native_embodied_brain_v4/phase7d2/logs/gates_original.log": "a471e2d86b946b0fcdb0956edabf282f9a5737354d0c3bc8d87be5e5fcc6fa3d",
+    "results/native_embodied_brain_v4/phase7d2/logs/gates_original_final.log": "1cd625789edc799aef05a0d4e8e496d8f8037ae371699cb7daca93b8b3bc5865",
+    "results/native_embodied_brain_v4/phase7d2/logs/pack.log": "5b66d4f73d32b02923a5270cc7fc863060385727ce4fa5f5ba38e20535c2f739",
+    "results/native_embodied_brain_v4/phase7d2/logs/plan.lock": "889b3205f5f59aafaeafc2b426cf4241a3081775ece308daae389310286b454b",
+    "results/native_embodied_brain_v4/phase7d2/logs/preflight.log": "e0978ecac19354a669c9c719555b87ba243052d256f9d82c42753a7f555731da",
+    "results/native_embodied_brain_v4/phase7d2/logs/primary.log": "f7cef25440f9823bcdfc0e9ead164ed2ab6bcc57db86220be3a4bd748719fe36",
+    "results/native_embodied_brain_v4/phase7d2/logs/readout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d2/logs/refinement_NativeBrain_V4_7D2_Full.log": "70fea206bed4e0a5c9bb70eb3b6e8bfe08976a281136d3b74304088649ecf5db",
+    "results/native_embodied_brain_v4/phase7d2/logs/refinement_V4_Flat_NoSlowCortex_Abl.log": "de4a36084461111e913f41edfdd715a494452030ecb4217c124f670497c85234",
+    "results/native_embodied_brain_v4/phase7d2/logs/refinement_V4_Unconstrained_NoInnate_Abl.log": "ddaeab92cb40cdfaa5cec8456b6cfc3631380902c235349b8f312b8aa40c72bf",
+    "results/native_embodied_brain_v4/phase7d2/logs/replay1.log": "4e1f858d2b52e16a3b2c58ab0b3172b0b0b360b913dbcba23afdd260a03f5600",
+    "results/native_embodied_brain_v4/phase7d2/logs/replay2.log": "792dd763057c601f61cf57b7b2a2c770ee991acc47f6d7d35cc310a6b8041ce3",
+    "results/native_embodied_brain_v4/phase7d2/logs/replays.log": "f7c2e7fe14a02a6c70ba82ec77d6da84834b5af0da8afb8cee26cac2bab43d2e",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_0.log": "0faf99b504cc1b6281429c84c1c2dcc9853d6fee77e71c7ddd04e002ecaef76f",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_10.log": "4aef7d5995c2395d50c8d645709653d3d0764c83fd35403df5159e93b95fa6a9",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_15.log": "e1e6b9fcc6a79bf9a359cc5c77aeb51ae49be23584c74e92a424687229957958",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_20.log": "861bd03fbf21af1b354dc080d7e6f4d91b2233256a5139674a30d4a6d8b3ed88",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_25.log": "65fbb96173825f9f4921138aad1af0ee3af233c2aee795d0f9a6ca0cbbaafaec",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_30.log": "d2c2e8b618f65f14e16a65d37c61d891e1bbfb298fdccdcc1027293195a123f7",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_35.log": "63753bee8d824a17eccb5b53ceee4eb23e47fd9221d2956cdae4089e4c91b451",
+    "results/native_embodied_brain_v4/phase7d2/logs/sensory_5.log": "e911b30f611a4096cfe54d9d404510c6236a446b3c1f47cf5db643aa3797cf11",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage1_NativeBrain_V4_7D2_Full.log": "ccc3f272f4311c55a8cb0ba9e8456afa56652c5ca1e3fd476ec685f113d1bac9",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage1_V4_Flat_NoSlowCortex_Abl.log": "638dff6ec807a07ed5b9d963014825f1812854a8d6a41e35f182889f670811e5",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage1_V4_Unconstrained_NoInnate_Abl.log": "5908831354228bae0212f9fc18eaa369f4196b012c6bc2dd7e43ce8f42feffe8",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage2_NativeBrain_V4_7D2_Full.log": "fcbf8da88dbe332467b4999f4981844d6a63592dad5e59d8142a3b4c1c9cc5b6",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage2_V4_Flat_NoSlowCortex_Abl.log": "1d2a4790d02d6bcc1a05b90a0545eca398007ae0e35c6fb5b6d0971d9b4285ac",
+    "results/native_embodied_brain_v4/phase7d2/logs/stage2_V4_Unconstrained_NoInnate_Abl.log": "1f7855c6c18f302d1d34127d51aa3727e927322aa11ca199a7305eb9d2d92a05",
+    "results/native_embodied_brain_v4/phase7d2/logs/test_suite.log": "2a4b40e15e6b9ded0aaa3baead4927fa2ce8bf439860bda072f527cb3b5cedd5",
+    "results/native_embodied_brain_v4/phase7d2/logs/threshold.log": "19d629f58fe0962a79b96bb8e6b8aa48f219266a38dbc1b8b60c08a69f5096ad",
+    "results/native_embodied_brain_v4/phase7d2/logs/train_vla.log": "6b6559550f1babb239807ee70b5c4c60b092760a403bcc4684ebca2bd81bd584",
+    "results/native_embodied_brain_v4/phase7d2/logs/transfer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d2/logs/transfer_dev2.log": "a705b19bea8c01ca8e6e86fa083ab9d8cce0992cc02d708f0d2726d66ea48344",
+    "results/native_embodied_brain_v4/phase7d2/logs/transfer_dev3.log": "bd1c59b728cea18dc5498321d17a4c2043582a743c4b3a57da7bd5c16136bcfc",
+    "results/native_embodied_brain_v4/phase7d2/logs/transfer_development.log": "a049749855afe0e6d14225815147e5661a47d901936bd82e986c66944f7ca18f",
+    "results/native_embodied_brain_v4/phase7d2/logs/transfer_final.log": "7a43c3bbc6e06cd023a4e30b9c19dfda2731771c4529db969c1186acdd6a64d2",
+    "results/native_embodied_brain_v4/phase7d2/logs/wm1.log": "15cd18a4e19da0191a922c445834b96c5e16672e164e88314dfb9ac8ca1b3c62",
+    "results/native_embodied_brain_v4/phase7d2/logs/wm2.log": "4b09e9a2fff3b471478fb25e17caebc4b081bf596ce57efe19478679c4bbee3f",
+    "results/native_embodied_brain_v4/phase7d2/logs/world_model.log": "c42d86be1fb51eebb362d901999b28309839931c41ec9cd4306b1fb8dd442287",
+    "results/native_embodied_brain_v4/phase7d2/matched_cuts.csv": "7e6da589fb4efe7205d9c22ff0a1914869b32a62f4f6883c3c563b932ceb21d9",
+    "results/native_embodied_brain_v4/phase7d2/paired_worlds.csv": "3db7152cccd3a579819cb58f5325180bf6d4458e9ae5a8cf97651c81e7730f2d",
+    "results/native_embodied_brain_v4/phase7d2/phase_comparisons.csv": "a75ac000a0f949bf7b6a7d1288f81ff0c0309d0246bb59fc2a5e70d4d59a0a69",
+    "results/native_embodied_brain_v4/phase7d2/pins_audit.json": "dd72e4d75c7958392ac07394b9f5bdd74cc02ee020aa8d70ce3b5fa98cab72bd",
+    "results/native_embodied_brain_v4/phase7d2/planner_pairs.csv": "3fbafbcc566f05ad5d39607efb1ff72261d20ba86bb23ab17dbb6963c1941a79",
+    "results/native_embodied_brain_v4/phase7d2/prior_input_audit.json": "9af24b3f72f9dea8030ba51837359feb1d12ea5a5ae3e7a6493dae650b3a719b",
+    "results/native_embodied_brain_v4/phase7d2/readout_audit.json": "21e76c9c4b5f832fdbe72f22ba9bc92ebc19b9c625451eee862b91f20a5f7670",
+    "results/native_embodied_brain_v4/phase7d2/replay_audit.json": "f0793fad7d5211a2318e3731fb2858eb65f0d0721b3eca4106770ff4b77c7ac7",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/first_sleep.pt": "d117bcb31fc0c6bf8598620cb79e7adbecc9eefcc9e69969a181f7f089ff5df8",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/learner.pt": "d1fa19ac57c9e6b738f982994a0f25b0f857b2be0c32205a71b1dafd128a5157",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/ledger.json": "749137ad002a4f3fd70c3ab14a42fae40c9534e615ab2dd6e2824385fb618cd9",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/refine.json": "cd4fa05e104e6f10c781ce4425d01ca4d7511fd983cdfe4298d5c387ea72a5a6",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/refine.npz": "4ee638d91eaaec09632b7be28fe52ffd3926e822ea48dc7387fa164e0f905aad",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/NativeBrain_V4_7D2_Full/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/Static_ActionChunk_VLA_Baseline/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/Static_ActionChunk_VLA_Baseline/learner.pt": "e86760923316bbc959ece2b3efb935818abdc2a8305136a4d419e9641e778da7",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/Static_ActionChunk_VLA_Baseline/ledger.json": "9779ecf15dd7cd1629c0679693c6cb6ad17e998f16acec965503906ef90ff69f",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/Static_ActionChunk_VLA_Baseline/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/Static_ActionChunk_VLA_Baseline/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/first_sleep.pt": "03cfaa9d5f37af087475f4bd1098590174ee42ee7c417cfec768309c8f548b4f",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/learner.pt": "6217c907f7f3eba989687273e0597e176a935f187d961a34fb70753bcac77022",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/ledger.json": "60a3ebef194a3c91e804e4c18393c9738a35e0986744efbbbed8ed0fdd5bae17",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/refine.json": "5a76a5438b3f8bfdc0234bc91fa15ed7508e5711460dbd2fa5b317074f6daf42",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/refine.npz": "a0b84515fbb3507df88693710cc9fd00ec9ce0c1942ada8a0c7619e8313bb57d",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Flat_NoSlowCortex_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/first_sleep.pt": "1f0621d0192946b08425da7e8ad74c03f2f63fd4099e11a27eeec67c2d841e0f",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/learner.pt": "e70020f4ae53cd2b6173b0d37e34f416c7dcdb5b80251a015dd16280eed1b024",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/ledger.json": "1feee1541f84490009b8876f846d127c67e1840efac811090534bc45af12f8dd",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/refine.json": "3ffeb00d518b9a049cc27575c0b078e2685162843f6228b7ea319e7af8050b2b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/refine.npz": "30e85d45f3a3ceaaa4d7bc248a0bd467c7a2c88482277425b8153c6e911bd9d4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/V4_Unconstrained_NoInnate_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/00/seal.json": "c672f398dff4b7f88867a6d87244a973b1456f379b120fb07f8dfec22bddef36",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/00/sensory.npz": "f4211fb868abd292b381ba9d528601620f6ab87148e2a36754a9d3f3d335d5b1",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/01/seal.json": "a7b640c3e54bcf1ad3801ebc30ba4aa6286a7c7dc525c8bfd198a9387bf9549c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/01/sensory.npz": "87e585b90600ec132e17ad5a712a4a4b8fe155a5a0407c571722dbd7e0cad36b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/02/seal.json": "58f3fe23ce1b87a47f3dcb6076db46e1979f0f4ccd5ad6bfbd98e87b7c4dba1c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/02/sensory.npz": "c7bdedcfc6faeb52d5fc73fa916666f40708f215419c5e6933afb276d7e33a20",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/03/seal.json": "407e92f37d56967c1ca0569304a9ee83c576a94e9c541ed7d35770640ceeeca6",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/03/sensory.npz": "f643e2da97f714beb2e8e6b99b98620c7ea05e46c28d0623f9b2a8d7b944f41f",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/04/seal.json": "246e532a7d775d950cb7b1efea76c90ae1bbace34f63d676a4eb15f6cbd9468f",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/04/sensory.npz": "a951d7b042ecb1ab57a2d799b85c49cd7e7ebaf77e826d648445a9ab8d020562",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/05/seal.json": "bc87df8d3228fd6d10f75326bb301221e20feb1167094109ef784aaec8af4d8e",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/05/sensory.npz": "7347ec2bb42ded7d5d60626ab9421833a61d9e650ba491a73ec265ac9792f7fc",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/06/seal.json": "8800aac6519801ff3658620c636ead5abbfbafb02d69ec897f7ce1d72eaa74b4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/06/sensory.npz": "25f3dcf9729e587068b735f7ccc764792c1a17cc369e31dbbdebfdc2f35b7fbd",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/07/seal.json": "cbbdf72a867f856dcde7366e962b164b1e2192d9771252a58f668ad9f88fbcaf",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/07/sensory.npz": "4f2adbdeabbbdd78880cc416202dcf2d206bc5d3f8bbac9d094c726ab471f09e",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/08/seal.json": "f2b9f7fc0a955f765edc6b1ba475f1a15c29497ae4cbcd09bbcccf2664728533",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/08/sensory.npz": "d46fd5e5db885f2e58a9f0810c03f8a953f963d95ce786bc3e0eb6bbc8974692",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/09/seal.json": "7470a79e5a7308792f98a3c1c77f4eaa79ecd0466e047678db0d4135f4936259",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/09/sensory.npz": "7d365ee3913e4ca862d018a827426a6608060eb67f2f35de994fffb9f7bd6dd2",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/10/seal.json": "79f376f22a808f6e4c4ce29946fd9e01779cda4c1244eff6558e4a917e7c7ce8",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/10/sensory.npz": "f0d82b29fd242f90a9760faea0d84b4910f9e440753fb75f5af8d0c63330b1ac",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/11/seal.json": "4cd4ca4814c85663eaec840d5fc173e96f1b16694545c928ff902073013db4cb",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/11/sensory.npz": "066d2081628549f196fbea63123c30466bc0ccbb71f4ed6d6b2e2ff6c64f3c94",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/12/seal.json": "fda67540862b1db0bd78b6b45080dd3b3a1f7c2693dd495919259241ad2e9bb6",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/12/sensory.npz": "6f872ba35b3752521c86e46968ce5fdd5ad356d36e671255438c4c519e2a8896",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/13/seal.json": "58f7a715626deb73c40c6599e340376c4fd55e7ea935cb6677ccf40428734a7a",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/13/sensory.npz": "9f35a6874d44c070d95d7c497469d2c96654bf91ed12325c668dfbf5c1658504",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/14/seal.json": "778d05f4676f46226ebd2deca428177159e8ba5a33f67fe9185d358b5dcc6be1",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/14/sensory.npz": "db61771ee1bf2c0d2215e94d9a82eab81ef909ac83fce9000a9aa54588eba688",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/15/seal.json": "62a015ea155a762965afb454e7fca666326cfd1443c885a3c48e559fab9bcb06",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/15/sensory.npz": "6c6d5c05cf5652795620e04493ec537c2bdf39cb10d05c56c73675739e5c80ed",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/16/seal.json": "9e8cc7f41fa634b5e9e4d622f1e1ca9e16faf2e24cdfbc87f6ec0ddb5c26d553",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/16/sensory.npz": "a8533678b0e9cb787440375b5127589a451084bf42ca34d3eef19153b4be8f9c",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/17/seal.json": "b8f505e535cbbc42b156f91bfa5b90a4299bbd9d6a7e432e66f23db5ed713fb7",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/17/sensory.npz": "add7b77dd2a9460b9693cacf996bbce2ff582950b68e8570a321a03759ee554b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/18/seal.json": "a26a875aff96a254a4694c8c6cfe36d4d701ea8aafef2e29fb92cac63489f71e",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/18/sensory.npz": "00704b46e2cd974e9f6133ab8b31708017210fa7335b0520414d35ba69aefddf",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/19/seal.json": "da739a8eb658368b70ef8767b3e668f2d80b79d653d8b205b88c96fc7f0bc077",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/19/sensory.npz": "4c41ddaf34c772dac58d54b1a304a51df578a41a6c2be2e292593c137217a4df",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/20/seal.json": "ed08d4c08e7ca3cbc32cbcf89f18bc641a0cfff284b3be5fef15d679cf0b4632",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/20/sensory.npz": "10c93b1ca00da5083c72cb56ae1e0f385ea49c39558a1ada9ad5cd2ba074e1b9",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/21/seal.json": "fcd06547dc89f55292031fc474a336152e68f29f26d91f7c86e4cf48f0d08a4d",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/21/sensory.npz": "c6954ff95b543f8f47d9efb627f484465067fc4da33c4916fbc787bd7fc11ebe",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/22/seal.json": "231e91975efdacd17a35319aa067a90f355b649aad0a0c3ce47d02648b130ff1",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/22/sensory.npz": "ce938cec4e52cc691d6df60e0e1f53b27ec5d517bc775716972065e8cf4e2a1d",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/23/seal.json": "4deeac39d0844cd78a7336b377135baa9a6a1fe7861241b25a2367d60f72ff24",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/23/sensory.npz": "601110beaadb99c439577dbcba33f57021c6e6f82a1a2bd779821183b8612073",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/24/seal.json": "9976e0fc7166cd4b9f285f7fb8e4fdd0399266f0f276b1e0ab0e061190199c62",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/24/sensory.npz": "7597e1edf0a1cbf6626110684969f2bdfc9f1186310c14ae8179ef30c9ce5ab4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/25/seal.json": "6ab7ee6a7378b93814e412b058727d7ff6805d5fdc2543eea22ab32028dc9530",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/25/sensory.npz": "f5c875170004bf3fe13891052a82ca250c2191e5a0b5da940b90c9e89dfa5ed4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/26/seal.json": "7406d0e5ad242978865d733ce14875b309cc35c3b78b6bff705b7beaa0a04041",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/26/sensory.npz": "2b2d37c6b142d8efe1802e4d9ba41c1775de96188d1552c81596e109d1d77c14",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/27/seal.json": "78ac89d2fe2a67e0b3e71e12b342e9b3ca8f7e62612c1a718cdd3f7daa6bccab",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/27/sensory.npz": "dc63b4430bb8d89a8af5c1c8f4cb522326154dd60af998366a25308493febac4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/28/seal.json": "9bc602989a9bce0d22aab61aef48475052197839a110f32bb094b66db1949b71",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/28/sensory.npz": "1a6f339dcb3f5fd06850d03cf14333d37b205e403d344868cb4bee223334c976",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/29/seal.json": "9351c3ad8c765a73488b48491723c6074422017abd30818af19a0d31aee16422",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/29/sensory.npz": "6a3a59a30eae78c9ef8ffda3dcd0e5335c846fe3905a8e1f02664539ccf5c483",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/30/seal.json": "a2c75fa0b73f34668268e2925dc029229b463a9d24506466d7d1706cf80ea0b5",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/30/sensory.npz": "abafee0f14045d4d3363e22024b81744cfdb7c537372a823d657c06c9589ff21",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/31/seal.json": "ec4168db3a713e73b838d9ff55c8f0d1ba26f2e7110233d24e596b7b616091c4",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/31/sensory.npz": "55fad25b80ca1d5ca7ea972ee3ed279d226aee20d1de9ec8a54e86ad3145dbe6",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/32/seal.json": "3ba9ef6434ff4a3b2ddc0e687f38681b50535917d14207f3315eaefdb8ae6536",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/32/sensory.npz": "8c5b8d2dea2130d69116008f7a6af9a48d52ec5ca9d6ef156e9c0dbf7a2733d0",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/33/seal.json": "73614052775b627a048bf5f17d463b81561cfe062ee13c7950ba1385e5394b70",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/33/sensory.npz": "36cd3217f72ecc4d86dfedfcc96dc900c55069faae8a03b1f40f2d79d6420df3",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/34/seal.json": "21d96c17ac363514f5ea874129aec0a1d78ea861eea85a82de32dd10f59b0abb",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/34/sensory.npz": "afdb4431f8e8fc4a2756d6ee45668b3f85223651fedacc0dc63e1e9f55096860",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/35/seal.json": "991dc1060c4e62f56e0e40ef44020177535b9ecf6a213cb63ca5e5da39847563",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/35/sensory.npz": "70a720c50464f62060482a11abe91e89c4238f9737adb3e5f82262d2973ed09b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/36/seal.json": "dfbb6b1a00442ba5c367e3a85027cd33776ec603a8e46a8fc3479c82ca180a53",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/36/sensory.npz": "cc22955ca7d0d3e7594846b70732901087c933824363b51ae59e6077190958c9",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/37/seal.json": "fd0e53345dcdf472c26da3ffb657d9ebc57e45b9ce149f262cf8ecd30d2b2b54",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/37/sensory.npz": "bc032f026760ee7f3ac5cd8c6178fe5f0157b01717c2553cfd9c5968edb2d887",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/38/seal.json": "d4e2c85cbb5a27c8c948475b60f1feae322322bbdc63b37b3654a1f5b01340c9",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/38/sensory.npz": "0c13185cb33cee6fa471601fcb301d9992dd0cdcdaf3b515e7c0c26e09fc773b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/39/seal.json": "a5adb58b473a2940c76f439b4efd4231aaf777420b834f103374f79ee3591a42",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contact/39/sensory.npz": "11b71309c689b891de8a750c562914bbc27bc2cadb35ff1f82eb0d8124bec33a",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/contacts.pt": "b8d41b9f45dcb4d94d159482453a61113913c53c515d55cb164e17633ba7eb10",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/ledger.json": "99bd0be1eb378be5e98c53c5d63fc9a4514f1a612c0e4080985b7f5bde464327",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/probe.npz": "04bb591bbba188ef9cd0c8a4bbcc4df83c1e5a817ed2c33f8453a0b88bd82082",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/vision.pt": "6cbe54d421f10254d02cfbddcdc8df943fcdf12362190206458cd552385fe68b",
+    "results/native_embodied_brain_v4/phase7d2/training_shards/shared/wm.pt": "3c5e6dbcfbea3314e5ca4f5257abb6b27dfbd95de8aa3b0ce3adb661458a5490",
+    "results/native_embodied_brain_v4/phase7d2/transfer_diagnostics.json": "7944a52e0c832b5da5e4be923751e86cf704e9d6ff97698c6b80acadcacd3c3f",
+    "results/native_embodied_brain_v4/phase7d2/upstream.after.json": "e8bf2473160f1b93ab8fa9fb666483594fdf2060ce356692c9759a023f9f9cdc",
+    "results/native_embodied_brain_v4/phase7d2/upstream.before.json": "e8bf2473160f1b93ab8fa9fb666483594fdf2060ce356692c9759a023f9f9cdc",
+    "results/native_embodied_brain_v4/phase7d2/v4_7d2_benchmark_results.json": "a56770c284fa3f6308ffe50b34e240f515598479f17b28fe6b76d82b82f06a28",
+    "results/native_embodied_brain_v4/phase7d2/v4_7d2_models.pt": "b2814cd02636ab8d62b837587f775ee19954ef3bd860bc3be9c0ae1c45eb350b",
+    "results/native_embodied_brain_v4/phase7d2/v4_7d2_replay.json": "6a2cd84ae96a97a5fd5816317c3903ebc0726660871433e693b65d6eb1a7ed87",
+    "results/native_embodied_brain_v4/phase7d2/witness_audit.json": "5c190242399a2d98e66db25df0feb4ec270eff83851cd01e1cab882924052276",
+    "results/native_embodied_brain_v4/phase7d2/witness_contacts.json": "89b6f1a3e54370f575245996d3bc3570cd062eaa745bf3e852c7fa3c0c092366",
+    "results/native_embodied_brain_v4/phase7d2/witness_public.npz": "9acb2cebc0e0bd736acb6797969f9b4c7503a9a0bbe1353a9384c22ddc59be69",
+    "results/native_embodied_brain_v4/phase7d2/witness_replay.json": "ed72fec84be1cd06a75bddecd485096c78c1112699cf6119df3b6941291c95e9",
+    "results/native_embodied_brain_v4/phase7d3/EVAL_PLAN.md": "20b4a6a6f84dcd34483b0f1f4f334c2b8c6a7bab72fc197ef3e344aed2c3cd04",
+    "results/native_embodied_brain_v4/phase7d3/FROZEN.json": "ea34b5efdf6bb40d01d22d49b188bf9a7a47fedd32988707dea3d268d14b6f12",
+    "results/native_embodied_brain_v4/phase7d3/PRIMARY_STARTED.json": "ea8d510a6ef8521a9b02ca820ab8a2d31e0c6f122c33b6c70b113d5521c48a5d",
+    "results/native_embodied_brain_v4/phase7d3/SHA256SUMS": "afddbc5c0dcfd69f015b2ace639d2f02b39c5ee4830deab2cea092dc2eb24be0",
+    "results/native_embodied_brain_v4/phase7d3/ancestry.json": "ac4e8e829d4c03d8e385816072537eca5a7532301a4679db614a9aec67a85668",
+    "results/native_embodied_brain_v4/phase7d3/bit_comparison.json": "0cd506a06c854a9f0c7c6bcd63a25e92c3158adf6c993251bee4ad3a681eb29c",
+    "results/native_embodied_brain_v4/phase7d3/compression.json": "84dec7ff51f1f01063fb61d3643ea5e5eaeb41ac66c35d557ef805a7dc52d6ab",
+    "results/native_embodied_brain_v4/phase7d3/contact_pairs.csv": "253b23975183cb028c516e32a940d1c0203515e04c6a2c35d4fd10c75a8d3fc1",
+    "results/native_embodied_brain_v4/phase7d3/contact_panels.csv": "f6f52dba54db60c915af8c9ca12e9cf38260400ec6d9fcd5669a52c3ae1a4537",
+    "results/native_embodied_brain_v4/phase7d3/cut_totals.csv": "4837c5d27e63f193db4732d1facad9b96acb99b54c4b7aab4b0aa2ac0526b835",
+    "results/native_embodied_brain_v4/phase7d3/damage_readout.json": "ed5551be8c72c251d8b27e5f919fd11d656cda8a3afb25f5ff8ba828f5cb2ac5",
+    "results/native_embodied_brain_v4/phase7d3/day_one.csv": "3fa4f42170c10ec46ec8806192e83bb592895950e7a7a968e3d8a399404be60a",
+    "results/native_embodied_brain_v4/phase7d3/drawer_risk.svg": "e2844b7dee706aa248d829e5bfd3dcb334eed7bdcfd50a7b114404828cb46a9b",
+    "results/native_embodied_brain_v4/phase7d3/dream_decomposition.json": "a87098071eae469c98ab3c71d6005d194caa6ab0d5d8889e96e8daab5427e746",
+    "results/native_embodied_brain_v4/phase7d3/dream_development.json": "0888d1a1949bac99869f560000ff3bad0ac9f34ffe8d69816da633e89d2b11e9",
+    "results/native_embodied_brain_v4/phase7d3/expanded_static_checks.json": "092fe716a9f638a919c750c29d9b90869c70e3c8226fdcad1af73e3073529fb3",
+    "results/native_embodied_brain_v4/phase7d3/exposures.csv": "f4d07e9d4da70d7c0267f42073fb4a0912525d7ae75579d455abb69048e92239",
+    "results/native_embodied_brain_v4/phase7d3/frozen_vision_audit.json": "8d59ff250ef6c90529c2d4f510592115d3a7c0532476bf1e408f27aa8d931a8b",
+    "results/native_embodied_brain_v4/phase7d3/independent_statistics.json": "15c3a77814bd8ba42ccb211fb3f32f022006b019386cfaf3c8d1f766aba093fe",
+    "results/native_embodied_brain_v4/phase7d3/logs/base_gates_dev.log": "f264af1b264acc4b0d5da249f6b86ffef95aa1f4f6f4ebf89c62d23530551253",
+    "results/native_embodied_brain_v4/phase7d3/logs/calibration.log": "34754aa350d798ed04e22abe871d5d4c1a733cb17547d846e5c4370b59051386",
+    "results/native_embodied_brain_v4/phase7d3/logs/collect_NativeBrain_V4_7D3_Full.log": "2d012c84b31a60e7a1e8d5cbcd2c19bf548d9fdc92620ed4798e39181e3b857f",
+    "results/native_embodied_brain_v4/phase7d3/logs/collect_Static_ActionChunk_VLA_Baseline.log": "c03badebe6929f5e1d9a326ea0790964f1743dfc0d736a835187dec8d5b5af85",
+    "results/native_embodied_brain_v4/phase7d3/logs/collect_V4_Flat_NoSlowCortex_Abl.log": "5b5da67043ebb8adeb60322f61d957097283b6655820659d8a65b54709a1cd5c",
+    "results/native_embodied_brain_v4/phase7d3/logs/collect_V4_Unconstrained_NoInnate_Abl.log": "f10241a9ad5bf9b14898a43df6c7a1e4ab329f22c88c68907c0510dbed2b1e09",
+    "results/native_embodied_brain_v4/phase7d3/logs/collect_shared.log": "a724a6150503e02907f5475303603d37328baca5dcc91d79857a09d058e61f82",
+    "results/native_embodied_brain_v4/phase7d3/logs/common.log": "6744106b479141c4b6521be1e93e6396be31e0eb6e022b1758ef2dfce6d41dda",
+    "results/native_embodied_brain_v4/phase7d3/logs/complete_gates.log": "3aa2be1e863ea404bd898e132b3786079c2ddf8bc2e0be916aee3a1c2a62a361",
+    "results/native_embodied_brain_v4/phase7d3/logs/contacts.log": "5b66d4f73d32b02923a5270cc7fc863060385727ce4fa5f5ba38e20535c2f739",
+    "results/native_embodied_brain_v4/phase7d3/logs/dev1.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/dev2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_NativeBrain_V4_7D3_Full_1.log": "7fa26074a91e27d491bb64991d5ea74e821e00bbfcd8ec2b35e8c1f703ed5ba6",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_NativeBrain_V4_7D3_Full_2.log": "28bb96c56165ed67a8a98441b1aa40cc682d4284132b94f720f57fd0f7d1b059",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_V4_Flat_NoSlowCortex_Abl_1.log": "a793480d07106633ac3574bf001ff632adee6530fd34b867a4b71dac1fd20b29",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_V4_Flat_NoSlowCortex_Abl_2.log": "8df39a8115992036bd2e02063f5d6d367cc074b5c0d082d093dbc7f0c7fced5d",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_V4_Unconstrained_NoInnate_Abl_1.log": "845638bd0a5c0b4d4a9e65504a4dfc51d21c3ccc9aac5b12b856195abbb400d0",
+    "results/native_embodied_brain_v4/phase7d3/logs/develop_V4_Unconstrained_NoInnate_Abl_2.log": "f47bee6aadd716ca7542f299a1a3de5b5f6b5cb1f668f8108b867acb86a202fc",
+    "results/native_embodied_brain_v4/phase7d3/logs/development_gates.log": "e8d4bd6bd18694dc10715c8ed813c7e296c836c5a7f7d0854c40b4c880c20efd",
+    "results/native_embodied_brain_v4/phase7d3/logs/dual.log": "66bd7f92bff15e6206c93bc29875ab0c5f03963a4d2b35527cfb03dd45056f9f",
+    "results/native_embodied_brain_v4/phase7d3/logs/dual2.log": "c3710f0270e71db2627439a347491e4a3f41cdf1ef47b5d851a15a3f954ab9a9",
+    "results/native_embodied_brain_v4/phase7d3/logs/export.log": "82332e1a1db51fe0ce88df3f154443cb15a945c5e684c4ea3db4874cbaf687a6",
+    "results/native_embodied_brain_v4/phase7d3/logs/freeze.log": "160319f1acf4020597519837514d956c146b0c1a935f50072afee598b230c498",
+    "results/native_embodied_brain_v4/phase7d3/logs/gpu_probe.log": "0b217255dab27f1b7aee8c0012eaba8249be68079faf90df173f4e8a51f1037b",
+    "results/native_embodied_brain_v4/phase7d3/logs/meta_probe.log": "5df86a2776c57e2f662ecfff41ed84a1d5032b821942bc440a4196297a9821a3",
+    "results/native_embodied_brain_v4/phase7d3/logs/original_gates.log": "2328b511582e33cc390dbef95bc5b14b0618c24da7876cbb457bf4ae1d5647b7",
+    "results/native_embodied_brain_v4/phase7d3/logs/plan.lock": "c7fef525d6e00684b60c1d5f34ce109425e888ce6ec302452b10ad54edc9e102",
+    "results/native_embodied_brain_v4/phase7d3/logs/pretests.log": "7527e9ce11c51cf5b33f6aa8dcd5e873f1bc60ea6083ef23d0d17d51f7c60a07",
+    "results/native_embodied_brain_v4/phase7d3/logs/pretests2.log": "3fd4ee9c79d17a5cb3368bfd5eb209f13dc022173adfb57178cfefd612b51fbc",
+    "results/native_embodied_brain_v4/phase7d3/logs/primary.log": "1b213884a45c8b5aa5ce618282ef6a802b0ca9c0fcf9112bfcfbe736558bfaea",
+    "results/native_embodied_brain_v4/phase7d3/logs/readout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/refine2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/refine_V4_Flat_NoSlowCortex_Abl.log": "5c66c592312c4102209ae1717d32fadc906e6d742a830373b989e27aed19b228",
+    "results/native_embodied_brain_v4/phase7d3/logs/refine_V4_Unconstrained_NoInnate_Abl.log": "30e07496e1f00a3b725a2d0233ea487d3c519dd9e3858289db1236d1bb7a98d3",
+    "results/native_embodied_brain_v4/phase7d3/logs/refine_full.log": "1a6fe9014d3556eac9d16a2fefa584fee8aa1b6930c81ca54c8086714b62a8e6",
+    "results/native_embodied_brain_v4/phase7d3/logs/replay.log": "08413e8475cebcbe814e695b8fab557ee2152b3e73f630ba85bb47b05d7652a1",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_0.log": "3a865f7208ce4d2de95a6e2b022fc02655244369b2debb55b0b4547b368e8aff",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_10.log": "95beec1ad1a4610b2a740eca0a093e4a965ca77dd4728e5c798f8d8a955602f3",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_15.log": "dfa02658e2b52a04df1ba5db5138f57d6aff15a36da7c168bd1d0a789f22c3e8",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_20.log": "33ed00c6bdb52fe289fc4c77ee2124064619e8ebb68ac3fb80ba2bc6f7548a72",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_25.log": "98f90612da49c46e63c695a84f7406a8b7b6ccb6c9688468dd66958c7ae889f8",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_30.log": "f3de657b2f7a65777112ff1cf877ba92c520d084da3b7bb1c9686805ba9c9b70",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_35.log": "4a5a5c6c0edc559ec33a52a4e3cdbd5d9e3a3e3009a7cb9005dcece2a29db73a",
+    "results/native_embodied_brain_v4/phase7d3/logs/sensory_5.log": "cdf0c84b770eeb7da1797826fdb4c9e70303cf5a56d3cae3e0bdf234dd717f09",
+    "results/native_embodied_brain_v4/phase7d3/logs/substep_fixture.log": "97e0c0464ae9921e1dabca22acf513a3e230b161c05de7eeecb3440d6d0145dd",
+    "results/native_embodied_brain_v4/phase7d3/logs/tournament.log": "d046954bd666f0e3efab9cf33b30bd892cc0025f2965af55ccfbe0ef3fdd848b",
+    "results/native_embodied_brain_v4/phase7d3/logs/train_vla.log": "6b6559550f1babb239807ee70b5c4c60b092760a403bcc4684ebca2bd81bd584",
+    "results/native_embodied_brain_v4/phase7d3/logs/transfer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/witness.log": "821fe627d80dff206ac996b664da16988a2b48a29366a3ee2b7d7c79dcda9788",
+    "results/native_embodied_brain_v4/phase7d3/logs/wm_validation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/native_embodied_brain_v4/phase7d3/logs/world.log": "bddb5f47fbaeb88b06f77f61a6ccea7311271ba44107117697e3cef3e58dc970",
+    "results/native_embodied_brain_v4/phase7d3/matched_cuts.csv": "4fefbdae76e1a361df95f8f1ae5510cd8b713e4e1cbc5f12fa2b5f9e38c1d8d2",
+    "results/native_embodied_brain_v4/phase7d3/meta/G3D.i8": "3646990412e77720a797de40d7d955b86edb3b3ac517648888971e222858efa8",
+    "results/native_embodied_brain_v4/phase7d3/meta/PROTOCOL.json": "70565a7c1d2299b1f904fe498ff9069a28eceb16a9895b78dab6824489f648c5",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/device.json": "30a99db316f4a8788bf40b0e5aaa52e4b6296c92b9fd8dfbc9d865c8e99913b5",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line00.npz": "2259c2b6fbd31f5afb28c9763ed81a7bfc5573ec74577e227aaf0ff6ccb6b1f5",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line06.npz": "85305970c5d742fbcca6b45e293302d123e9ef35714820a5a9365e145fa2708f",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line07.npz": "7a71b53b28b16e0da1cb7b69b943bf4840f81b5aad5f0a689dc10eb07b409bf8",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line08.npz": "d4de804455608f1cf22eaabf7187bce7d8776452432ac01c7849864f6d104b60",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line09.npz": "950aad976be351d55b485dfb08520ea721e024a0df5d8809c65451f16156c5f2",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line10.npz": "822859eecf5c1bb40c31209ac28c56cf3bd6e3981fe38931bb2a6b31ac4c1ba2",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/line11.npz": "48116a59eaa4f9b51ce178da898b2ab8bfa63defb38ed182a8fad7bee9423c4a",
+    "results/native_embodied_brain_v4/phase7d3/meta/cloud/probe.npy": "24d5daa9fe9b84b62439ff873d5fde1194f3a135088d4b09277bcb1f2127995b",
+    "results/native_embodied_brain_v4/phase7d3/meta/evolution.json": "eadf1a8024349a5b0fc7982a7e7a272067f54c850801f5ef2e8f34401ea84ec5",
+    "results/native_embodied_brain_v4/phase7d3/meta/final/device.json": "8be8c5ec018059c7724860558988eb08ae430db3f8ce49dc639624c36b5bdf87",
+    "results/native_embodied_brain_v4/phase7d3/meta/final/probe.npy": "ad219f9bc454d1deba5f7621b1e503eab06c7aa8c0cd7e8456981619bb97c3f5",
+    "results/native_embodied_brain_v4/phase7d3/meta/final/tournament.npz": "9e18be044f8ddc3195b6f29db6515548bd5692ebb11b3962a913f40ad1d3ea2d",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/exposures.json": "3b028a086086f116fb7d1e272ac7bcb32de4a1729f9c8f2f52dd306b0b65a268",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/genome.py": "4ce71a823dd89ee56a215b62d728e8b28feda99fd30aa10fab7d908b131c9a7f",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/inputs.sha256": "88993a84e04547dfa8e6f60472d19553f48db9db5b37b0c492a53e7bb2a45443",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/meta_worker.py": "091955309072561553c9c958053f1e76767aac6175471318774f27f6bc6bac78",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/operators.py": "9e9aa186c5e95ff380de008d3aa94e0b69bc4394fcd9fe7dbc42b476ebd858c6",
+    "results/native_embodied_brain_v4/phase7d3/meta/inputs/policy_and_dynamics.pt": "590d5f629f75b38c3feab89651a5011c3aaca5fa83bc3ca273d5581d17aeb2a5",
+    "results/native_embodied_brain_v4/phase7d3/meta/local.log": "b4f91f273bb33e62c8473328a870c288c578c82917090c1e04f36ae4461161d1",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/device.json": "c0047860ccd5a75d61a533b4ffee91cdc99dcfc50ca2be4ce5a848f299da90b3",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line00.npz": "03636f73fb76df05a636c34cea0993b179572f872d1117b8d35ebc07ae91659a",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line01.npz": "8e08522b6652aceb0f1b06e1060dff5b3b8ab075fe8aaa7d452561c11ebf0002",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line02.npz": "350dac5c96d5c3d1492a4843e6242b1cb15a021ef6e506f658d21db95c1141ed",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line03.npz": "0aef9e9a414fe929b67bcead4e4d0dcc7a6fdfb2cb9a47ac888540633f7af6e4",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line04.npz": "2cad667475fd2a01b1813f4d07bcd4ef919406f28b988119ba52a8b88281b95c",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line05.npz": "a10fe39f0c03130a5803df9d6dc07f8b93090e31441aa5cba80f279aa1a72ac9",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/line06.npz": "52aaa6311fee7df8b6c172e46c770c5451f5f13926feda1e826d43598c29a9d7",
+    "results/native_embodied_brain_v4/phase7d3/meta/local/probe.npy": "ad219f9bc454d1deba5f7621b1e503eab06c7aa8c0cd7e8456981619bb97c3f5",
+    "results/native_embodied_brain_v4/phase7d3/meta/loci.csv": "6ae1a5ff7b03f7e4ea3fdfc542094855a0da5b4cf4a141c8fb06a6f495554afc",
+    "results/native_embodied_brain_v4/phase7d3/meta/remote.log": "1c6f522b594db4d87fc01912e824242299be82acb43630c8e4bde644e28c653a",
+    "results/native_embodied_brain_v4/phase7d3/meta/remote_name.txt": "49ea5497f69cb0a087a0a10fc862fb56a0598eb9d4b20c531ca38b9d730134bd",
+    "results/native_embodied_brain_v4/phase7d3/meta/upload.log": "a631f9d685b1f5198b6750070312ae1bf6b66d659137ca69be6fbf494b9c7dfc",
+    "results/native_embodied_brain_v4/phase7d3/meta_alleles.csv": "07b2160d63c9b1ccee852439b9532f46344e95a9cdf647b85712bae627b8366b",
+    "results/native_embodied_brain_v4/phase7d3/meta_by_generation.csv": "0c76881276ce2972c572fea02f4cd9f95db2f7f93f83d8b138400ea1e3759063",
+    "results/native_embodied_brain_v4/phase7d3/meta_validation.json": "e2c18e0aaf1a9658e3a001807da0c86088fa8dc8c7afc837a9fde32b955f8531",
+    "results/native_embodied_brain_v4/phase7d3/no_forgetting.csv": "215ece5781004ebcd6eab15014e71b9f00820006d75467d857fdbad6dd7a0421",
+    "results/native_embodied_brain_v4/phase7d3/online_ast.json": "728d5f33c8daa2c2c266e5464a175cd33534ebf9de8c0439625206cf567fb48c",
+    "results/native_embodied_brain_v4/phase7d3/p4b.csv": "009a3fdf9c15e9556a1105d9950993b883f280b9168adf4a0aeb7c874bb3ad24",
+    "results/native_embodied_brain_v4/phase7d3/paired_worlds.csv": "43ac2fe73d16c90553be841f7e3a95c6698de843bcf88667817de299a7475f7e",
+    "results/native_embodied_brain_v4/phase7d3/phase_comparisons.csv": "e69fd4e6cb669337ec69cbd0f671c797252474c88252ecd2220c2fca9f07c0b3",
+    "results/native_embodied_brain_v4/phase7d3/pins_audit.json": "dfb90f6d39b8f98573bface653a95b954c55f02a4269d48af2c679c127d2608f",
+    "results/native_embodied_brain_v4/phase7d3/planner_pairs.csv": "a4da40989dc7d9fbbbf47990b0a0802dcc12c0208be822bc0ea3d6d4706bc3c0",
+    "results/native_embodied_brain_v4/phase7d3/readout_audit.json": "5758255028ae278cc38bc21fb2777077e34ac33a82d2a4967de7e6e553bc78b0",
+    "results/native_embodied_brain_v4/phase7d3/replay_audit.json": "01889bccf2d403bd2408c01ce5021579a471cd8d8ad393812bd5914a38c618a5",
+    "results/native_embodied_brain_v4/phase7d3/risk_calibration.json": "dc2fa28774c750397b421e2ec491a27e548fc565d7230e2844e695d4ee91c2a1",
+    "results/native_embodied_brain_v4/phase7d3/risk_pairs.csv": "c4b5c43ebef878f7f95a2f39f6e628c81bfcf66e74fa2358ff76f73ff5534a4e",
+    "results/native_embodied_brain_v4/phase7d3/stage2_training.csv": "ff954e55c4a6aa1d3165bd3dbe452ce05e15a8f66529375a08696c3a42293180",
+    "results/native_embodied_brain_v4/phase7d3/timing_error.csv": "d69eb03b0cd29360c8a2449bdf950d9489f0b9926e0fedfe863fcf6ff15caa4d",
+    "results/native_embodied_brain_v4/phase7d3/timing_error.json": "3129a1ed4c29b96af5f0bf8e18b09b925226ca169a0e865818762f1cfb8d22ec",
+    "results/native_embodied_brain_v4/phase7d3/tissue.json": "e98555edcb3d41eb1773c8e9412f16653ec584939182b87b6dd0bdc4a1134085",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/first_sleep.pt": "32a7f41a21af299716bb742bbf82885e022448b642e66a796a336906cf6b737f",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/learner.pt": "5a9ed11c925fbc82486ca706138baf09e9b7783037d7f3e5eceb4870319bed7d",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/ledger.json": "1404e65d3567bf3b5c2f6707c40db9c7c64f8d5f69c21757230a98dbd778926d",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/refine.json": "4c32fca2abffe896e3ffe0dcbf5d7a5c4a56cf697909f9e81c7f646adcbd7e45",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/refine.npz": "08e0407fbd34139120433a0358a8b0e24ab819d0792306b73ca8a6770a98758a",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/NativeBrain_V4_7D3_Full/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/Static_ActionChunk_VLA_Baseline/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/Static_ActionChunk_VLA_Baseline/learner.pt": "e86760923316bbc959ece2b3efb935818abdc2a8305136a4d419e9641e778da7",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/Static_ActionChunk_VLA_Baseline/ledger.json": "2f80f2b928638ece4f0468bd4854f093a3c517f568dd67a3dc70c7208297f97d",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/Static_ActionChunk_VLA_Baseline/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/Static_ActionChunk_VLA_Baseline/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/first_sleep.pt": "8497c44e0f8e4da2c4abc55a906d3157df2a963a9807e78009e40686f2a7dbf2",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/learner.pt": "549ac6ca084a9135ce154ecb2dbf5f1a3b3529857d9ad2b5c4d4cf73b5d74b3e",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/ledger.json": "adae3b4d864eb5352a5f7483d39ff38a79b239cf3b7b4bcd1334c77cde83d605",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/refine.json": "b6e3ef8cfd997fcf273ee9248d4d23ee09c58b670b6de517e0ce68a1d1bc65b8",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/refine.npz": "6b9a3439bedeac911a38555280c6da6f060b8869d92effe8640432a1e1146d16",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Flat_NoSlowCortex_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/calibration.pt": "ff66b6cdadde3dba427d1fc941246959ac9c03d6cb68aec56a14b90d785685ea",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/first_sleep.pt": "c0e5c78469375a431f4f09885cf2627d0850952d9054e3b4cf2b2ef3143dd1e8",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/infant.npz": "414092eebb0f5c1b41784b053a47804ca0bd88f9527c88b928230e7deeb66d0b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/learner.pt": "b43f84dd8e1b5ef036936439cef116432c242f705b2cfdce3ac565f83c20ba06",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/ledger.json": "445c8470ba4f726ab18208df4ce056995178ce72536460f7cb87ed556264af55",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/multi.npz": "a2eae7dc0032fa7de32ff6f8fcd62f89759b90fb011d4cc00c04a98647260f9c",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/refine.json": "79608a265b21362bb0af882d73da9fff2c9fa48f3705766fd0173b20e1c44f20",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/refine.npz": "5b0f240e4403347aaffa1154744dc7acf9bf05dd563bd25a6ff07eb8d4aba88e",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/V4_Unconstrained_NoInnate_Abl/relay.npz": "745503b7638d03ff72aa64838636d579aebb964df411e8c7d989effe21d64b51",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/00/seal.json": "17b09c27ea4b5ae63d52bf3703f7c8027884a54c59dce3986c97411369f7061e",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/00/sensory.npz": "c4e8de851a05edad49bb46d2567b32be643509cc2dea4a9f5014a57520ea86df",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/01/seal.json": "946f9ab35aa98f2bb7d6cc70f9fff3ab3fbfab77ea1149bacd14065edc93599b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/01/sensory.npz": "865e7e3d239892af6f21368391bf1f350a28f3deafd5f41bc4edff380e588cb0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/02/seal.json": "bfff8848e97a9be9240b6219ee55a3cbb9e5863f9ef1227d7bd50439a55482e6",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/02/sensory.npz": "43b10924628fac4b9a6f117ee54ed644a9547db67c917bf4fec66dd4dad5cbdb",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/03/seal.json": "0dc58012994d89b020d46037af7f2c55641abfba7543e74f03a14ee7711cd797",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/03/sensory.npz": "0db8d56279d01917e20ee58176e2483af487427af09efa80fafa8fc1d2b22a3a",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/04/seal.json": "ddcfda749a4127aea8fab6b0ab94b415998d2042656e35ac35ff0bc703cfe6be",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/04/sensory.npz": "e1af4818d16390e283761bd439d7a81130a290b4fc0e89c26eb031ef77d3f9ee",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/05/seal.json": "d6bb5ca5ad4b1185cce7fd5d23416110d02a74a73ef462baa74c2a60efa4f8b7",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/05/sensory.npz": "4f912cfa3a9b339ebc45e7d6ab0aac80a13c40527e75776a9093c8b342183853",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/06/seal.json": "b5f63150d7c73147b42f9f9468984856f65a3d2ea68d9dab894a63c83175e88a",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/06/sensory.npz": "08f1160b89f8c4b366faf518977be16e3aac4f2c0268521b7067898d6e943768",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/07/seal.json": "09d55a5ad554878fe34b941d04af9f43081706742a3bd1b6df6b885e6bc5a2a4",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/07/sensory.npz": "5dc3caa1da6d8d4483025c80b3085f2af6fb2809d78e3d73ba0ab885eee161d1",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/08/seal.json": "b4092967fcfde0ffd2a3bd03e4696bf6e9dc1f7578e3eeba802414e8fbd4074c",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/08/sensory.npz": "cc0e652f282caa02c4e544dd70ece72ed65c9f68dc8237881c2ad147a950d70f",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/09/seal.json": "9071fce11905f5b16050ded4d8ccc530ee861e3ea79c60a9b0bf820a92f532de",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/09/sensory.npz": "20e8af8a3b4d6930e90ebce72e895558749bc6713bc73b50e94288f8c5f8df21",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/10/seal.json": "2491826b45b24414b796384d6b44bb3c2589aaf4cb0ab463e5c582664428bfa8",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/10/sensory.npz": "0b53fb4ba83c9d426a00924a37d267b17ea6a739af7422979f9ec54e24a144b1",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/11/seal.json": "858c487c60807bc670193719193e657a0ea5b1100dd1a0e0ca635d4b4132a9e4",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/11/sensory.npz": "5e851ae75e3bc958f1469bfe6a9c997fa770d2fa67afab3027fe5b759b1a3288",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/12/seal.json": "e751785edd818e89316cf56c60e59fa84a776a18ea11755a23d073646d8b0d4e",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/12/sensory.npz": "93ca52ed316f94923de622a44c548a53c96876daced28c50d2276592cf526adb",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/13/seal.json": "f361e704f93d45d0f5a508976697e9972aad7750d6177f06e6a0b4ef798d2eb2",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/13/sensory.npz": "ca351eaeadb6269ebb364a6ec94941322b8c8378f3c1683fbe479d31bc670dc0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/14/seal.json": "f75215e42598b7f2e61606bb93ad582dde154db113f4aa54e53568f0a597795a",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/14/sensory.npz": "bfb9ea726a4c89528cb02127bbb1b08e667e8171fb1d425a9ab883f5a186eb47",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/15/seal.json": "2ca4ea58d67d38fd4a708ca416eab00af6331c6bacccf836479abd6e1bdefc60",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/15/sensory.npz": "b6e0cd848b6314a8d04598ec3d6e87a20d33855b5d3f20eb147fc5c993fb95dd",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/16/seal.json": "ce53c31e11bd9f1c4c880be35e64c85a33b24122a2b7c25aa51ecd72ef55d432",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/16/sensory.npz": "5040be0ce3130e06e7df8e55bdb200188ba8da9534ddeb9ae9852c79daa5687b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/17/seal.json": "9725e2d409437e31d771b39614f19a610a5636a89c2082551eb66105bf7ea5e5",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/17/sensory.npz": "1da54f8d9fa6c77cbb6791c27bc257403971fbf3d497b4afddc92623ffb1d216",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/18/seal.json": "a30c6d767519dad9e2837c193cf2b4a6474b0703f15eba516ae02b4bf91eec4f",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/18/sensory.npz": "c1c6400e1a05b5888bec1884a37feac63889ebb71a89e1573c5be68e8bd408ba",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/19/seal.json": "07709f2ee843e7f70cc7931f7657efa46376186f1c4193064c19d6408307f433",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/19/sensory.npz": "99c4ad9b565355042557158c1b6e699d0e1a6a72e292693263be49f4f27b7ce7",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/20/seal.json": "c86ac7c2f086635c316b0e4bb72012401babcb465c40d38f9fa9f2d498710200",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/20/sensory.npz": "2d6aa54c12ae5a6c4e684a2e031837a1de3bdffb9cfedbbf2e3bf98d24d0d354",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/21/seal.json": "d3d96f23b885af467327d8f9a01fa6b61bf54683b809e56bdd673980e8135379",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/21/sensory.npz": "45bf39752a74da47f887cfa09c1e36e1c4746c77d4e62aae8e7980103cec76e5",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/22/seal.json": "6d4a33c224d2e6c30b663bab9261659dd4ecb1a39cc2a25d5c3fade54e26fb20",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/22/sensory.npz": "2024e1dbb67286d09b53280bdb53d31c195456971aa20800af705749a6eec3bc",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/23/seal.json": "4a99f6029af486728ddf327fa4ca4cb04bf0313f35192f689cbc0a98d56314dc",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/23/sensory.npz": "8031cd4eaeed30c706e75c90d6b1110d493f932e6e63937c8d724cc78ab83cb4",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/24/seal.json": "cfa32c3c2ff1b6eccbaff4ec4c49395e85f56963ed7f3c9e5ab8d3142c3a9010",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/24/sensory.npz": "d7ac5b01328e21573a13214dcc79a9d8a7fd6ddcf20852b80edd4c3d9ddc7ae2",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/25/seal.json": "8b99ea16758b746b127cad427a25bb171f434ccb5fcdb7a66acab888184427b0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/25/sensory.npz": "5f71d5fe99217b84a8dff7d26889a59684afd0245b4c7a70bbbe62222482f4da",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/26/seal.json": "ed18f5a226cadb02c3736254f3a43681e7c16e6911a311d7cbcfd6f33f667525",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/26/sensory.npz": "824117febc666606fb2c61465a5ea0c63973f056e465aba7b4b3b667865fc49a",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/27/seal.json": "c39dc7a189edde457c53d721cb4462389fde3d98d60741725e8931b540bd7a36",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/27/sensory.npz": "d34efd31f1e9afcd6f040bf721a28c550f9dfc3e26d671a134f0f6fbbabab748",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/28/seal.json": "bea869f3e8009d5020793deccf0c812b4394b722309c708ff89414b07179c3dd",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/28/sensory.npz": "d79893d5427428800001eb9d1ab7410013fb4603e337c0fc1723e82c08ecd2a3",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/29/seal.json": "71ae8cbaf25eb2889987e5da5aefa51afb26591db27a9f4362e909bdd12b5e76",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/29/sensory.npz": "f24fbb7bd0cdd086ea3b284863127dc20e34faa449ef922b9e48b4237215c2c8",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/30/seal.json": "6e4218e30e5f58ba6db71c04b0a3189f58ba8d2020792fe2a4f3e92ef0bde01f",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/30/sensory.npz": "75842d65ac43cd3296b11a7bdb10747e2c93dd7fc16dcae9efbf3c3bbc4d57fd",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/31/seal.json": "5be59c112305099b6865f2a566c2af4c4b031b8c0414374c98f825980ae263d0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/31/sensory.npz": "3492072961f5488f94aa86818e48f6d1893cdef329bad4671686701f2a062b67",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/32/seal.json": "074c1006e6069d40ef982caa79deb473d43d82c28f10d2d47e447c406198f2df",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/32/sensory.npz": "7796cd48021632439c8c95effcad7a2c4d07a89ca0fbb567f758dfa42b98f106",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/33/seal.json": "ff976aadb2b797046e7b6ff0c8690aa0f362be1f91b95f3b2c620e6015f2e929",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/33/sensory.npz": "7bab2080cafad3dbb641ae4878c94372d51122b0275b01fa18300f66573df524",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/34/seal.json": "d66caf52b2d5537b2e0484995ad81a770ab4f217a1ededbaf7c6d706f7875e15",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/34/sensory.npz": "ad80dadcf2ee69c3509f8269ea9893795a8af90e402034d0584d1f574a683de0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/35/seal.json": "915ec2a2ed5e045808b568d6ac9c3d88547489b434bd774272ab46340a5846a0",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/35/sensory.npz": "7dcbaa31677f5d395608cd273bca43b3639121eb9ed9655a11d5ae303599202f",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/36/seal.json": "5f044c44a6beb47b9fda731fe07938ea7e2c9f2a6fa179a76214759b4fd655d4",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/36/sensory.npz": "3f1c61d4f66b3a6a42ed5ea29a3ce62c6f1b8e36b3f1d104a0bf9af669fe1484",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/37/seal.json": "a3d7f73e2198b91bca3ba0d3cbabd5e581f6bb1ec3095f2356a8c9fcc190dcff",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/37/sensory.npz": "bd86612490422064ca92f8073428e32033edeb45453ab9b6cfa2fafbc77c15b8",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/38/seal.json": "4fbf479c5d68b34ff47521b78a9d58a7005de55230b398c029dcbbb93565ac94",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/38/sensory.npz": "7f81e0cac4193d0a9b3e05f66c0fce6ced479bf886ae3f711fd65259d7f23308",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/39/seal.json": "f5dc05e56521c170c9b82fb4a1498fc9c3b62db68f4913d1c5188da6f1b10185",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contact/39/sensory.npz": "d5bfe0ec677812d011303094b8c041ecf9629ff9e9e76f3fbfaa3a9408810c46",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/contacts.pt": "39a8a21c5f102a6693e8e0fc95767e05d2ce9c8cbd7219478fc380185834a86b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/ledger.json": "107cfd6be5a0fb335b19b9ff5ca0415d6f39f69ece041f23219cff6490d9ffec",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/probe.npz": "04bb591bbba188ef9cd0c8a4bbcc4df83c1e5a817ed2c33f8453a0b88bd82082",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/vision.pt": "6cbe54d421f10254d02cfbddcdc8df943fcdf12362190206458cd552385fe68b",
+    "results/native_embodied_brain_v4/phase7d3/training_shards/shared/wm.pt": "eccfd7d27f73810fa50508ceb52053e3480cf965aefb3d09efd6cabb7fa665bd",
+    "results/native_embodied_brain_v4/phase7d3/transfer_diagnostics.json": "36834a6949355f51d7ead79cd379582f55b69bd8d879b4117559617cd481bc56",
+    "results/native_embodied_brain_v4/phase7d3/upstream.after.json": "61c02b67faed8ba6735df2a723467736dbdf103b16d1dd835b4cff4778b3ff7c",
+    "results/native_embodied_brain_v4/phase7d3/upstream.before.json": "61c02b67faed8ba6735df2a723467736dbdf103b16d1dd835b4cff4778b3ff7c",
+    "results/native_embodied_brain_v4/phase7d3/v4_7d3_benchmark_results.json": "4bfee1c33b5c9d43d3ee16ff78db8c6ba210f596219ab5811df47c758b74cb7a",
+    "results/native_embodied_brain_v4/phase7d3/v4_7d3_models.pt": "3b15a9015078e49d15381e4d94efb493453e0992c7ec6ddad2cdaf5bdbd22947",
+    "results/native_embodied_brain_v4/phase7d3/v4_7d3_replay.json": "f5fa163609ab87e6eb1d857edc3a102c258cd14597fd4a7f7764640f2ce42103",
+    "results/native_embodied_brain_v4/phase7d3/witness_audit.json": "c4096c3ba6965728a9934db61c6f9e576248801d66c836fb9ef0073f09dab0b1",
+    "results/native_embodied_brain_v4/phase7d3/witness_contacts.json": "d74c204a2dbfec5fdd7e328068156bfda465baf14838160ebbf41466a43704d3",
+    "results/native_embodied_brain_v4/phase7d3/witness_public.npz": "2ff5b2a87f5263a639ab1d9a96c073ae8c5b188f4199cd778125bdddd07969c8",
+    "results/native_embodied_brain_v4/phase7d3/witness_replay.json": "aaa5e281805f7674aa42d1db09de3bb9a22e2c6c162cfe06931475956cbd892c",
+    "results/native_embodied_brain_v4/phase7d3/witness_substeps.npz": "3b6ae2bc8775a8a012f632e26d4359e36d65a1135c96cd9547aab89f34934c7d"
+  },
+  "release": "17362d3b31f924764276f708e3fd080c0db49e4f",
+  "validated": {
+    "phase7d": 102,
+    "phase7d2": 231,
+    "phase7d3": 298
+  }
+}

@@ -1,0 +1,5 @@
+arm,infant,A,B,resample,C,total,shared_visual,adapter_parameters,adapter_steps
+NativeBrain_V4_7D4_Full,600,576,800,48,1360,3384,160,128,200
+V4_Flat_NoSlowCortex_Abl,600,576,800,48,1360,3384,160,128,200
+V4_Unconstrained_NoInnate_Abl,600,576,800,48,1360,3384,160,128,200
+Static_ActionChunk_VLA_Baseline,600,576,800,48,1360,3384,160,128,200

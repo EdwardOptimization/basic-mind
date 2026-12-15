@@ -1,0 +1,68 @@
+{
+  "protected_groups": [
+    "guard_axis_logits",
+    "plant",
+    "aim.0.weight",
+    "aim.0.bias",
+    "aim.2.weight",
+    "aim.2.bias",
+    "aim.4.weight",
+    "aim.4.bias",
+    "hand.0.weight",
+    "hand.0.bias",
+    "hand.2.weight",
+    "hand.2.bias",
+    "hand.4.weight",
+    "hand.4.bias",
+    "predict.0.weight",
+    "predict.0.bias",
+    "spinal_guard.k_wrist_raw",
+    "spinal_guard.k_tip_raw",
+    "mlp_gate.fc1.weight",
+    "mlp_gate.fc1.bias",
+    "mlp_gate.fc2.weight",
+    "mlp_gate.fc2.bias"
+  ],
+  "counts": {
+    "day1_ungrown": 22,
+    "day1_conserved": 22,
+    "day1_bridge_only": 22,
+    "day1_full_unconstrained": 22,
+    "full": 22,
+    "flat": 22
+  },
+  "cross_version_changes": [
+    "guard_axis_logits",
+    "hand.0.weight",
+    "hand.0.bias",
+    "hand.2.weight",
+    "hand.2.bias",
+    "hand.4.weight",
+    "hand.4.bias",
+    "spinal_guard.k_wrist_raw",
+    "spinal_guard.k_tip_raw"
+  ],
+  "within_stage_missing": 0,
+  "evidence": [
+    {
+      "recipient": "full",
+      "core_tensors_unchanged": 55,
+      "vision_tensors_unchanged": 21,
+      "genomic_state_tensors_changed": 1
+    },
+    {
+      "recipient": "flat",
+      "core_tensors_unchanged": 55,
+      "vision_tensors_unchanged": 21,
+      "genomic_state_tensors_changed": 1
+    },
+    {
+      "recipient": "unconstrained",
+      "core_tensors_unchanged": 55,
+      "vision_tensors_unchanged": 21,
+      "genomic_state_tensors_changed": 1
+    }
+  ],
+  "cross_version_vision_changes": [],
+  "preserved_trajectories": 60
+}

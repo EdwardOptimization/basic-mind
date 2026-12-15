@@ -1,0 +1,63 @@
+{
+  "source": "3a3e8e363198e3a156b55d9bf602a553b60dcfa56d5909d6b1359f55dba9be76",
+  "common_discovery": {
+    "infant": {
+      "anchor_count": 32,
+      "retained": 344,
+      "max_abs": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "multi": {
+      "anchor_count": 32,
+      "retained": 576,
+      "max_abs": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "relay": {
+      "anchor_count": 32,
+      "retained": 604,
+      "max_abs": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "core_tensors": 56,
+  "fixed_contexts": 34,
+  "recomputed_without_six_groups": {
+    "bias_h": 0.0,
+    "wh": 0.0,
+    "wu": 0.0,
+    "offset": 0.0,
+    "read": 0.0,
+    "bias": 0.0,
+    "mu": 0.0,
+    "scale": 0.0,
+    "initial": 0.0,
+    "ctx": 0.0,
+    "response": 0.0,
+    "inverse": 0.0,
+    "hh.mean": 0.0,
+    "hh.std": 0.0,
+    "hh.net.0.weight": 0.0,
+    "hh.net.0.bias": 0.0,
+    "hh.net.2.weight": 0.0,
+    "hh.net.2.bias": 0.0,
+    "hh.net.4.weight": 0.0,
+    "hh.net.4.bias": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "std": 0.0,
+    "pc": 0.0,
+    "risk_law": 0.0
+  },
+  "same_law": true,
+  "scope": "Recreate all C activation, projection, prior and response tensors from the locked sensory model and only row 0 of groups 0..33. Recreate three training tubes from the common retained demonstrations. Not a replay of GPU training or a claim of an independent validation population."
+}

@@ -1,0 +1,44 @@
+{
+  "vision": {
+    "conv1.weight": "87cbddfe0f1021b12734cd6a76fc0ec21b012fb61ac364fc34a439685d669a06",
+    "conv1.bias": "6bf003123fd228f9091a4c0826d6ff8de020eae18ed76a46bf058285adae7c20",
+    "conv2.weight": "3ba044b8f4927854ad6f3f4b2d99f463c49e361e53e5f0c07a6c692c11f3267c",
+    "conv2.bias": "fa0e7e862f2347f2e0f06a963a5cfa9834048efc0fcd452d844ca789abb40b7c",
+    "intent_film.weight": "66ca5bb59b3277eb3bd638e707dc936278dbebdd2ccd3715cfa322c840fe6f23",
+    "intent_film.bias": "e6043b6441defe8917b8cead57004847c6b8b8a3ee7bd2502c86fa306fdbeb43",
+    "proj.weight": "df9317d935e4b8aa4e17f64cab2338e8f4c4c696702b0c16499a16c08458cfcd",
+    "proj.bias": "07244149011f61f74336b95d3fc4d1671e94b18094a404c8661de2d4a1456453"
+  },
+  "recipients": [
+    "full",
+    "flat",
+    "unconstrained",
+    "day1_ungrown",
+    "day1_conserved",
+    "day1_bridge_only",
+    "day1_full_unconstrained",
+    "vla"
+  ],
+  "calibrations": {
+    "full": {
+      "steps": 200,
+      "params": 128,
+      "loss": 0.43787476420402527
+    },
+    "flat": {
+      "steps": 200,
+      "params": 128,
+      "loss": 0.43787476420402527
+    },
+    "unconstrained": {
+      "steps": 200,
+      "params": 128,
+      "loss": 0.43787476420402527
+    },
+    "vla": {
+      "steps": 200,
+      "params": 128,
+      "loss": 0.4548214077949524
+    }
+  }
+}

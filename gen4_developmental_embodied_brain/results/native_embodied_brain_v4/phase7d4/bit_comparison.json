@@ -1,0 +1,352 @@
+{
+  "floating_leaf_policy": "IEEE binary64, excluding only timing and run-specific accounting. Digests include raw sensor and command bytes.",
+  "executions": [
+    {
+      "hash": "2728777e9a6d533dbfa61637707b78067c87d1a677ebf9045be4061428cb92fa",
+      "elapsed": 905.7363464906812,
+      "mode": "train_and_eval",
+      "threads": 16,
+      "timing": {
+        "full_brain_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.8791,
+          "p95_ms": 0.994,
+          "p99_ms": 1.0478
+        },
+        "static_vla_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.0021,
+          "p95_ms": 0.1016,
+          "p99_ms": 0.1175
+        }
+      },
+      "physics": {
+        "blind_vision_pretrain_episodes": 160,
+        "blind_vision_pretrain_steps": 19200,
+        "suite_c_wm_pretrain_episodes": 1360,
+        "suite_c_wm_pretrain_steps": 163200,
+        "arm_train_episodes": {
+          "NativeBrain_V4_7D4_Full": 2024,
+          "V4_Flat_NoSlowCortex_Abl": 2024,
+          "V4_Unconstrained_NoInnate_Abl": 2024,
+          "Static_ActionChunk_VLA_Baseline": 3384
+        },
+        "arm_train_steps": {
+          "NativeBrain_V4_7D4_Full": 242880,
+          "V4_Flat_NoSlowCortex_Abl": 242880,
+          "V4_Unconstrained_NoInnate_Abl": 242880,
+          "Static_ActionChunk_VLA_Baseline": 406080
+        },
+        "policy_exposure_by_arm": {
+          "NativeBrain_V4_7D4_Full": 3384,
+          "V4_Flat_NoSlowCortex_Abl": 3384,
+          "V4_Unconstrained_NoInnate_Abl": 3384,
+          "Static_ActionChunk_VLA_Baseline": 3384
+        },
+        "real_eval_episodes": 2303,
+        "real_eval_steps": 276360,
+        "empty_hand_shadow_episodes": 1400,
+        "empty_hand_shadow_steps": 84000,
+        "shadow_max_external_contact_force_N": 0.0,
+        "uncounted_probe_episodes": 0,
+        "total_real_object_episodes": 13279,
+        "total_all_sim_episodes": 14679
+      },
+      "FLOPs": {
+        "full_brain": {
+          "torch_act_gemm_conv_flops": 624050,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 624050,
+          "numpy_act_dynamic_est_flops": 580,
+          "numpy_feedback_dynamic_est_flops": 2654,
+          "numpy_total_dynamic_est_flops_per_step": 3234,
+          "numpy_act_trace": {
+            "multiply.__call__": 250,
+            "subtract.__call__": 17,
+            "sign.__call__": 16,
+            "absolute.__call__": 8,
+            "add.__call__": 21,
+            "divide.__call__": 4,
+            "clip": 21,
+            "maximum.reduce": 2,
+            "tanh.__call__": 48,
+            "add.reduce": 188,
+            "minimum.__call__": 4,
+            "negative.__call__": 1
+          },
+          "numpy_feedback_trace": {
+            "add.__call__": 366,
+            "multiply.__call__": 967,
+            "subtract.__call__": 342,
+            "maximum.reduce": 6,
+            "clip": 272,
+            "tanh.__call__": 49,
+            "exp.__call__": 4,
+            "add.reduce": 502,
+            "divide.__call__": 33,
+            "sign.__call__": 17,
+            "absolute.__call__": 27,
+            "maximum.__call__": 3,
+            "square.__call__": 60,
+            "power.__call__": 6
+          },
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        },
+        "static_vla_chunk_query": {
+          "torch_act_gemm_conv_flops": 459200,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 459200,
+          "numpy_act_dynamic_est_flops": 4,
+          "numpy_feedback_dynamic_est_flops": 0,
+          "numpy_total_dynamic_est_flops_per_step": 4,
+          "numpy_act_trace": {
+            "clip": 4
+          },
+          "numpy_feedback_trace": {},
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        }
+      },
+      "real_substeps": 829080,
+      "shadow_substeps": 252000
+    },
+    {
+      "hash": "7c6586cc65e4edbb20534a7191dab116e76ab4330d4d0756cd2c540251610f63",
+      "elapsed": 915.3542273142375,
+      "mode": "replay_from_checkpoint",
+      "threads": 16,
+      "timing": {
+        "full_brain_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.8534,
+          "p95_ms": 0.9641,
+          "p99_ms": 1.0092
+        },
+        "static_vla_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.0021,
+          "p95_ms": 0.0989,
+          "p99_ms": 0.1633
+        }
+      },
+      "physics": {
+        "blind_vision_pretrain_episodes": 0,
+        "blind_vision_pretrain_steps": 0,
+        "suite_c_wm_pretrain_episodes": 0,
+        "suite_c_wm_pretrain_steps": 0,
+        "arm_train_episodes": {},
+        "arm_train_steps": {},
+        "policy_exposure_by_arm": {},
+        "real_eval_episodes": 2303,
+        "real_eval_steps": 276360,
+        "empty_hand_shadow_episodes": 1400,
+        "empty_hand_shadow_steps": 84000,
+        "shadow_max_external_contact_force_N": 0.0,
+        "uncounted_probe_episodes": 0,
+        "total_real_object_episodes": 2303,
+        "total_all_sim_episodes": 3703
+      },
+      "FLOPs": {
+        "full_brain": {
+          "torch_act_gemm_conv_flops": 624050,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 624050,
+          "numpy_act_dynamic_est_flops": 580,
+          "numpy_feedback_dynamic_est_flops": 2654,
+          "numpy_total_dynamic_est_flops_per_step": 3234,
+          "numpy_act_trace": {
+            "multiply.__call__": 250,
+            "subtract.__call__": 17,
+            "sign.__call__": 16,
+            "absolute.__call__": 8,
+            "add.__call__": 21,
+            "divide.__call__": 4,
+            "clip": 21,
+            "maximum.reduce": 2,
+            "tanh.__call__": 48,
+            "add.reduce": 188,
+            "minimum.__call__": 4,
+            "negative.__call__": 1
+          },
+          "numpy_feedback_trace": {
+            "add.__call__": 366,
+            "multiply.__call__": 967,
+            "subtract.__call__": 342,
+            "maximum.reduce": 6,
+            "clip": 272,
+            "tanh.__call__": 49,
+            "exp.__call__": 4,
+            "add.reduce": 502,
+            "divide.__call__": 33,
+            "sign.__call__": 17,
+            "absolute.__call__": 27,
+            "maximum.__call__": 3,
+            "square.__call__": 60,
+            "power.__call__": 6
+          },
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        },
+        "static_vla_chunk_query": {
+          "torch_act_gemm_conv_flops": 459200,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 459200,
+          "numpy_act_dynamic_est_flops": 4,
+          "numpy_feedback_dynamic_est_flops": 0,
+          "numpy_total_dynamic_est_flops_per_step": 4,
+          "numpy_act_trace": {
+            "clip": 4
+          },
+          "numpy_feedback_trace": {},
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        }
+      },
+      "real_substeps": 829080,
+      "shadow_substeps": 252000
+    },
+    {
+      "hash": "8a6a98a0a8415f64f5aa368fb7c91da60e34ad0c919720ab7562e7088e399f12",
+      "elapsed": 909.6015980998054,
+      "mode": "replay_from_checkpoint",
+      "threads": 16,
+      "timing": {
+        "full_brain_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.8688,
+          "p95_ms": 0.9697,
+          "p99_ms": 1.0204
+        },
+        "static_vla_1thread": {
+          "threads": 1,
+          "n_warmup": 30,
+          "n_steps": 200,
+          "p50_ms": 0.0021,
+          "p95_ms": 0.0973,
+          "p99_ms": 0.1497
+        }
+      },
+      "physics": {
+        "blind_vision_pretrain_episodes": 0,
+        "blind_vision_pretrain_steps": 0,
+        "suite_c_wm_pretrain_episodes": 0,
+        "suite_c_wm_pretrain_steps": 0,
+        "arm_train_episodes": {},
+        "arm_train_steps": {},
+        "policy_exposure_by_arm": {},
+        "real_eval_episodes": 2303,
+        "real_eval_steps": 276360,
+        "empty_hand_shadow_episodes": 1400,
+        "empty_hand_shadow_steps": 84000,
+        "shadow_max_external_contact_force_N": 0.0,
+        "uncounted_probe_episodes": 0,
+        "total_real_object_episodes": 2303,
+        "total_all_sim_episodes": 3703
+      },
+      "FLOPs": {
+        "full_brain": {
+          "torch_act_gemm_conv_flops": 624050,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 624050,
+          "numpy_act_dynamic_est_flops": 580,
+          "numpy_feedback_dynamic_est_flops": 2654,
+          "numpy_total_dynamic_est_flops_per_step": 3234,
+          "numpy_act_trace": {
+            "multiply.__call__": 250,
+            "subtract.__call__": 17,
+            "sign.__call__": 16,
+            "absolute.__call__": 8,
+            "add.__call__": 21,
+            "divide.__call__": 4,
+            "clip": 21,
+            "maximum.reduce": 2,
+            "tanh.__call__": 48,
+            "add.reduce": 188,
+            "minimum.__call__": 4,
+            "negative.__call__": 1
+          },
+          "numpy_feedback_trace": {
+            "add.__call__": 366,
+            "multiply.__call__": 967,
+            "subtract.__call__": 342,
+            "maximum.reduce": 6,
+            "clip": 272,
+            "tanh.__call__": 49,
+            "exp.__call__": 4,
+            "add.reduce": 502,
+            "divide.__call__": 33,
+            "sign.__call__": 17,
+            "absolute.__call__": 27,
+            "maximum.__call__": 3,
+            "square.__call__": 60,
+            "power.__call__": 6
+          },
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        },
+        "static_vla_chunk_query": {
+          "torch_act_gemm_conv_flops": 459200,
+          "torch_feedback_gemm_conv_flops": 0,
+          "torch_total_gemm_conv_flops_per_step": 459200,
+          "numpy_act_dynamic_est_flops": 4,
+          "numpy_feedback_dynamic_est_flops": 0,
+          "numpy_total_dynamic_est_flops_per_step": 4,
+          "numpy_act_trace": {
+            "clip": 4
+          },
+          "numpy_feedback_trace": {},
+          "accounting_note": "Torch FlopCounterMode covers registered GEMM/conv operations. NumPy counts actual ufunc outputs, n-1 for a reduction, one per clip, sign or elementary function. Unregistered Torch elementwise work and memory traffic are excluded."
+        }
+      },
+      "real_substeps": 829080,
+      "shadow_substeps": 252000
+    }
+  ],
+  "comparison": {
+    "primary": 1347,
+    "extra": 956,
+    "shadow": 1400,
+    "matched_attempt1": 40,
+    "float64_leaves": 121718,
+    "float_disagreements": 0,
+    "threads": 16,
+    "differences": 0,
+    "identical_fields": [
+      "checkpoint_sha256",
+      "compute_flops_split",
+      "day1_single_factor_same_recipient_audit",
+      "global_sim_ledger",
+      "mechanism_controls",
+      "overall_scoreboard",
+      "p4b_dual_sensory_freeze",
+      "phase",
+      "planning_telemetry",
+      "primary_eval_ledger",
+      "raw_transcripts",
+      "seeds",
+      "substeps",
+      "suite_a_intent_pick",
+      "suite_b_hidden_latch_drawer",
+      "suite_c_matched_common_persistence",
+      "suite_c_pessimistic_dream",
+      "telemetry",
+      "threads",
+      "train_stats",
+      "versions"
+    ],
+    "separately_measured": [
+      "elapsed_sec",
+      "latency_ms",
+      "mode",
+      "physical_this_run"
+    ],
+    "digests_compared": 3703,
+    "model_sha256": "432e375db6ab3ffbd9d7a723df13ed2eecf98f8dd7759ce97a3961313dfc0431"
+  }
+}

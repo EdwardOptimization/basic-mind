@@ -1,0 +1,2145 @@
+{
+  "scope": "Apply the same online 7D-4 observer, loaded with the frozen mixed actuator bank, to both versions of the original histories. Commands and trajectories fixed. The pressure readout here uses that online observer rather than the independent C model. Time zero is the transition over the first threshold crossing (otherwise the peak), observed only after the action. Lag -1 ends immediately before that action. All aligned measurements use outcome-dependent timing, not a deployed online detector. Null AUC means there are no observations of at least one class. No simulator calls.",
+  "results": {
+    "7D-4/B": {
+      "n": 30,
+      "over": 2,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 2,
+            "negative": 27,
+            "pairs": 54,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.48148148148148145
+          },
+          "lag-2_J": {
+            "positive": 2,
+            "negative": 27,
+            "pairs": 54,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.5185185185185185
+          },
+          "lag-2_speed_loss": {
+            "positive": 2,
+            "negative": 27,
+            "pairs": 54,
+            "above": 51,
+            "ties": 0,
+            "auc": 0.9444444444444444
+          },
+          "lag-2_compression": {
+            "positive": 2,
+            "negative": 27,
+            "pairs": 54,
+            "above": 19,
+            "ties": 0,
+            "auc": 0.35185185185185186
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.4642857142857143
+          },
+          "lag-1_J": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 30,
+            "ties": 0,
+            "auc": 0.5357142857142857
+          },
+          "lag-1_speed_loss": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 54,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "lag-1_compression": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.4642857142857143
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.42857142857142855
+          },
+          "lag+0_J": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 38,
+            "ties": 0,
+            "auc": 0.6785714285714286
+          },
+          "lag+0_speed_loss": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 54,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "lag+0_compression": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.42857142857142855
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 34,
+            "ties": 0,
+            "auc": 0.6071428571428571
+          },
+          "lag+1_J": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 38,
+            "ties": 0,
+            "auc": 0.6785714285714286
+          },
+          "lag+1_speed_loss": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 54,
+            "ties": 0,
+            "auc": 0.9642857142857143
+          },
+          "lag+1_compression": {
+            "positive": 2,
+            "negative": 28,
+            "pairs": 56,
+            "above": 30,
+            "ties": 0,
+            "auc": 0.5357142857142857
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 18,
+          "ties": 0,
+          "auc": 0.32142857142857145
+        },
+        "skin_peak": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 2,
+          "ties": 0,
+          "auc": 0.03571428571428571
+        },
+        "speed_loss_peak": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 20,
+          "ties": 0,
+          "auc": 0.35714285714285715
+        },
+        "tonic_peak": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 4,
+          "ties": 0,
+          "auc": 0.07142857142857142
+        },
+        "online_h": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 15,
+          "ties": 0,
+          "auc": 0.26785714285714285
+        },
+        "impact_h": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 53,
+          "ties": 0,
+          "auc": 0.9464285714285714
+        },
+        "pressure_h": {
+          "positive": 2,
+          "negative": 28,
+          "pairs": 56,
+          "above": 6,
+          "ties": 0,
+          "auc": 0.10714285714285714
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 565,
+        "ticks": 3570,
+        "pulse_ticks": 1931
+      },
+      "among_observed_overload": {
+        "n": 2,
+        "first_substep": 0,
+        "residual_sign_change": 0,
+        "protected": 1,
+        "active_already": 2,
+        "active_next": 2
+      }
+    },
+    "7D-4/drawer_c_att1": {
+      "n": 20,
+      "over": 10,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.28
+          },
+          "lag-2_J": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 52,
+            "ties": 0,
+            "auc": 0.52
+          },
+          "lag-2_speed_loss": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 48,
+            "ties": 24,
+            "auc": 0.6
+          },
+          "lag-2_compression": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 36,
+            "ties": 0,
+            "auc": 0.36
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 30,
+            "ties": 0,
+            "auc": 0.3
+          },
+          "lag-1_J": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 38,
+            "ties": 4,
+            "auc": 0.4
+          },
+          "lag-1_speed_loss": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 18,
+            "ties": 56,
+            "auc": 0.46
+          },
+          "lag-1_compression": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 31,
+            "ties": 0,
+            "auc": 0.31
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 31,
+            "ties": 0,
+            "auc": 0.31
+          },
+          "lag+0_J": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 64,
+            "ties": 0,
+            "auc": 0.64
+          },
+          "lag+0_speed_loss": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 41,
+            "ties": 0,
+            "auc": 0.41
+          },
+          "lag+0_compression": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.28
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 25,
+            "ties": 0,
+            "auc": 0.25
+          },
+          "lag+1_J": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.27
+          },
+          "lag+1_speed_loss": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 72,
+            "ties": 0,
+            "auc": 0.72
+          },
+          "lag+1_compression": {
+            "positive": 10,
+            "negative": 10,
+            "pairs": 100,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.27
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 57,
+          "ties": 0,
+          "auc": 0.57
+        },
+        "skin_peak": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 38,
+          "ties": 0,
+          "auc": 0.38
+        },
+        "speed_loss_peak": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.34
+        },
+        "tonic_peak": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 31,
+          "ties": 0,
+          "auc": 0.31
+        },
+        "online_h": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 78,
+          "ties": 0,
+          "auc": 0.78
+        },
+        "impact_h": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 80,
+          "ties": 0,
+          "auc": 0.8
+        },
+        "pressure_h": {
+          "positive": 10,
+          "negative": 10,
+          "pairs": 100,
+          "above": 34,
+          "ties": 0,
+          "auc": 0.34
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 1026,
+        "ticks": 2380,
+        "pulse_ticks": 2374
+      },
+      "among_observed_overload": {
+        "n": 10,
+        "first_substep": 3,
+        "residual_sign_change": 8,
+        "protected": 10,
+        "active_already": 10,
+        "active_next": 10
+      }
+    },
+    "7D-4/peg_c_att1": {
+      "n": 20,
+      "over": 1,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 19,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "lag-2_J": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 18,
+            "ties": 0,
+            "auc": 0.9473684210526315
+          },
+          "lag-2_speed_loss": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 18,
+            "ties": 0,
+            "auc": 0.9473684210526315
+          },
+          "lag-2_compression": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 1,
+            "ties": 0,
+            "auc": 0.05263157894736842
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 9,
+            "ties": 0,
+            "auc": 0.47368421052631576
+          },
+          "lag-1_J": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 19,
+            "ties": 0,
+            "auc": 1.0
+          },
+          "lag-1_speed_loss": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 11,
+            "ties": 0,
+            "auc": 0.5789473684210527
+          },
+          "lag-1_compression": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 4,
+            "ties": 0,
+            "auc": 0.21052631578947367
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 5,
+            "ties": 0,
+            "auc": 0.2631578947368421
+          },
+          "lag+0_J": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 17,
+            "ties": 0,
+            "auc": 0.8947368421052632
+          },
+          "lag+0_speed_loss": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.42105263157894735
+          },
+          "lag+0_compression": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 4,
+            "ties": 0,
+            "auc": 0.21052631578947367
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 16,
+            "ties": 0,
+            "auc": 0.8421052631578947
+          },
+          "lag+1_J": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 3,
+            "ties": 0,
+            "auc": 0.15789473684210525
+          },
+          "lag+1_speed_loss": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 0,
+            "ties": 4,
+            "auc": 0.10526315789473684
+          },
+          "lag+1_compression": {
+            "positive": 1,
+            "negative": 19,
+            "pairs": 19,
+            "above": 7,
+            "ties": 0,
+            "auc": 0.3684210526315789
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 11,
+          "ties": 0,
+          "auc": 0.5789473684210527
+        },
+        "skin_peak": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 8,
+          "ties": 0,
+          "auc": 0.42105263157894735
+        },
+        "speed_loss_peak": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 10,
+          "ties": 0,
+          "auc": 0.5263157894736842
+        },
+        "tonic_peak": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 7,
+          "ties": 0,
+          "auc": 0.3684210526315789
+        },
+        "online_h": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 3,
+          "ties": 0,
+          "auc": 0.15789473684210525
+        },
+        "impact_h": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 9,
+          "ties": 0,
+          "auc": 0.47368421052631576
+        },
+        "pressure_h": {
+          "positive": 1,
+          "negative": 19,
+          "pairs": 19,
+          "above": 8,
+          "ties": 0,
+          "auc": 0.42105263157894735
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 1364,
+        "ticks": 2380,
+        "pulse_ticks": 2148
+      },
+      "among_observed_overload": {
+        "n": 1,
+        "first_substep": 1,
+        "residual_sign_change": 1,
+        "protected": 0,
+        "active_already": 1,
+        "active_next": 1
+      }
+    },
+    "7D-4/drawer_c_att2": {
+      "n": 20,
+      "over": 2,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.7777777777777778
+          },
+          "lag-2_J": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 0,
+            "ties": 2,
+            "auc": 0.027777777777777776
+          },
+          "lag-2_speed_loss": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 17,
+            "ties": 15,
+            "auc": 0.6805555555555556
+          },
+          "lag-2_compression": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.75
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 15,
+            "ties": 0,
+            "auc": 0.4166666666666667
+          },
+          "lag-1_J": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 17,
+            "ties": 3,
+            "auc": 0.5138888888888888
+          },
+          "lag-1_speed_loss": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 18,
+            "ties": 13,
+            "auc": 0.6805555555555556
+          },
+          "lag-1_compression": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.7222222222222222
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.6666666666666666
+          },
+          "lag+0_J": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 26,
+            "ties": 0,
+            "auc": 0.7222222222222222
+          },
+          "lag+0_speed_loss": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 32,
+            "ties": 0,
+            "auc": 0.8888888888888888
+          },
+          "lag+0_compression": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.6388888888888888
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.75
+          },
+          "lag+1_J": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 20,
+            "ties": 0,
+            "auc": 0.5555555555555556
+          },
+          "lag+1_speed_loss": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 7,
+            "ties": 4,
+            "auc": 0.25
+          },
+          "lag+1_compression": {
+            "positive": 2,
+            "negative": 18,
+            "pairs": 36,
+            "above": 21,
+            "ties": 0,
+            "auc": 0.5833333333333334
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 24,
+          "ties": 0,
+          "auc": 0.6666666666666666
+        },
+        "skin_peak": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        },
+        "speed_loss_peak": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 24,
+          "ties": 0,
+          "auc": 0.6666666666666666
+        },
+        "tonic_peak": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        },
+        "online_h": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 32,
+          "ties": 0,
+          "auc": 0.8888888888888888
+        },
+        "impact_h": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 30,
+          "ties": 0,
+          "auc": 0.8333333333333334
+        },
+        "pressure_h": {
+          "positive": 2,
+          "negative": 18,
+          "pairs": 36,
+          "above": 36,
+          "ties": 0,
+          "auc": 1.0
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 697,
+        "ticks": 2380,
+        "pulse_ticks": 2322
+      },
+      "among_observed_overload": {
+        "n": 2,
+        "first_substep": 0,
+        "residual_sign_change": 1,
+        "protected": 2,
+        "active_already": 2,
+        "active_next": 2
+      }
+    },
+    "7D-4/peg_c_att2": {
+      "n": 20,
+      "over": 0,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "skin_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "speed_loss_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "tonic_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "online_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "impact_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "pressure_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 554,
+        "ticks": 2380,
+        "pulse_ticks": 1752
+      },
+      "among_observed_overload": {
+        "n": 0,
+        "first_substep": 0,
+        "residual_sign_change": 0,
+        "protected": 0,
+        "active_already": 0,
+        "active_next": 0
+      }
+    },
+    "7D-3/B": {
+      "n": 30,
+      "over": 1,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 1,
+            "negative": 28,
+            "pairs": 28,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.8214285714285714
+          },
+          "lag-2_J": {
+            "positive": 1,
+            "negative": 28,
+            "pairs": 28,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.8571428571428571
+          },
+          "lag-2_speed_loss": {
+            "positive": 1,
+            "negative": 28,
+            "pairs": 28,
+            "above": 0,
+            "ties": 16,
+            "auc": 0.2857142857142857
+          },
+          "lag-2_compression": {
+            "positive": 1,
+            "negative": 28,
+            "pairs": 28,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.7857142857142857
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.7931034482758621
+          },
+          "lag-1_J": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.7586206896551724
+          },
+          "lag-1_speed_loss": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 18,
+            "ties": 0,
+            "auc": 0.6206896551724138
+          },
+          "lag-1_compression": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.7931034482758621
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.7586206896551724
+          },
+          "lag+0_J": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.7931034482758621
+          },
+          "lag+0_speed_loss": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 0,
+            "ties": 7,
+            "auc": 0.1206896551724138
+          },
+          "lag+0_compression": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.7586206896551724
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.8275862068965517
+          },
+          "lag+1_J": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.9310344827586207
+          },
+          "lag+1_speed_loss": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 19,
+            "ties": 0,
+            "auc": 0.6551724137931034
+          },
+          "lag+1_compression": {
+            "positive": 1,
+            "negative": 29,
+            "pairs": 29,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.7931034482758621
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 19,
+          "ties": 0,
+          "auc": 0.6551724137931034
+        },
+        "skin_peak": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 16,
+          "ties": 0,
+          "auc": 0.5517241379310345
+        },
+        "speed_loss_peak": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 23,
+          "ties": 0,
+          "auc": 0.7931034482758621
+        },
+        "tonic_peak": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 23,
+          "ties": 0,
+          "auc": 0.7931034482758621
+        },
+        "online_h": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 17,
+          "ties": 0,
+          "auc": 0.5862068965517241
+        },
+        "impact_h": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 19,
+          "ties": 0,
+          "auc": 0.6551724137931034
+        },
+        "pressure_h": {
+          "positive": 1,
+          "negative": 29,
+          "pairs": 29,
+          "above": 19,
+          "ties": 0,
+          "auc": 0.6551724137931034
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 456,
+        "ticks": 3570,
+        "pulse_ticks": 1958
+      },
+      "among_observed_overload": {
+        "n": 1,
+        "first_substep": 1,
+        "residual_sign_change": 0,
+        "protected": 1,
+        "active_already": 1,
+        "active_next": 1
+      }
+    },
+    "7D-3/drawer_c_att1": {
+      "n": 20,
+      "over": 6,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.27380952380952384
+          },
+          "lag-2_J": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 56,
+            "ties": 0,
+            "auc": 0.6666666666666666
+          },
+          "lag-2_speed_loss": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 56,
+            "ties": 18,
+            "auc": 0.7738095238095238
+          },
+          "lag-2_compression": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 35,
+            "ties": 0,
+            "auc": 0.4166666666666667
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 39,
+            "ties": 0,
+            "auc": 0.4642857142857143
+          },
+          "lag-1_J": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 10,
+            "ties": 40,
+            "auc": 0.35714285714285715
+          },
+          "lag-1_speed_loss": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 19,
+            "ties": 28,
+            "auc": 0.39285714285714285
+          },
+          "lag-1_compression": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 30,
+            "ties": 0,
+            "auc": 0.35714285714285715
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.2619047619047619
+          },
+          "lag+0_J": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 56,
+            "ties": 0,
+            "auc": 0.6666666666666666
+          },
+          "lag+0_speed_loss": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 46,
+            "ties": 0,
+            "auc": 0.5476190476190477
+          },
+          "lag+0_compression": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 23,
+            "ties": 0,
+            "auc": 0.27380952380952384
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 36,
+            "ties": 0,
+            "auc": 0.42857142857142855
+          },
+          "lag+1_J": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 34,
+            "ties": 0,
+            "auc": 0.40476190476190477
+          },
+          "lag+1_speed_loss": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 49,
+            "ties": 6,
+            "auc": 0.6190476190476191
+          },
+          "lag+1_compression": {
+            "positive": 6,
+            "negative": 14,
+            "pairs": 84,
+            "above": 28,
+            "ties": 0,
+            "auc": 0.3333333333333333
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 51,
+          "ties": 0,
+          "auc": 0.6071428571428571
+        },
+        "skin_peak": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 21,
+          "ties": 0,
+          "auc": 0.25
+        },
+        "speed_loss_peak": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 46,
+          "ties": 0,
+          "auc": 0.5476190476190477
+        },
+        "tonic_peak": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 28,
+          "ties": 0,
+          "auc": 0.3333333333333333
+        },
+        "online_h": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 63,
+          "ties": 0,
+          "auc": 0.75
+        },
+        "impact_h": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 63,
+          "ties": 0,
+          "auc": 0.75
+        },
+        "pressure_h": {
+          "positive": 6,
+          "negative": 14,
+          "pairs": 84,
+          "above": 43,
+          "ties": 0,
+          "auc": 0.5119047619047619
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 954,
+        "ticks": 2380,
+        "pulse_ticks": 2374
+      },
+      "among_observed_overload": {
+        "n": 6,
+        "first_substep": 2,
+        "residual_sign_change": 4,
+        "protected": 6,
+        "active_already": 6,
+        "active_next": 6
+      }
+    },
+    "7D-3/peg_c_att1": {
+      "n": 20,
+      "over": 3,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.5294117647058824
+          },
+          "lag-2_J": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 33,
+            "ties": 0,
+            "auc": 0.6470588235294118
+          },
+          "lag-2_speed_loss": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 17,
+            "ties": 20,
+            "auc": 0.5294117647058824
+          },
+          "lag-2_compression": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.1568627450980392
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 24,
+            "ties": 0,
+            "auc": 0.47058823529411764
+          },
+          "lag-1_J": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 41,
+            "ties": 0,
+            "auc": 0.803921568627451
+          },
+          "lag-1_speed_loss": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 26,
+            "ties": 8,
+            "auc": 0.5882352941176471
+          },
+          "lag-1_compression": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 15,
+            "ties": 0,
+            "auc": 0.29411764705882354
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 33,
+            "ties": 0,
+            "auc": 0.6470588235294118
+          },
+          "lag+0_J": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 39,
+            "ties": 0,
+            "auc": 0.7647058823529411
+          },
+          "lag+0_speed_loss": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 29,
+            "ties": 0,
+            "auc": 0.5686274509803921
+          },
+          "lag+0_compression": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 16,
+            "ties": 0,
+            "auc": 0.3137254901960784
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 34,
+            "ties": 0,
+            "auc": 0.6666666666666666
+          },
+          "lag+1_J": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 11,
+            "ties": 0,
+            "auc": 0.21568627450980393
+          },
+          "lag+1_speed_loss": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 8,
+            "ties": 12,
+            "auc": 0.27450980392156865
+          },
+          "lag+1_compression": {
+            "positive": 3,
+            "negative": 17,
+            "pairs": 51,
+            "above": 22,
+            "ties": 0,
+            "auc": 0.43137254901960786
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 35,
+          "ties": 0,
+          "auc": 0.6862745098039216
+        },
+        "skin_peak": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 44,
+          "ties": 0,
+          "auc": 0.8627450980392157
+        },
+        "speed_loss_peak": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 24,
+          "ties": 0,
+          "auc": 0.47058823529411764
+        },
+        "tonic_peak": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 16,
+          "ties": 0,
+          "auc": 0.3137254901960784
+        },
+        "online_h": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 37,
+          "ties": 0,
+          "auc": 0.7254901960784313
+        },
+        "impact_h": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 33,
+          "ties": 0,
+          "auc": 0.6470588235294118
+        },
+        "pressure_h": {
+          "positive": 3,
+          "negative": 17,
+          "pairs": 51,
+          "above": 15,
+          "ties": 0,
+          "auc": 0.29411764705882354
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 1376,
+        "ticks": 2380,
+        "pulse_ticks": 2205
+      },
+      "among_observed_overload": {
+        "n": 3,
+        "first_substep": 0,
+        "residual_sign_change": 3,
+        "protected": 2,
+        "active_already": 3,
+        "active_next": 3
+      }
+    },
+    "7D-3/drawer_c_att2": {
+      "n": 20,
+      "over": 4,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 7,
+            "ties": 0,
+            "auc": 0.109375
+          },
+          "lag-2_J": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 42,
+            "ties": 0,
+            "auc": 0.65625
+          },
+          "lag-2_speed_loss": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 58,
+            "ties": 0,
+            "auc": 0.90625
+          },
+          "lag-2_compression": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.125
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 16,
+            "ties": 0,
+            "auc": 0.25
+          },
+          "lag-1_J": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 27,
+            "ties": 0,
+            "auc": 0.421875
+          },
+          "lag-1_speed_loss": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 11,
+            "ties": 27,
+            "auc": 0.3828125
+          },
+          "lag-1_compression": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.21875
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.125
+          },
+          "lag+0_J": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 51,
+            "ties": 0,
+            "auc": 0.796875
+          },
+          "lag+0_speed_loss": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 14,
+            "ties": 0,
+            "auc": 0.21875
+          },
+          "lag+0_compression": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.125
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 15,
+            "ties": 0,
+            "auc": 0.234375
+          },
+          "lag+1_J": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 18,
+            "ties": 0,
+            "auc": 0.28125
+          },
+          "lag+1_speed_loss": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 52,
+            "ties": 0,
+            "auc": 0.8125
+          },
+          "lag+1_compression": {
+            "positive": 4,
+            "negative": 16,
+            "pairs": 64,
+            "above": 8,
+            "ties": 0,
+            "auc": 0.125
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 50,
+          "ties": 0,
+          "auc": 0.78125
+        },
+        "skin_peak": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 8,
+          "ties": 0,
+          "auc": 0.125
+        },
+        "speed_loss_peak": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 11,
+          "ties": 0,
+          "auc": 0.171875
+        },
+        "tonic_peak": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 2,
+          "ties": 0,
+          "auc": 0.03125
+        },
+        "online_h": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 49,
+          "ties": 0,
+          "auc": 0.765625
+        },
+        "impact_h": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 49,
+          "ties": 0,
+          "auc": 0.765625
+        },
+        "pressure_h": {
+          "positive": 4,
+          "negative": 16,
+          "pairs": 64,
+          "above": 5,
+          "ties": 0,
+          "auc": 0.078125
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 972,
+        "ticks": 2380,
+        "pulse_ticks": 2312
+      },
+      "among_observed_overload": {
+        "n": 4,
+        "first_substep": 2,
+        "residual_sign_change": 3,
+        "protected": 4,
+        "active_already": 4,
+        "active_next": 4
+      }
+    },
+    "7D-3/peg_c_att2": {
+      "n": 20,
+      "over": 0,
+      "unseen_terminal": 0,
+      "aligned": {
+        "lag-2": {
+          "lag-2_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-2_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag-1": {
+          "lag-1_skin": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_J": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_speed_loss": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag-1_compression": {
+            "positive": 0,
+            "negative": 20,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag+0": {
+          "lag+0_skin": {
+            "positive": 0,
+            "negative": 19,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_J": {
+            "positive": 0,
+            "negative": 19,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_speed_loss": {
+            "positive": 0,
+            "negative": 19,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+0_compression": {
+            "positive": 0,
+            "negative": 19,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        },
+        "lag+1": {
+          "lag+1_skin": {
+            "positive": 0,
+            "negative": 17,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_J": {
+            "positive": 0,
+            "negative": 17,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_speed_loss": {
+            "positive": 0,
+            "negative": 17,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          },
+          "lag+1_compression": {
+            "positive": 0,
+            "negative": 17,
+            "pairs": 0,
+            "above": 0,
+            "ties": 0,
+            "auc": null
+          }
+        }
+      },
+      "all_ticks": {
+        "online_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "skin_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "speed_loss_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "tonic_peak": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "online_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "impact_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        },
+        "pressure_h": {
+          "positive": 0,
+          "negative": 20,
+          "pairs": 0,
+          "above": 0,
+          "ties": 0,
+          "auc": null
+        }
+      },
+      "motion_counters": {
+        "shield_ticks": 613,
+        "ticks": 2380,
+        "pulse_ticks": 1616
+      },
+      "among_observed_overload": {
+        "n": 0,
+        "first_substep": 0,
+        "residual_sign_change": 0,
+        "protected": 0,
+        "active_already": 0,
+        "active_next": 0
+      }
+    }
+  }
+}
