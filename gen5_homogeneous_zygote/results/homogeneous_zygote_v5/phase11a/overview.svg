@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1190" viewBox="0 0 1440 1190" role="img" aria-labelledby="title desc">
+<title id="title">Phase 11A 世界负荷与脑规模的二维配对评测</title>
+<desc id="desc">回投电流更活跃，主冠军各高负荷面板的大容量净盈余均低于十六胞。统计和工程验收分别列出。</desc>
+<style>text{font-family:DejaVu Sans,Noto Serif CJK SC,Microsoft YaHei,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1440" height="1190" rx="0" fill="#f3f6f6"/>
+<rect x="0" y="0" width="1440" height="159" rx="0" fill="#182e40"/>
+<rect x="49" y="32" width="7" height="95" rx="0" fill="#64d3c0"/>
+<text x="78" y="49" text-anchor="start" font-size="16" fill="#a8e5dd" font-weight="700">BASIC MIND    /    V5     •     PHASE 11A     /     2D</text>
+<text x="76" y="96" text-anchor="start" font-size="35" fill="white" font-weight="700">回投电流恢复，高负荷下的扩容收益仍未出现</text>
+<text x="78" y="130" text-anchor="start" font-size="18" fill="#dbe7ea" font-weight="400">80 B 冻结 DNA     ·     8 个感受束     ·     16 胞选育上限     ·     128 个配对世界 / 主格</text>
+<text x="1384" y="57" text-anchor="end" font-size="16" fill="#d1e5e6" font-weight="500">必经检验</text>
+<text x="1384" y="100" text-anchor="end" font-size="40" fill="#ffa889" font-weight="700">20 / 50</text>
+<text x="1384" y="130" text-anchor="end" font-size="17" fill="white" font-weight="500">Holm   79 / 226</text>
+<rect x="48" y="181" width="794" height="451" rx="16" fill="white"/>
+<rect x="864" y="181" width="528" height="451" rx="16" fill="white"/>
+<text x="74" y="222" text-anchor="start" font-size="24" fill="#182e40" font-weight="700">01   允许容量与平均终身盈余</text>
+<text x="74" y="252" text-anchor="start" font-size="16" fill="#526979" font-weight="400">纵轴为千卡，横轴为容量上限，虚线标记训练上限。</text>
+<line x1="137" y1="543" x2="772" y2="543" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="119" y="549" text-anchor="end" font-size="15" fill="#526979" font-weight="400">0</text>
+<line x1="137" y1="487" x2="772" y2="487" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="119" y="493" text-anchor="end" font-size="15" fill="#526979" font-weight="400">100</text>
+<line x1="137" y1="431" x2="772" y2="431" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="119" y="437" text-anchor="end" font-size="15" fill="#526979" font-weight="400">200</text>
+<line x1="137" y1="375" x2="772" y2="375" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="119" y="381" text-anchor="end" font-size="15" fill="#526979" font-weight="400">300</text>
+<line x1="137" y1="319" x2="772" y2="319" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="119" y="325" text-anchor="end" font-size="15" fill="#526979" font-weight="400">400</text>
+<line x1="412" y1="282" x2="412" y2="543" stroke="#859ba5" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="145" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">1</text>
+<text x="234" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">4</text>
+<text x="323" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">8</text>
+<text x="412" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="700">16</text>
+<text x="527" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">64</text>
+<text x="642" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">256</text>
+<text x="757" y="570" text-anchor="middle" font-size="15" fill="#182e40" font-weight="400">1,024</text>
+<polyline points="145,442.43 234,407.57 323,307.93 412,324.95 527,367.14 642,374.10 757,380.82" stroke="#00796e" fill="none" stroke-width="3"/>
+<circle cx="145" cy="442.43" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="407.57" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="307.93" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="324.95" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="367.14" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="374.10" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="380.82" r="4.6" fill="#00796e" stroke="white" stroke-width="1.2"/>
+<line x1="105" y1="600" x2="130" y2="600" stroke="#00796e" stroke-width="4" stroke-dasharray="none"/>
+<text x="139" y="606" text-anchor="start" font-size="16" fill="#00796e" font-weight="700">L1</text>
+<polyline points="145,473.15 234,439.07 323,385.50 412,379.68 527,414.77 642,419.33 757,421.55" stroke="#8273ad" fill="none" stroke-width="3"/>
+<circle cx="145" cy="473.15" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="439.07" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="385.50" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="379.68" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="414.77" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="419.33" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="421.55" r="4.6" fill="#8273ad" stroke="white" stroke-width="1.2"/>
+<line x1="223" y1="600" x2="248" y2="600" stroke="#8273ad" stroke-width="4" stroke-dasharray="none"/>
+<text x="257" y="606" text-anchor="start" font-size="16" fill="#8273ad" font-weight="700">L2</text>
+<polyline points="145,474.55 234,450.10 323,368.99 412,370.79 527,396.67 642,404.74 757,415.83" stroke="#3259a3" fill="none" stroke-width="3"/>
+<circle cx="145" cy="474.55" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="450.10" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="368.99" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="370.79" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="396.67" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="404.74" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="415.83" r="4.6" fill="#3259a3" stroke="white" stroke-width="1.2"/>
+<line x1="341" y1="600" x2="366" y2="600" stroke="#3259a3" stroke-width="4" stroke-dasharray="none"/>
+<text x="375" y="606" text-anchor="start" font-size="16" fill="#3259a3" font-weight="700">L3</text>
+<polyline points="145,515.00 234,499.63 323,440.94 412,436.79 527,473.79 642,471.50 757,479.85" stroke="#b44832" fill="none" stroke-width="3"/>
+<circle cx="145" cy="515.00" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="499.63" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="440.94" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="436.79" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="473.79" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="471.50" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="479.85" r="4.6" fill="#b44832" stroke="white" stroke-width="1.2"/>
+<line x1="459" y1="600" x2="484" y2="600" stroke="#b44832" stroke-width="4" stroke-dasharray="none"/>
+<text x="493" y="606" text-anchor="start" font-size="16" fill="#b44832" font-weight="700">L4</text>
+<polyline points="145,477.77 234,480.77 323,467.14 412,470.13 527,471.19 642,471.36 757,478.98" stroke="#bc7700" fill="none" stroke-width="3"/>
+<circle cx="145" cy="477.77" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="480.77" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="467.14" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="470.13" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="471.19" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="471.36" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="478.98" r="4.6" fill="#bc7700" stroke="white" stroke-width="1.2"/>
+<line x1="577" y1="600" x2="602" y2="600" stroke="#bc7700" stroke-width="4" stroke-dasharray="none"/>
+<text x="611" y="606" text-anchor="start" font-size="16" fill="#bc7700" font-weight="700">L4X</text>
+<polyline points="145,543.00 234,543.00 323,543.00 412,543.00 527,543.00 642,543.00 757,543.00" stroke="#81929b" fill="none" stroke-width="3"/>
+<circle cx="145" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="234" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="323" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="412" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="527" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="642" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<circle cx="757" cy="543.00" r="4.6" fill="#81929b" stroke="white" stroke-width="1.2"/>
+<line x1="695" y1="600" x2="720" y2="600" stroke="#81929b" stroke-width="4" stroke-dasharray="none"/>
+<text x="729" y="606" text-anchor="start" font-size="16" fill="#81929b" font-weight="700">L0</text>
+<text x="889" y="222" text-anchor="start" font-size="24" fill="#182e40" font-weight="700">02   扩容较 16 胞的净变化</text>
+<text x="889" y="252" text-anchor="start" font-size="16" fill="#526979" font-weight="400">每格上行为千卡，下行为独立谱系正差数。</text>
+<text x="1016" y="296" text-anchor="middle" font-size="17" fill="#182e40" font-weight="600">64 胞</text>
+<text x="1150" y="296" text-anchor="middle" font-size="17" fill="#182e40" font-weight="600">256 胞</text>
+<text x="1284" y="296" text-anchor="middle" font-size="17" fill="#182e40" font-weight="600">1,024 胞</text>
+<text x="888" y="356" text-anchor="start" font-size="18" fill="#3259a3" font-weight="700">L3</text>
+<rect x="954" y="310" width="124" height="76" rx="6" fill="#fbe7dc"/>
+<text x="1016" y="343" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-46.2</text>
+<text x="1016" y="369" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">0 / 8</text>
+<rect x="1088" y="310" width="124" height="76" rx="6" fill="#f6d4c5"/>
+<text x="1150" y="343" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-60.6</text>
+<text x="1150" y="369" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">0 / 8</text>
+<rect x="1222" y="310" width="124" height="76" rx="6" fill="#f6d4c5"/>
+<text x="1284" y="343" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-80.4</text>
+<text x="1284" y="369" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">0 / 8</text>
+<text x="888" y="439" text-anchor="start" font-size="18" fill="#b44832" font-weight="700">L4</text>
+<rect x="954" y="393" width="124" height="76" rx="6" fill="#f6d4c5"/>
+<text x="1016" y="426" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-66.1</text>
+<text x="1016" y="452" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">1 / 8</text>
+<rect x="1088" y="393" width="124" height="76" rx="6" fill="#f6d4c5"/>
+<text x="1150" y="426" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-62.0</text>
+<text x="1150" y="452" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">0 / 8</text>
+<rect x="1222" y="393" width="124" height="76" rx="6" fill="#f6d4c5"/>
+<text x="1284" y="426" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-76.9</text>
+<text x="1284" y="452" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">0 / 8</text>
+<text x="888" y="522" text-anchor="start" font-size="18" fill="#bc7700" font-weight="700">L4X</text>
+<rect x="954" y="476" width="124" height="76" rx="6" fill="#f8f2ec"/>
+<text x="1016" y="509" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-1.9</text>
+<text x="1016" y="535" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">5 / 8</text>
+<rect x="1088" y="476" width="124" height="76" rx="6" fill="#f8f2ec"/>
+<text x="1150" y="509" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-2.2</text>
+<text x="1150" y="535" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">2 / 8</text>
+<rect x="1222" y="476" width="124" height="76" rx="6" fill="#f8f2ec"/>
+<text x="1284" y="509" text-anchor="middle" font-size="22" fill="#b44832" font-weight="700">-15.8</text>
+<text x="1284" y="535" text-anchor="middle" font-size="16" fill="#182e40" font-weight="400">3 / 8</text>
+<text x="889" y="585" text-anchor="start" font-size="16" fill="#526979" font-weight="400">每岛每格另测 32 个世界。九项对比均无谱系</text>
+<text x="889" y="609" text-anchor="start" font-size="16" fill="#526979" font-weight="400">通过全族校正。L4X 为未见内圈涌泉拓扑。</text>
+<rect x="48" y="654" width="663" height="379" rx="16" fill="white"/>
+<rect x="733" y="654" width="659" height="379" rx="16" fill="white"/>
+<text x="75" y="695" text-anchor="start" font-size="24" fill="#182e40" font-weight="700">03   同一 DNA 换核，1,024 胞</text>
+<text x="75" y="725" text-anchor="start" font-size="16" fill="#526979" font-weight="400">回投率按抽样边拍汇总。删边使至少一轴的量化电流改变。</text>
+<text x="75" y="768" text-anchor="start" font-size="16" fill="#526979" font-weight="600">测试场</text>
+<text x="221" y="768" text-anchor="start" font-size="16" fill="#526979" font-weight="600">内核</text>
+<text x="350" y="768" text-anchor="start" font-size="16" fill="#526979" font-weight="600">有效回投</text>
+<text x="662" y="768" text-anchor="end" font-size="16" fill="#526979" font-weight="600">平均盈余</text>
+<line x1="75" y1="780" x2="676" y2="780" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="75" y="807" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">10B clean</text>
+<text x="221" y="807" text-anchor="start" font-size="17" fill="#526979" font-weight="700">C10c</text>
+<rect x="350" y="793" width="122" height="12" rx="4" fill="#e1eaeb"/>
+<rect x="350" y="793" width="4.049334267694464" height="12" rx="4" fill="#526979"/>
+<text x="550" y="807" text-anchor="end" font-size="17" fill="#526979" font-weight="600">3.3%</text>
+<text x="662" y="807" text-anchor="end" font-size="19" fill="#182e40" font-weight="600">203,266</text>
+<line x1="75" y1="828" x2="676" y2="828" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="75" y="855" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">10B clean</text>
+<text x="221" y="855" text-anchor="start" font-size="17" fill="#00796e" font-weight="700">C11</text>
+<rect x="350" y="841" width="122" height="12" rx="4" fill="#e1eaeb"/>
+<rect x="350" y="841" width="112.1919102308965" height="12" rx="4" fill="#00796e"/>
+<text x="550" y="855" text-anchor="end" font-size="17" fill="#00796e" font-weight="600">92.0%</text>
+<text x="662" y="855" text-anchor="end" font-size="19" fill="#182e40" font-weight="600">59,470</text>
+<line x1="75" y1="876" x2="676" y2="876" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="75" y="903" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">L4</text>
+<text x="221" y="903" text-anchor="start" font-size="17" fill="#526979" font-weight="700">C10c</text>
+<rect x="350" y="889" width="122" height="12" rx="4" fill="#e1eaeb"/>
+<rect x="350" y="889" width="10.02840064902741" height="12" rx="4" fill="#526979"/>
+<text x="550" y="903" text-anchor="end" font-size="17" fill="#526979" font-weight="600">8.2%</text>
+<text x="662" y="903" text-anchor="end" font-size="19" fill="#182e40" font-weight="600">162,096</text>
+<line x1="75" y1="924" x2="676" y2="924" stroke="#dce6e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="75" y="951" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">L4</text>
+<text x="221" y="951" text-anchor="start" font-size="17" fill="#00796e" font-weight="700">C11</text>
+<rect x="350" y="937" width="122" height="12" rx="4" fill="#e1eaeb"/>
+<rect x="350" y="937" width="115.82315269566875" height="12" rx="4" fill="#00796e"/>
+<text x="550" y="951" text-anchor="end" font-size="17" fill="#00796e" font-weight="600">94.9%</text>
+<text x="662" y="951" text-anchor="end" font-size="19" fill="#182e40" font-weight="600">112,764</text>
+<text x="75" y="1004" text-anchor="start" font-size="17" fill="#b44832" font-weight="600">新核回投改善 2/2，净盈余正向检验 0/2。</text>
+<text x="760" y="695" text-anchor="start" font-size="24" fill="#182e40" font-weight="700">04   大容量机制切除，L4 · 1,024 胞</text>
+<text x="760" y="725" text-anchor="start" font-size="16" fill="#526979" font-weight="400">完整体减对照的平均盈余，单位为千卡。正值表示完整体领先。</text>
+<line x1="1130" y1="752" x2="1130" y2="970" stroke="#182e40" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="760" y="776" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">出生禁塑</text>
+<rect x="1130.0" y="759" width="163.44931640625" height="17" rx="3" fill="#00796e"/>
+<text x="1367" y="775" text-anchor="end" font-size="17" fill="#00796e" font-weight="700">+72.6</text>
+<text x="760" y="819" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">断胞间边</text>
+<rect x="1130.0" y="802" width="145.41655078124998" height="17" rx="3" fill="#00796e"/>
+<text x="1367" y="818" text-anchor="end" font-size="17" fill="#00796e" font-weight="700">+64.6</text>
+<text x="760" y="862" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">随机 DNA</text>
+<rect x="1130.0" y="845" width="65.28469921875" height="17" rx="3" fill="#00796e"/>
+<text x="1367" y="861" text-anchor="end" font-size="17" fill="#00796e" font-weight="700">+29.0</text>
+<text x="760" y="905" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">96 拍后禁塑</text>
+<rect x="1105.93262890625" y="888" width="24.067371093749998" height="17" rx="3" fill="#b44832"/>
+<text x="1367" y="904" text-anchor="end" font-size="17" fill="#b44832" font-weight="700">-10.7</text>
+<text x="760" y="948" text-anchor="start" font-size="17" fill="#182e40" font-weight="400">静默内部胞</text>
+<rect x="1009.99030859375" y="931" width="120.00969140625" height="17" rx="3" fill="#b44832"/>
+<text x="1367" y="947" text-anchor="end" font-size="17" fill="#b44832" font-weight="700">-53.3</text>
+<text x="760" y="1004" text-anchor="start" font-size="17" fill="#182e40" font-weight="600">仅出生禁塑与断胞间边两项通过 Holm 校正。</text>
+<rect x="48" y="1051" width="1344" height="101" rx="12" fill="#dfece9"/>
+<text x="75" y="1090" text-anchor="start" font-size="20" fill="#182e40" font-weight="700">L0   4.82 胞 · 128 / 128 存活</text>
+<text x="536" y="1090" text-anchor="start" font-size="20" fill="#182e40" font-weight="700">零奖赏校准   1,023 / 1,024</text>
+<text x="994" y="1090" text-anchor="start" font-size="19" fill="#182e40" font-weight="700">守恒残差   水与六种溶质均为 0</text>
+<text x="75" y="1128" text-anchor="start" font-size="17" fill="#526979" font-weight="400">首次写盘前方向量程校验中断。冻结配置恢复后，两次独立复演逐字节一致。科学合取未通过，三维考场未开封。</text>
+</svg>

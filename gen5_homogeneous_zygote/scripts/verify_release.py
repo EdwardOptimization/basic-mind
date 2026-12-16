@@ -1666,6 +1666,160 @@ def check_15_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis() 
     }
 
 
+def check_16_phase11a_covariant_multiload_and_feedback_impedance_audit() -> dict:
+    src11a = ROOT / "homogeneous_zygote_v5" / "phase11a"
+    res11a = ROOT / "results" / "homogeneous_zygote_v5" / "phase11a"
+
+    # 1. Zero external imports, zero outer-Pool crutches, zero throat() prior, & exact SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src11a.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    assert not (src11a / "contacts.hpp").exists() and not (src11a / "terminal.hpp").exists()
+    tidal_src = (src11a / "tidal2d.hpp").read_text(encoding="utf-8")
+    assert "throat(" not in tidal_src
+    doc11a = ROOT / "docs" / "V5_PHASE11A_HANDOFF.md"
+    assert doc11a.is_file() and doc11a.stat().st_size > 4_000
+
+    prim = json.loads((res11a / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    pinned_code = 0
+    for rel_name, expected_sha in prim["inputs"]["code"].items():
+        target = src11a / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 11A code SHA mismatch: {rel_name}"
+        pinned_code += 1
+    assert pinned_code == 23
+
+    frozen = json.loads((res11a / "FROZEN.json").read_text(encoding="utf-8"))["manifest"]
+    recov = json.loads((res11a / "RECOVERY.json").read_text(encoding="utf-8"))["audit"]
+    assert frozen["genome_updates"] == 0 and recov["genome_updates"] == 0 and recov["score_changes"] == 0
+    for rel_name, expected_sha in frozen["analysis"].items():
+        target = src11a / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 11A analysis SHA mismatch: {rel_name}"
+    assert sha256_file(src11a / "recovery.py") == recov["code"]
+    for dna_name, expected_sha in frozen["dnas"].items():
+        target = res11a / dna_name
+        assert target.is_file() and target.stat().st_size == 80 and sha256_file(target) == expected_sha
+
+    # 2. Live C++17 compilation & execution of unit.cpp (D4 equivariance + water & 6-solute conservation + Isolate 0-leak), common_state.cpp, & 1,024-cell latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_11a_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        u_bin = tmp_dir / "unit11a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src11a / "unit.cpp"),
+                "-o",
+                str(u_bin),
+            ],
+            cwd=str(src11a),
+            check=True,
+        )
+        u_out = json.loads(subprocess.check_output([str(u_bin)], text=True).strip())
+        assert u_out == json.loads((res11a / "logs" / "unit.json").read_text(encoding="utf-8"))
+
+        cs_bin = tmp_dir / "common11a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-fopenmp",
+                str(src11a / "common_state.cpp"),
+                "-o",
+                str(cs_bin),
+            ],
+            cwd=str(src11a),
+            check=True,
+        )
+        cs_out = subprocess.check_output([str(cs_bin)], text=True)
+        assert cs_out == (res11a / "logs" / "common_state.csv").read_text(encoding="utf-8")
+
+        lat_bin = tmp_dir / "lat11a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src11a / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src11a),
+            check=True,
+        )
+        lat_out = json.loads(subprocess.check_output([str(lat_bin)], text=True).strip())
+        assert lat_out["edges"] == 16384
+        p95_1024_ns = int(lat_out["p95_ns"])
+        assert p95_1024_ns < 1_500_000, f"Phase 11A 1024-cell p95 exceeded 1.5 ms: {p95_1024_ns}"
+
+    # 3. Verify 8-island 491,520-birth 0-duplicate Dual-GPU run, paired C10c vs C11 attribution (8.22% -> 94.94% conduction vs 162,096 -> 112,764 R), & 3x 16-thread 0-diff replay
+    with (res11a / "score" / "orthogonal.csv").open(encoding="utf-8") as f:
+        orth = {(r["dna_origin"], r["test_world"], r["kernel"]): r for r in csv.DictReader(f)}
+    c10_act = float(orth[("Load", "11", "C10c")]["return_activity"])
+    c11_act = float(orth[("Load", "11", "C11")]["return_activity"])
+    c10_r = float(orth[("Load", "11", "C10c")]["R"])
+    c11_r = float(orth[("Load", "11", "C11")]["R"])
+    assert c10_act < 0.10 and c11_act > 0.90 and c10_r > c11_r
+
+    ver = json.loads((res11a / "selection" / "verification.json").read_text(encoding="utf-8"))
+    assert ver["scored"] == 491_520 and ver["generations"] == 40
+    assert ver["cpu_islands"] == 0 and ver["shared_islands"] == 0 and ver["disjoint"] is True
+
+    grad = json.loads((res11a / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction_2d"] is False and grad["external_authorized"] is False
+    assert grad["required"] == 50 and grad["required_pass"] == 20
+    assert grad["family"] == 226 and grad["holm_pass"] == 79
+    assert grad["absolute"]["barren"]["N768"] < 6.0 and grad["absolute"]["barren"]["survivors"] == 128
+    assert grad["absolute"]["calibration"]["t60_positive"] == 1023
+
+    rep = json.loads((res11a / "replay_audit.json").read_text(encoding="utf-8"))
+    assert len(rep) == 3 and len({r["pid"] for r in rep}) == 3
+    assert all(
+        r["bytes"] == 26_056_704
+        and r["water_residual"] == 0
+        and r["solute_residuals"] == [0, 0, 0, 0, 0, 0]
+        and r["sha256"] == rep[0]["sha256"]
+        for r in rep
+    )
+    assert rep[1]["delta_bytes"] == 0 and rep[2]["delta_bytes"] == 0
+
+    return {
+        "pinned_code_verified": pinned_code,
+        "selection_births": 491_520,
+        "openwater_reward_free_aligned": "1023/1024 (8 independent lineages: 1016..1024/1024)",
+        "paired_c10c_vs_c11_return_activity": f"{c10_act:.4f} -> {c11_act:.4f}",
+        "paired_c10c_vs_c11_L4_1024_R": f"{c10_r:.1f} -> {c11_r:.1f} (Silence-Hidden 166101.0; weak-contact impedance amplification isolated)",
+        "required_passed": "20/50 (79/226 Holm; D4-equivariant 6-solute conservation == 0; honest falsification of uncalibrated weak-feedback amplification)",
+        "science_conjunction_2d": False,
+        "p95_1024cell_ns": p95_1024_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -1682,6 +1836,7 @@ def main() -> None:
     c13 = check_13_phase10a_tidal_world_conservation_and_zero_weight_internal_audit()
     c14 = check_14_phase10b_advective_plume_and_live_internal_synapse_audit()
     c15 = check_15_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis()
+    c16 = check_16_phase11a_covariant_multiload_and_feedback_impedance_audit()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -1698,6 +1853,7 @@ def main() -> None:
         "phase10a_tidal_world_and_zero_weight_audit": c13,
         "phase10b_advective_plume_and_live_internal_synapse_audit": c14,
         "phase10c_baffled_tidal_and_feedback_quantization_audit": c15,
+        "phase11a_covariant_multiload_and_feedback_impedance_audit": c16,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

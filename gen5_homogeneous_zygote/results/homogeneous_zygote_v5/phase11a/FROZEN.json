@@ -1,0 +1,39 @@
+{
+  "manifest": {
+    "analysis": {
+      "benchmark.py": "5653480db69f458b872b5a35d1c3b54c0cd95dcaf2eb9c0b53d2dab0312e25eb",
+      "design.py": "c5e1144875ddcfec74a2e09ee0a66c7bfa03191ba9d77a2575be69a5717e1754",
+      "evalbuild.sh": "196bace42ee6033b6468c2ed62bf4d8693cabeda357e449020c8e1878d70892b",
+      "history.cpp": "35429eb13c258d481568080ff61554e790865fe507f73ca1277dc1261b0f10e7",
+      "openwater.cpp": "da8f838f0787617c1589ad9ea76693dd0b7024b8242d77ae35a5328957a09805",
+      "pedigree.py": "2ed7a6e62e86a5f0e01f3d197b3a8e5fb3b80cefd26cc049d80e851c13431011",
+      "stats.py": "c554c903afbee7b572edf40b12e6bc4a6580e9b1af253111f914e6e725c04f9e",
+      "trial.cpp": "fff69e6e8bb940509649cfda5d231a15a8cb5af90009e5f63abbdfe099c70d89"
+    },
+    "ancestry": "d4a6a1e4fc5e7801039a44a130d3874a32ed280c82de9d6e1ab1a14462ad335f",
+    "base": 1650000000,
+    "dnas": {
+      "DNA_CleanNew.bin": "77518047a4ffa58bed1e857b8197add3988a3e8dd79a9a7add62f0398802157e",
+      "DNA_CleanPrior.bin": "82250ab6d8555b285153ec40830e5630dab8003782193e92f37648b97082581e",
+      "DNA_InScale.bin": "c8b5e1a473a29f57c93b6df4824a6c531b37c481ec49559bb8d62a494d8d4591",
+      "DNA_Load.bin": "791ce5370bada6027fac18bc18ef545e558435fd6760b2bbb8fdabe7cfa9c3bb",
+      "DNA_PriorKernel.bin": "742a6292e8a30a9d1c1ac790de82287cb459f3fec27abc724a692bc7e9757d10",
+      "DNA_Unicell.bin": "aa8d4356db1b05867aaf9652b2649596e359fb52675e0a82a07027688ed88c2d",
+      "Island1.bin": "77209530a2d0d55a68a66060e82c296d754151fe464042f0e0d0532d4ea4e2e7",
+      "Island2.bin": "177229583a7480296f6a2f0903b07acefecf132ac19bfe7cb29ffaf538a3ffe7",
+      "Island3.bin": "1b8be5070cb89606c1d737533b91dc207cd9a7112bd3e58de83ba4e100819aaf",
+      "Island4.bin": "129e23635361d7f908dc805696570bb35d094d956c4939abcdbff0350513b32a",
+      "Island5.bin": "f903879eec67038c5738e1de3ce3f6fc8c58b7f644486a1b50df0e941c643b41",
+      "Island6.bin": "f26020ce07934fac6bde254bc2a080c201d763dd3dba05970c70e6b6b8064f58",
+      "Island7.bin": "0896a259e75c6097db3bf7b929fac8eafd715a7d631f7896ded1fb9a2b66a68e",
+      "Island8.bin": "791ce5370bada6027fac18bc18ef545e558435fd6760b2bbb8fdabe7cfa9c3bb"
+    },
+    "genome_updates": 0,
+    "history": "b4ed5b3e2a68bb8f5af7148eaadaf76c040e1507edeb977ddc3caea73d986ec7",
+    "origin": "b381bbaf4c949dc5709adb135eaa1085c128aee809ae2f48f8369b6b00a19ae4",
+    "plan": "f26fbbd132ea3b5a45064aecf0b3d64f592e561c78adc37dd92fd3f142e65047",
+    "supplement": "59d0c57a5cc43c3b38f9b95e5e26cfdd548b38e7a81330965d8efb7a729e321b",
+    "threads": 16
+  },
+  "utc": 1797401367.2369232
+}

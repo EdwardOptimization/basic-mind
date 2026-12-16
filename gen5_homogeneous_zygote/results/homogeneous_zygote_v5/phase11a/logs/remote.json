@@ -1,0 +1,17 @@
+{
+  "directory": "/content/phase11a_2e29d6f623118d",
+  "sources": {
+    "base.hpp": "fa1ae37e16199d89b4399206b20638a6ef88fcc691dc987e75b9f49743a25aef",
+    "batch.cu": "d80dd0235353c4ae8bcec55429109016ed3c8ca96659b32ffe61364f08482721",
+    "body.hpp": "0327ac545e63e672a0e03ce211812aa7be340f7bec45dab8f08cbc5a479c9377",
+    "build.sh": "2ba712c2e68f9c7b2b07c923531ef8adeffffe8cd7aa4256d17750d1c7feb714",
+    "cpu.cpp": "ee066f57363f0c17ab0b8902352cb615b4a67d3f0dd6432d50fee8a8b25195ed",
+    "evolve.py": "1227a1a32c0db282e03a1d34450ff56fcf20953ab16803d02f07088a23733af9",
+    "kernel.hpp": "488f2affb29d53e32f23d97296a0a2743847381b77b29697ea2810cbab9a192e",
+    "legacy.hpp": "85f33cf1b473942cbbcc2f219aaa39ececa1e6cad78d830b1929cd1157335994",
+    "match.hpp": "38ad2bbf62ea66e83b2dbe0c14191d9481a793901cda7e01713fe9bf107f8c10",
+    "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+    "probe.py": "632f4143233024c2648c0d8d3733e3fd9bf0f73c2c4dd3c84b421c38a23bf29b",
+    "tidal2d.hpp": "def9a0976e194142fc17efdcfe89467206cdc188553ce879f0faccf3f9901a91"
+  }
+}

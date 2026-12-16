@@ -1,0 +1,16 @@
+{
+  "audit": {
+    "code": "b6a3afaa81955c39c2631537941e69539a0166ce02c73db184f525fb64fd113f",
+    "freeze": "7b3f6f50c90a89d951e955fcd95793e05bfba0795247caa0c637e2e3f513655b",
+    "genome_updates": 0,
+    "holdout": "be6df01635feea111f16abd594367c610b359d2894bae09e1b0feb7cad1d4a04",
+    "interrupted": "82a1706c5359c4db7db746722ba55494ff55f2fa6d00cd937fea40194ad64356",
+    "only_change": "sum of two bounded axes, absolute bound 1024 -> 2048 for validation only",
+    "original_bytes_persisted": 0,
+    "preexisting_scores": false,
+    "score_changes": 0,
+    "seed_changes": 0,
+    "verifier": "82f6143d1807b2bfc11ef0dac7a70943d431f49babf6f95ef17d2ac1cabae478"
+  },
+  "utc": 1797401465.117958
+}

@@ -1,0 +1,57 @@
+{
+  "absolute": {
+    "barren": {
+      "N768": 4.81683349609375,
+      "n": 128,
+      "passed": true,
+      "survivors": 128
+    },
+    "calibration": {
+      "n": 1024,
+      "passed": true,
+      "t60_positive": 1023
+    }
+  },
+  "alpha": 0.05,
+  "blocks": {
+    "barren": {
+      "all": true,
+      "passed": 1,
+      "total": 1
+    },
+    "calibration": {
+      "all": true,
+      "passed": 3,
+      "total": 3
+    },
+    "causal": {
+      "all": false,
+      "passed": 14,
+      "total": 30
+    },
+    "interaction": {
+      "all": false,
+      "passed": 0,
+      "total": 3
+    },
+    "operator": {
+      "all": false,
+      "passed": 2,
+      "total": 4
+    },
+    "scale": {
+      "all": false,
+      "passed": 0,
+      "total": 9
+    }
+  },
+  "external_authorized": false,
+  "family": 226,
+  "genome_updates": 0,
+  "holm_pass": 79,
+  "permutation_budget": 100000,
+  "required": 50,
+  "required_pass": 20,
+  "science_conjunction_2d": false,
+  "strict_crossover": false
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase11a/benchmark.py", line 68, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase11a/benchmark.py", line 52, in main
+    p,y,b,r=trial(tmp)
+            ^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase11a/benchmark.py", line 28, in trial
+    receipt=dict(seconds=t,threads=16,pid=os.getpid(),utc=time.time(),**verify(p,y))
+                                                                        ^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/homogeneous_zygote_v5/phase11a/design.py", line 106, in verify
+    assert np.all(a[:,:,:4]==a[0,:,:4]) and np.all(abs(a[:,:,13])<=1024)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

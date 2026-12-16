@@ -1,0 +1,12 @@
+{
+  "gpu": {
+    "bytes": 21655552,
+    "dna": "28f83dbac8cab99c6d452449c14d232d8093f2d31b5a9c3074dcc083eefae5a3",
+    "ledger": "82a615bc983fc77bfde1ba202fcaaf5b876bfc44203a9095a1f38e0dca92f167",
+    "lives": 512,
+    "pool": "c08693be8b120d412074dca7f4c2fce6ca23cab4f854a9fbd86b347965828380",
+    "seconds": 0.17278709000675008,
+    "spec": "060216c4d0bbff305d86e374e26adcb1a6b09cc39d3356969d22dee21eb97327",
+    "steps": 192
+  }
+}

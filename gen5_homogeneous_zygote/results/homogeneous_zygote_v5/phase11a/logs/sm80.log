@@ -1,0 +1,30 @@
+name, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 0 barriers, 224 bytes cumulative stack size, 42112 bytes smem, 396 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 3452.918 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 224 bytes cumulative stack size, 42112 bytes smem, 396 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 3286.058 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 0 barriers, 224 bytes cumulative stack size, 42112 bytes smem, 396 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 3494.374 ms
+
+MICRO {"gpu": {"seconds": 0.17278709000675008, "steps": 192, "lives": 512, "bytes": 21655552, "pool": "c08693be8b120d412074dca7f4c2fce6ca23cab4f854a9fbd86b347965828380", "ledger": "82a615bc983fc77bfde1ba202fcaaf5b876bfc44203a9095a1f38e0dca92f167", "dna": "28f83dbac8cab99c6d452449c14d232d8093f2d31b5a9c3074dcc083eefae5a3", "spec": "060216c4d0bbff305d86e374e26adcb1a6b09cc39d3356969d22dee21eb97327"}}
+READY /content/phase11a_2e29d6f623118d

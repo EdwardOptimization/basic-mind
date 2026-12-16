@@ -1,0 +1,46 @@
+{
+  "assay": "selection only",
+  "inputs": {
+    "code": {
+      "ast_gate.py": "4ed6b521b7be46655b76a0fe0ba3cbc287846375050b6a07d264618629b785fe",
+      "audit.hpp": "de0b7d0173fdac438617ec839dc14b3bf2f24cb85afee5690e131071655cea08",
+      "base.hpp": "fa1ae37e16199d89b4399206b20638a6ef88fcc691dc987e75b9f49743a25aef",
+      "batch.cu": "d80dd0235353c4ae8bcec55429109016ed3c8ca96659b32ffe61364f08482721",
+      "body.hpp": "0327ac545e63e672a0e03ce211812aa7be340f7bec45dab8f08cbc5a479c9377",
+      "build.sh": "2ba712c2e68f9c7b2b07c923531ef8adeffffe8cd7aa4256d17750d1c7feb714",
+      "cpu.cpp": "ee066f57363f0c17ab0b8902352cb615b4a67d3f0dd6432d50fee8a8b25195ed",
+      "evolve.py": "1227a1a32c0db282e03a1d34450ff56fcf20953ab16803d02f07088a23733af9",
+      "inference.py": "4d57758e03dc5c232228434a0ff83a5d9c133f1665350a426162a995da78f326",
+      "kernel.hpp": "488f2affb29d53e32f23d97296a0a2743847381b77b29697ea2810cbab9a192e",
+      "latency.cpp": "2e122998d0f36c4972ac402b1ae029fec95cfd30c261d8635a6c0ea712e72882",
+      "legacy.hpp": "85f33cf1b473942cbbcc2f219aaa39ececa1e6cad78d830b1929cd1157335994",
+      "match.hpp": "38ad2bbf62ea66e83b2dbe0c14191d9481a793901cda7e01713fe9bf107f8c10",
+      "parallel.sh": "503059a2f53cf97d2437ae7104f3c0a57089250ac7adb4e5fc7e6cbb8477241f",
+      "pin.py": "a29db663416d81c86b9a35fca07b46be7dc6787abeac9adf63775d72f86d6617",
+      "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+      "probe.py": "632f4143233024c2648c0d8d3733e3fd9bf0f73c2c4dd3c84b421c38a23bf29b",
+      "protocol.py": "efe321f2998ee50f445e94cc80cce3d19c19e6bc196a3321e9189666d8b48228",
+      "remote.py": "a062f1bf8e51fd0b95f9e4f61c1db95ed2ef26a85bb0094efbf3a77788d966e3",
+      "tidal2d.hpp": "def9a0976e194142fc17efdcfe89467206cdc188553ce879f0faccf3f9901a91",
+      "transmission.cpp": "639449980481e3c45c4732073356c8e18086639f7ad3560c73a98ba929570631",
+      "unit.cpp": "f664967ef256fdea93794323ac2e089acc733706cab22542af157b1dfa43afab",
+      "units.sh": "b1fe5a24b82a940a22b9f9167ac4d482b7ba8c451b1251fdceef60f5065a86e4"
+    },
+    "evidence": {
+      "EVAL_PLAN.md": "f26fbbd132ea3b5a45064aecf0b3d64f592e561c78adc37dd92fd3f142e65047",
+      "fixtures.json": "89bcdca055dc5a9c5e9a76c0f52898a1d3e0c603abab1fee458ef17221699014",
+      "logs/a100.json": "7ebb2ef253bd8f71d2a74225dc8bc0f9489510c8bd556e6cc7003b642eed4943",
+      "logs/ast.json": "b6d642b44b8cbdbeeb3359c67af070c17735371c4e4b9d21d0c32c1357eec9a7",
+      "logs/latency.json": "38e19bbd2b2ac0f484fbd31457226d19140537972906522b11eafbe9d969b29f",
+      "logs/local.json": "ffe4b3688fe4ba6744c80983ab98ac725cf03fc469f9137f1bb96260d4d39e15",
+      "logs/remote.json": "3cde589a7ba13a0aa0b3168305f044629eed7ab6af14251a23b9f1ead8b6c998",
+      "logs/sm120.log": "395e77539e311c1ab9efb896e30da0afc91a5e6ef534a3486ea44feea9e1c9d8",
+      "logs/sm80.log": "9be74a89c1137fc27f0b699a7608c5949054996f1397e72346b1e252f72bf674",
+      "logs/transmit0.csv": "7d672723498688a48d21feb07c4e117d5246387f12472825990bce36db748939",
+      "logs/transmit1.csv": "e9aac377ffda57ce5ec6d999705fea00f28a652ee38bd805d7a595dd2845b090",
+      "logs/unit.json": "75a5008a521d2efed72365f2aade437a2b6f065789f37106ff5640a313cc864d",
+      "upstream.before.json": "598c014b30829199320cfa6bb4b08db6dee313cfca1ba84b914aa7b96ce26d84"
+    }
+  },
+  "start": 1797400908.8835382
+}

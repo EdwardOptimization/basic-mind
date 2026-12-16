@@ -120,6 +120,15 @@ def test_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis():
     assert res["p95_1024cell_ns"] < 1_500_000
 
 
+def test_phase11a_covariant_multiload_and_feedback_impedance_audit():
+    res = vr.check_16_phase11a_covariant_multiload_and_feedback_impedance_audit()
+    assert res["science_conjunction_2d"] is False
+    assert res["selection_births"] == 491_520
+    assert res["openwater_reward_free_aligned"].startswith("1023/1024")
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
 
 
 

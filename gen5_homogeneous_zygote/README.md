@@ -203,7 +203,21 @@ Running `64` zero-duplicate Dual-GPU generations (`655,360` unique births, `0` C
 
 ---
 
-## 14. One-Command Verification
+## 14. `Phase 11A`: $D_4$-Equivariant Multi-Solute Estuarine World, `8`-Lineage Paired `C_10c vs C_11` Attribution (`8.22% → 94.94%` Feedback Conduction vs. `162,096 → 112,764` Interference Drop) & Isolation of Weak-Contact Impedance Shock + Linear-Periphery Solvability ([V5_PHASE11A_HANDOFF.md](docs/V5_PHASE11A_HANDOFF.md))
+
+Retiring `100%` of location-specific sensory branches (`0` `throat()`, `0` `j == MID`; exact $D_4$ 8-transform × `36,864`-step & 25-translation equivariance + `0` water and `6`-solute conservation residual across `19,070,976` holdout steps) and evolving **`8` independent zero-migration island lineages** (`491,520` unique Dual-GPU births, **`1,024`-cell `p95 = 1.104–1.111 ms`**, `26,056,704 B` `2×` 16-thread replays `0`-diff, **`20/50` required, `79/226` Holm, `science_conjunction_2d = false`**, external `H1/H2/H3` strictly unopened) produced a razor-sharp paired causal falsification ([orthogonal.csv](results/homogeneous_zygote_v5/phase11a/score/orthogonal.csv) · [common_state.csv](results/homogeneous_zygote_v5/phase11a/logs/common_state.csv) · [accounting.csv](results/homogeneous_zygote_v5/phase11a/score/accounting.csv) · [overview.svg](results/homogeneous_zygote_v5/phase11a/overview.svg)):
+
+1. **Paired `C_10c vs C_11 vs Silence-Hidden` Falsifies Uncalibrated Feedback Amplification**:
+   - On the **exact same frozen `DNA_Load`** in `L4` at `cap = 1,024` (`128` paired unseen worlds), switching from `C_10c` to `C_11` lifted active `internal -> peripheral` feedback edge-ticks from **`8.22%` to `94.94%`** ($p_{\text{Holm}}=0.00226$, contact update rate `0.824% → 27.33%`), yet **reduced net reproductive surplus from `162,096` to `112,764`** (`203,266 → 59,470` on `W10b_clean`), while **`Silence-Hidden` immediately restored `112,764 → 166,101`**!
+   - Energy accounting (`189,658 @ 16 → 112,764 @ 1,024`) showed extra tissue rent was only `6,775` cal while nutritious foraging intake dropped `-80,663` cal (`basin crossings 3.18 → 1.70`; `Freeze-After-t96 = 123,460 > Intact = 112,764`; `0/8` independent lineages scaling positively across `L3/L4/L4X`). Meanwhile, independent zero-reward open-water unknown-body self-calibration remained **`1,023 / 1,024`** (`1016..1024/1024` across all `8` independent islands), and `L0` desert homeostasis averaged **`4.817` cells (`128/128` survival)**.
+2. **Three Exact Algebraic & Dynamical Mechanisms Isolated for `Phase 11B`**:
+   - **`8.25×` Weak-Contact Inverse-Conductance Shock (`resistance(conduct) = 1 + 160/(16+conduct)` at `kernel.hpp:151, 205`) + Unconditional 2-Factor Self-Echo**: Common-state dissection (`common_state.csv`) proved somatic summation + carry alone gently lifted feedback activity to `52.3%` (`mean_L1 = 1.84`), whereas `resistance(conduct)` amplified **unlearned newly-sprouted weak feedback contacts (`conduct = 6`) by `8×–11×`** (`mean_L1` jumped `1.84 → 15.19`) and `(c.s - y)*b.ac` drove unrewarded positive-feedback echo — demonstrating that outgoing `internal -> peripheral/motor` readouts must be born **zero-shock AMPA-silent (`w = 0`, like `c.out`)** without inverse-conductance amplification and gated by 3-factor metabolic eligibility;
+   - **Odd-Linear `2D` Antisymmetric Internal-Cell Rank Collapse (`kernel.hpp:60–62, 212–218`)**: Pure internal cells lacked half-wave/threshold somatic rectification (`q(-z) = -q(z)` linear for `|z| < 1,890`), collapsing deep internal stacks into a low-rank linear operator;
+   - **`1-to-1` Linear Periphery Solvability in `W11` (`tidal2d.hpp:73, 207, 239`)**: `6` solutes mapped `1-to-1` onto `6` dedicated peripheral receptor cells (`cap = 8` already holds `6` scalar valences `c.aff.w` representing the exact linear optimum $\sum_{i=0}^5 \epsilon_i \nabla c_i$ with `H=1` `178,985 > H=8..512`, needing zero hidden interneurons once `e.w` converges by `t = 96`).
+
+---
+
+## 15. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py
