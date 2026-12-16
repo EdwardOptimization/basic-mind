@@ -1,0 +1,32 @@
+{
+  "bytes": 30965760,
+  "different_bytes": 0,
+  "elapsed": 23.877005018293858,
+  "electrical_bytes": 795828,
+  "electrical_sha": "fa994e2ddea86c2075c95ee89fdb735699ccaa5b86f1994db0ad4c68e1faca01",
+  "energy_delta": 0,
+  "engine_seconds": 22.06013935105875,
+  "fork_prefixes": {
+    "orbit": {
+      "through_192": 256
+    },
+    "pvp": {
+      "through_192": 288,
+      "through_384": 380
+    },
+    "solo": {
+      "through_192": 288,
+      "through_384": 384
+    }
+  },
+  "library": "c842148d7fb7189f678aa984b1331a105cb6e62adda9e6a64e441323ace2996a",
+  "pid": 697631,
+  "platform": "x86_64",
+  "report_items": 20480,
+  "scheduled_births": 35360,
+  "sha256": "ffb10830ff352e81a291da8fda6d10d85045a54c9c59d0f5aad4d278c7756796",
+  "tag": "replay2",
+  "threads": 16,
+  "utc": 1797383480.4650528,
+  "witness": "437fdca272a4e5cf19f1884c77c04c02988a05116ee8de786c28496e115e7514"
+}

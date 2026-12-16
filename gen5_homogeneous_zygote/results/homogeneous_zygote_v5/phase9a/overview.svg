@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1120" viewBox="0 0 1460 1120" role="img" aria-labelledby="title desc">
+<title id="title">Phase 9A 源生态留出复验</title><desc id="desc">容量和发育、后半生卸力、配对消融、变线校准的冻结结果。数表见 score。</desc>
+<style>text{font-family:"DejaVu Sans","Noto Sans CJK SC","Noto Serif CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1460" height="1120" fill="#f5f2e9" rx="0"/>
+<rect x="0" y="0" width="1460" height="152" fill="#112f38" rx="0"/>
+<text x="46" y="41" fill="#87dac8" font-size="16" font-weight="700" text-anchor="start">V5    /    09 A     +     SOURCE ECOLOGY     /     96 B     /     NATURAL-B</text>
+<text x="45" y="96" fill="#fffefa" font-size="37" font-weight="700" text-anchor="start">跨尺度发育、在途制动与接线恢复</text>
+<text x="46" y="130" fill="#c7dbd6" font-size="18" font-weight="400" text-anchor="start">冻结 DNA    ·    每生从一胞重长    ·    两轴根独立换向    ·    只测源生态</text>
+<text x="1410" y="52" fill="#ffc794" font-size="29" font-weight="700" text-anchor="end">毕业合取未成立</text>
+<text x="1410" y="91" fill="#fffefa" font-size="22" font-weight="700" text-anchor="end">必经 89 / 92     电气 6 / 6</text>
+<text x="1410" y="127" fill="#c7dbd6" font-size="18" font-weight="400" text-anchor="end">单侧 Holm 0.05    全族 137 / 157</text>
+<rect x="34" y="176" width="852" height="395" fill="#fffefa" rx="16"/>
+<rect x="906" y="176" width="520" height="395" fill="#fffefa" rx="16"/>
+<text x="64" y="219" fill="#057767" font-size="17" font-weight="700" text-anchor="start">01</text>
+<text x="109" y="219" fill="#112f38" font-size="24" font-weight="700" text-anchor="start">放宽容量后，一生能留下多少热量</text>
+<text x="64" y="249" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">每格 128 个配对世界，纵轴单位为百万热量，横轴按 log₂ 间隔</text>
+<line x1="484" x2="508" y1="277" y2="277" stroke="#057767" stroke-width="4" stroke-linecap="round"/>
+<text x="516" y="283" fill="#057767" font-size="17" font-weight="700" text-anchor="start">W4</text>
+<line x1="596" x2="620" y1="277" y2="277" stroke="#ba590c" stroke-width="4" stroke-linecap="round"/>
+<text x="628" y="283" fill="#ba590c" font-size="17" font-weight="700" text-anchor="start">W3</text>
+<line x1="708" x2="732" y1="277" y2="277" stroke="#3759a3" stroke-width="4" stroke-linecap="round"/>
+<text x="740" y="283" fill="#3759a3" font-size="17" font-weight="700" text-anchor="start">W2</text>
+<line x1="130" x2="754" y1="508.0" y2="508.0" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="116" y="514.0" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">0.00</text>
+<line x1="130" x2="754" y1="455.5" y2="455.5" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="116" y="461.5" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">0.50</text>
+<line x1="130" x2="754" y1="403.0" y2="403.0" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="116" y="409.0" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">1.00</text>
+<line x1="130" x2="754" y1="350.5" y2="350.5" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="116" y="356.5" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">1.50</text>
+<line x1="130" x2="754" y1="298.0" y2="298.0" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="116" y="304.0" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">2.00</text>
+<text x="137.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">1</text>
+<text x="289.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">4</text>
+<text x="441.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">16</text>
+<text x="593.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">64</text>
+<text x="669.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">128</text>
+<text x="745.0" y="541" fill="#112f38" font-size="17" font-weight="600" text-anchor="middle">256</text>
+<line x1="137.0" x2="289.0" y1="506.5970400390625" y2="503.8403536328125" stroke="#057767" stroke-width="3" stroke-linecap="round"/>
+<line x1="289.0" x2="441.0" y1="503.8403536328125" y2="489.1226890234375" stroke="#057767" stroke-width="3" stroke-linecap="round"/>
+<line x1="441.0" x2="593.0" y1="489.1226890234375" y2="384.9430474609375" stroke="#057767" stroke-width="3" stroke-linecap="round"/>
+<line x1="593.0" x2="669.0" y1="384.9430474609375" y2="342.665049296875" stroke="#057767" stroke-width="3" stroke-linecap="round"/>
+<line x1="669.0" x2="745.0" y1="342.665049296875" y2="320.0878746484375" stroke="#057767" stroke-width="3" stroke-linecap="round"/>
+<circle cx="137.0" cy="506.5970400390625" r="5" fill="#057767"/>
+<circle cx="289.0" cy="503.8403536328125" r="5" fill="#057767"/>
+<circle cx="441.0" cy="489.1226890234375" r="5" fill="#057767"/>
+<circle cx="593.0" cy="384.9430474609375" r="5" fill="#057767"/>
+<circle cx="669.0" cy="342.665049296875" r="5" fill="#057767"/>
+<circle cx="745.0" cy="320.0878746484375" r="5" fill="#057767"/>
+<line x1="751.0" x2="772" y1="320.0878746484375" y2="320.0878746484375" stroke="#057767" stroke-width="1" stroke-linecap="round"/>
+<text x="781" y="326.0878746484375" fill="#057767" font-size="17" font-weight="700" text-anchor="start">1.790</text>
+<line x1="137.0" x2="289.0" y1="506.0482378515625" y2="502.275703515625" stroke="#ba590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="289.0" x2="441.0" y1="502.275703515625" y2="488.9153173046875" stroke="#ba590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="441.0" x2="593.0" y1="488.9153173046875" y2="385.742895625" stroke="#ba590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="593.0" x2="669.0" y1="385.742895625" y2="345.71647726562503" stroke="#ba590c" stroke-width="3" stroke-linecap="round"/>
+<line x1="669.0" x2="745.0" y1="345.71647726562503" y2="333.7468759375" stroke="#ba590c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="137.0" cy="506.0482378515625" r="5" fill="#ba590c"/>
+<circle cx="289.0" cy="502.275703515625" r="5" fill="#ba590c"/>
+<circle cx="441.0" cy="488.9153173046875" r="5" fill="#ba590c"/>
+<circle cx="593.0" cy="385.742895625" r="5" fill="#ba590c"/>
+<circle cx="669.0" cy="345.71647726562503" r="5" fill="#ba590c"/>
+<circle cx="745.0" cy="333.7468759375" r="5" fill="#ba590c"/>
+<line x1="751.0" x2="772" y1="333.7468759375" y2="344.0878746484375" stroke="#ba590c" stroke-width="1" stroke-linecap="round"/>
+<text x="781" y="350.0878746484375" fill="#ba590c" font-size="17" font-weight="700" text-anchor="start">1.660</text>
+<line x1="137.0" x2="289.0" y1="507.474698125" y2="506.4147337890625" stroke="#3759a3" stroke-width="3" stroke-linecap="round"/>
+<line x1="289.0" x2="441.0" y1="506.4147337890625" y2="503.759819453125" stroke="#3759a3" stroke-width="3" stroke-linecap="round"/>
+<line x1="441.0" x2="593.0" y1="503.759819453125" y2="493.242189296875" stroke="#3759a3" stroke-width="3" stroke-linecap="round"/>
+<line x1="593.0" x2="669.0" y1="493.242189296875" y2="488.8999987890625" stroke="#3759a3" stroke-width="3" stroke-linecap="round"/>
+<line x1="669.0" x2="745.0" y1="488.8999987890625" y2="493.6507861328125" stroke="#3759a3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="137.0" cy="507.474698125" r="5" fill="#3759a3"/>
+<circle cx="289.0" cy="506.4147337890625" r="5" fill="#3759a3"/>
+<circle cx="441.0" cy="503.759819453125" r="5" fill="#3759a3"/>
+<circle cx="593.0" cy="493.242189296875" r="5" fill="#3759a3"/>
+<circle cx="669.0" cy="488.8999987890625" r="5" fill="#3759a3"/>
+<circle cx="745.0" cy="493.6507861328125" r="5" fill="#3759a3"/>
+<line x1="751.0" x2="772" y1="493.6507861328125" y2="493.6507861328125" stroke="#3759a3" stroke-width="1" stroke-linecap="round"/>
+<text x="781" y="499.6507861328125" fill="#3759a3" font-size="17" font-weight="700" text-anchor="start">0.137</text>
+<text x="937" y="219" fill="#057767" font-size="17" font-weight="700" text-anchor="start">02</text>
+<text x="982" y="219" fill="#112f38" font-size="24" font-weight="700" text-anchor="start">实际组织规模</text>
+<text x="937" y="249" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">容量 256，按全 768 拍均值计算，死后计零</text>
+<text x="945" y="291" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">生境</text>
+<text x="1010" y="291" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">平均存活细胞数</text>
+<text x="1378" y="291" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="end">存活 / 128</text>
+<text x="945" y="333" fill="#112f38" font-size="18" font-weight="700" text-anchor="start">W0</text>
+<rect x="1010" y="318" width="210" height="18" fill="#dce5e1" rx="4"/>
+<rect x="1010" y="318" width="6.453949926000695" height="18" fill="#057767" rx="4"/>
+<text x="1288" y="333" fill="#112f38" font-size="18" font-weight="600" text-anchor="end">3.9</text>
+<text x="1378" y="333" fill="#112f38" font-size="18" font-weight="500" text-anchor="end">128</text>
+<text x="945" y="375" fill="#112f38" font-size="18" font-weight="700" text-anchor="start">W1</text>
+<rect x="1010" y="360" width="210" height="18" fill="#dce5e1" rx="4"/>
+<rect x="1010" y="360" width="9.028989312727198" height="18" fill="#057767" rx="4"/>
+<text x="1288" y="375" fill="#112f38" font-size="18" font-weight="600" text-anchor="end">5.4</text>
+<text x="1378" y="375" fill="#112f38" font-size="18" font-weight="500" text-anchor="end">128</text>
+<text x="945" y="417" fill="#112f38" font-size="18" font-weight="700" text-anchor="start">W2</text>
+<rect x="1010" y="402" width="210" height="18" fill="#dce5e1" rx="4"/>
+<rect x="1010" y="402" width="126.7839800031373" height="18" fill="#057767" rx="4"/>
+<text x="1288" y="417" fill="#112f38" font-size="18" font-weight="600" text-anchor="end">75.6</text>
+<text x="1378" y="417" fill="#112f38" font-size="18" font-weight="500" text-anchor="end">124</text>
+<text x="945" y="459" fill="#112f38" font-size="18" font-weight="700" text-anchor="start">W3</text>
+<rect x="1010" y="444" width="210" height="18" fill="#dce5e1" rx="4"/>
+<rect x="1010" y="444" width="208.99040396117934" height="18" fill="#057767" rx="4"/>
+<text x="1288" y="459" fill="#112f38" font-size="18" font-weight="600" text-anchor="end">124.7</text>
+<text x="1378" y="459" fill="#112f38" font-size="18" font-weight="500" text-anchor="end">116</text>
+<text x="945" y="501" fill="#112f38" font-size="18" font-weight="700" text-anchor="start">W4</text>
+<rect x="1010" y="486" width="210" height="18" fill="#dce5e1" rx="4"/>
+<rect x="1010" y="486" width="210.0" height="18" fill="#057767" rx="4"/>
+<text x="1288" y="501" fill="#112f38" font-size="18" font-weight="600" text-anchor="end">125.3</text>
+<text x="1378" y="501" fill="#112f38" font-size="18" font-weight="500" text-anchor="end">115</text>
+<text x="941" y="542" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">W4 峰值 256 胞    ·    W0 目标均值低于 8 胞</text>
+<rect x="34" y="591" width="686" height="430" fill="#fffefa" rx="16"/>
+<rect x="740" y="591" width="686" height="430" fill="#fffefa" rx="16"/>
+<text x="64" y="634" fill="#057767" font-size="17" font-weight="700" text-anchor="start">03</text>
+<text x="109" y="634" fill="#112f38" font-size="24" font-weight="700" text-anchor="start">提前卸力与在线学习的配对收益</text>
+<text x="64" y="664" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">完整体减对照，单位为百万热量。星号表示通过全族校正</text>
+<text x="68" y="706" fill="#5b6e70" font-size="17" font-weight="400" text-anchor="start">切除或参照</text>
+<text x="506" y="706" fill="#5b6e70" font-size="17" font-weight="400" text-anchor="end">单机</text>
+<text x="662" y="706" fill="#5b6e70" font-size="17" font-weight="400" text-anchor="end">四人</text>
+<line x1="66" x2="677" y1="718" y2="718" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="743" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">去预制动，保留实时压力</text>
+<text x="506" y="743" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+0.569 *</text>
+<text x="662" y="743" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+0.683 *</text>
+<line x1="66" x2="677" y1="757" y2="757" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="782" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">去接触反力</text>
+<text x="506" y="782" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.395 *</text>
+<text x="662" y="782" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.011 *</text>
+<line x1="66" x2="677" y1="796" y2="796" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="821" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">满推不卸力探针</text>
+<text x="506" y="821" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.546 *</text>
+<text x="662" y="821" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.144 *</text>
+<line x1="66" x2="677" y1="835" y2="835" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="860" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">去压力学习</text>
+<text x="506" y="860" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.091 *</text>
+<text x="662" y="860" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+0.940 *</text>
+<line x1="66" x2="677" y1="874" y2="874" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="899" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">出生禁塑</text>
+<text x="506" y="899" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.546 *</text>
+<text x="662" y="899" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.144 *</text>
+<line x1="66" x2="677" y1="913" y2="913" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="938" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">同史切断胞间通信</text>
+<text x="506" y="938" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+1.111 *</text>
+<text x="662" y="938" fill="#057767" font-size="18" font-weight="700" text-anchor="end">+0.817 *</text>
+<line x1="66" x2="677" y1="952" y2="952" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="68" y="977" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">去逐触点有符号可塑性</text>
+<text x="506" y="977" fill="#5b6e70" font-size="18" font-weight="700" text-anchor="end">-0.416  </text>
+<text x="662" y="977" fill="#5b6e70" font-size="18" font-weight="700" text-anchor="end">-0.178  </text>
+<text x="770" y="634" fill="#057767" font-size="17" font-weight="700" text-anchor="start">04</text>
+<text x="815" y="634" fill="#112f38" font-size="24" font-weight="700" text-anchor="start">先后半生与换线恢复</text>
+<text x="770" y="664" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">碎裂率分母为成功取食加碎裂。早晚使用同一批存活个体</text>
+<text x="775" y="706" fill="#5b6e70" font-size="17" font-weight="400" text-anchor="start">早 → 晚</text>
+<text x="1130" y="706" fill="#5b6e70" font-size="17" font-weight="600" text-anchor="end">单机</text>
+<text x="1350" y="706" fill="#5b6e70" font-size="17" font-weight="600" text-anchor="end">四人</text>
+<line x1="774" x2="1384" y1="721" y2="721" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="775" y="745" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">取食次数</text>
+<text x="1130" y="745" fill="#057767" font-size="18" font-weight="600" text-anchor="end">418 → 713</text>
+<text x="1350" y="745" fill="#057767" font-size="18" font-weight="600" text-anchor="end">424 → 631</text>
+<line x1="774" x2="1384" y1="764" y2="764" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="775" y="788" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">破酸次数</text>
+<text x="1130" y="788" fill="#057767" font-size="18" font-weight="600" text-anchor="end">1260 → 985</text>
+<text x="1350" y="788" fill="#057767" font-size="18" font-weight="600" text-anchor="end">1325 → 1002</text>
+<line x1="774" x2="1384" y1="807" y2="807" stroke="#dce5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="775" y="831" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">碎裂率</text>
+<text x="1130" y="831" fill="#057767" font-size="18" font-weight="600" text-anchor="end">31.8% → 8.0%</text>
+<text x="1350" y="831" fill="#057767" font-size="18" font-weight="600" text-anchor="end">30.0% → 8.6%</text>
+<line x1="774" x2="1384" y1="858" y2="858" stroke="#112f38" stroke-width="1" stroke-linecap="round"/>
+<text x="775" y="892" fill="#112f38" font-size="20" font-weight="700" text-anchor="start">换线后方向投影</text>
+<text x="775" y="920" fill="#5b6e70" font-size="16" font-weight="400" text-anchor="start">前 16 拍至第 113–240 拍，固定分母</text>
+<text x="775" y="976" fill="#057767" font-size="25" font-weight="700" text-anchor="start">单机   +0.343 *</text>
+<text x="1076" y="976" fill="#057767" font-size="25" font-weight="700" text-anchor="start">四人   +0.348 *</text>
+<text x="40" y="1061" fill="#112f38" font-size="17" font-weight="400" text-anchor="start">口径    W3 / W4 的 16 → 64 → 256 级差另用每格 544 个配对世界。切除各用同一前缀的 96 或 224 个世界，适应使用每场 512 个世界。</text>
+<text x="40" y="1095" fill="#5b6e70" font-size="17" font-weight="400" text-anchor="start">边界    训练与评测均在源生态。电气台架使用独立置换、极性与同史反号影子，不能据此推断外部任务的迁移成绩。</text>
+</svg>

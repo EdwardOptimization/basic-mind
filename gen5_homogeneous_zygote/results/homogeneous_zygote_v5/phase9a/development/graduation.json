@@ -1,0 +1,114 @@
+{
+  "blocks": {
+    "B_interaction": {
+      "all": true,
+      "missing": [],
+      "passed": 3,
+      "total": 3
+    },
+    "B_scaling": {
+      "all": true,
+      "missing": [],
+      "passed": 12,
+      "total": 12
+    },
+    "adaptation": {
+      "all": true,
+      "missing": [],
+      "passed": 8,
+      "total": 8
+    },
+    "cable": {
+      "all": true,
+      "missing": [],
+      "passed": 16,
+      "total": 16
+    },
+    "delay": {
+      "all": true,
+      "missing": [],
+      "passed": 6,
+      "total": 6
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "passed": 7,
+      "total": 7
+    },
+    "spectrum": {
+      "all": true,
+      "missing": [],
+      "passed": 16,
+      "total": 16
+    },
+    "stop": {
+      "all": true,
+      "missing": [],
+      "passed": 10,
+      "total": 10
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "family": 157,
+  "holm_hits": 143,
+  "morphology": {
+    "A": {
+      "N768": [
+        3.6122233072916665,
+        4.9658203125,
+        40.71778361002604,
+        92.28579711914062,
+        108.12892659505208
+      ],
+      "alive": [
+        128,
+        128,
+        128,
+        123,
+        122
+      ],
+      "passed": true,
+      "peak": [
+        4,
+        127,
+        256,
+        256,
+        256
+      ]
+    },
+    "B": {
+      "N768": [
+        3.6122233072916665,
+        4.9658203125,
+        40.71778361002604,
+        92.28579711914062,
+        108.12892659505208
+      ],
+      "alive": [
+        128,
+        128,
+        128,
+        123,
+        122
+      ],
+      "passed": true,
+      "peak": [
+        4,
+        127,
+        256,
+        256,
+        256
+      ]
+    }
+  },
+  "required": 92,
+  "required_hits": 92,
+  "science_conjunction": true,
+  "switch_joint": 6
+}

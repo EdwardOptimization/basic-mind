@@ -1,0 +1,503 @@
+{
+  "calibration": {
+    "best": 1,
+    "checks": {
+      "energy_delta": 0,
+      "fork_prefixes": {
+        "orbit": {
+          "through_192": 256
+        },
+        "pvp": {
+          "through_192": 288,
+          "through_384": 384
+        },
+        "solo": {
+          "through_192": 288,
+          "through_384": 384
+        }
+      },
+      "report_items": 20480,
+      "scheduled_births": 35360
+    },
+    "epochs": 112,
+    "finalist_means": [
+      1117130.3203125,
+      1532453.7265625,
+      1024350.1015625,
+      1191213.3671875,
+      1054918.0078125,
+      1024799.8828125,
+      1383878.65625,
+      1151366.7890625
+    ],
+    "g0": 111052.4814453125,
+    "hit": {
+      "blocks": {
+        "B_interaction": {
+          "all": true,
+          "missing": [],
+          "passed": 3,
+          "total": 3
+        },
+        "B_scaling": {
+          "all": true,
+          "missing": [],
+          "passed": 12,
+          "total": 12
+        },
+        "adaptation": {
+          "all": true,
+          "missing": [],
+          "passed": 8,
+          "total": 8
+        },
+        "cable": {
+          "all": true,
+          "missing": [],
+          "passed": 16,
+          "total": 16
+        },
+        "delay": {
+          "all": true,
+          "missing": [],
+          "passed": 6,
+          "total": 6
+        },
+        "senses": {
+          "all": true,
+          "missing": [],
+          "passed": 7,
+          "total": 7
+        },
+        "spectrum": {
+          "all": true,
+          "missing": [],
+          "passed": 16,
+          "total": 16
+        },
+        "stop": {
+          "all": true,
+          "missing": [],
+          "passed": 10,
+          "total": 10
+        },
+        "tissue": {
+          "all": true,
+          "missing": [],
+          "passed": 14,
+          "total": 14
+        }
+      },
+      "family": 157,
+      "holm_hits": 143,
+      "morphology": {
+        "A": {
+          "N768": [
+            3.6122233072916665,
+            4.9658203125,
+            40.71778361002604,
+            92.28579711914062,
+            108.12892659505208
+          ],
+          "alive": [
+            128,
+            128,
+            128,
+            123,
+            122
+          ],
+          "passed": true,
+          "peak": [
+            4,
+            127,
+            256,
+            256,
+            256
+          ]
+        },
+        "B": {
+          "N768": [
+            3.6122233072916665,
+            4.9658203125,
+            40.71778361002604,
+            92.28579711914062,
+            108.12892659505208
+          ],
+          "alive": [
+            128,
+            128,
+            128,
+            123,
+            122
+          ],
+          "passed": true,
+          "peak": [
+            4,
+            127,
+            256,
+            256,
+            256
+          ]
+        }
+      },
+      "required": 92,
+      "required_hits": 92,
+      "science_conjunction": true,
+      "switch_joint": 6
+    },
+    "last": 767640.0473632812,
+    "pop": 128,
+    "site": 106,
+    "size": 229376,
+    "stimulus": 6
+  },
+  "passed": true,
+  "preflight_pool_digest": "b0cd7968a5ac6e113ab893caa11506bdfb0e10b0ba89c9be269694001099e6f6",
+  "probes": {
+    "W3": {
+      "births": 81920,
+      "blind_R": 16.03831787109375,
+      "blind_double_profit": 0,
+      "blind_earned": 322,
+      "blind_gross_multiple": 0,
+      "blind_hard": 0,
+      "blind_max": 22373,
+      "blind_top_mean": 421.9921875,
+      "pvp": {
+        "CompliantLearnRef": {
+          "R": 2131468.171875,
+          "acid": 248,
+          "alive": 512,
+          "broken": 35,
+          "hard": 1382
+        },
+        "FullPushRef": {
+          "R": 7.396484375,
+          "acid": 237,
+          "alive": 512,
+          "broken": 1229,
+          "hard": 0
+        },
+        "Idle": {
+          "R": 0.0,
+          "acid": 0,
+          "alive": 512,
+          "broken": 0,
+          "hard": 0
+        },
+        "LightRef": {
+          "R": 4304.03515625,
+          "acid": 3794,
+          "alive": 512,
+          "broken": 1388,
+          "hard": 3
+        },
+        "MonoRef": {
+          "R": 6895.734375,
+          "acid": 4964,
+          "alive": 490,
+          "broken": 1862,
+          "hard": 5
+        },
+        "ShallowRef": {
+          "R": 587297.990234375,
+          "acid": 2975,
+          "alive": 512,
+          "broken": 184,
+          "hard": 392
+        },
+        "SingleBandRef": {
+          "R": 22036.736328125,
+          "acid": 4033,
+          "alive": 502,
+          "broken": 2048,
+          "hard": 16
+        },
+        "single_scan": [
+          20.1328125,
+          1362.947265625,
+          5.81640625,
+          8721.07421875,
+          6038.36328125,
+          4430.23828125,
+          4580.47265625,
+          3083.328125,
+          72.822265625,
+          3170.54296875,
+          3339.4609375,
+          3320.35546875,
+          767.88671875,
+          7839.099609375,
+          4958.646484375,
+          10808.814453125
+        ]
+      },
+      "solo": {
+        "CompliantLearnRef": {
+          "R": 2198014.09765625,
+          "acid": 235,
+          "alive": 512,
+          "broken": 21,
+          "hard": 1424
+        },
+        "FullPushRef": {
+          "R": 0.0,
+          "acid": 255,
+          "alive": 512,
+          "broken": 1249,
+          "hard": 0
+        },
+        "Idle": {
+          "R": 0.0,
+          "acid": 0,
+          "alive": 512,
+          "broken": 0,
+          "hard": 0
+        },
+        "LightRef": {
+          "R": 5648.6875,
+          "acid": 3887,
+          "alive": 512,
+          "broken": 1385,
+          "hard": 4
+        },
+        "MonoRef": {
+          "R": 0.0,
+          "acid": 5038,
+          "alive": 481,
+          "broken": 1919,
+          "hard": 0
+        },
+        "ShallowRef": {
+          "R": 641205.08984375,
+          "acid": 3113,
+          "alive": 512,
+          "broken": 152,
+          "hard": 429
+        },
+        "SingleBandRef": {
+          "R": 15282.9375,
+          "acid": 4051,
+          "alive": 503,
+          "broken": 2130,
+          "hard": 11
+        },
+        "single_scan": [
+          1465.751953125,
+          1443.19921875,
+          2929.00390625,
+          2878.65625,
+          3047.2109375,
+          4522.501953125,
+          4484.681640625,
+          4543.861328125,
+          372.08984375,
+          3266.197265625,
+          3185.44140625,
+          6402.142578125,
+          503.99609375,
+          1738.013671875,
+          7897.31640625,
+          5163.6875
+        ]
+      }
+    },
+    "W4": {
+      "births": 81920,
+      "blind_R": 19.97713623046875,
+      "blind_double_profit": 0,
+      "blind_earned": 451,
+      "blind_gross_multiple": 0,
+      "blind_hard": 0,
+      "blind_max": 23015,
+      "blind_top_mean": 405.30859375,
+      "pvp": {
+        "CompliantLearnRef": {
+          "R": 1551844.994140625,
+          "acid": 213,
+          "alive": 512,
+          "broken": 36,
+          "hard": 930
+        },
+        "FullPushRef": {
+          "R": 11.583984375,
+          "acid": 283,
+          "alive": 512,
+          "broken": 857,
+          "hard": 0
+        },
+        "Idle": {
+          "R": 0.0,
+          "acid": 0,
+          "alive": 512,
+          "broken": 0,
+          "hard": 0
+        },
+        "LightRef": {
+          "R": 13980.353515625,
+          "acid": 3290,
+          "alive": 512,
+          "broken": 1123,
+          "hard": 9
+        },
+        "MonoRef": {
+          "R": 5911.130859375,
+          "acid": 4761,
+          "alive": 492,
+          "broken": 1743,
+          "hard": 4
+        },
+        "ShallowRef": {
+          "R": 319559.751953125,
+          "acid": 3174,
+          "alive": 512,
+          "broken": 647,
+          "hard": 200
+        },
+        "SingleBandRef": {
+          "R": 16851.392578125,
+          "acid": 3919,
+          "alive": 507,
+          "broken": 1808,
+          "hard": 11
+        },
+        "single_scan": [
+          1.638671875,
+          41057.458984375,
+          48732.59375,
+          102861.947265625,
+          46720.283203125,
+          62900.25,
+          86808.66015625,
+          113730.125,
+          49215.099609375,
+          44117.0,
+          57484.646484375,
+          75048.375,
+          36484.87890625,
+          54267.263671875,
+          79969.3046875,
+          82366.38671875
+        ]
+      },
+      "solo": {
+        "CompliantLearnRef": {
+          "R": 1854325.08984375,
+          "acid": 222,
+          "alive": 512,
+          "broken": 12,
+          "hard": 1110
+        },
+        "FullPushRef": {
+          "R": 3.11328125,
+          "acid": 285,
+          "alive": 512,
+          "broken": 862,
+          "hard": 0
+        },
+        "Idle": {
+          "R": 0.0,
+          "acid": 0,
+          "alive": 512,
+          "broken": 0,
+          "hard": 0
+        },
+        "LightRef": {
+          "R": 12500.685546875,
+          "acid": 3281,
+          "alive": 512,
+          "broken": 1235,
+          "hard": 8
+        },
+        "MonoRef": {
+          "R": 19940.431640625,
+          "acid": 4824,
+          "alive": 492,
+          "broken": 1761,
+          "hard": 13
+        },
+        "ShallowRef": {
+          "R": 335918.470703125,
+          "acid": 3203,
+          "alive": 512,
+          "broken": 735,
+          "hard": 210
+        },
+        "SingleBandRef": {
+          "R": 24549.6796875,
+          "acid": 3829,
+          "alive": 504,
+          "broken": 1852,
+          "hard": 16
+        },
+        "single_scan": [
+          0.0,
+          25102.896484375,
+          70379.49609375,
+          87158.994140625,
+          42030.439453125,
+          102544.005859375,
+          107982.55859375,
+          123270.056640625,
+          52401.708984375,
+          59016.7421875,
+          66914.02734375,
+          68612.224609375,
+          45938.33203125,
+          33074.673828125,
+          69353.19140625,
+          88337.21875
+        ]
+      }
+    }
+  },
+  "spills": 0,
+  "stress_p95_us": 213.698,
+  "unit": {
+    "brittle_twins": true,
+    "cell_bytes": 562,
+    "delay_pairs": 9,
+    "dna_bytes": 96,
+    "exchange_hops": 2,
+    "flux": [
+      {
+        "fibres": 1,
+        "mean": 319.603516,
+        "snr": 2.233033,
+        "variance": 20484.8428
+      },
+      {
+        "fibres": 2,
+        "mean": 320.060547,
+        "snr": 3.148102,
+        "variance": 10336.340084
+      },
+      {
+        "fibres": 4,
+        "mean": 320.105469,
+        "snr": 4.480686,
+        "variance": 5103.840439
+      },
+      {
+        "fibres": 8,
+        "mean": 320.154053,
+        "snr": 6.330402,
+        "variance": 2557.73408
+      },
+      {
+        "fibres": 16,
+        "mean": 320.037842,
+        "snr": 8.955288,
+        "variance": 1277.154818
+      }
+    ],
+    "full_rank_max_outputs": 6,
+    "isolate_steps": 1536,
+    "leaked_bytes": 0,
+    "pool_bytes": 147056,
+    "signed_gauges": 24,
+    "spectral_equivariance": true,
+    "sync_steps": 768,
+    "wire_steps": 768
+  }
+}

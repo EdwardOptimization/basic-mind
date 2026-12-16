@@ -1,0 +1,19 @@
+name, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolE
+    1072 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 223 registers, used 0 barriers, 1072 bytes cumulative stack size, 38944 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compile time = 1897.293 ms
+
+{"count": 4096, "pool_bytes": 602341376, "pool_sha256": "bf22d1f08730e2eab18dc3273a553ac0b04d55a026d7da0e83fcaa47c67c11c8", "sha256": "6c16c9c829ccd60a1ac1703649d58e77958d41f3424bde8e4491b6078d2e7534", "delta": 0, "seconds": 3.057401748999837, "means": [13431.872802734375, 767.910400390625, 0.184814453125, 0.02392578125, 36.98876953125, 29.15283203125, 8.8359375, 17.40234375, 0.338623046875, 24819.192138671875, 115901.13842773438, 205.268310546875], "positive": 84}
+
+PREPARED9A

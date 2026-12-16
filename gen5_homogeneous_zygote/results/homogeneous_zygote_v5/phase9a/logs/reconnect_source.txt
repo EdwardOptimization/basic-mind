@@ -1,0 +1,13 @@
+def check9a():
+ import os,sys,subprocess,time
+ from pathlib import Path
+ r=Path('/content/tide9a_b2eca114e5c64f')
+ print(sorted(p.name for p in r.iterdir()),flush=True)
+ print(subprocess.check_output(['nvidia-smi','--query-gpu=name,utilization.gpu,memory.used','--format=csv'],text=True))
+ if (r/'cloud').exists():
+    print('DIRECTORY_PRESENT', [p.name for p in (r/'cloud').iterdir()],flush=True)
+    return
+ with (r/'reconnect.log').open('x') as f:
+    p=subprocess.Popen(['python3','-B','-u','evolve.py','3,4','cloud','./batch.so'],cwd=r,stdout=f,stderr=subprocess.STDOUT,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1'),start_new_session=True)
+ print('CONNECTED',p.pid,flush=True)
+check9a()

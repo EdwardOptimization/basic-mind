@@ -1,0 +1,19 @@
+
+def islands_9a():
+    import subprocess, os, tarfile
+    from pathlib import Path
+    root=Path('/content/tide9a_b2eca114e5c64f')
+    cmd=['python3','-B','-u','evolve.py','3,4','cloud','./batch.so']
+    with subprocess.Popen(cmd,cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,
+                          env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1')) as p:
+        for line in p.stdout:print(line,flush=True,end='')
+        assert p.wait()==0
+    import numpy as np, hashlib
+    for file in (root/'cloud').glob('*.npz'):
+        with np.load(file,allow_pickle=False) as data: x=dict(data)
+        fp=hashlib.sha256(x.pop('pop').tobytes()).hexdigest()
+        z=x.pop('totals')
+        assert np.all(z==z.astype(np.int32))
+        np.savez_compressed(file,pop_hash=fp,totals=z.astype(np.int32),**x)
+    print('RESULT9A')
+islands_9a()

@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "/home/quyaonan/.local/bin/colab", line 133, in main
+    res = _colab_main()
+          ^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/cli.py", line 177, in main
+    app()
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/main.py", line 1143, in __call__
+    raise e
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/main.py", line 1126, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/_click/core.py", line 809, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/core.py", line 1305, in main
+    return _main(
+           ^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/core.py", line 332, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/core.py", line 1227, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/_click/core.py", line 748, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/_click/core.py", line 490, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/typer/main.py", line 1445, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/commands/execution.py", line 305, in exec_command
+    raise e
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/commands/execution.py", line 293, in exec_command
+    runtime.execute_code(
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/runtime.py", line 259, in execute_code
+    reply = self._execute_streaming(code, wrapped_output_hook, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/runtime.py", line 329, in _execute_streaming
+    msg = next_message(client.get_iopub_msg, "output")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/.local/share/uv/tools/google-colab-cli/lib/python3.12/site-packages/colab_cli/runtime.py", line 305, in next_message
+    raise RuntimeError("Connection was lost.")
+RuntimeError: Connection was lost.

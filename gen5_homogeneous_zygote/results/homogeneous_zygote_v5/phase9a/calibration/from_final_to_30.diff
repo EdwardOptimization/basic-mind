@@ -1,0 +1,126 @@
+--- final/kernel.hpp
++++ draft30/kernel.hpp
+@@ -96,5 +96,5 @@
+         // Both signs share a signed residual. No activity-dependent motor ceiling.
+         int pulse_weight=factor*eligible*(163+g[14]/2);
+-        int dw=pos(pulse_weight)/100-pos(-pulse_weight)/32-quiet*e.w/32768;
++        int dw=pos(pulse_weight)/100-pos(-pulse_weight)/27-quiet*e.w/32768;
+         int dm=(g[15]*e.trace+g[16]*post)*teacher/64-quiet*e.mu/32768;
+         e.w=accumulate(e.w,dw,e.rw,2950);
+@@ -253,8 +253,8 @@
+         // Synthesis competes for finite cytoplasmic substrate. Density
+         // acts continuously, independently of socket inventory and capacity.
+-        int pressure=(14+g[49]/110)*root(64*p.n)/8+sq(p.n)/133;
+-        int enzyme=g[48]/92+24;
++        int pressure=(13+g[49]/110)*root(64*p.n)/8+sq(p.n)/125;
++        int enzyme=g[48]/92+25;
+         int ca=sq(c.last_ca)/1024;
+-        int drive=enzyme-pressure-pos(-level)/42+(420+g[51]/9)*sq(ca)/(sq(10)+sq(ca))+(404+g[52]/10)*pos(level)/1024+(g[50]*c.activity+g[51]*net+
++        int drive=enzyme-pressure-pos(-level)/42+(420+g[51]/9)*sq(ca)/(sq(10)+sq(ca))+(322+g[52]/10)*pos(level)/1024+(g[50]*c.activity+g[51]*net+
+                 g[52]*level+g[53]*c.noise)/16384;
+         int energy=pos(stock-bill);
+@@ -262,5 +262,5 @@
+         int anabolic=lo(1024,pos(energy-FLOOR)/4);
+         int fuel=pos(drive)*anabolic/1024;
+-        int divide=34*fuel/(34+fuel);
++        int divide=42*fuel/(42+fuel);
+         int die=g[54]/25+(g[55]*c.activity+g[56]*c.dend+g[57]*net+g[58]*level+g[59]*c.noise)/4096;
+         // Stored biomass can be reclaimed once, at a loss. A deficit raises
+--- final/contacts.hpp
++++ draft30/contacts.hpp
+@@ -35,5 +35,5 @@
+     int rise=lo(150,pos(change));
+     p.approach=hi(dv,p.approach*(165+g.x[93]/7)/200);
+-    int sensed=force+rise*(155+h[85]/5)/64+lo(80,p.approach)*force/512;
++    int sensed=force+rise*(130+h[85]/5)/64+lo(80,p.approach)*force/512;
+     int drive=lo(1100,cut==NoPrediction?force:sensed);
+     int half=1060+h[86]/5-p.relief*(518+h[87]/4)/1024;
+@@ -59,5 +59,5 @@
+     // direction of effective force, not the lifetime force ceiling.
+     p.muscle_flicker=scale(p.muscle_flicker+scale(scatter,256,hi(1,p.muscular)),1,2);
+-    v=limit(v+scale(p.muscle_flicker,norm(v),256*26),416);
++    v=limit(v+scale(p.muscle_flicker,norm(v),256*29),416);
+     int local[2]={-f.flow.x/2,-f.flow.y/2};
+     int stretch[2]={bound(f.spindle.x*1024/416,1024),bound(f.spindle.y*1024/416,1024)};
+--- final/world2d.hpp
++++ draft30/world2d.hpp
+@@ -3,8 +3,8 @@
+ namespace tide {
+ // Length unit 1/6400 box. Momentum is measured per tick, mass is one.
+-constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, NECTAR=7400, HARD=861000, POISON=3200, BURN=3850;
++constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, NECTAR=16200, HARD=861000, POISON=3200, BURN=3850;
+ enum {SOFT,SHELL,ACID};
+ struct Stone {V p; int r;};
+-struct Matter {V p; int r,kind,rest,wear,coat,film,lum,line,strain,nectar; V aperture;};
++struct Matter {V p; int r,kind,rest,wear,coat,film,lum,line,strain,nectar;};
+ struct Animal {
+     V p,v,force,spindle,load;
+@@ -34,5 +34,5 @@
+     for(int l=0;l<16;l++){
+         V v=point(s.rnd,m.r+135);
+-        if(clear(s,v,m.r,j)){m.aperture={};m.p=v;m.rest=0;m.wear=0;m.strain=0;m.nectar=lo(s.calories,NECTAR);m.coat=0;m.film=3;m.lum=64+mix(s.photons+U(j)*0xb951943u)%193;return;}
++        if(clear(s,v,m.r,j)){m.p=v;m.rest=0;m.wear=0;m.strain=0;m.nectar=lo(s.calories,NECTAR);m.coat=0;m.film=3;m.lum=64+mix(s.photons+U(j)*0xb951943u)%193;return;}
+     }
+     m.rest=1;
+@@ -179,5 +179,5 @@
+     // the body back onto a collision surface.
+     int slit=m.kind==SHELL && m.wear>=1060+int(m.line/3)*95;
+-    if(m.rest || rr>sq(r+slit*28))return;
++    if(m.rest || rr>sq(r+slit*16))return;
+     if(m.kind==SOFT){a.soft++;a.e+=UNIT;a.paid+=UNIT;}
+     else{
+@@ -218,5 +218,5 @@
+         }else{
+             a.cracks++;a.force_sum+=compress;
+-            int work=lo(166,pos(compress-97));
++            int work=lo(176,pos(compress-112));
+             int loss=drag+excess*excess/250+slide*slide;
+             if(drag){a.slips++;int cost=slip*excess/512;a.hurt+=cost;spend(a,cost);if(!a.e)return;}
+@@ -226,17 +226,14 @@
+             int yield=1060+int(m.line/3)*95;
+             if(m.wear<yield){
+-                int seep=lo(m.nectar,10*pos(work-loss));
++                int seep=lo(m.nectar,12*pos(work-loss));
+                 m.nectar-=seep;a.e+=seep;a.paid+=seep;
+                 m.wear=pos(m.wear+work-loss);
+                 if(m.wear<yield)return;
+                 a.attempts++;
+-                // The damaged patch has a location on the mantle. Opening
+-                // one side cannot release fluid through the opposite side.
+-                m.aperture=scale(n,m.r,1024);
+             }
+-            int traction=root(sq(compress)+sq(lo(shear,cone)));
+-            int excess_force=pos(traction-180);
+-            m.strain=pos(m.strain+excess_force+pos(speed-28)*14-pos(180-traction)/2);
+-            if(m.strain>850||load>1480){
++            int traction=norm(u);
++            int excess_force=pos(traction-185);
++            m.strain=pos(m.strain+excess_force+pos(speed-28)*14-pos(185-traction)/2);
++            if(m.strain>828||load>1480){
+                 int kick=36+lo(66,m.strain/18);
+                 a.v=a.v+scale(n,kick,1024);a.force=a.force+scale(n,kick,1024);
+@@ -244,6 +241,5 @@
+                 spend(a,wound);a.hurt+=wound;a.broken++;a.crushed+=m.strain;
+             }else{
+-                V mouth=scale(n,m.r,1024);
+-                if(norm(u)>128||norm2(mouth-m.aperture)>sq(RAD/2))return;
++                if(traction>120)return;
+                 int flesh=calories-lo(calories,NECTAR)+m.nectar;a.e+=flesh;a.paid+=flesh;a.hard++;a.unloaded++;a.released+=compress;
+             }
+@@ -297,15 +293,5 @@
+             if(s.a[i].e)eat(s.a[i],m,u[i],s.rnd,s.calories);
+         }
+-        // Exposed liquid is swept away unless a mouth seals the local
+-        // opening. Any body touching the wetted patch can collect it.
+-        if(!m.rest&&m.kind==SHELL&&m.wear>=1060+int(m.line/3)*95){
+-            int bridged=0;
+-            for(int i=0;i<s.n;i++){
+-                V v=s.a[i].p-m.p;
+-                bridged+=s.a[i].e&&norm2(v)<=sq(RAD+m.r+28)&&
+-                         norm2(scale(v,m.r,hi(1,norm(v)))-m.aperture)<=sq(RAD/2);
+-            }
+-            if(!bridged)m.rest=1+roll(s.rnd)%32;
+-        }
++
+     }
+     for(int i=0;i<s.n;i++) s.a[i].flow=s.a[i].e-prev[i];

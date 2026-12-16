@@ -1,0 +1,48 @@
+{
+  "base": 4,
+  "cell_rent": 1.5,
+  "cell_to_base": 0.375,
+  "edge_rent": 0.0625,
+  "empty_tissue": [
+    {
+      "N": 1,
+      "alive_768_cost": 4224.0,
+      "growth_from_one": 0,
+      "lower_static_budget": 4224.0
+    },
+    {
+      "N": 4,
+      "alive_768_cost": 7680.0,
+      "growth_from_one": 960,
+      "lower_static_budget": 8640.0
+    },
+    {
+      "N": 16,
+      "alive_768_cost": 21504.0,
+      "growth_from_one": 4800,
+      "lower_static_budget": 26304.0
+    },
+    {
+      "N": 64,
+      "alive_768_cost": 76800.0,
+      "growth_from_one": 20160,
+      "lower_static_budget": 96960.0
+    },
+    {
+      "N": 128,
+      "alive_768_cost": 150528.0,
+      "growth_from_one": 40640,
+      "lower_static_budget": 191168.0
+    },
+    {
+      "N": 256,
+      "alive_768_cost": 297984.0,
+      "growth_from_one": 81600,
+      "lower_static_budget": 379584.0
+    }
+  ],
+  "initial": 131072,
+  "recovered_per_eligible_death": 160,
+  "split": 320,
+  "split_fraction": 0.00244140625
+}

@@ -1,0 +1,16 @@
+{
+  "pvp": {
+    "blind": 0.0,
+    "capture": 0.5163361659104261,
+    "profitable": 268,
+    "profitable_six": 268,
+    "ref": 2215879.4270833335
+  },
+  "solo": {
+    "blind": 0.0,
+    "capture": 0.612663063991824,
+    "profitable": 270,
+    "profitable_six": 270,
+    "ref": 2523543.5729166665
+  }
+}

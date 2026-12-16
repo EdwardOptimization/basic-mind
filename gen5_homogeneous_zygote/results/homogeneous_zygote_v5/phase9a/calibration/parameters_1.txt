@@ -1,0 +1,2 @@
+constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, HARD=112000, POISON=41000, BURN=2000;
+    s.calories=k.mode<2?5600:(k.mode==2?38000:(k.mode==3?69000:HARD));

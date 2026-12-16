@@ -1,0 +1,18 @@
+{
+  "energy_delta": 0,
+  "fork_prefixes": {
+    "orbit": {
+      "through_192": 256
+    },
+    "pvp": {
+      "through_192": 288,
+      "through_384": 380
+    },
+    "solo": {
+      "through_192": 288,
+      "through_384": 384
+    }
+  },
+  "report_items": 20480,
+  "scheduled_births": 35360
+}

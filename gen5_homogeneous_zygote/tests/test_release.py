@@ -67,4 +67,13 @@ def test_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy():
     assert res["p95_256cell_ns"] < 1_500_000
 
 
+def test_phase9a_crutch_diagnostic_and_honest_falsification():
+    res = vr.check_10_phase9a_crutch_diagnostic_and_honest_falsification()
+    assert res["science_conjunction"] is False
+    assert res["nosigned_ablation_delta_solo"] < -400_000.0
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_256cell_ns"] < 1_500_000
+
+
+
 

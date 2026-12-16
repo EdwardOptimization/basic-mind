@@ -1,0 +1,20 @@
+{
+  "device": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 5080, 16303 MiB, 591.86",
+  "site": 106,
+  "source_start": 1797381215.5251791,
+  "sources": {
+    "base.hpp": "aaa2736d504466c2c3045faad78a719d98d754f30641c2225778a724f3f1c4f5",
+    "batch.cu": "35d5ca143803dbdf25033b28be06e9efb8d5ec2c0717fb71a77083fa5d3fbcd4",
+    "conduit.hpp": "602d321c2f810b83e5b3e04183867e30d3ed28fda614bb30b8abfba25edc0f45",
+    "contacts.hpp": "b58e3b985d6ecc8f9f1089b4496b76d0c27c600d5adc276816c986d39c0b67e9",
+    "cpu.cpp": "23dc848909ef853f7ce0bd66ab050900abf973f6a796bcc501ca0a073c7e1d21",
+    "evolve.py": "863f5d40d0c1a29e0ddeee095363d44c223bc59527a41d1d30c2d5863b53a6e5",
+    "kernel.hpp": "480a2bb41c9d9f9402bf0133fcc84a22cebd701e85667c0f105e3fda86d881ea",
+    "match.hpp": "c9cc566add6c404050a145a4bc35b74c795040d9197cd1c7ec863f20d7fa38ad",
+    "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+    "probe.py": "2aa5ad4b1221d823e07fb2315ca142165d63ac36085c58ed17577226fb15a4df",
+    "terminal.hpp": "24e2eb619489cd71586c37b7310777b19d736ef6664b92af66099943630dde59",
+    "world2d.hpp": "721bf0e8fc2ccb14cb87febb0fea3bbbe3ac1b8df0116431ce662e2cf373c88d"
+  },
+  "steps": 112
+}

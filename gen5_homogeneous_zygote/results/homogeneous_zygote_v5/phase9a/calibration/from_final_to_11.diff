@@ -1,0 +1,407 @@
+--- final/base.hpp
++++ draft11/base.hpp
+@@ -10,5 +10,5 @@
+ using I = int16_t;
+ using L = int64_t;
+-constexpr int K=64, D=10, MUS=4, T=768, BIRTH=131072, BASE=4, UNIT=460;
++constexpr int K=64, D=10, MUS=4, T=768, BIRTH=131072, BASE=8, UNIT=460;
+ HD int lo(int a,int b){return a<b?a:b;}
+ HD int hi(int a,int b){return a>b?a:b;}
+--- final/kernel.hpp
++++ draft11/kernel.hpp
+@@ -4,5 +4,5 @@
+ // Four membrane compartments with individually signed synaptic contacts.
+ constexpr int CAP=256,M=4,A=4,FAN=16,O=4,LENGTH=96,RADIX=512;
+-constexpr int M_UNITS=16,ROOTS=4*(BUNDLES+M_UNITS),CELL_RENT_Q1=3,PERIPH_RENT=1,INTERNAL_RENT=1;
++constexpr int M_UNITS=16,ROOTS=4*(BUNDLES+M_UNITS),CELL_RENT=3,PERIPH_RENT=1,INTERNAL_RENT=1;
+ constexpr int SPLIT=320,AXON=1,TERMINAL=2;
+ struct DNA{int8_t x[LENGTH];};
+@@ -10,9 +10,9 @@
+ struct Edge{I src,w,mu,trace,rw,rm; I sign[M],credit[M];};
+ struct Cell{
+-    I charge,next[M],s[M],alpha[M],carry[M],quad[M],activity,dend,noise,na,degree,no,ca_max,last_ca;
++    I charge,pad,s[M],alpha[M],carry[M],quad[M],activity,dend,noise,na,degree,no,ca_max,last_ca;
+     Edge aff,out,in[FAN];
+ };
+ struct Pool{
+-    Junction root; U noise; V muscle_flicker;
++    Junction root; U noise;
+     int stress,last,relief,approach;
+     Cell z[CAP];Motor copy;U rng;int muscular;uint64_t sensory[3];
+@@ -64,5 +64,5 @@
+ }
+ HD void germ(Pool& p,U key){
+-    innervate(p.root,key);p.noise=mix(key+93401u);p.muscle_flicker={};p.stress=p.last=p.relief=p.approach=0;
++    innervate(p.root,key);p.noise=mix(key+93401u);p.stress=p.last=p.relief=p.approach=0;
+     p.n=1;p.rng=mix(key);p.z[0]=Cell{};p.copy={};p.muscular=0; for(auto& bits:p.sensory)bits=0;
+     p.divisions=p.deaths=p.bonded=p.pruned=p.created=p.lost=p.frac=p.internal_cost=p.recycled=0;p.flow_ema=-32*BASE;
+@@ -80,5 +80,5 @@
+ // A joint presynaptic coincidence and a local signed eligibility. Drive,
+ // modulation and the delayed three-factor update are shared by all cables.
+-HD void send(Edge& e,const int8_t *g,const int* x,int post,int echo,int net,int local,int cut,int* a,int& m,int supply,const I* membrane){
++HD void send(Edge& e,const int8_t *g,const int* x,int post,int echo,int net,int local,int cut,int* a,int& m,int supply=0){
+     int common=lo(lo(x[0],x[1]),lo(x[2],x[3]));
+     int mean=(x[0]+x[1]+x[2]+x[3])/4;
+@@ -86,15 +86,14 @@
+         int teacher=bound(net+net*ab(net)/256,1536);
+         int gate=(g[9]*local+g[10]*post+g[11]*echo)/2048;
+-        int factor=bound(((139+g[8]*3/5+gate)*teacher)/64,1536);
++        int factor=bound(((133+g[8]+gate)*teacher)/64,1536);
+         int quiet=128+bound(g[12]+g[13]*ab(local)/1024,127);
+         // Finite, diffusible teaching pulse: stronger traces capture a
+         // greater fraction. Competition uses yesterday's ion pool only.
+-        int r=lo(1024,int(e.trace)*supply/1100);
++        int r=lo(1024,int(e.trace)*supply/1024);
+         int share=r*r/1024;
+         int eligible=share*share/1024;
+-        eligible=eligible*share/1024;
+         // Both signs share a signed residual. No activity-dependent motor ceiling.
+-        int pulse_weight=factor*eligible*(163+g[14]/2);
+-        int dw=pos(pulse_weight)/100-pos(-pulse_weight)/32-quiet*e.w/32768;
++        int pulse_weight=factor*eligible*(182+g[14]);
++        int dw=pos(pulse_weight)/105-pos(-pulse_weight)/68-quiet*e.w/32768;
+         int dm=(g[15]*e.trace+g[16]*post)*teacher/64-quiet*e.mu/32768;
+         e.w=accumulate(e.w,dw,e.rw,2950);
+@@ -105,9 +104,9 @@
+         // Modulators scale local calcium sensitivity. They cannot add
+         // activity to a silent receptor or cancel the coincidence factor.
+-        int sens=69+bound(g[21]/6+(g[22]*mean+g[23]*post+
+-                         g[24]*echo+g[25]*local)/12288,39);
++        int sens=128+bound(g[21]+(g[22]*mean+g[23]*post+
++                         g[24]*echo+g[25]*local)/4096,127);
+         int ca=lo(1024,co);
+-        int pulse=lo(1024,ca*sens/128+rect/784);
+-        int keep=142+bound(g[26],46);
++        int pulse=lo(1024,ca*sens/128+rect/384);
++        int keep=131+bound(g[26],48);
+         e.trace=ab(pulse)>=ab(e.trace)*keep/256?pulse:e.trace*keep/256;
+     }
+@@ -121,17 +120,17 @@
+         if(cut!=Fixed&&cut!=NoSignedEdges){
+             int err=bound(net,1024);
+-            int delta=e.credit[k]*err*(128+g[82])/2097152;
++            int delta=e.credit[k]*err*(128+g[82])/1048576;
+             e.sign[k]=bound(e.sign[k]*511/512+delta,3072);
+             int pre=bound(x[k],2048);
+-            int d=bound(int(membrane[k])-mean+local/4,2048);
++            int d=bound((pre-mean)+local/4,2048);
+             int z=pre*d/4096;
+             e.credit[k]=bound((e.credit[k]*(80+g[83]/4)+z*64)/128,2048);
+         }
+-        a[k]+=(gain+e.sign[k]/28)*x[k];
++        a[k]+=(gain+e.sign[k]/192)*x[k];
+     }
+     m+=(mod*mean+g[27]*post+g[28]*echo+g[29]*local)*(cut!=NoMod);
+ }
+ HD void integrate(Cell& c,const int8_t* g,Pool& p,const Sense& f,int net,int cut,I* next,int echo,int level,const Wiring* wire){
+-    c.charge=bound(c.charge*(96+g[90]/8)/256+net,2048);
++    c.charge=bound(c.charge*(51+g[90]/8)/256+net,2048);
+     net=c.charge;
+     int a[M]={},m=0;
+@@ -148,5 +147,5 @@
+             x[j]=input*shunt/128; x[j]=x[j]*(128+lo(256,pos(mn)))/187;
+         }
+-        send(c.aff,g,x,c.activity,echo,net,c.dend,cut,a,m,(1<<20)/(c.last_ca+40),c.s);c.ca_max=hi(c.ca_max,c.aff.trace);
++        send(c.aff,g,x,c.activity,echo,net,c.dend,cut,a,m,(1<<20)/(c.last_ca+17));c.ca_max=hi(c.ca_max,c.aff.trace);
+         int off=c.aff.src&7;
+         if(off){
+@@ -161,12 +160,6 @@
+         // Differential voltage across neurites rejects the resting common mode.
+         int ref=(pre.s[0]+pre.s[1]+pre.s[2]+pre.s[3])/4;
+-        int post=(c.s[0]+c.s[1]+c.s[2]+c.s[3])/4;
+-        for(int k=0;k<M;k++){
+-            int driving=pre.s[k]-ref;
+-            int junction=driving-(c.s[k]-post);
+-            int sensitive=lo(172,ab(junction)*(134+g[91]/8)/(103+ab(junction)));
+-            x[k]=driving*(21+sensitive)/114;
+-        }
+-        send(e,g,x,c.activity,echo,net,c.dend,cut,a,m,(1<<20)/(c.last_ca+40),c.s);c.ca_max=hi(c.ca_max,e.trace);
++        for(int k=0;k<M;k++)x[k]=pre.s[k]-ref;
++        send(e,g,x,c.activity,echo,net,c.dend,cut,a,m,(1<<20)/(c.last_ca+17));c.ca_max=hi(c.ca_max,e.trace);
+     }
+     int exc=0,mean=(c.s[0]+c.s[1]+c.s[2]+c.s[3])/4;
+@@ -205,5 +198,5 @@
+ HD int peripheral(const Pool& p){return 8+p.created-p.lost;}
+ HD int upkeep(const Pool& p){
+-    return p.frac+8*CELL_RENT_Q1*p.n+PERIPH_RENT*peripheral(p)+INTERNAL_RENT*(p.bonded-p.pruned);
++    return p.frac+16*CELL_RENT*p.n+PERIPH_RENT*peripheral(p)+INTERNAL_RENT*(p.bonded-p.pruned);
+ }
+ HD void divide_cell(Pool& p,Cell& c,int i,int& bill,int stock,const int8_t* g){
+@@ -237,5 +230,5 @@
+     U draw=roll(p.rng);
+     int q=sq(low);
+-    if(p.muscular<M_UNITS && int(draw>>16)<q*q*q/256)
++    if(p.muscular<M_UNITS && int(draw>>16)<q*q*q/128)
+         terminal(p,t,bill);
+     if(int(draw&127)<124+g[66]/4)h=choice;
+@@ -253,18 +246,17 @@
+         // Synthesis competes for finite cytoplasmic substrate. Density
+         // acts continuously, independently of socket inventory and capacity.
+-        int pressure=(14+g[49]/110)*root(64*p.n)/8+sq(p.n)/133;
+-        int enzyme=g[48]/92+24;
+-        int ca=sq(c.last_ca)/1024;
+-        int drive=enzyme-pressure-pos(-level)/42+(420+g[51]/9)*sq(ca)/(sq(10)+sq(ca))+(404+g[52]/10)*pos(level)/1024+(g[50]*c.activity+g[51]*net+
+-                g[52]*level+g[53]*c.noise)/16384;
++        int pressure=(16+g[49]/100)*root(64*p.n)/8+sq(p.n)/201;
++        int enzyme=g[48]/64+28;
++        int drive=enzyme-pressure-pos(-level)/26+(355+g[51]/9)*sq(c.last_ca)/(sq(218)+sq(c.last_ca))+(258+g[52]/10)*pos(level)/1024+(g[50]*c.activity+g[51]*net+
++                g[52]*level+g[53]*c.noise)/4096;
+         int energy=pos(stock-bill);
+-        constexpr int FLOOR=BIRTH*18/100;
++        constexpr int FLOOR=BIRTH*16/100;
+         int anabolic=lo(1024,pos(energy-FLOOR)/4);
+         int fuel=pos(drive)*anabolic/1024;
+-        int divide=34*fuel/(34+fuel);
++        int divide=22*fuel/(22+fuel);
+         int die=g[54]/25+(g[55]*c.activity+g[56]*c.dend+g[57]*net+g[58]*level+g[59]*c.noise)/4096;
+         // Stored biomass can be reclaimed once, at a loss. A deficit raises
+         // the smooth catabolic hazard without looking at external habitat.
+-        int deficit=lo(1350,pos((FLOOR-energy)/132)+pos(BIRTH-energy)/(770+lo(c.last_ca,1000)*125));
++        int deficit=lo(1350,pos((FLOOR-energy)/192)+pos(BIRTH-energy)/(995+lo(c.last_ca,1000)*23));
+         die=pos(die)/4+lo(65535,deficit*deficit/5)*(256+g[54])/256*root(p.n)*2/(4+c.activity/480);
+         if(p.n>1 && int(draw&65535u)<die){
+@@ -337,11 +329,14 @@
+     int level=lo(1250,root(lo(6000000,pos(stock-BIRTH))*2))-lo(1024,pos(BIRTH-stock)/115);
+     int sum[M]={},avg[M]={},rates[M]={};
+-        for(int k=0;k<MUS;k++)echo+=p.copy.lane[k];
++    I next[M];
++    for(int k=0;k<MUS;k++)echo+=p.copy.lane[k];
+     echo/=MUS;
+     int cost=upkeep(p);bill=cost/16;p.frac=cost%16;
+-    // All voltage differences are evaluated on the same presynaptic snapshot.
++    // Serial membrane relaxation. New branches conduct into older
++    // neighbours in the same interval; feedback traverses one delay.
+     for(int i=n-1;i>=0;i--){
+-        integrate(p.z[i],g,p,f,net,cut==StillCortex?Fixed:cut,p.z[i].next,echo,level,wire);
+-        if(cut==Synchronize&&n>1)for(int k=0;k<M;k++){avg[k]+=p.z[i].next[k];rates[k]+=p.z[i].alpha[k];}
++        integrate(p.z[i],g,p,f,net,cut==StillCortex?Fixed:cut,next,echo,level,wire);
++        for(int k=0;k<M;k++)p.z[i].s[k]=next[k];
++        if(cut==Synchronize&&n>1)for(int k=0;k<M;k++){avg[k]+=next[k];rates[k]+=p.z[i].alpha[k];}
+     }
+     U release=roll(p.noise);
+@@ -349,5 +344,5 @@
+         Cell& c=p.z[i];int x[M];
+         for(int k=0;k<M;k++){
+-            c.s[k]=cut==Synchronize&&n>1?avg[k]/n:c.next[k];
++            c.s[k]=cut==Synchronize&&n>1?avg[k]/n:c.s[k];
+             if(cut==Synchronize&&n>1)c.alpha[k]=rates[k]/n;
+             x[k]=c.s[k];
+@@ -357,11 +352,10 @@
+             int ref=(x[0]+x[1]+x[2]+x[3])/4;
+             for(int k=0;k<M;k++)x[k]-=ref;
+-            send(c.out,g,x,c.activity,echo,net,c.dend,cut==StillCortex?Fixed:cut,a,m,(1<<20)/(c.last_ca+40),c.s);c.ca_max=hi(c.ca_max,c.out.trace);
++            send(c.out,g,x,c.activity,echo,net,c.dend,cut==StillCortex?Fixed:cut,a,m,(1<<20)/(c.last_ca+17));c.ca_max=hi(c.ca_max,c.out.trace);
+             for(int k=0;k<M;k++){
+                 int j=c.quad[k];j=wire?wire->out[j]:j;
+                 // Stochastic vesicle release is independent at each live endplate.
+-                // Vesicle count is Poisson with mean 3/8 and mean-field gain one.
+-                int packet=sample_flux(48,mix(release+41u*i+U(k)),7)*8/3;
+-                sum[j]+=int(L(a[k])*packet/128)+m*g[78]/128;
++                int packet=94+int(mix(release+41u*i+U(k))%69);
++                sum[j]+=a[k]*packet/128+m*g[78]/128;
+             }
+         }
+--- final/terminal.hpp
++++ draft11/terminal.hpp
+@@ -23,5 +23,5 @@
+ HD int response(Crossing& c,int dv,const I* axon,int teacher,int rate,bool live){
+     // The terminal has no delay, polarity, axis, task or permutation labels.
+-    // Coincidence of increments rejects sustained tension. Finite conduction
++    // Coincidence of increments rejects sustained tension. Finite cable
+     // segments retain their own noisy receptor/efference covariance.
+     int resonant=0;
+@@ -59,11 +59,8 @@
+     }
+     for(int j=0;j<no;j++){
+-        int conductance=norms[j];
+-        // The port noise is an oriented perturbation, not a polarity label.
+-        // A passive reversal conjugates the same sample path, including noise.
+-        U h=p.noise[j]+=0x3c6ef372U;
+-        int q=((mix(h>>1)^h)&1u)?1:-1;
+-        int eps=(231+g[81]/3)*96/(96+conductance)+19;
+-        int action=out[j]/hi(432+g[95],conductance)+bound(wage[j]/(1536+g[94]),800)*48/(48+conductance);
++        int sense=norms[j];
++        int q=roll(p.noise[j])&1u?1:-1;
++        int eps=(231+g[81]/3)*96/(96+sense)+19;
++        int action=out[j]/hi(432,sense)+bound(wage[j]/1536,800)*48/(48+sense);
+         int u=bound(action+q*eps,1024);
+         for(int i=0;i<ni;i++)p.contact[i][j].eligibility=live?q*x[i]:0;
+--- final/contacts.hpp
++++ draft11/contacts.hpp
+@@ -24,5 +24,5 @@
+     int charge=0;
+     for(int i=0;i<p.muscular;i++)charge+=sample_flux(force,mix(f.noise+U(i)*0xb47f5927u),7);
+-    force=lo(1300,(charge*2/hi(1,p.muscular)+force)/3);
++    force=lo(1300,(charge/hi(1,p.muscular)+2*force)/3);
+     int change=force-p.last;
+     if(cut!=Fixed&&cut!=NoLearnLoad){
+@@ -31,11 +31,11 @@
+         p.relief=lo(1024,p.relief+trace*teach*(128+h[89]/2)/26600);
+     }
+-    p.stress=hi(force,p.stress*(218+h[92]/9)/256);
++    p.stress=hi(force,p.stress*7/8);
+     p.last=force;
+     int rise=lo(150,pos(change));
+-    p.approach=hi(dv,p.approach*(165+g.x[93]/7)/200);
+-    int sensed=force+rise*(155+h[85]/5)/64+lo(80,p.approach)*force/512;
++    p.approach=hi(dv,p.approach*5/6);
++    int sensed=force+rise*(130+h[85]/5)/64+lo(80,p.approach)*force/512;
+     int drive=lo(1100,cut==NoPrediction?force:sensed);
+-    int half=1060+h[86]/5-p.relief*(518+h[87]/4)/1024;
++    int half=1042+h[86]/5-p.relief*(490+h[87]/4)/1024;
+     int q=lo(1550,sq(drive)*256/hi(1,sq(half)));q=lo(3072,sq(q)/256);
+     int inhibit=65536*1024/(65536+sq(q));
+@@ -56,8 +56,5 @@
+         scatter=scatter+V{int((b>>16)%255)-127,int((b&65535)%255)-127};
+     }
+-    // Brief temporal correlation of vesicle packets changes the
+-    // direction of effective force, not the lifetime force ceiling.
+-    p.muscle_flicker=scale(p.muscle_flicker+scale(scatter,256,hi(1,p.muscular)),1,2);
+-    v=limit(v+scale(p.muscle_flicker,norm(v),256*26),416);
++    v=limit(v+scale(scatter,norm(v),hi(1,p.muscular)*96),416);
+     int local[2]={-f.flow.x/2,-f.flow.y/2};
+     int stretch[2]={bound(f.spindle.x*1024/416,1024),bound(f.spindle.y*1024/416,1024)};
+--- final/world2d.hpp
++++ draft11/world2d.hpp
+@@ -3,8 +3,8 @@
+ namespace tide {
+ // Length unit 1/6400 box. Momentum is measured per tick, mass is one.
+-constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, NECTAR=7400, HARD=861000, POISON=3200, BURN=3850;
++constexpr int BOX=6400,RAD=86,FOODS=72, ROCKS=9, HARD=410000, POISON=33700, BURN=120000;
+ enum {SOFT,SHELL,ACID};
+ struct Stone {V p; int r;};
+-struct Matter {V p; int r,kind,rest,wear,coat,film,lum,line,strain,nectar; V aperture;};
++struct Matter {V p; int r,kind,rest,wear,coat,film,lum,line,strain,nectar;};
+ struct Animal {
+     V p,v,force,spindle,load;
+@@ -34,5 +34,5 @@
+     for(int l=0;l<16;l++){
+         V v=point(s.rnd,m.r+135);
+-        if(clear(s,v,m.r,j)){m.aperture={};m.p=v;m.rest=0;m.wear=0;m.strain=0;m.nectar=lo(s.calories,NECTAR);m.coat=0;m.film=3;m.lum=64+mix(s.photons+U(j)*0xb951943u)%193;return;}
++        if(clear(s,v,m.r,j)){m.p=v;m.rest=0;m.wear=0;m.strain=0;m.nectar=5300;m.coat=0;m.film=3;m.lum=64+mix(s.photons+U(j)*0xb951943u)%193;return;}
+     }
+     m.rest=1;
+@@ -47,8 +47,8 @@
+     }
+     s.bands=k.mode<2?1:(k.mode==2?3:6);
+-    s.quanta=k.mode<2?4:k.mode==2?6:7;
++    s.quanta=k.mode<3?4:6;
+     s.flow_rate=k.mode<3?0:(k.mode==3?3:6);
+     s.px=roll(s.rnd)%BOX;s.py=roll(s.rnd)%BOX;
+-    s.calories=k.mode<2?5600:(k.mode==2?214000:(k.mode==3?795000:HARD));
++    s.calories=k.mode<2?5600:(k.mode==2?58000:(k.mode==3?344000:HARD));
+     int rocks=k.mode==4?9:(k.mode==3?8:(k.mode==2?5:1));
+     for(int i=0;i<rocks;i++){
+@@ -118,5 +118,5 @@
+             if(!blocked)for(int k=0;k<6;k++)lobes(f.x[k],d,amp);
+         }else{
+-            amp=amp*m.lum/(s.mode==4?94:s.mode==3?99:s.mode==2?220:320);
++            amp=amp*m.lum/(s.mode==4?145:s.mode==3?138:s.mode==2?220:320);
+             int diffuse=amp*(s.mode<2?6:32)/(100+rr/1500);
+             if(!blocked||diffuse)lobes(f.x[s.tint[m.line]],d,blocked?0:amp,diffuse);
+@@ -179,5 +179,5 @@
+     // the body back onto a collision surface.
+     int slit=m.kind==SHELL && m.wear>=1060+int(m.line/3)*95;
+-    if(m.rest || rr>sq(r+slit*28))return;
++    if(m.rest || rr>sq(r+slit*16))return;
+     if(m.kind==SOFT){a.soft++;a.e+=UNIT;a.paid+=UNIT;}
+     else{
+@@ -189,8 +189,7 @@
+         // Contact has a pressure-dependent stick region; only the unbalanced
+         // tangential load and the measured sliding motion dissipate wear.
+-        const int cone=compress*96/100+7;
++        const int cone=compress*94/100+7;
+         int excess=pos(shear-cone),slide=pos(slip-7);
+-        int rebound=14+sq(lo(1300,m.wear))/22000;
+-        if(rr<=sq(r))contact(a,n,r-l,rebound,145);
++        if(rr<=sq(r))contact(a,n,r-l,14,145);
+         int hold=lo(slip,pos(cone-shear)/68);
+         V arrest=scale(tangent,bound(-dot(tangent,a.v)/1024,hold),1024);
+@@ -203,5 +202,5 @@
+         a.load=a.load+scale(n,load,1024);
+         a.stress_max=hi(a.stress_max,load);
+-        bool sample=!slit && m.coat==0 && m.film>0 && speed<=61;
++        bool sample=!slit && m.coat==0 && m.film>0 && speed<=68;
+         if(sample){
+             m.coat=24;--m.film;
+@@ -210,15 +209,15 @@
+             return;
+         }
+-        int drag=slide*18+excess*4;
++        int drag=slide*20+excess*2;
+         if(m.kind!=SHELL){
+-            m.wear=pos(m.wear+lo(190,pos(compress-62))-drag/16);
+-            if(speed<=61 && m.wear<329)return;
+-            a.fast+=speed>61; a.fresh+=speed>61&&m.coat==0&&m.film>0; a.speed_only+=speed>61&&m.wear<329;
++            m.wear=pos(m.wear+lo(190,pos(compress-102))-drag/16);
++            if(speed<=68 && m.wear<1040)return;
++            a.fast+=speed>68; a.fresh+=speed>68&&m.coat==0&&m.film>0; a.speed_only+=speed>68&&m.wear<1040;
+             a.acid++;spend(a,POISON);a.burn+=BURN;
+         }else{
+             a.cracks++;a.force_sum+=compress;
+-            int work=lo(166,pos(compress-97));
+-            int loss=drag+excess*excess/250+slide*slide;
+-            if(drag){a.slips++;int cost=slip*excess/512;a.hurt+=cost;spend(a,cost);if(!a.e)return;}
++            int work=lo(175,pos(compress-145));
++            int loss=drag+excess*excess/250+slide*slide*2;
++            if(drag){a.slips++;int cost=slip*excess/512;a.hurt+=cost;spend(a,cost);}
+             // Plastic opening and elastic compression of the exposed kernel.
+             // Holding an opened valve closed traps the fluid. Releasing the
+@@ -226,25 +225,21 @@
+             int yield=1060+int(m.line/3)*95;
+             if(m.wear<yield){
+-                int seep=lo(m.nectar,10*pos(work-loss));
++                int seep=lo(m.nectar,3*pos(work-loss));
+                 m.nectar-=seep;a.e+=seep;a.paid+=seep;
+                 m.wear=pos(m.wear+work-loss);
+                 if(m.wear<yield)return;
+                 a.attempts++;
+-                // The damaged patch has a location on the mantle. Opening
+-                // one side cannot release fluid through the opposite side.
+-                m.aperture=scale(n,m.r,1024);
+             }
+-            int traction=root(sq(compress)+sq(lo(shear,cone)));
+-            int excess_force=pos(traction-180);
+-            m.strain=pos(m.strain+excess_force+pos(speed-28)*14-pos(180-traction)/2);
+-            if(m.strain>850||load>1480){
++            int traction=norm(u);
++            int excess_force=pos(traction-185);
++            m.strain=pos(m.strain+excess_force+pos(speed-28)*14-pos(185-traction)/2);
++            if(m.strain>868||load>1480){
+                 int kick=36+lo(66,m.strain/18);
+                 a.v=a.v+scale(n,kick,1024);a.force=a.force+scale(n,kick,1024);
+-                int wound=10300+sq(kick)/2;
++                int wound=3800+sq(kick)/2;
+                 spend(a,wound);a.hurt+=wound;a.broken++;a.crushed+=m.strain;
+             }else{
+-                V mouth=scale(n,m.r,1024);
+-                if(norm(u)>128||norm2(mouth-m.aperture)>sq(RAD/2))return;
+-                int flesh=calories-lo(calories,NECTAR)+m.nectar;a.e+=flesh;a.paid+=flesh;a.hard++;a.unloaded++;a.released+=compress;
++                if(traction>120)return;
++                int flesh=calories-5300+m.nectar;a.e+=flesh;a.paid+=flesh;a.hard++;a.unloaded++;a.released+=compress;
+             }
+         }
+@@ -258,5 +253,5 @@
+         if(!a.e)continue;
+         a.aliveTicks++;
+-        int burn=lo(a.burn,60);a.burn-=burn;a.scald+=burn;
++        int burn=lo(a.burn,132);a.burn-=burn;a.scald+=burn;
+         int mx=pos(dot(u[i],a.v-current(s,a.p)))/1640+norm2(u[i])/10480+sq(norm2(u[i])/1024)/14800;
+         a.rent+=rent[i];a.motor+=mx;
+@@ -297,15 +292,5 @@
+             if(s.a[i].e)eat(s.a[i],m,u[i],s.rnd,s.calories);
+         }
+-        // Exposed liquid is swept away unless a mouth seals the local
+-        // opening. Any body touching the wetted patch can collect it.
+-        if(!m.rest&&m.kind==SHELL&&m.wear>=1060+int(m.line/3)*95){
+-            int bridged=0;
+-            for(int i=0;i<s.n;i++){
+-                V v=s.a[i].p-m.p;
+-                bridged+=s.a[i].e&&norm2(v)<=sq(RAD+m.r+28)&&
+-                         norm2(scale(v,m.r,hi(1,norm(v)))-m.aperture)<=sq(RAD/2);
+-            }
+-            if(!bridged)m.rest=1+roll(s.rnd)%32;
+-        }
++
+     }
+     for(int i=0;i<s.n;i++) s.a[i].flow=s.a[i].e-prev[i];

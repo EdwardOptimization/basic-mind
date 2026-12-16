@@ -1,0 +1,5 @@
+['base.hpp', 'batch.cu', 'batch.so', 'conduit.hpp', 'contacts.hpp', 'cpu.cpp', 'evolve.py', 'kernel.hpp', 'match.hpp', 'poisson.inc', 'probe.py', 'terminal.hpp', 'train_pair.py', 'world2d.hpp']
+name, utilization.gpu [%], memory.used [MiB]
+NVIDIA A100-SXM4-80GB, 0 %, 0 MiB
+
+CONNECTED 272443

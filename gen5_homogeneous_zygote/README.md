@@ -128,7 +128,17 @@ Mounting `Phase 8C`'s untouched `80 B` genomes (`DNA_B.bin`, `DNA_A.bin`, `DNA_U
 
 ---
 
-## 8. One-Command Verification
+## 8. `Phase 9A` (Honest Negative & Methodological Self-Audit Archive): Why Outer-Pool Hand-Wired Controllers & Exam-Shaped Valve Rules Violate the Pure-Zygote Charter ([V5_PHASE9A_HANDOFF.md](docs/V5_PHASE9A_HANDOFF.md))
+
+In keeping with the project's strict open-notebook rule (**all failed or methodologically flawed rounds are open-sourced unedited**), `Phase 9A` (`96 B` DNA, `3,145,728` births, `786,432`-birth Island-4 3-backend `0`-diff, `30,965,760 B` `2×` 16-thread `0`-diff replays, `200.4 µs` `256`-cell `p95`, **`science_conjunction = false`, `89/92` required gates, `137/157` Holm, `6/6` `switch.cpp`**) is archived explicitly as a **negative methodological reference**, NOT as a pure-zygote graduation candidate:
+
+1. **Empirical Non-Graduation (`spectrum 13/16`)**: Inflating single-shell caloric value (`795k–861k` vs `-3.2k` acid) revived grayscale tactile-unloading foraging (`Monochrome` `1,243,538` vs `1,597,667` Solo, $p_{\text{Holm}}=0.0866$; `1,172,309` vs `1,426,842` 4P-PVP, $p_{\text{Holm}}=0.4921$).
+2. **Outer-Pool Hand-Wired Crutch Regression Exposed by `NoSigned` Ablation (`-416,186 / -178,403`)**: `phase9a` placed a hand-coded PD force-derivative/approach brake (`contacts.hpp::impulse()`) and a separate `24×6` multi-lag correlation crossbar (`terminal.hpp::Junction root`) *outside* `Cell z[CAP]`. Ablating intra-tissue per-contact signed plasticity (`NoSigned`) actually **increased** net surplus (`+416,186` Solo / `+178,403` PVP), proving that braking and pin routing had been hijacked by outer non-cellular C++ formulas rather than emerging from homogeneous `Cell` dynamics!
+3. **Exam-Shaped Non-Natural Rules Rejected for `Phase 9B+`**: Reading motor command norm directly (`if (norm(u) > 128) return;` in `world2d.hpp`) and fixed mid-life surgical nerve cross-grafting (`regraft()` at tick `384`) are rejected as benchmark-tailored rules; `Phase 9B+` strips `100%` of outer-Pool controllers and exam-shaped triggers, returning to pure homogeneous `Cell` substrate + genuine Newtonian mechanics + `2×2` environment-vs-operator attribution + `≤16`-cell evolution $\rightarrow$ `16..1024`-cell out-of-scale zero-shot extrapolation.
+
+---
+
+## 9. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

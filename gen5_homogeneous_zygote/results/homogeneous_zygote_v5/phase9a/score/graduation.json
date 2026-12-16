@@ -1,0 +1,118 @@
+{
+  "blocks": {
+    "B_interaction": {
+      "all": true,
+      "missing": [],
+      "passed": 3,
+      "total": 3
+    },
+    "B_scaling": {
+      "all": true,
+      "missing": [],
+      "passed": 12,
+      "total": 12
+    },
+    "adaptation": {
+      "all": true,
+      "missing": [],
+      "passed": 8,
+      "total": 8
+    },
+    "cable": {
+      "all": true,
+      "missing": [],
+      "passed": 16,
+      "total": 16
+    },
+    "delay": {
+      "all": true,
+      "missing": [],
+      "passed": 6,
+      "total": 6
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "passed": 7,
+      "total": 7
+    },
+    "spectrum": {
+      "all": false,
+      "missing": [
+        "solo/R/Monochrome",
+        "pvp/R/Monochrome",
+        "pvp/R/Mid-Life-Cycle"
+      ],
+      "passed": 13,
+      "total": 16
+    },
+    "stop": {
+      "all": true,
+      "missing": [],
+      "passed": 10,
+      "total": 10
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "family": 157,
+  "holm_hits": 137,
+  "morphology": {
+    "A": {
+      "N768": [
+        3.7173360188802085,
+        5.728179931640625,
+        60.60438028971354,
+        105.03568522135417,
+        110.12147013346355
+      ],
+      "alive": [
+        128,
+        128,
+        127,
+        116,
+        118
+      ],
+      "passed": true,
+      "peak": [
+        4,
+        146,
+        256,
+        256,
+        256
+      ]
+    },
+    "B": {
+      "N768": [
+        3.850494384765625,
+        5.386789957682292,
+        75.64065551757812,
+        124.68587239583333,
+        125.2882080078125
+      ],
+      "alive": [
+        128,
+        128,
+        124,
+        116,
+        115
+      ],
+      "passed": true,
+      "peak": [
+        4,
+        54,
+        256,
+        256,
+        256
+      ]
+    }
+  },
+  "required": 92,
+  "required_hits": 89,
+  "science_conjunction": false,
+  "switch_joint": 6
+}

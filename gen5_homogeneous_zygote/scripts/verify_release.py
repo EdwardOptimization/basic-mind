@@ -884,6 +884,124 @@ def check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy() -> dict:
     }
 
 
+def check_10_phase9a_crutch_diagnostic_and_honest_falsification() -> dict:
+    src9a = ROOT / "homogeneous_zygote_v5" / "phase9a"
+    res9a = ROOT / "results" / "homogeneous_zygote_v5" / "phase9a"
+
+    # 1. Zero external imports & exact FROZEN.json source SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src9a.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    doc9a = ROOT / "docs" / "V5_PHASE9A_HANDOFF.md"
+    assert doc9a.is_file() and doc9a.stat().st_size > 10_000
+
+    frozen = json.loads((res9a / "FROZEN.json").read_text(encoding="utf-8"))
+    pinned_src = 0
+    for rel_name, expected_sha in frozen["source"].items():
+        target = src9a / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 9A source SHA mismatch: {rel_name}"
+        pinned_src += 1
+    assert pinned_src == 36
+
+    dna_b = res9a / "DNA_B.bin"
+    assert dna_b.stat().st_size == 96
+    assert (res9a / "DNA_A.bin").stat().st_size == 96
+    assert (res9a / "DNA_Unicell.bin").stat().st_size == 96
+
+    # 2. Live C++17 compilation & execution of phase9a unit.cpp & 256-cell latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_9a_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        unit_bin = tmp_dir / "unit9a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-fopenmp",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src9a / "unit.cpp"),
+                "-o",
+                str(unit_bin),
+            ],
+            cwd=str(src9a),
+            check=True,
+        )
+        unit_out = json.loads(subprocess.check_output([str(unit_bin)], text=True).strip())
+        assert unit_out == json.loads((res9a / "development" / "unit.json").read_text(encoding="utf-8"))
+
+        lat_bin = tmp_dir / "lat9a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-fopenmp",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src9a / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src9a),
+            check=True,
+        )
+        lat_lines = [list(map(int, ln.split())) for ln in subprocess.check_output([str(lat_bin), str(dna_b)], text=True).strip().splitlines()]
+        assert len(lat_lines) == 2 and lat_lines[1][2] == 256
+        p95_256_ns = lat_lines[1][4]
+        assert p95_256_ns < 1_500_000, f"Phase 9A 256-cell p95 exceeded 1.5 ms: {p95_256_ns}"
+
+    # 3. Verify honest non-graduation (science_conjunction == False, 89/92 required, 137/157 Holm), NoSigned negative effect (-416,185.5 / -178,402.8 exposing outer-Pool crutch bypass), and 3x 16-thread 0-diff replay
+    grad = json.loads((res9a / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction"] is False
+    assert grad["required"] == 92 and grad["required_hits"] == 89
+    assert grad["family"] == 157 and grad["holm_hits"] == 137
+    assert grad["switch_joint"] == 6
+
+    with (res9a / "score" / "tests.csv").open(encoding="utf-8") as f:
+        test_rows = list(csv.DictReader(f))
+    assert len(test_rows) == 157
+    assert sum(r["pass"] == "True" for r in test_rows) == 137
+    by_name = {r["name"]: r for r in test_rows}
+    assert float(by_name["solo/R/NoSigned"]["effect"]) < -400_000.0
+    assert float(by_name["pvp/R/NoSigned"]["effect"]) < -170_000.0
+
+    ver = json.loads((res9a / "selection" / "verification.json").read_text(encoding="utf-8"))
+    assert ver["scored"] == 3_145_728 and ver["common"]["scalar_births"] == 786_432 and ver["common"]["delta"] == 0
+
+    recs = [json.loads((res9a / f"{k}.json").read_text(encoding="utf-8")) for k in ("primary", "replay1", "replay2")]
+    assert len({r["pid"] for r in recs}) == 3
+    assert all(r["different_bytes"] == 0 and r["bytes"] == 30_965_760 and r["sha256"] == recs[0]["sha256"] for r in recs)
+
+    return {
+        "pinned_sources_verified": pinned_src,
+        "science_conjunction": False,
+        "required_passed": "89/92 (137/157 Holm, honest non-graduation & outer-crutch audit)",
+        "nosigned_ablation_delta_solo": round(float(by_name["solo/R/NoSigned"]["effect"]), 1),
+        "p95_256cell_ns": p95_256_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -894,6 +1012,7 @@ def main() -> None:
     c7 = check_7_phase8b12_2d_foundation_positive_graduation()
     c8 = check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale()
     c9 = check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy()
+    c10 = check_10_phase9a_crutch_diagnostic_and_honest_falsification()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -904,6 +1023,7 @@ def main() -> None:
         "phase8b12_graduation": c7,
         "phase8c_256cell_scaling": c8,
         "phase8d_cross_physics_anatomy": c9,
+        "phase9a_crutch_diagnostic": c10,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

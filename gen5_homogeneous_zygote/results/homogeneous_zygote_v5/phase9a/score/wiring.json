@@ -1,0 +1,234 @@
+{
+  "pvp/Rewire": {
+    "all": {
+      "all": 224,
+      "early_projection": 0.22644427875140766,
+      "exposed": 222,
+      "full_R": 1528377.1801801801,
+      "mean_post": 976236.7567567568,
+      "survivors": 203,
+      "tail_projection": 0.6051190545362573
+    },
+    "cancelling": {
+      "all": 31,
+      "early_projection": 0.5609825397359913,
+      "exposed": 29,
+      "full_R": 1302395.9310344828,
+      "mean_post": 879923.1724137932,
+      "survivors": 26,
+      "tail_projection": 0.5502527954168968
+    },
+    "relative_change": {
+      "all": 193,
+      "early_projection": 0.17617687166045984,
+      "exposed": 193,
+      "full_R": 1562332.9119170983,
+      "mean_post": 990708.7461139896,
+      "survivors": 177,
+      "tail_projection": 0.6134664141586508
+    }
+  },
+  "pvp/RewireCut": {
+    "all": {
+      "all": 96,
+      "early_projection": 0.013024259868421052,
+      "exposed": 95,
+      "full_R": 615756.5894736842,
+      "mean_post": 185333.63157894736,
+      "survivors": 90,
+      "tail_projection": -0.01741339570732527
+    },
+    "cancelling": {
+      "all": 16,
+      "early_projection": 0.6391682942708333,
+      "exposed": 15,
+      "full_R": 1763672.6,
+      "mean_post": 1318024.5333333334,
+      "survivors": 15,
+      "tail_projection": 0.6184982299804688
+    },
+    "relative_change": {
+      "all": 80,
+      "early_projection": -0.10437774658203125,
+      "exposed": 80,
+      "full_R": 400522.3375,
+      "mean_post": -27045.9125,
+      "survivors": 75,
+      "tail_projection": -0.13970409295497796
+    }
+  },
+  "pvp/RewireFixed": {
+    "all": {
+      "all": 96,
+      "early_projection": 0.015752792358398438,
+      "exposed": 96,
+      "full_R": 7334.53125,
+      "mean_post": -419.7291666666667,
+      "survivors": 96,
+      "tail_projection": 0.0062673091888427734
+    },
+    "cancelling": {
+      "all": 15,
+      "early_projection": 0.009147135416666667,
+      "exposed": 15,
+      "full_R": 0.0,
+      "mean_post": -7170.333333333333,
+      "survivors": 15,
+      "tail_projection": -0.052321370442708334
+    },
+    "relative_change": {
+      "all": 81,
+      "early_projection": 0.01697606216242284,
+      "exposed": 81,
+      "full_R": 8692.777777777777,
+      "mean_post": 830.3827160493827,
+      "survivors": 81,
+      "tail_projection": 0.017117064676167054
+    }
+  },
+  "pvp/RewireJunction": {
+    "all": {
+      "all": 224,
+      "early_projection": -0.010202493753519145,
+      "exposed": 222,
+      "full_R": 649100.1576576576,
+      "mean_post": 94428.76126126126,
+      "survivors": 207,
+      "tail_projection": -0.04880783625678444
+    },
+    "cancelling": {
+      "all": 31,
+      "early_projection": 0.6522195750269396,
+      "exposed": 29,
+      "full_R": 1372527.7586206896,
+      "mean_post": 945446.9655172414,
+      "survivors": 24,
+      "tail_projection": 0.5690335163567982
+    },
+    "relative_change": {
+      "all": 193,
+      "early_projection": -0.10973741600550518,
+      "exposed": 193,
+      "full_R": 540398.6010362695,
+      "mean_post": -33444.44041450777,
+      "survivors": 183,
+      "tail_projection": -0.1383894925765495
+    }
+  },
+  "solo/Rewire": {
+    "all": {
+      "all": 224,
+      "early_projection": 0.2334867204938616,
+      "exposed": 224,
+      "full_R": 1639508.388392857,
+      "mean_post": 1070420.46875,
+      "survivors": 201,
+      "tail_projection": 0.607440932799311
+    },
+    "cancelling": {
+      "all": 33,
+      "early_projection": 0.5377992572206439,
+      "exposed": 33,
+      "full_R": 1555508.7272727273,
+      "mean_post": 1043209.3636363636,
+      "survivors": 29,
+      "tail_projection": 0.5667886997834977
+    },
+    "relative_change": {
+      "all": 191,
+      "early_projection": 0.18090916179237565,
+      "exposed": 191,
+      "full_R": 1654021.4188481676,
+      "mean_post": 1075121.8638743456,
+      "survivors": 172,
+      "tail_projection": 0.6146122178681307
+    }
+  },
+  "solo/RewireCut": {
+    "all": {
+      "all": 96,
+      "early_projection": 0.1312586466471354,
+      "exposed": 96,
+      "full_R": 729521.2916666666,
+      "mean_post": 139249.79166666666,
+      "survivors": 90,
+      "tail_projection": -0.03700458650542879
+    },
+    "cancelling": {
+      "all": 14,
+      "early_projection": 0.6437552315848214,
+      "exposed": 14,
+      "full_R": 1396948.142857143,
+      "mean_post": 899110.1428571428,
+      "survivors": 14,
+      "tail_projection": 0.5249012538364956
+    },
+    "relative_change": {
+      "all": 82,
+      "early_projection": 0.04375922970655488,
+      "exposed": 82,
+      "full_R": 615570.3658536585,
+      "mean_post": 9517.536585365853,
+      "survivors": 76,
+      "tail_projection": -0.13772833021781533
+    }
+  },
+  "solo/RewireFixed": {
+    "all": {
+      "all": 96,
+      "early_projection": -0.03451220194498698,
+      "exposed": 96,
+      "full_R": 0.0,
+      "mean_post": -8332.270833333334,
+      "survivors": 96,
+      "tail_projection": -0.0065224965413411455
+    },
+    "cancelling": {
+      "all": 14,
+      "early_projection": -0.09077671595982142,
+      "exposed": 14,
+      "full_R": 0.0,
+      "mean_post": -8293.214285714286,
+      "survivors": 14,
+      "tail_projection": 0.012966156005859375
+    },
+    "relative_change": {
+      "all": 82,
+      "early_projection": -0.024906065405868903,
+      "exposed": 82,
+      "full_R": 0.0,
+      "mean_post": -8338.939024390244,
+      "survivors": 82,
+      "tail_projection": -0.009849827464033917
+    }
+  },
+  "solo/RewireJunction": {
+    "all": {
+      "all": 224,
+      "early_projection": 0.055750438145228794,
+      "exposed": 224,
+      "full_R": 650678.4776785715,
+      "mean_post": 78362.31696428571,
+      "survivors": 214,
+      "tail_projection": -0.0004196609640247833
+    },
+    "cancelling": {
+      "all": 33,
+      "early_projection": 0.6378229314630682,
+      "exposed": 33,
+      "full_R": 1206948.4545454546,
+      "mean_post": 689293.6363636364,
+      "survivors": 31,
+      "tail_projection": 0.5650454434481534
+    },
+    "relative_change": {
+      "all": 191,
+      "early_projection": -0.04481706070026178,
+      "exposed": 191,
+      "full_R": 554569.0052356021,
+      "mean_post": -27191.261780104713,
+      "survivors": 183,
+      "tail_projection": -0.10120979519632459
+    }
+  }
+}
