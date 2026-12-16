@@ -1,0 +1,28 @@
+{
+  "history": true,
+  "preflight": true,
+  "probe": {
+    "bytes": 16805888,
+    "dna": "f94e10756012ea4a783fd3260ae0cb845c28220a9975a18be0f50d102ea5200d",
+    "ledger": "5f970581fa73ea73c2dcdbaae71b7379a1787b00071bd6c7e1d31fdccb8737bb",
+    "lives": 512,
+    "pool": "a504570c678e83ce577a37e63c1af2cd0b41dd84a785b13d45434c092227c724",
+    "spec": "170bc8d6746fc84320f6324cca2b2ca223e152fbebab3439076a533f730eeecf",
+    "steps": 192
+  },
+  "seconds": [
+    0.030017822049558163,
+    0.06857129978016019,
+    0.10172409799997695
+  ],
+  "shards": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      4
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "assay": "selection only",
+  "inputs": {
+    "code": {
+      "ast_gate.py": "7edc4a039ea8b83f57c2e5cd62da9ac4e206b45c69b6b51a9fd4d487c92e36fb",
+      "audit.py": "4712efb2673a1cd42e45dcbc37a47ae09998013444d58fe0d0b0313c662427aa",
+      "base.hpp": "fa1ae37e16199d89b4399206b20638a6ef88fcc691dc987e75b9f49743a25aef",
+      "batch.cu": "d80dd0235353c4ae8bcec55429109016ed3c8ca96659b32ffe61364f08482721",
+      "build.sh": "3b1240090a58cfa9034e8033f75ad2eb2c241a890e3feeb291551f19c0880318",
+      "cpu.cpp": "ee066f57363f0c17ab0b8902352cb615b4a67d3f0dd6432d50fee8a8b25195ed",
+      "evolve.py": "5739fdc5e1379cbac285561ce61514dbc7e2aff84e81f86595944027b440384c",
+      "feasibility.cpp": "41c92503b489938bd59efef8622af6332561074ab305e14921b1de2052fa02fd",
+      "history.cpp": "730187774c71ffda1c92b13b06ccd760dab3693ac75c39cef675d1b5d689695c",
+      "inference.py": "5705c5f092a99fc692f94c7776f845fedffe366a3be38f373201cf9131cb61bf",
+      "kernel.hpp": "85f33cf1b473942cbbcc2f219aaa39ececa1e6cad78d830b1929cd1157335994",
+      "latency.cpp": "15574c9bab38b09c65ba54c43f29f55f0269c44e70b7200e71371ac5d92339a4",
+      "match.hpp": "274fd008f9324340472fcbdaaaa4632a7ae1a0ea5fc48a2faf02718a21755e1f",
+      "pin.py": "3e32d83fb56ec5d2bf544656d6188c7198e817437e4a107ada567985dc958800",
+      "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+      "preflight.py": "9b8f9fe208991be73b690d7176a1c08386ff70f5ec2175b78d709f92aec01c18",
+      "probe.py": "eb336ee26f4ddba2fd88bb17ab25cb8fa2ada974e284add85a1572228e5ec7bc",
+      "protocol.py": "d880972b0fd9fdbc71c49c7cb244b6f2c23c442a68313974b9cea9a3a74e6325",
+      "remote.py": "628943264bc2f594f85325af3f29b9828407aace817b5fc5db1282bed1d39cad",
+      "tidal2d.hpp": "71f46cb22c9d44b548acf7d84ad081b998c8f0b751c1ae6a03339c93dc3a7983",
+      "unit.cpp": "89c2ba7f28a375b37fb7bea3dc93fc98b1f5d05e90a8ecf83fe1c59635cc6d2c",
+      "units.sh": "e55fd857532d3766c4cd288cfd95774623de0a931828f715b97a5a2072f8d1d5",
+      "world2d.hpp": "42ca69891e743526b55f47af58121fb8b677804d7d950b46b43b215c1c972a4a"
+    },
+    "evidence": {
+      "EVAL_PLAN.md": "0d7baa3bd4ad8dbf292350eee5366d350a1273548dc8fb72e23e449637a5ac8c",
+      "HISTORY_PLAN.md": "e62b79569d4e1c1de34e8123769d65eb21ec1df6899e9e285d0b65fa594aa9c6",
+      "feasibility.csv": "e0a0f948aff3e97c583895e456ffb27369bb9ab3a1b6f380c7f047b7985c73fd",
+      "fixtures.json": "06203c86ae409eb3d2e8ced4f7e88d8fd244fdeb3ff453c7604919c32b579374",
+      "history.csv": "2ba472ce067fd694d01a85b9d56926a46bf16a034aef54258ce04eb26fd6b80f",
+      "history_audit.json": "ccebf7c893c19a9dc1f34f9ecf41f227782fa3b84ac6d75132c9cc3104ce93dd",
+      "logs/a100.json": "a0ea2287cfc90b94c664b4b704b34ec046df9504ce8a27eefe67f7bcbff082da",
+      "logs/ast.json": "abd6912ee64913feb455c3b149cd593c52ebf3445713ab6d5a0c15312fa832cc",
+      "logs/history.json": "920a230e3061954e37c429f7a5c4b3d4b2ab93d913aaaab95a6858c68d3b1d45",
+      "logs/latency.json": "ea4267501c0c9f2b60cb153a396f3bbe7bacbfe0f48cb6a2064e9d58b5e905b3",
+      "logs/local.json": "dad8ca8fa96dfab51bf84aa5789eb5ac62864ff00ef8b274f0ca6bb547f24d89",
+      "logs/remote.json": "95d9299ac2be304d56f786bc4293a68b0f3540768525d4a6e8c3d126d30d7c3f",
+      "logs/sm120.log": "cef681b69e7cd62358aecb087d5106f65240fe0a4a350b9875fbb4941d8a77e2",
+      "logs/sm80.log": "c1b8453c702e393257f3d3169e215e80fa1ce7948a061e880f6277bc25baba5d",
+      "logs/unit.json": "4cb56e4bc1e52dfcc0b80096adb1b902501006e0f98ad9f855e1326ba07cebc4",
+      "preflight.json": "2b37bb7166a70eb565f9f66411e3da11b609002255ef97eee9f95b261f07837e",
+      "upstream.before.json": "1c034a31cbde7bac570f4514a3d7fd8c045822f8011a115b34da3295c86125d5"
+    }
+  },
+  "start": 1797398610.799764
+}

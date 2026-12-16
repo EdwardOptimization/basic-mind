@@ -109,6 +109,17 @@ def test_phase10b_advective_plume_and_live_internal_synapse_audit():
     assert res["p95_1024cell_ns"] < 1_500_000
 
 
+def test_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis():
+    res = vr.check_15_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis()
+    assert res["science_conjunction_2d"] is False
+    assert res["selection_births"] == 655_360
+    assert res["openwater_reward_free_aligned"].startswith("1024/1024")
+    assert res["returning_edges_1024"] > 100.0
+    assert res["returning_nonzero_output_fraction_1024"] < 0.01
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
 
 
 

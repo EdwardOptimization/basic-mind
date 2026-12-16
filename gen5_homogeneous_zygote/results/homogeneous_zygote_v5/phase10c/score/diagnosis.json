@@ -1,0 +1,203 @@
+{
+  "calibration": {
+    "Mixed": {
+      "axes_mean_at_60": 0.9326868057250977,
+      "n_positive": 1024
+    },
+    "Reef": {
+      "axes_mean_at_60": 0.9467062950134277,
+      "n_positive": 1024
+    },
+    "Tidal": {
+      "axes_mean_at_60": 0.9582500457763672,
+      "n_positive": 1024
+    }
+  },
+  "development": {
+    "Mixed.1024": {
+      "actuations": 12099,
+      "any_elig": 25426,
+      "any_rem": 716867,
+      "ca_change": 141219,
+      "cell_ticks": 7933431,
+      "chemical": 6328361,
+      "contact_updates": 38150,
+      "divergence_noValue": 16,
+      "divergence_silent": 16,
+      "excited": 2283453,
+      "gap_changes": 97,
+      "internal": 7854784,
+      "internal_edges": 16222894,
+      "live": 12139,
+      "lives": 16,
+      "motor_debit": 180.9375,
+      "nonzero": 16222894,
+      "nonzero_ac": 392751,
+      "nonzero_s": 1345945,
+      "subtick_motor_bill": 618.4639818125,
+      "tries": 489561,
+      "weighted_exit": 1041924
+    },
+    "Mixed.16": {
+      "actuations": 12252,
+      "any_elig": 12408,
+      "any_rem": 53642,
+      "ca_change": 5596,
+      "cell_ticks": 188434,
+      "chemical": 157820,
+      "contact_updates": 120809,
+      "divergence_noValue": 16,
+      "divergence_silent": 16,
+      "excited": 90482,
+      "gap_changes": 0,
+      "internal": 92688,
+      "internal_edges": 244695,
+      "live": 12288,
+      "lives": 16,
+      "motor_debit": 339.125,
+      "nonzero": 244695,
+      "nonzero_ac": 21563,
+      "nonzero_s": 47035,
+      "subtick_motor_bill": 889.2727121875,
+      "tries": 11662,
+      "weighted_exit": 124787
+    },
+    "Mixed.T0": {
+      "dark_survived": 8,
+      "live_hidden_calcium_fraction": 0.9030823334712453,
+      "mean_N": 4.565266927083333,
+      "terminal_N": 1.0,
+      "without_background_or_geometry": 4.565266927083333,
+      "worlds": 8
+    },
+    "Tidal.1024": {
+      "actuations": 11863,
+      "any_elig": 13689,
+      "any_rem": 788648,
+      "ca_change": 138392,
+      "cell_ticks": 7930596,
+      "chemical": 6315924,
+      "contact_updates": 22477,
+      "divergence_noValue": 16,
+      "divergence_silent": 16,
+      "excited": 2229819,
+      "gap_changes": 125,
+      "internal": 7853827,
+      "internal_edges": 16155610,
+      "live": 11911,
+      "lives": 16,
+      "motor_debit": 223.75,
+      "nonzero": 16155610,
+      "nonzero_ac": 392999,
+      "nonzero_s": 1527219,
+      "subtick_motor_bill": 700.628775875,
+      "tries": 490456,
+      "weighted_exit": 1042710
+    },
+    "Tidal.16": {
+      "actuations": 12261,
+      "any_elig": 25799,
+      "any_rem": 69641,
+      "ca_change": 5583,
+      "cell_ticks": 188821,
+      "chemical": 166754,
+      "contact_updates": 257638,
+      "divergence_noValue": 16,
+      "divergence_silent": 16,
+      "excited": 90463,
+      "gap_changes": 3,
+      "internal": 92996,
+      "internal_edges": 243254,
+      "live": 12288,
+      "lives": 16,
+      "motor_debit": 399.6875,
+      "nonzero": 243254,
+      "nonzero_ac": 23908,
+      "nonzero_s": 46009,
+      "subtick_motor_bill": 974.2239746875,
+      "tries": 11684,
+      "weighted_exit": 127167
+    },
+    "Tidal.T0": {
+      "dark_survived": 8,
+      "live_hidden_calcium_fraction": 0.9229275704879284,
+      "mean_N": 5.056640625,
+      "terminal_N": 1.0,
+      "without_background_or_geometry": 5.076009114583333,
+      "worlds": 8
+    }
+  },
+  "holdout": {
+    "changed_min": 8722,
+    "chemical_paths": 266673,
+    "geometric_paths": 266673,
+    "incident_edges": 674636,
+    "nonzero_edges": 674636,
+    "structural_interneurons": 335112
+  },
+  "mixed_ledger": {
+    "all": {
+      "reef": 976741,
+      "tidal": 5390221416,
+      "tidal_fraction": 0.9954902772361461,
+      "unscaled_tidal_fraction": 0.9998188267298742
+    },
+    "first8": {
+      "reef": 227402,
+      "tidal": 374195322,
+      "tidal_fraction": 0.9850346308495244,
+      "unscaled_tidal_fraction": 0.9993926597254285
+    },
+    "last8": {
+      "reef": 75027,
+      "tidal": 812810584,
+      "tidal_fraction": 0.9976976719819697,
+      "unscaled_tidal_fraction": 0.9999077028809654
+    }
+  },
+  "nominal_scales": [
+    1,
+    4,
+    8,
+    16,
+    64,
+    256,
+    1024
+  ],
+  "premium_check": [
+    {
+      "arm": "Tidal",
+      "met": true,
+      "mode": 3,
+      "ratio": 8.15048610077201
+    },
+    {
+      "arm": "Tidal",
+      "met": true,
+      "mode": 4,
+      "ratio": 7.843090859480943
+    },
+    {
+      "arm": "Mixed",
+      "met": true,
+      "mode": 3,
+      "ratio": 8.260138117256647
+    },
+    {
+      "arm": "Mixed",
+      "met": true,
+      "mode": 4,
+      "ratio": 7.936582476452668
+    }
+  ],
+  "unit_effect": {
+    "parents": 4096,
+    "positive_reef": 121,
+    "raw_changed": 45,
+    "raw_children": 1170,
+    "raw_slots": 27,
+    "tidal_only_changed": 45,
+    "tidal_only_children": 1202,
+    "tidal_only_slots": 28
+  }
+}

@@ -1523,6 +1523,149 @@ def check_14_phase10b_advective_plume_and_live_internal_synapse_audit() -> dict:
     }
 
 
+def check_15_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis() -> dict:
+    src10c = ROOT / "homogeneous_zygote_v5" / "phase10c"
+    res10c = ROOT / "results" / "homogeneous_zygote_v5" / "phase10c"
+
+    # 1. Zero external imports, zero outer-Pool crutches, & exact SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src10c.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    assert not (src10c / "contacts.hpp").exists() and not (src10c / "terminal.hpp").exists()
+    assert (src10c / "tidal2d.hpp").is_file()
+    doc10c = ROOT / "docs" / "V5_PHASE10C_HANDOFF.md"
+    assert doc10c.is_file() and doc10c.stat().st_size > 4_000
+
+    prim = json.loads((res10c / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    pinned_code = 0
+    for rel_name, expected_sha in prim["inputs"]["code"].items():
+        target = src10c / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 10C code SHA mismatch: {rel_name}"
+        pinned_code += 1
+    assert pinned_code == 23
+
+    frozen = json.loads((res10c / "FROZEN.json").read_text(encoding="utf-8"))["manifest"]
+    assert frozen["genome_updates"] == 0
+    for rel_name, expected_sha in frozen["analysis"].items():
+        target = src10c / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha
+    for dna_name, expected_sha in frozen["dnas"].items():
+        target = res10c / dna_name
+        assert target.is_file() and target.stat().st_size == 80 and sha256_file(target) == expected_sha
+
+    # 2. Live C++17 compilation & execution of unit.cpp (conservation + competitive pruning + Isolate 0-leak) & 1,024-cell latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_10c_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        u_bin = tmp_dir / "unit10c"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-fopenmp",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src10c / "unit.cpp"),
+                "-o",
+                str(u_bin),
+            ],
+            cwd=str(src10c),
+            check=True,
+        )
+        u_out = json.loads(subprocess.check_output([str(u_bin)], text=True).strip())
+        assert u_out == json.loads((res10c / "logs" / "unit.json").read_text(encoding="utf-8"))
+
+        lat_bin = tmp_dir / "lat10c"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src10c / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src10c),
+            check=True,
+        )
+        lat_out = json.loads(subprocess.check_output([str(lat_bin)], text=True).strip())
+        assert lat_out["cells"] == 1024 and lat_out["edges"] == 16384
+        p95_1024_ns = int(lat_out["p95_ns"])
+        assert p95_1024_ns < 1_500_000, f"Phase 10C 1024-cell p95 exceeded 1.5 ms: {p95_1024_ns}"
+
+    # 3. Verify 64-gen 655,360-birth 0-duplicate Dual-GPU run, 1,024/1,024 open-water calibration, structural feedback expansion (10.8 -> 106.8) vs <1% per-edge /256 feedback output quantization, & 3x 16-thread 0-diff replay
+    hist = json.loads((res10c / "history_audit.json").read_text(encoding="utf-8"))
+    assert hist["pass"] is True
+    for env in ("T3", "T4"):
+        p = hist["panels"][env]
+        assert p["drift"] == 0.0 and p["wander"] == 0.0 and p["periodic"] == 0.0
+        assert all(p[f"world{i}"] == 0.0 and p[f"body{i}"] == 0.0 for i in range(16))
+        assert p["H1"] < p["H8"] < p["H64"] < p["H512"]
+
+    pre = json.loads((res10c / "preflight.json").read_text(encoding="utf-8"))
+    assert pre["pass"] is True and pre["arid"]["N768"] < 6.0 and pre["arid"]["survival"] == 1.0
+    r_34 = pre["panels"]["34"]["R"]
+    assert r_34[0] < r_34[1] < r_34[2] < r_34[3]
+
+    diag = json.loads((res10c / "score" / "diagnosis.json").read_text(encoding="utf-8"))
+    for arm in ("Tidal", "Reef", "Mixed"):
+        assert diag["calibration"][arm]["n_positive"] == 1024
+    assert diag["holdout"]["incident_edges"] == 674_636 and diag["holdout"]["nonzero_edges"] == 674_636
+
+    with (res10c / "score" / "sensitivity.csv").open(encoding="utf-8") as f:
+        sens = {(r["arm"], int(r["mode"]), int(r["cap"])): r for r in csv.DictReader(f)}
+    assert float(sens[("Tidal", 3, 1024)]["returning"]) > 100.0
+    assert float(sens[("Tidal", 3, 1024)]["activity"]) < 0.01
+
+    ver = json.loads((res10c / "selection" / "verification.json").read_text(encoding="utf-8"))
+    assert ver["scored"] == 655_360 and ver["generations"] == 64
+    assert ver["cpu_islands"] == 0 and ver["shared_islands"] == 0 and ver["disjoint"] is True
+
+    grad = json.loads((res10c / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction_2d"] is False and grad["external_authorized"] is False
+    assert grad["required"] == 46 and grad["required_pass"] == 21
+    assert grad["family"] == 148 and grad["holm_pass"] == 61
+    assert grad["barren"]["Tidal"]["N768"] < 6.0 and grad["barren"]["Tidal"]["survival"] == 1.0
+
+    rep = json.loads((res10c / "replay_audit.json").read_text(encoding="utf-8"))
+    assert len(rep) == 3 and len({r["pid"] for r in rep}) == 3
+    assert all(r["bytes"] == 17_077_248 and r["conservative"] == 15_616 and r["sha256"] == rep[0]["sha256"] for r in rep)
+    assert rep[1]["delta_bytes"] == 0 and rep[2]["delta_bytes"] == 0
+
+    return {
+        "pinned_code_verified": pinned_code,
+        "selection_births": 655_360,
+        "openwater_reward_free_aligned": "1024/1024 across Tidal, Reef & Mixed",
+        "returning_edges_1024": round(float(sens[("Tidal", 3, 1024)]["returning"]), 2),
+        "returning_nonzero_output_fraction_1024": round(float(sens[("Tidal", 3, 1024)]["activity"]), 5),
+        "required_passed": "21/46 (61/148 Holm; honest non-graduation + post-seal audit of j==MID throat() prior & <1% per-edge /256 feedback truncation)",
+        "science_conjunction_2d": False,
+        "p95_1024cell_ns": p95_1024_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -1538,6 +1681,7 @@ def main() -> None:
     c12 = check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit()
     c13 = check_13_phase10a_tidal_world_conservation_and_zero_weight_internal_audit()
     c14 = check_14_phase10b_advective_plume_and_live_internal_synapse_audit()
+    c15 = check_15_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -1553,6 +1697,7 @@ def main() -> None:
         "phase9c_self_alignment_and_reef_ceiling": c12,
         "phase10a_tidal_world_and_zero_weight_audit": c13,
         "phase10b_advective_plume_and_live_internal_synapse_audit": c14,
+        "phase10c_baffled_tidal_and_feedback_quantization_audit": c15,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 
