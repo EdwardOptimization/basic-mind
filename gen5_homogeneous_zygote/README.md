@@ -138,7 +138,20 @@ In keeping with the project's strict open-notebook rule (**all failed or methodo
 
 ---
 
-## 9. One-Command Verification
+## 9. `Phase 9B` (Crutch-Free `2×2` & Fixed-Periphery `≤16 → 1024`-Cell Out-of-Scale Diagnostic): Isolating the `61/61` Innate-Alignment Lottery & Four Local-Operator Deadlocks ([V5_PHASE9B_HANDOFF.md](docs/V5_PHASE9B_HANDOFF.md))
+
+Removing `100%` of `Phase 9A`'s outer-Pool controllers (`0` `contacts.hpp`, `0` `terminal.hpp`) and exam-shaped triggers (`0` `norm(u)` reward check, `0` mid-life `regraft()`), `Phase 9B` (`6` arms × `1,048,576` = `6,291,456` Dual-GPU births at `CAP_EVO = 16`, `768` shared-island arm-gens `0`-diff across `RTX 5080`, `A100`, & C++17 CPU, `1,024`-cell `16,384`-edge 1-thread **`p95 = 740.0 µs`**, `73,246,720 B` `2×` 16-thread replays `0`-diff, **`science_conjunction_2d = false`, `17/110` required, `30/147` Holm**, external `H1/H2/H3` strictly unopened) yielded a razor-sharp clean diagnostic ([wiring.json](results/homogeneous_zygote_v5/phase9b/score/wiring.json) · [capacity.csv](results/homogeneous_zygote_v5/phase9b/score/capacity.csv) · [overview.svg](results/homogeneous_zygote_v5/phase9b/overview.svg)):
+
+1. **`61 / 61` (`100%`) Profitable Holdout Organisms Came from Pre-Aligned Births (`0 / 3,606` Misaligned Profit!)**: Across `4,096` holdout births, all `61` profitable lives (`27/224` Solo, `34/266` 4P-PVP) occurred when the newborn's `D4` sensory & motor coordinate frames happened by `1/8` chance to be inverse-aligned, while **`0 / 3,606` misaligned bodies** achieved positive surplus (even though `1,042` wrote non-zero untied contact weights).
+2. **Four Exact Mathematical Deadlocks Isolated in `phase9b` Source Code (`Phase 9C` Targets)**:
+   - **Innate `+0°` Identity Bias + Open-Water Reward-Gating Chicken-and-Egg**: `receptor()` and `sum[c.quad[k]]` cancelled ($P^{-1}P = I$) with `gain = 35 + g[0]/6 + ... >= +25` permanently positive, letting `1/8` aligned births dominate selection while misaligned newborns swam *away* from food in open water (`teacher = net ≈ 0`), and `update = teacher * elig * (128+g[8]) / 33554432` truncated to `0` (`0` sub-LSB carry, missing `180°` contacts, and zero self-supervised motor-efference $\leftrightarrow$ hydrodynamic/optical re-afference Hebbian/STDP term!);
+   - **Cold-Start Caloric Drought (`LearnRef` Oracle Starved to `140–340` cal!)**: Halving `UNIT` (`4,630 → 2,170`), tripling motor drag burn, and keeping `quanta = 4..5` shot noise under `16` fixed bundles left `< 1%` profitable pairs (`3–5 / 512`), collapsing statistical power;
+   - **Algebraic `(54 / 13)^2 ≈ 17.25`-Cell Growth Ceiling (`kernel.hpp:264–265`)**: `enzyme <= 54` minus `13 * sqrt(p.n)` forced `drive < 0` for $n \ge 18$ at `13k`-cal shell scale, freezing mean cell count at `10.7–15.5` even when `cap = 1,024`;
+   - **Linear-Spectrum Saturation under Fixed `16`-Bundle Periphery**: Static linear 6-color valence saturates at `16` peripheral cells unless higher-tier reefs require nonlinear spatiotemporal / multi-modal integration across internal interneurons.
+
+---
+
+## 10. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

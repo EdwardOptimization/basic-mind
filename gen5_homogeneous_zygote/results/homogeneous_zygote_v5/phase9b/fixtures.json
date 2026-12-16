@@ -1,0 +1,300 @@
+{
+  "ast": [
+    {
+      "fields": {
+        "Cell": [
+          "s",
+          "alpha",
+          "carry",
+          "quad",
+          "activity",
+          "dend",
+          "noise",
+          "na",
+          "degree",
+          "no",
+          "ca_max",
+          "last_ca",
+          "aff",
+          "out",
+          "in",
+          "flow_ema",
+          "synthesis",
+          "net"
+        ],
+        "Edge": [
+          "src",
+          "w",
+          "mu",
+          "trace",
+          "rw",
+          "rm"
+        ],
+        "Pool": [
+          "z",
+          "copy",
+          "rng",
+          "muscular",
+          "sensory",
+          "n",
+          "divisions",
+          "deaths",
+          "bonded",
+          "pruned",
+          "created",
+          "lost",
+          "frac",
+          "recycled"
+        ],
+        "Transit": [
+          "sensed",
+          "fired"
+        ]
+      },
+      "motor_reads": 1,
+      "nodes": {
+        "base.hpp": 869,
+        "kernel.hpp": 5580,
+        "match.hpp": 371,
+        "world2d.hpp": 4499
+      },
+      "untied": 0,
+      "violations": []
+    },
+    {
+      "fields": {
+        "Cell": [
+          "s",
+          "alpha",
+          "carry",
+          "quad",
+          "activity",
+          "dend",
+          "noise",
+          "na",
+          "degree",
+          "no",
+          "ca_max",
+          "last_ca",
+          "aff",
+          "out",
+          "in",
+          "flow_ema",
+          "synthesis",
+          "net"
+        ],
+        "Edge": [
+          "src",
+          "w",
+          "mu",
+          "trace",
+          "rw",
+          "rm",
+          "weight",
+          "elig"
+        ],
+        "Pool": [
+          "z",
+          "copy",
+          "rng",
+          "muscular",
+          "sensory",
+          "n",
+          "divisions",
+          "deaths",
+          "bonded",
+          "pruned",
+          "created",
+          "lost",
+          "frac",
+          "recycled"
+        ],
+        "Transit": [
+          "sensed",
+          "fired"
+        ]
+      },
+      "motor_reads": 1,
+      "nodes": {
+        "base.hpp": 869,
+        "kernel.hpp": 5823,
+        "match.hpp": 371,
+        "world2d.hpp": 4499
+      },
+      "untied": 1,
+      "violations": []
+    }
+  ],
+  "latency": {
+    "cells": 1024,
+    "checksum": 1464144,
+    "edges": 16384,
+    "p50_ns": 713084,
+    "p95_ns": 740045,
+    "p99_ns": 761496,
+    "samples": 1200
+  },
+  "pilot": {
+    "first_mean": 19.900390625,
+    "last_mean": 317.2138671875,
+    "parent": 107,
+    "site": 107
+  },
+  "scans": {
+    "3": {
+      "blind_R": 0.0,
+      "double_R": 0,
+      "n": 81920,
+      "pvp": {
+        "R": {
+          "idle": 0.0,
+          "learn": 335.001953125,
+          "light": 0.0,
+          "mono": 0.0,
+          "shallow": 0.0,
+          "single": 0.0
+        },
+        "scan": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          26.9296875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          18.943359375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "solo": {
+        "R": {
+          "idle": 0.0,
+          "learn": 340.935546875,
+          "light": 0.0,
+          "mono": 0.0,
+          "shallow": 0.0,
+          "single": 0.0
+        },
+        "scan": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.392578125
+        ]
+      }
+    },
+    "4": {
+      "blind_R": 0.0,
+      "double_R": 0,
+      "n": 81920,
+      "pvp": {
+        "R": {
+          "idle": 0.0,
+          "learn": 297.99609375,
+          "light": 0.0,
+          "mono": 0.0,
+          "shallow": 0.0,
+          "single": 0.0
+        },
+        "scan": [
+          0.0,
+          0.0,
+          10.880859375,
+          10.37890625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "solo": {
+        "R": {
+          "idle": 0.0,
+          "learn": 140.39453125,
+          "light": 0.0,
+          "mono": 0.0,
+          "shallow": 0.0,
+          "single": 2.310546875
+        },
+        "scan": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.7265625,
+          0.0,
+          0.0,
+          16.677734375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "spectrum": 16,
+  "unit": [
+    {
+      "DNA_bytes": 80,
+      "cell": 276,
+      "core_checks": 29,
+      "edge": 12,
+      "fixed_bundles": 16,
+      "isolate_steps": 1536,
+      "leaked_bytes": 0,
+      "n": 1024,
+      "relabel_checks": 768,
+      "synaptic_hops": 2,
+      "synchronize_single": 768,
+      "thrust_max": 416,
+      "untied": 0
+    },
+    {
+      "DNA_bytes": 80,
+      "cell": 852,
+      "core_checks": 29,
+      "edge": 44,
+      "fixed_bundles": 16,
+      "isolate_steps": 1536,
+      "leaked_bytes": 0,
+      "n": 1024,
+      "relabel_checks": 768,
+      "synaptic_hops": 2,
+      "synchronize_single": 768,
+      "thrust_max": 416,
+      "untied": 1
+    }
+  ]
+}

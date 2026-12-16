@@ -1,0 +1,19 @@
+{
+  "cpu": {
+    "count": 4096,
+    "pool_bytes": 56066048,
+    "pool_sha256": "f7039b48c60215e18ff157b08db07455b8ad246a6c0e1fa02ba9f627fa30c2d3",
+    "sha256": "f76f2c4168ecda51f21d53da2089502d38d15da7c7c0417fb3f7c4a06c3bfbbd"
+  },
+  "tied": {
+    "delta": 0,
+    "excluded": [
+      "bytes_live",
+      "digest_hi",
+      "digest_lo",
+      "scalars_live"
+    ],
+    "fields": 111,
+    "lives": 384
+  }
+}

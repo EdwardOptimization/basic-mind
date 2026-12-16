@@ -1,0 +1,158 @@
+{
+  "E8_C8": {
+    "aligned": {
+      "R": 4660.308035714285,
+      "R_total": 1043909,
+      "acids": 266,
+      "core_loss": 101,
+      "earned": 430,
+      "exposed": 2896,
+      "lives_with_nonzero_contact_weights_at_end": 0,
+      "profit_count": 52,
+      "survived": 95,
+      "worlds": 224
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 1133,
+      "core_loss": 15,
+      "earned": 65,
+      "exposed": 6757,
+      "lives_with_nonzero_contact_weights_at_end": 0,
+      "profit_count": 0,
+      "survived": 189,
+      "worlds": 1824
+    }
+  },
+  "E8_C9": {
+    "aligned": {
+      "R": 3298.723214285714,
+      "R_total": 738914,
+      "acids": 269,
+      "core_loss": 83,
+      "earned": 347,
+      "exposed": 2550,
+      "lives_with_nonzero_contact_weights_at_end": 208,
+      "profit_count": 34,
+      "survived": 90,
+      "worlds": 224
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 1009,
+      "core_loss": 14,
+      "earned": 63,
+      "exposed": 6106,
+      "lives_with_nonzero_contact_weights_at_end": 970,
+      "profit_count": 0,
+      "survived": 300,
+      "worlds": 1824
+    }
+  },
+  "E9_C8": {
+    "aligned": {
+      "R": 3346.375,
+      "R_total": 749588,
+      "acids": 187,
+      "core_loss": 39,
+      "earned": 354,
+      "exposed": 2173,
+      "lives_with_nonzero_contact_weights_at_end": 0,
+      "profit_count": 33,
+      "survived": 95,
+      "worlds": 224
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 638,
+      "core_loss": 3,
+      "earned": 58,
+      "exposed": 4565,
+      "lives_with_nonzero_contact_weights_at_end": 0,
+      "profit_count": 0,
+      "survived": 801,
+      "worlds": 1824
+    }
+  },
+  "E9_C9": {
+    "aligned": {
+      "R": 2037.799107142857,
+      "R_total": 456467,
+      "acids": 187,
+      "core_loss": 32,
+      "earned": 292,
+      "exposed": 2022,
+      "lives_with_nonzero_contact_weights_at_end": 156,
+      "profit_count": 27,
+      "survived": 96,
+      "worlds": 224
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 586,
+      "core_loss": 5,
+      "earned": 48,
+      "exposed": 4940,
+      "lives_with_nonzero_contact_weights_at_end": 512,
+      "profit_count": 0,
+      "survived": 928,
+      "worlds": 1824
+    }
+  },
+  "Unicell": {
+    "aligned": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 41,
+      "core_loss": 5,
+      "earned": 18,
+      "exposed": 386,
+      "lives_with_nonzero_contact_weights_at_end": 75,
+      "profit_count": 0,
+      "survived": 194,
+      "worlds": 224
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 204,
+      "core_loss": 0,
+      "earned": 4,
+      "exposed": 1860,
+      "lives_with_nonzero_contact_weights_at_end": 267,
+      "profit_count": 0,
+      "survived": 1619,
+      "worlds": 1824
+    }
+  },
+  "pvp": {
+    "aligned": {
+      "R": 3054.8796992481202,
+      "R_total": 812598,
+      "acids": 216,
+      "core_loss": 38,
+      "earned": 345,
+      "exposed": 2369,
+      "lives_with_nonzero_contact_weights_at_end": 179,
+      "profit_count": 34,
+      "survived": 107,
+      "worlds": 266
+    },
+    "other": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 611,
+      "core_loss": 7,
+      "earned": 49,
+      "exposed": 4835,
+      "lives_with_nonzero_contact_weights_at_end": 530,
+      "profit_count": 0,
+      "survived": 877,
+      "worlds": 1782
+    }
+  }
+}

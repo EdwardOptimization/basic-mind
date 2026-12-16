@@ -75,5 +75,13 @@ def test_phase9a_crutch_diagnostic_and_honest_falsification():
     assert res["p95_256cell_ns"] < 1_500_000
 
 
+def test_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit():
+    res = vr.check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit()
+    assert res["science_conjunction_2d"] is False and res["external_authorized"] is False
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
+
 
 

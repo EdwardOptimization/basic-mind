@@ -1002,6 +1002,136 @@ def check_10_phase9a_crutch_diagnostic_and_honest_falsification() -> dict:
     }
 
 
+def check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit() -> dict:
+    src9b = ROOT / "homogeneous_zygote_v5" / "phase9b"
+    res9b = ROOT / "results" / "homogeneous_zygote_v5" / "phase9b"
+
+    # 1. Zero external imports, zero outer-Pool contacts.hpp/terminal.hpp crutches, & exact SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src9b.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    assert not (src9b / "contacts.hpp").exists() and not (src9b / "terminal.hpp").exists()
+    doc9b = ROOT / "docs" / "V5_PHASE9B_HANDOFF.md"
+    assert doc9b.is_file() and doc9b.stat().st_size > 5_000
+
+    prim = json.loads((res9b / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    pinned_code = 0
+    for rel_name, expected_sha in prim["inputs"]["code"].items():
+        target = src9b / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 9B code SHA mismatch: {rel_name}"
+        pinned_code += 1
+    assert pinned_code == 27
+
+    frozen = json.loads((res9b / "FROZEN.json").read_text(encoding="utf-8"))["manifest"]
+    assert frozen["genome_updates"] == 0
+    for rel_name, expected_sha in frozen["analysis"].items():
+        target = src9b / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha
+    for dna_name, expected_sha in frozen["dnas"].items():
+        target = res9b / dna_name
+        assert target.is_file() and target.stat().st_size == 80 and sha256_file(target) == expected_sha
+
+    # 2. Live C++17 compilation & execution of unit.cpp (UNTIED=0 & 1), parity.cpp (8C kernel parity), & 1,024-cell 16,384-edge latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_9b_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        for untied in (0, 1):
+            u_bin = tmp_dir / f"unit9b_{untied}"
+            subprocess.run(
+                [
+                    "g++",
+                    "-std=c++17",
+                    "-O3",
+                    "-ffp-contract=off",
+                    "-fno-fast-math",
+                    f"-DUNTIED={untied}",
+                    "-Wall",
+                    "-Wextra",
+                    "-Wno-missing-field-initializers",
+                    str(src9b / "unit.cpp"),
+                    "-o",
+                    str(u_bin),
+                ],
+                cwd=str(src9b),
+                check=True,
+            )
+            u_out = json.loads(subprocess.check_output([str(u_bin)], text=True).strip())
+            assert u_out == json.loads((res9b / "development" / f"unit{untied}.json").read_text(encoding="utf-8"))
+
+        p_bin = tmp_dir / "parity9b"
+        subprocess.run(
+            ["g++", "-std=c++17", "-O2", str(src9b / "parity.cpp"), "-o", str(p_bin)],
+            cwd=str(src9b),
+            check=True,
+        )
+        p_out = json.loads(subprocess.check_output([str(p_bin)], text=True).strip())
+        assert p_out == json.loads((res9b / "development" / "parity.json").read_text(encoding="utf-8"))
+
+        lat_bin = tmp_dir / "lat9b"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src9b / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src9b),
+            check=True,
+        )
+        lat_out = json.loads(subprocess.check_output([str(lat_bin)], text=True).strip())
+        assert lat_out["cells"] == 1024 and lat_out["edges"] == 16384
+        p95_1024_ns = int(lat_out["p95_ns"])
+        assert p95_1024_ns < 1_500_000, f"Phase 9B 1024-cell p95 exceeded 1.5 ms: {p95_1024_ns}"
+
+    # 3. Verify honest 2D non-graduation (science_conjunction_2d == False, external_authorized == False, 17/110 required, 30/147 Holm), 0/1,824 misaligned profit across all 2x2 arms, & 3x 16-thread 0-diff replay
+    grad = json.loads((res9b / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction_2d"] is False and grad["external_authorized"] is False
+    assert grad["required"] == 110 and grad["required_pass"] == 17
+    assert grad["family"] == 147 and grad["holm_pass"] == 30
+
+    wiring = json.loads((res9b / "score" / "wiring.json").read_text(encoding="utf-8"))
+    for arm in ("E8_C8", "E8_C9", "E9_C8", "E9_C9"):
+        assert wiring[arm]["aligned"]["profit_count"] >= 27
+        assert wiring[arm]["other"]["worlds"] == 1824 and wiring[arm]["other"]["profit_count"] == 0
+
+    ver = json.loads((res9b / "selection" / "verification.json").read_text(encoding="utf-8"))
+    assert len(ver["arms"]) == 6 and ver["births_per_arm"] == 1_048_576
+    assert ver["cap"] == [16, 16, 16, 16, 1, 256]
+
+    rep = json.loads((res9b / "replay_audit.json").read_text(encoding="utf-8"))
+    assert len(rep) == 3 and len({r["pid"] for r in rep}) == 3
+    assert all(r["bytes"] == 73_246_720 and r["sha256"] == rep[0]["sha256"] for r in rep)
+    assert rep[1]["delta_bytes"] == 0 and rep[2]["delta_bytes"] == 0
+
+    return {
+        "pinned_code_verified": pinned_code,
+        "science_conjunction_2d": False,
+        "external_authorized": False,
+        "required_passed": "17/110 (30/147 Holm, 61/61 winners from pre-aligned bodies, 0/3606 misaligned)",
+        "p95_1024cell_ns": p95_1024_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -1013,6 +1143,7 @@ def main() -> None:
     c8 = check_8_phase8c_256cell_scaling_law_and_natural_vs_multiscale()
     c9 = check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy()
     c10 = check_10_phase9a_crutch_diagnostic_and_honest_falsification()
+    c11 = check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -1024,6 +1155,7 @@ def main() -> None:
         "phase8c_256cell_scaling": c8,
         "phase8d_cross_physics_anatomy": c9,
         "phase9a_crutch_diagnostic": c10,
+        "phase9b_alignment_bottleneck": c11,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

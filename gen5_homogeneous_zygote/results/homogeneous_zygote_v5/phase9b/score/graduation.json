@@ -1,0 +1,173 @@
+{
+  "blocks": {
+    "adaptation": {
+      "all": false,
+      "missing": [
+        "solo/opening",
+        "solo/avoidance",
+        "solo/balance",
+        "solo/late_crush_rate",
+        "pvp/opening",
+        "pvp/avoidance",
+        "pvp/balance",
+        "pvp/late_crush_rate"
+      ],
+      "passed": 0,
+      "total": 8
+    },
+    "controls": {
+      "all": false,
+      "missing": [
+        "W3/64/vs_Random",
+        "W3/64/vs_Fixed",
+        "W3/64/vs_Isolate",
+        "W3/64/vs_Cut192",
+        "W3/256/vs_Random",
+        "W3/256/vs_Fixed",
+        "W3/256/vs_Isolate",
+        "W3/256/vs_Cut192",
+        "W3/1024/vs_Random",
+        "W3/1024/vs_Fixed",
+        "W3/1024/vs_Isolate",
+        "W3/1024/vs_Cut192",
+        "W4/64/vs_Random",
+        "W4/64/vs_Fixed",
+        "W4/64/vs_Isolate",
+        "W4/64/vs_Cut192",
+        "W4/256/vs_Random",
+        "W4/256/vs_Fixed",
+        "W4/256/vs_Isolate",
+        "W4/256/vs_Cut192",
+        "W4/1024/vs_Random",
+        "W4/1024/vs_Fixed",
+        "W4/1024/vs_Isolate",
+        "W4/1024/vs_Cut192"
+      ],
+      "passed": 0,
+      "total": 24
+    },
+    "delay": {
+      "all": false,
+      "missing": [
+        "solo/R/VelocityForce-Off",
+        "solo/long_path",
+        "pvp/R/VelocityForce-Off",
+        "pvp/long_path"
+      ],
+      "passed": 2,
+      "total": 6
+    },
+    "embodiment": {
+      "all": false,
+      "missing": [
+        "solo/R/TiedClamp",
+        "solo/R/TiedBirth",
+        "solo/mismatch_vs_fixed",
+        "solo/mismatch_late",
+        "pvp/R/TiedClamp",
+        "pvp/R/TiedBirth",
+        "pvp/mismatch_vs_fixed",
+        "pvp/mismatch_late"
+      ],
+      "passed": 0,
+      "total": 8
+    },
+    "extrapolation": {
+      "all": false,
+      "missing": [
+        "W3/slope/R",
+        "W3/16-64/R",
+        "W3/64-256/R",
+        "W3/256-1024/R",
+        "W3/16-64/hard",
+        "W3/64-256/hard",
+        "W3/256-1024/hard",
+        "W4/slope/R",
+        "W4/16-64/R",
+        "W4/64-256/R",
+        "W4/256-1024/R",
+        "W4/slope/hard",
+        "W4/16-64/hard",
+        "W4/64-256/hard",
+        "W4/256-1024/hard"
+      ],
+      "passed": 1,
+      "total": 16
+    },
+    "factorial": {
+      "all": false,
+      "missing": [
+        "factor/R/E9-E8",
+        "factor/R/C9-C8",
+        "factor/R/interaction"
+      ],
+      "passed": 0,
+      "total": 3
+    },
+    "gentle_harvest": {
+      "all": false,
+      "missing": [
+        "solo/R/Force-Off",
+        "solo/R/FullPush",
+        "solo/crush_vs_Plasticity-Off",
+        "solo/crush_vs_FullPush",
+        "pvp/R/Force-Off",
+        "pvp/R/FullPush",
+        "pvp/crush_vs_Plasticity-Off",
+        "pvp/crush_vs_FullPush"
+      ],
+      "passed": 0,
+      "total": 8
+    },
+    "senses": {
+      "all": false,
+      "missing": [
+        "solo/R/Sensory-Zero",
+        "solo/R/Permuted-Live",
+        "pvp/R/Sensory-Zero",
+        "pvp/R/Permuted-Live",
+        "orbit/positive",
+        "orbit/vs_zero",
+        "orbit/vs_perm"
+      ],
+      "passed": 0,
+      "total": 7
+    },
+    "spectrum": {
+      "all": false,
+      "missing": [
+        "solo/R/Pair-Blend",
+        "pvp/R/Pair-Blend"
+      ],
+      "passed": 14,
+      "total": 16
+    },
+    "tissue": {
+      "all": false,
+      "missing": [
+        "solo/R/Random-DNA",
+        "solo/R/Unicell-Evo",
+        "solo/R/Unicellular-Clamp",
+        "solo/R/NoSynapse-Clamp",
+        "solo/R/NoSynapse-Birth",
+        "solo/R/NoDiff-Clamp",
+        "solo/R/StopRate-Clamp",
+        "pvp/R/Random-DNA",
+        "pvp/R/Unicell-Evo",
+        "pvp/R/Unicellular-Clamp",
+        "pvp/R/NoSynapse-Clamp",
+        "pvp/R/NoSynapse-Birth",
+        "pvp/R/NoDiff-Clamp",
+        "pvp/R/StopRate-Clamp"
+      ],
+      "passed": 0,
+      "total": 14
+    }
+  },
+  "external_authorized": false,
+  "family": 147,
+  "holm_pass": 30,
+  "required": 110,
+  "required_pass": 17,
+  "science_conjunction_2d": false
+}

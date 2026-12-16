@@ -1,0 +1,360 @@
+{
+  "n": 3072,
+  "passed": 16,
+  "scores": {
+    "pvp": {
+      "LightRef": {
+        "R": 0.0,
+        "acid": 2918,
+        "hard": 143,
+        "positive": 0
+      },
+      "MonoRef": {
+        "R": 0.0,
+        "acid": 3086,
+        "hard": 176,
+        "positive": 0
+      },
+      "Monochrome": {
+        "R": 0.0,
+        "acid": 1028,
+        "hard": 191,
+        "positive": 0
+      },
+      "Natural-B": {
+        "R": 268.3577473958333,
+        "acid": 1032,
+        "hard": 557,
+        "positive": 52
+      },
+      "Pair-Blend": {
+        "R": 55.522786458333336,
+        "acid": 1058,
+        "hard": 304,
+        "positive": 11
+      },
+      "Plasticity-Off": {
+        "R": 0.0,
+        "acid": 1686,
+        "hard": 226,
+        "positive": 0
+      },
+      "ShallowRef": {
+        "R": 0.0,
+        "acid": 1817,
+        "hard": 46,
+        "positive": 0
+      },
+      "SingleBandRef": {
+        "R": 0.0,
+        "acid": 2597,
+        "hard": 173,
+        "positive": 0
+      },
+      "Spectrum-Scrambled": {
+        "R": 0.0,
+        "acid": 1250,
+        "hard": 186,
+        "positive": 0
+      }
+    },
+    "solo": {
+      "LightRef": {
+        "R": 0.0,
+        "acid": 2829,
+        "hard": 132,
+        "positive": 0
+      },
+      "MonoRef": {
+        "R": 0.0,
+        "acid": 2918,
+        "hard": 141,
+        "positive": 0
+      },
+      "Monochrome": {
+        "R": 0.0,
+        "acid": 1052,
+        "hard": 185,
+        "positive": 0
+      },
+      "Natural-B": {
+        "R": 231.94921875,
+        "acid": 1038,
+        "hard": 513,
+        "positive": 47
+      },
+      "Pair-Blend": {
+        "R": 28.865234375,
+        "acid": 1059,
+        "hard": 345,
+        "positive": 8
+      },
+      "Plasticity-Off": {
+        "R": 0.0,
+        "acid": 1600,
+        "hard": 236,
+        "positive": 0
+      },
+      "ShallowRef": {
+        "R": 0.0,
+        "acid": 1865,
+        "hard": 34,
+        "positive": 0
+      },
+      "SingleBandRef": {
+        "R": 0.0,
+        "acid": 2532,
+        "hard": 150,
+        "positive": 0
+      },
+      "Spectrum-Scrambled": {
+        "R": 1.3818359375,
+        "acid": 1320,
+        "hard": 189,
+        "positive": 1
+      }
+    }
+  },
+  "tests": [
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/Monochrome",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 230.5673828125,
+      "holm": 0.00015999840001599985,
+      "losses": 1,
+      "n": 3072,
+      "name": "solo/Spectrum-Scrambled",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.50186701679981,
+      "ties": 3024,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 203.083984375,
+      "holm": 0.00015999840001599985,
+      "losses": 6,
+      "n": 3072,
+      "name": "solo/Pair-Blend",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 41.866568041511364,
+      "ties": 3021,
+      "wins": 45
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/Plasticity-Off",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/MonoRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/LightRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/SingleBandRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 231.94921875,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "solo/ShallowRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 43.477514031074975,
+      "ties": 3025,
+      "wins": 47
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/Monochrome",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/Spectrum-Scrambled",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 212.8349609375,
+      "holm": 0.00015999840001599985,
+      "losses": 10,
+      "n": 3072,
+      "name": "pvp/Pair-Blend",
+      "p": 2.999970000299997e-05,
+      "pass": true,
+      "required": true,
+      "se": 50.73342487436434,
+      "ties": 3012,
+      "wins": 50
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/Plasticity-Off",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/MonoRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/LightRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/SingleBandRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    },
+    {
+      "block": "spectrum",
+      "draws": 100000,
+      "effect": 268.3577473958333,
+      "holm": 0.00015999840001599985,
+      "losses": 0,
+      "n": 3072,
+      "name": "pvp/ShallowRef",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 45.79817832037576,
+      "ties": 3020,
+      "wins": 52
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE
+    240 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 0 barriers, 240 bytes cumulative stack size, 32192 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 1115.735 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE
+    272 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 0 barriers, 272 bytes cumulative stack size, 32192 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 1337.244 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitE
+    272 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 0 barriers, 272 bytes cumulative stack size, 32192 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 1378.789 ms
+
+READY /content/phase9b_6e611551705c40
