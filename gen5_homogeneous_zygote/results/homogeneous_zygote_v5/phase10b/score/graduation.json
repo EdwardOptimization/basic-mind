@@ -1,0 +1,52 @@
+{
+  "barren": {
+    "Mixed": {
+      "N768": 2.1732584635416665,
+      "all": true,
+      "survival": 1.0
+    },
+    "Tidal": {
+      "N768": 2.6297200520833335,
+      "all": true,
+      "survival": 1.0
+    }
+  },
+  "blocks": {
+    "R": {
+      "all": false,
+      "passed": 0,
+      "total": 6
+    },
+    "barren": {
+      "all": true,
+      "passed": 2,
+      "total": 2
+    },
+    "embodiment": {
+      "all": true,
+      "passed": 2,
+      "total": 2
+    },
+    "internal": {
+      "all": false,
+      "passed": 18,
+      "total": 24
+    },
+    "learning": {
+      "all": false,
+      "passed": 0,
+      "total": 6
+    },
+    "score": {
+      "all": false,
+      "passed": 0,
+      "total": 6
+    }
+  },
+  "external_authorized": false,
+  "family": 148,
+  "holm_pass": 62,
+  "required": 46,
+  "required_pass": 22,
+  "science_conjunction_2d": false
+}

@@ -1,0 +1,311 @@
+{
+  "base": 1900000000,
+  "contrasts": [
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 224368.61694335938,
+      "holm": 0.00013999860001399987,
+      "losses": 0,
+      "n": 4096,
+      "name": "T3/H1-drift",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 2241.297668504923,
+      "ties": 304,
+      "wins": 3792
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 224316.44921875,
+      "holm": 0.00013999860001399987,
+      "losses": 0,
+      "n": 4096,
+      "name": "T3/H1-wander",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 2239.7864213681196,
+      "ties": 304,
+      "wins": 3792
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 193796.17456054688,
+      "holm": 0.00013999860001399987,
+      "losses": 124,
+      "n": 4096,
+      "name": "T3/H1-periodic",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 2146.18315554232,
+      "ties": 272,
+      "wins": 3700
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 17790.551513671875,
+      "holm": 0.00013999860001399987,
+      "losses": 2199,
+      "n": 4096,
+      "name": "T3/H1-cruise",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 3621.9815427095914,
+      "ties": 23,
+      "wins": 1874
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 65223.502685546875,
+      "holm": 0.00013999860001399987,
+      "losses": 370,
+      "n": 4096,
+      "name": "T3/H8-H1",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 949.0146494887936,
+      "ties": 112,
+      "wins": 3614
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 4566.0029296875,
+      "holm": 0.00013999860001399987,
+      "losses": 1470,
+      "n": 4096,
+      "name": "T3/H64-H8",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 361.34084417874885,
+      "ties": 131,
+      "wins": 2495
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 10210.061279296875,
+      "holm": 0.00013999860001399987,
+      "losses": 1317,
+      "n": 4096,
+      "name": "T3/H512-H64",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 979.0198408225067,
+      "ties": 93,
+      "wins": 2686
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 234730.77661132812,
+      "holm": 0.00013999860001399987,
+      "losses": 0,
+      "n": 4096,
+      "name": "T4/H1-drift",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 1959.1880630184664,
+      "ties": 89,
+      "wins": 4007
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 234647.2470703125,
+      "holm": 0.00013999860001399987,
+      "losses": 1,
+      "n": 4096,
+      "name": "T4/H1-wander",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 1959.1953727551286,
+      "ties": 89,
+      "wins": 4006
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 190896.79711914062,
+      "holm": 0.00013999860001399987,
+      "losses": 164,
+      "n": 4096,
+      "name": "T4/H1-periodic",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 1931.781299616976,
+      "ties": 74,
+      "wins": 3858
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 30965.668212890625,
+      "holm": 0.00013999860001399987,
+      "losses": 2065,
+      "n": 4096,
+      "name": "T4/H1-cruise",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 3432.336798164449,
+      "ties": 11,
+      "wins": 2020
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 57965.37548828125,
+      "holm": 0.00013999860001399987,
+      "losses": 410,
+      "n": 4096,
+      "name": "T4/H8-H1",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 799.528410207674,
+      "ties": 23,
+      "wins": 3663
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 5199.314697265625,
+      "holm": 0.00013999860001399987,
+      "losses": 1465,
+      "n": 4096,
+      "name": "T4/H64-H8",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 343.0668698788841,
+      "ties": 52,
+      "wins": 2579
+    },
+    {
+      "block": "history",
+      "draws": 100000,
+      "effect": 13000.07373046875,
+      "holm": 0.00013999860001399987,
+      "losses": 1252,
+      "n": 4096,
+      "name": "T4/H512-H64",
+      "p": 9.99990000099999e-06,
+      "pass": true,
+      "required": true,
+      "se": 944.2455232628412,
+      "ties": 44,
+      "wins": 2800
+    }
+  ],
+  "economics": {
+    "3": {
+      "passed": true,
+      "premium": 79999.56689453125,
+      "ratio_to_10a_extra_rent": 6.115707277312992
+    },
+    "4": {
+      "passed": true,
+      "premium": 76164.76391601562,
+      "ratio_to_10a_extra_rent": 5.822549034172894
+    }
+  },
+  "n_test": 4096,
+  "panels": {
+    "T1": {
+      "H1": 316312.638671875,
+      "H512": 442077.994140625,
+      "H64": 406115.84375,
+      "H8": 437387.091796875,
+      "cruise": 299036.353515625,
+      "drift": 0.0,
+      "opposite": 248270.869140625,
+      "oracle": 547392.716796875,
+      "periodic": 964.53125,
+      "wander": 0.0
+    },
+    "T3": {
+      "H1": 224368.61694335938,
+      "H512": 304368.1838378906,
+      "H64": 294158.12255859375,
+      "H8": 289592.11962890625,
+      "cruise": 206578.0654296875,
+      "drift": 0.0,
+      "opposite": 198505.1923828125,
+      "oracle": 403886.5637207031,
+      "periodic": 30572.4423828125,
+      "wander": 52.167724609375
+    },
+    "T4": {
+      "H1": 234730.77661132812,
+      "H512": 310895.54052734375,
+      "H64": 297895.466796875,
+      "H8": 292696.1520996094,
+      "cruise": 203765.1083984375,
+      "drift": 0.0,
+      "opposite": 203846.0869140625,
+      "oracle": 406381.7204589844,
+      "periodic": 43833.9794921875,
+      "wander": 83.529541015625
+    }
+  },
+  "pass": true,
+  "physics": {
+    "basins": 35,
+    "closed_delta": [
+      0,
+      0
+    ],
+    "closed_steps": 61440,
+    "distal_responses": 80,
+    "field_bytes": 1400,
+    "min_water": 15894,
+    "occlusion_tests": 80,
+    "open_residual": [
+      0,
+      0
+    ],
+    "open_steps": 61440,
+    "scarcity_split": [
+      2,
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "transport": {
+    "3": {
+      "Pe_aggregate": 131.37338495410134,
+      "abs_Q": 130668382,
+      "n": 64,
+      "peak_lag_max": 169,
+      "peak_lag_mean": 102.640625,
+      "peak_lag_min": 75,
+      "sum_aperture": 509252400
+    },
+    "4": {
+      "Pe_aggregate": 101.82480606212008,
+      "abs_Q": 152851762,
+      "n": 64,
+      "peak_lag_max": 165,
+      "peak_lag_mean": 114.21875,
+      "peak_lag_min": 82,
+      "sum_aperture": 768576000
+    }
+  }
+}

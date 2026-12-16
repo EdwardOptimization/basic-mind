@@ -176,7 +176,21 @@ Eliminating duplicate GPU island陪跑 (`29m 40s` total wall-clock, `5080` Islan
 
 ---
 
-## 12. One-Command Verification
+## 12. `Phase 10B`: Advection-Dominated (`Pe > 100`) Tidal Plumes (`0` Drift, `+80k` `H512-H1`), `184,831 / 184,831` (`100%`) Live Internal Synapses, `80 B` Fixture `16 → 64 → 256` Positive Scaling & Isolation of the Straight-Corridor / `~70`-Edge Readout / Fast-Leak Membrane Ceilings ([V5_PHASE10B_HANDOFF.md](docs/V5_PHASE10B_HANDOFF.md))
+
+Executing the two surgical fixes from `Phase 10A` under `100%` zero-duplicate Dual-GPU sharding (`327,680` unique births, `0` CPU陪跑 islands, `512`-birth 3-backend micro-probe `0`-diff, **`1,024`-cell `p95 = 1.058 ms`**, `8,432,128 B` `2×` 16-thread replays `0`-diff, **`22/46` required [up `3.1×`], `62/148` Holm [up `2.6×`]**, `science_conjunction_2d = false`, external `H1/H2/H3` strictly unopened) resolved `10A`'s deadlocks and isolated the exact ecology + readout bottlenecks for `Phase 10C` ([history_audit.json](results/homogeneous_zygote_v5/phase10b/history_audit.json) · [preflight.json](results/homogeneous_zygote_v5/phase10b/preflight.json) · [diagnosis.json](results/homogeneous_zygote_v5/phase10b/score/diagnosis.json) · [dissection.json](results/homogeneous_zygote_v5/phase10b/score/dissection.json) · [sensitivity.json](results/homogeneous_zygote_v5/phase10b/score/sensitivity.json) · [overview.svg](results/homogeneous_zygote_v5/phase10b/overview.svg)):
+
+1. **Both `Phase 10A` Deadlocks Cured (`14/14` History Gates, `184,831 / 184,831` Live Internal Synapses, `2.63`-Cell `T0` Desert, `18/18` Large-Scale Controls, & `80 B` Fixture `16 → 64 → 256` Positive Scaling)**:
+   - Dropping diffusivity `g/6 → g/512` (`Pe = 131.4 / 101.8`, `75–169`-tick pulse lag) drove **`R(H = 0 passive drift) == 0 / 0`** and lifted **`ΔR(H512 - H1) = +79,999 / +76,165` cal** (`9.31× / 8.06×` tissue rent); dynamic-change anabolism compressed `T0` barren desert mean cells from `52.63 → 2.63 / 2.17` (`100%` survival) while preserving `1,024 / 1,024` (`Tidal/Reef`) & `1,023 / 1,024` (`Mixed`) open-water self-calibration.
+   - Zero-row-sum bipolar internal sprouting + un-truncated linear-quadratic sub-LSB metabolic teaching lifted terminal non-zero internal synapses from **`0 / 168,533` (`0%`) $\rightarrow$ `184,831 / 184,831` (`100%`, `>= 43,173` modified, `26.9M` contact updates)**, passed **`18 / 18`** large-scale controls vs `Random-DNA / Plasticity-Off / Isolate`, turned `T4` `Intact - Silence-Hidden` positive across all 3 out-of-scale tiers (`+1,582 / +12,297 / +6,534`), and proved in an isolated `80 B` homogeneous `Cell` realizability fixture (**not** injected into evolution) **strictly positive `16 → 64 → 256` scaling (`94,144 → 107,011 → 111,996` `T3`; `106,186 → 120,989 → 122,168` `T4`, losing `18,105 / 31,489` cal under `Silence-Hidden`, $p_{\text{Holm}}=4\times 10^{-5}$)**!
+2. **Why Evolved `DNA_Tidal` Still Peaked at `8` Peripheral Cells (`179,889 @ 8 > 160,329 @ 16 → 141,189 @ 1,024`) — Three Exact Root Causes Isolated for `Phase 10C`**:
+   - **1D Straight Central Highway (`y == NY/2`) + Pre-Filled Broth + Static `s.side` (`M8 = 290,492 > M64 = 256,875`)**: Unobstructed `y == NY/2`, `t=0` pre-filled broth (`c ≈ 300`), and permanently fixed `s.side` allowed blind constant push to earn `206k` world-frame (`57k–68k` body-frame) and `8`-tick local reflex `M8` to capture `95%+` of food (peaking at `H = 8` under matched boxcar filters, with only `4.8%–5.5%` genuine present-vs-future branch reversals) — leaving zero `CAP_EVO = 16` evolutionary pressure to recruit cells `9..16` for `64..512`-tick memory;
+   - **Fast-Leak Membrane Floor (`raw = 113 + g[30]/2` $\Rightarrow$ `alpha >= 172..245 / 512`, `< 3`-tick half-life) + `~70`-Edge Peripheral Readout Freeze & Uniform Random Pruning**: `+113` prevented low-degree internal cells from holding `32..256`-tick slow traces, while targeting only free `b.na` slots froze feedback edges at `70.4 → 69.9` as internal cells grew `143 → 574` and `roll(rng) % c.degree` randomly pruned active calibrated synapses instead of lowest-conductance weak contacts;
+   - **`25:1` Raw Calorie Imbalance in `Mixed` (`170k` Tidal vs `7k` Reef) & `32`-Gen (`92s`) Short Selection Budget**.
+
+---
+
+## 13. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

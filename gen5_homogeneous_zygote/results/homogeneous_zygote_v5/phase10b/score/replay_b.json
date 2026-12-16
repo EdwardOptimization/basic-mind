@@ -1,0 +1,15 @@
+{
+  "bytes": 8432128,
+  "conservative": 8192,
+  "delta_bytes": 0,
+  "focal_live_ticks": 6792507,
+  "inactive_pairs": 1827,
+  "pid": 742528,
+  "rows": 8960,
+  "scheduled_births": 11264,
+  "seconds": 6.330958005040884,
+  "sha256": "1980ff7f16b0dd104ade95766367b243892ff89be0064d18bcc90202aaadb268",
+  "threads": 16,
+  "utc": 1797395897.1594098,
+  "water_trajectories": 12288
+}

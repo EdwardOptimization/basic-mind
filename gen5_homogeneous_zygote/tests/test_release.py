@@ -99,6 +99,16 @@ def test_phase10a_tidal_world_conservation_and_zero_weight_internal_audit():
     assert res["p95_1024cell_ns"] < 1_500_000
 
 
+def test_phase10b_advective_plume_and_live_internal_synapse_audit():
+    res = vr.check_14_phase10b_advective_plume_and_live_internal_synapse_audit()
+    assert res["science_conjunction_2d"] is False
+    assert res["history_horizon_gates"].startswith("14/14")
+    assert res["internal_edges_nonzero"].startswith("184831/184831")
+    assert res["barren_desert_cells"] < 3.0
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
 
 
 

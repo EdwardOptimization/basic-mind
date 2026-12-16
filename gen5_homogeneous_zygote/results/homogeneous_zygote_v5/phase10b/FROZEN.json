@@ -1,0 +1,28 @@
+{
+  "manifest": {
+    "analysis": {
+      "benchmark.py": "7ea76218d9dcf37038c0acac5b3c12be19be62eba53a14e5930f25ab269c28ef",
+      "design.py": "10e5e1672e9722cda4aa065506629793dd0316b8af9e777a39730adff5618f9a",
+      "evalbuild.sh": "13ba5e1f6c6a9814cdb8e3116c75d61dc68cc2210fbfe72db606003f60387cd0",
+      "openwater.cpp": "6f6af77625bb9e7a2d457e5753cb75077daab33f9ca5abe6a41f45da0be72690",
+      "pedigree.py": "972b08d29d06894db92d2aabab6d427ad92b8c639ce88b03def54ac7df1d88c8",
+      "stats.py": "18374447b5e31c43f5b6e8b3467d6666f264d0c261896846505733363578945d",
+      "trial.cpp": "02d5f826c90592a0548979cf5234229cd34e82f0babfe2c7b7cd6896e03378ff"
+    },
+    "ancestry": "383106c0aa55e8e4ff7ebff63b3b6eb11315d1dd8ef6a9d2b3542615d8f22a8f",
+    "base": 2000000000,
+    "dnas": {
+      "DNA_InScale.bin": "593658de76dc76a6537c7ce26dc5e16e31383cd835276c008ca6c875beec1ebe",
+      "DNA_Mixed.bin": "a973a9e7372bd8563bae724d5963f27b57f5be1cb8244de5cae3a3cb7c589555",
+      "DNA_Reef.bin": "92103fa2f5f027efd99c9181e89408552c6456cfda299c0211717b70b0512578",
+      "DNA_Tidal.bin": "55fd20cfc97365c0e367ee645f242fd7c0423d27f72c18b5c3f79331d629ee42",
+      "DNA_Unicell.bin": "749ff7d7a701775bf6a1c48c63225477b0669cb6dd5bab6962bff62f76c6a8c8"
+    },
+    "genome_updates": 0,
+    "origin": "2c59429e6bbdbcdd7e33515862fc0677589aac553aa4fd33d4bcd491917f02d0",
+    "plan": "9a1b52ede8326c93804e2f5426ade5e4796fb7ad167ebfec141209c47a6cf5f3",
+    "supplement": "245c7a8ebd83aae6691db7be7617a548be35edaeb705016b10b7f6490f8b03df",
+    "threads": 16
+  },
+  "utc": 1797395879.0286825
+}

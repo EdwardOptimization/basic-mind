@@ -1,0 +1,18 @@
+ptxas info    : 107520 bytes gmem
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_120'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 208 bytes cumulative stack size, 16992 bytes smem
+ptxas info    : Compile time = 864.745 ms
+ptxas info    : 107520 bytes gmem
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_120'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 0 barriers, 208 bytes cumulative stack size, 32224 bytes smem
+ptxas info    : Compile time = 1002.861 ms
+ptxas info    : 107520 bytes gmem
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_120'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 208 bytes cumulative stack size, 16992 bytes smem
+ptxas info    : Compile time = 888.413 ms
