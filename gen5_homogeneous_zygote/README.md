@@ -163,7 +163,20 @@ Keeping `100%` zero outer-Pool crutches (`0` `contacts.hpp`, `0` `terminal.hpp`,
 
 ---
 
-## 11. One-Command Verification
+## 11. `Phase 10A`: 5-Primitive Mass-Conserved Tidal Porous Shallow-Water Transport World (`12/12` History-Horizon Gates, `1,024/1,024` Body Calibration) & Isolation of the `0 / 168,533` Zero-Weight Internal-Synapse Fixed Point ([V5_PHASE10A_HANDOFF.md](docs/V5_PHASE10A_HANDOFF.md))
+
+Eliminating duplicate GPU island陪跑 (`29m 40s` total wall-clock, `5080` Islands `1–3` + `A100` Island `4`, `0` CPU islands, `512`-birth `0.09s` 3-backend micro-probe `0`-diff) and replacing `eat()` shell/acid micro-game state machines with the **`1,400 B` (`7 × 5` basin) strictly mass-conserved Tidal Porous Shallow-Water Transport World** ([tidal2d.hpp](homogeneous_zygote_v5/phase10a/tidal2d.hpp): `0` water/nutrient residual across `61,440` closed & `61,440` open ticks + `8,192` holdout trajectories, `79/80` physical channel-occlusion stigmergy interventions altering flow two basins downstream, **`1,024`-cell `p95 = 1.156 ms`**, `8,217,088 B` `2×` 16-thread replays `0`-diff):
+
+1. **Pre-Evolution World Verification (`12 / 12` History-Horizon Gates) & `1,024 / 1,024` (`100%`) Open-Water Self-Calibration**:
+   - Extending usable history across `H = 0 → 1 → 8 → 64 → 512` monotonically increased net surplus in `T3` & `T4` (all 12 contrasts $p_{\text{Holm}}=1.2\times 10^{-4}$, including exact mirror-fork worlds where identical instantaneous center & delayed sensory readings reversed optimal branch direction solely due to 256-tick earlier upstream pulses, [history_audit.json](results/homogeneous_zygote_v5/phase10a/history_audit.json));
+   - All three evolved `80 B` genomes (`DNA_Tidal`, `DNA_Reef`, `DNA_Mixed`) aligned **`1,024 / 1,024` (`100%`, `530/530` flipped-chirality)** unknown bodies by tick 60 in zero-reward open water, and `DNA_Mixed` transferred significantly from Tidal to Reef (`11,715 / 10,536` vs `DNA_Tidal` `0 / 0`, $p_{\text{Holm}}=0.00148$).
+2. **Why `16 → 1,024` Dropped (`76,889 → 63,066` / `82,083 → 68,152`, `science_conjunction_2d = false`) — Two Exact Numerical Root Causes Isolated ([diagnosis.json](results/homogeneous_zygote_v5/phase10a/score/diagnosis.json))**:
+   - **`0 / 168,533` Non-Zero Internal Synapses (`w = 0` Saddle Point + `chem = 0` Pre-Accumulator Truncation)**: Initializing all internal edges to exact `w = 0` locked pure internal cells (`914–929` grown cells!) at `ac == 0` (`0/22,628,826` non-zero AC ticks $\Rightarrow$ 2-factor `err * aff == 0`), while `chem = (net*|net|/128)*(128+g[15])/98304` truncated continuous small-quantum uptake (`|net| ~ 10..60`) to **exact integer `0` (`"chemical": 0`) *before* `accumulate()`** — leaving `94.6% / 93.7%` of the `16 → 1,024` drop explained by idle tissue rent!
+   - **Uniform Pre-Filled Broth (`passive drift = 69,734`) vs. Tissue Rent (`13,081`)**: Pre-filling all 35 basins (`c ≈ 580`) with strong diffusion (`g/6`) let `0`-thrust drift harvest `92%–95%` of `16`-cell surplus and capped `H512 - H1` at `+854` cal (`< 13,081` cal `1,024`-cell rent), motivating `Phase 10B`'s advection-dominated (`Pe >> 1`) sparse tidal plumes (`R(drift) == 0`, `ΔR(H512 - H1) >> ΔC_tissue`) + broken `w = 0` symmetry & un-truncated sub-LSB metabolic teaching.
+
+---
+
+## 12. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

@@ -1,0 +1,46 @@
+{
+  "assay": "selection only",
+  "inputs": {
+    "code": {
+      "ast_gate.py": "6524cb984e0eaaf1ff4e203dab94958aeef485fe050190cc7aef2233e4cda820",
+      "audit.py": "55bba348d3467cd8018649626cd1de7917d9006b10cd1df7c4c8cd4e0d8b0ff4",
+      "base.hpp": "fa1ae37e16199d89b4399206b20638a6ef88fcc691dc987e75b9f49743a25aef",
+      "batch.cu": "d80dd0235353c4ae8bcec55429109016ed3c8ca96659b32ffe61364f08482721",
+      "build.sh": "14008301d72941ebb0b4d0473092ffbd8e2dfeee46ba1c5fa4ec8ee03a45fc0c",
+      "cpu.cpp": "ee066f57363f0c17ab0b8902352cb615b4a67d3f0dd6432d50fee8a8b25195ed",
+      "evolve.py": "6cf2d10d484c2e332a5d9b674913919977e4cbad2badd748ad3ef763b9550728",
+      "history.cpp": "80c49ff745813c74277eb371d0b26a7c546e8429fd9c2e5cd879a33f87d48d7f",
+      "inference.py": "cb964e10a9269fd0a2a322c738c2f56ab174272b942571a3c7782582a39f71fb",
+      "kernel.hpp": "5751cb4ba328e3fd63769956e96cbdf61190956c67f2e2ab84960d163d6e148f",
+      "latency.cpp": "15574c9bab38b09c65ba54c43f29f55f0269c44e70b7200e71371ac5d92339a4",
+      "match.hpp": "274fd008f9324340472fcbdaaaa4632a7ae1a0ea5fc48a2faf02718a21755e1f",
+      "pin.py": "b5d8e31070849dce7a2bbab5534bcd65eb0b38bbd4af5586e3e39c9fb6453af4",
+      "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+      "probe.py": "2e14118abac095f59082a5653632a1c88be92f9d8515d864c9cd3db1dc04f7a8",
+      "protocol.py": "7d58590f8508d56e8b2d971965c85c7c62f53f0338a0ff944d18cb1ef3803860",
+      "remote.py": "d6293832a78ef66d7044c991a8c0ca90cee5cad3140294e1e83ed3e609d2d11f",
+      "tidal2d.hpp": "bff3f6c39a36af2e433871cc48a24963511b82610a177b3bbf780edd514eec42",
+      "unit.cpp": "e73a06df0bb07e1b41ba558ffcf64b891e90f20974a95b547fa4d3a75917b2ab",
+      "units.sh": "e55fd857532d3766c4cd288cfd95774623de0a931828f715b97a5a2072f8d1d5",
+      "world2d.hpp": "42ca69891e743526b55f47af58121fb8b677804d7d950b46b43b215c1c972a4a"
+    },
+    "evidence": {
+      "EVAL_PLAN.md": "2a1dc382eb19908dd1d0e015062d1ef17768fc2ce70acef948e0a77e76dfdcf5",
+      "HISTORY_PLAN.md": "397653c427e904135744d95c8df49969ef647c3510af8659687d75c37f2b8144",
+      "fixtures.json": "9cfcdd1875ea4224dff6bce815830b245099c339f71b8de6673096c19be199e0",
+      "history.csv": "33806ccd5c3e0b1eae82f462fc6110604d5e1f41576858f1e9e192e165e96394",
+      "history_audit.json": "af504710f6faa8a1d0128311a5eaec0fa713d7ff3fdb33ec1c39890b22b3db28",
+      "logs/a100.json": "c9cf9490bbb917d53823ccd72d2fec637dd413ab5f9f21720689634761f216ee",
+      "logs/ast.json": "d6b54d5f7eafcc11ee2f5eb5ff6748965ccbd5c360942e3ed5dc7ef7135cbbc1",
+      "logs/history.json": "0cc4f114b0fc0b79f9bf12d0b993039fdcc82c3b8e80ac8276507851ea7cf542",
+      "logs/latency.json": "93a487b3c5cb9db9646a9683b568e9ffc54d2872b04393f73a3e11c6f0fc5738",
+      "logs/local.json": "5c1b1d4ff969ed28ca65b75925dd8b4561515c84d606b4900cf603ac353e3ffc",
+      "logs/remote.json": "f1e359b9cfa4cdb030c27fc3b7fbb8dec01a3eae0856cf90ddadfaae344ce50f",
+      "logs/sm120.log": "20810fab41f8ab9a950ac3f4b8667a3d2f56a68cb5e7eb1d32afdd7c71179893",
+      "logs/sm80.log": "23d891c2660d4d549c6ebd0defe60b89950d02600dba29615efbc211361ef197",
+      "logs/unit.json": "7de46a16a7f9e8205ce5b42d4da7372a3a088feabdbf498fbe702a2ce88bad61",
+      "upstream.before.json": "04c39d58cd6f2de1ca56ed45be90676b2576466413c3e8c079443fdc119c566d"
+    }
+  },
+  "start": 1797393040.3210297
+}

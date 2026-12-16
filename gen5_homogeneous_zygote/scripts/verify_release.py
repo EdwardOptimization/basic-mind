@@ -1265,6 +1265,128 @@ def check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit() -> dict:
     }
 
 
+def check_13_phase10a_tidal_world_conservation_and_zero_weight_internal_audit() -> dict:
+    src10a = ROOT / "homogeneous_zygote_v5" / "phase10a"
+    res10a = ROOT / "results" / "homogeneous_zygote_v5" / "phase10a"
+
+    # 1. Zero external imports, zero outer-Pool crutches, & exact SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src10a.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    assert not (src10a / "contacts.hpp").exists() and not (src10a / "terminal.hpp").exists()
+    assert (src10a / "tidal2d.hpp").is_file()
+    doc10a = ROOT / "docs" / "V5_PHASE10A_HANDOFF.md"
+    assert doc10a.is_file() and doc10a.stat().st_size > 4_000
+
+    prim = json.loads((res10a / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    pinned_code = 0
+    for rel_name, expected_sha in prim["inputs"]["code"].items():
+        target = src10a / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 10A code SHA mismatch: {rel_name}"
+        pinned_code += 1
+    assert pinned_code == 21
+
+    frozen = json.loads((res10a / "FROZEN.json").read_text(encoding="utf-8"))["manifest"]
+    assert frozen["genome_updates"] == 0
+    for rel_name, expected_sha in frozen["analysis"].items():
+        target = src10a / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha
+    for dna_name, expected_sha in frozen["dnas"].items():
+        target = res10a / dna_name
+        assert target.is_file() and target.stat().st_size == 80 and sha256_file(target) == expected_sha
+
+    # 2. Live C++17 compilation & execution of unit.cpp (0 mass/water conservation residual + channel occlusion + 1536-tick Isolate 0-leak) & 1,024-cell latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_10a_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        u_bin = tmp_dir / "unit10a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-fopenmp",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src10a / "unit.cpp"),
+                "-o",
+                str(u_bin),
+            ],
+            cwd=str(src10a),
+            check=True,
+        )
+        u_out = json.loads(subprocess.check_output([str(u_bin)], text=True).strip())
+        assert u_out == json.loads((res10a / "logs" / "unit.json").read_text(encoding="utf-8"))
+
+        lat_bin = tmp_dir / "lat10a"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src10a / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src10a),
+            check=True,
+        )
+        lat_out = json.loads(subprocess.check_output([str(lat_bin)], text=True).strip())
+        assert lat_out["cells"] == 1024 and lat_out["edges"] == 16384
+        p95_1024_ns = int(lat_out["p95_ns"])
+        assert p95_1024_ns < 1_500_000, f"Phase 10A 1024-cell p95 exceeded 1.5 ms: {p95_1024_ns}"
+
+    # 3. Verify 12/12 pre-evolution history-horizon audit, 1,024/1,024 open-water calibration across all 3 DNAs, 0/168,533 internal non-zero weight diagnosis, & 3x 16-thread 0-diff replay
+    hist = json.loads((res10a / "history_audit.json").read_text(encoding="utf-8"))
+    req_hist = [c for c in hist["contrasts"] if c["required"]]
+    assert len(req_hist) == 12 and all(c["pass"] is True for c in req_hist)
+
+    diag = json.loads((res10a / "score" / "diagnosis.json").read_text(encoding="utf-8"))
+    for arm in ("Tidal", "Reef", "Mixed"):
+        assert diag["calibration"][arm]["n_positive"] == 1024
+    assert diag["holdout"]["incident_edges"] == 168_533 and diag["holdout"]["nonzero_edges"] == 0
+
+    grad = json.loads((res10a / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction_2d"] is False and grad["external_authorized"] is False
+    assert grad["required"] == 46 and grad["required_pass"] == 7
+    assert grad["family"] == 148 and grad["holm_pass"] == 24
+
+    rep = json.loads((res10a / "replay_audit.json").read_text(encoding="utf-8"))
+    assert len(rep) == 3 and len({r["pid"] for r in rep}) == 3
+    assert all(r["bytes"] == 8_217_088 and r["conservative"] == 8192 and r["sha256"] == rep[0]["sha256"] for r in rep)
+    assert rep[1]["delta_bytes"] == 0 and rep[2]["delta_bytes"] == 0
+
+    return {
+        "pinned_code_verified": pinned_code,
+        "history_horizon_gates": "12/12 PASS (exact mass/water conservation == 0)",
+        "openwater_reward_free_aligned": "1024/1024 across Tidal, Reef & Mixed",
+        "internal_edges_nonzero": "0/168533 (exact w=0 & chem=0 truncation root cause isolated)",
+        "science_conjunction_2d": False,
+        "p95_1024cell_ns": p95_1024_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -1278,6 +1400,7 @@ def main() -> None:
     c10 = check_10_phase9a_crutch_diagnostic_and_honest_falsification()
     c11 = check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit()
     c12 = check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit()
+    c13 = check_13_phase10a_tidal_world_conservation_and_zero_weight_internal_audit()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -1291,6 +1414,7 @@ def main() -> None:
         "phase9a_crutch_diagnostic": c10,
         "phase9b_alignment_bottleneck": c11,
         "phase9c_self_alignment_and_reef_ceiling": c12,
+        "phase10a_tidal_world_and_zero_weight_audit": c13,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

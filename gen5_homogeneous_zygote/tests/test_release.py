@@ -90,6 +90,16 @@ def test_phase9c_open_water_self_alignment_and_reef_ceiling_audit():
     assert res["p95_1024cell_ns"] < 1_500_000
 
 
+def test_phase10a_tidal_world_conservation_and_zero_weight_internal_audit():
+    res = vr.check_13_phase10a_tidal_world_conservation_and_zero_weight_internal_audit()
+    assert res["science_conjunction_2d"] is False
+    assert res["history_horizon_gates"].startswith("12/12")
+    assert res["openwater_reward_free_aligned"].startswith("1024/1024")
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
+
 
 
 

@@ -1,0 +1,30 @@
+name, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 159 registers, used 0 barriers, 224 bytes cumulative stack size, 16992 bytes smem, 396 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 2038.470 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 159 registers, used 0 barriers, 224 bytes cumulative stack size, 16992 bytes smem, 396 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 2010.305 ms
+ptxas info    : 107520 bytes gmem, 8 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi' for 'sm_80'
+ptxas info    : Function properties for _Z7competePKN4tide3DNAEPKNS_4SpecEPNS_6LedgerEPNS_4PoolEPNS_7TransitEi
+    224 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 0 barriers, 224 bytes cumulative stack size, 32224 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compile time = 2238.561 ms
+
+MICRO {"gpu": {"seconds": 0.08585493700229563, "steps": 192, "lives": 512, "bytes": 16805888, "pool": "4c85841a3ffc3c701b10799031d4d27c8664dd8463f817053e33f3186a254cfa", "ledger": "67a1501743ee69b1cc7ce63e5108ef08b37ae88fe55b9c6a5851b25f64709bf5", "dna": "6080ebb06660671480882d1ae15d32650938f6e1dfe056ec392c804f4633a3c8", "spec": "a1003a539143538abfbb2f8d2a739a15ba87a21b94ae3eda1c2ad7f0114e2ac7"}}
+READY /content/phase10a_c89a5a43549d99

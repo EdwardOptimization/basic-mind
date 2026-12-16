@@ -1,0 +1,146 @@
+{
+  "calibration": {
+    "Mixed": {
+      "axes_mean_at_60": 0.9201512336730957,
+      "n_positive": 1024
+    },
+    "Reef": {
+      "axes_mean_at_60": 0.9086422920227051,
+      "n_positive": 1024
+    },
+    "Tidal": {
+      "axes_mean_at_60": 0.8529620170593262,
+      "n_positive": 1024
+    }
+  },
+  "development": {
+    "Mixed.1024": {
+      "actuations": 24509,
+      "any_elig": 7637,
+      "any_rem": 211396,
+      "ca_change": 408050,
+      "cell_ticks": 22564959,
+      "chemical": 0,
+      "contact_updates": 0,
+      "divergence_noValue": 32,
+      "divergence_silent": 32,
+      "excited": 6599251,
+      "gap_changes": 26,
+      "internal": 22401867,
+      "internal_edges": 22245505,
+      "live": 24576,
+      "lives": 32,
+      "motor_debit": 15.6875,
+      "nonzero": 0,
+      "nonzero_ac": 0,
+      "nonzero_s": 140024,
+      "subtick_motor_bill": 377.04859315625,
+      "tries": 1395318,
+      "weighted_exit": 0
+    },
+    "Mixed.16": {
+      "actuations": 24509,
+      "any_elig": 46,
+      "any_rem": 0,
+      "ca_change": 11780,
+      "cell_ticks": 389777,
+      "chemical": 0,
+      "contact_updates": 0,
+      "divergence_noValue": 32,
+      "divergence_silent": 1,
+      "excited": 190316,
+      "gap_changes": 0,
+      "internal": 194647,
+      "internal_edges": 190594,
+      "live": 24576,
+      "lives": 32,
+      "motor_debit": 9.125,
+      "nonzero": 0,
+      "nonzero_ac": 0,
+      "nonzero_s": 600,
+      "subtick_motor_bill": 357.2812943125,
+      "tries": 24096,
+      "weighted_exit": 0
+    },
+    "Mixed.T0": {
+      "dark_survived": 16,
+      "live_hidden_calcium_fraction": 0.9541872879780658,
+      "mean_N": 63.901529947916664,
+      "terminal_N": 64.875,
+      "without_background_or_geometry": 6.5029296875,
+      "worlds": 16
+    },
+    "Tidal.1024": {
+      "actuations": 24508,
+      "any_elig": 6941,
+      "any_rem": 148572,
+      "ca_change": 338275,
+      "cell_ticks": 22791523,
+      "chemical": 0,
+      "contact_updates": 0,
+      "divergence_noValue": 32,
+      "divergence_silent": 32,
+      "excited": 5470177,
+      "gap_changes": 0,
+      "internal": 22628826,
+      "internal_edges": 22600583,
+      "live": 24576,
+      "lives": 32,
+      "motor_debit": 0.0,
+      "nonzero": 0,
+      "nonzero_ac": 0,
+      "nonzero_s": 161574,
+      "subtick_motor_bill": 184.01655053125,
+      "tries": 1408647,
+      "weighted_exit": 0
+    },
+    "Tidal.16": {
+      "actuations": 24509,
+      "any_elig": 313,
+      "any_rem": 0,
+      "ca_change": 11278,
+      "cell_ticks": 389246,
+      "chemical": 0,
+      "contact_updates": 0,
+      "divergence_noValue": 32,
+      "divergence_silent": 5,
+      "excited": 182032,
+      "gap_changes": 0,
+      "internal": 194293,
+      "internal_edges": 189059,
+      "live": 24576,
+      "lives": 32,
+      "motor_debit": 0.0,
+      "nonzero": 0,
+      "nonzero_ac": 0,
+      "nonzero_s": 874,
+      "subtick_motor_bill": 181.20658784375,
+      "tries": 24082,
+      "weighted_exit": 0
+    },
+    "Tidal.T0": {
+      "dark_survived": 16,
+      "live_hidden_calcium_fraction": 0.9539339848155363,
+      "mean_N": 53.107259114583336,
+      "terminal_N": 57.125,
+      "without_background_or_geometry": 6.152018229166667,
+      "worlds": 16
+    }
+  },
+  "holdout": {
+    "chemical_paths": 0,
+    "geometric_paths": 148763,
+    "incident_edges": 168533,
+    "nonzero_edges": 0,
+    "structural_interneurons": 168960
+  },
+  "nominal_scales": [
+    1,
+    4,
+    8,
+    16,
+    64,
+    256,
+    1024
+  ]
+}
