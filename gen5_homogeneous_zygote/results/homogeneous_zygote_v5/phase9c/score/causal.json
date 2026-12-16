@@ -1,0 +1,420 @@
+{
+  "pvp": {
+    "delayed_off": {
+      "N768": 15.182357788085938,
+      "Nlive": 15.385348480006597,
+      "R": 16790.203125,
+      "acid": 0.14453125,
+      "alive": 224,
+      "bundles_max": 16,
+      "bytes_x": 64.5234375,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0035842293906810036,
+      "crushed": 0.01171875,
+      "disconnected_internal": null,
+      "dynamic_x": 25.789453125,
+      "edge_peak_avg": 14.9453125,
+      "edges": 14.33832094591112,
+      "efficiency": 78.47265625,
+      "encounters": 11.953125,
+      "gross": 4357.2734375,
+      "hard": 3.2578125,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 1071.8515625,
+      "intake": 48706.796875,
+      "late_acid_avoided": 0.08984375,
+      "late_crush_avoided": -0.01171875,
+      "late_open_gain": 0.5234375,
+      "learned": 166,
+      "motor": 140.81640625,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 15.9453125,
+      "positive_taps": 235,
+      "profitable": 151,
+      "reached_alive": 166,
+      "rent": 335.01953125,
+      "steps": 757.8671875,
+      "two_hop_fraction": null,
+      "worlds": 256
+    },
+    "early": {
+      "all": {
+        "acid": [
+          61,
+          24
+        ],
+        "breach": [
+          755,
+          925
+        ],
+        "count": 512,
+        "crushed": [
+          0,
+          0
+        ],
+        "hard": [
+          744,
+          913
+        ],
+        "hurt": [
+          238531,
+          252665
+        ],
+        "intact_minus_acid": [
+          683,
+          889
+        ],
+        "sour": [
+          1287,
+          579
+        ],
+        "steps": [
+          196436,
+          193064
+        ],
+        "taste": [
+          1642,
+          1832
+        ],
+        "value_net": [
+          9452720,
+          12303760
+        ]
+      },
+      "survivors": {
+        "acid": [
+          49,
+          22
+        ],
+        "breach": [
+          753,
+          924
+        ],
+        "count": 467,
+        "crushed": [
+          0,
+          0
+        ],
+        "hard": [
+          742,
+          912
+        ],
+        "hurt": [
+          227321,
+          246453
+        ],
+        "intact_minus_acid": [
+          693,
+          890
+        ],
+        "sour": [
+          1152,
+          550
+        ],
+        "steps": [
+          179328,
+          179328
+        ],
+        "taste": [
+          1619,
+          1820
+        ],
+        "value_net": [
+          9591120,
+          12317600
+        ]
+      }
+    },
+    "forced_rotation_90": {
+      "N768": 15.313542725271004,
+      "Nlive": 15.492305138475379,
+      "R": 14064.825203252032,
+      "acid": 0.17886178861788618,
+      "alive": 227,
+      "bundles_max": 16,
+      "bytes_x": 64.7439024390244,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0,
+      "crushed": 0.0,
+      "disconnected_internal": null,
+      "dynamic_x": 25.878048780487802,
+      "edge_peak_avg": 15.0,
+      "edges": 14.446253775140832,
+      "efficiency": 83.6178861788618,
+      "encounters": 11.735772357723578,
+      "gross": 3509.150406504065,
+      "hard": 3.231707317073171,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 909.959349593496,
+      "intake": 48326.62601626016,
+      "late_acid_avoided": 0.06504065040650407,
+      "late_crush_avoided": 0.0,
+      "late_open_gain": 0.3943089430894309,
+      "learned": 170,
+      "motor": 144.45528455284554,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 16.0,
+      "positive_taps": 235,
+      "profitable": 144,
+      "reached_alive": 170,
+      "rent": 336.3252032520325,
+      "steps": 759.1382113821138,
+      "two_hop_fraction": null,
+      "worlds": 246
+    },
+    "intact_paired": {
+      "N768": 15.184519449869791,
+      "Nlive": 15.415189036795308,
+      "R": 14744.50390625,
+      "acid": 0.1953125,
+      "alive": 230,
+      "bundles_max": 16,
+      "bytes_x": 64.5234375,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0,
+      "crushed": 0.0,
+      "disconnected_internal": null,
+      "dynamic_x": 25.789453125,
+      "edge_peak_avg": 14.9453125,
+      "edges": 14.370669090082925,
+      "efficiency": 79.828125,
+      "encounters": 11.69140625,
+      "gross": 3051.33203125,
+      "hard": 3.20703125,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 941.37109375,
+      "intake": 48026.6015625,
+      "late_acid_avoided": 0.1015625,
+      "late_crush_avoided": 0.0,
+      "late_open_gain": 0.41796875,
+      "learned": 169,
+      "motor": 141.03125,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 15.9453125,
+      "positive_taps": 240,
+      "profitable": 143,
+      "reached_alive": 169,
+      "rent": 335.25390625,
+      "steps": 756.5078125,
+      "two_hop_fraction": null,
+      "worlds": 256
+    },
+    "learn_ratio": null,
+    "normalization": "LearnRef is development only. No paired holdout ratio."
+  },
+  "solo": {
+    "delayed_off": {
+      "N768": 15.502477010091146,
+      "Nlive": 15.590417342288196,
+      "R": 13070.84765625,
+      "acid": 0.12890625,
+      "alive": 236,
+      "bundles_max": 16,
+      "bytes_x": 64.710546875,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0,
+      "crushed": 0.0,
+      "disconnected_internal": null,
+      "dynamic_x": 25.85673828125,
+      "edge_peak_avg": 15.0,
+      "edges": 14.584698642959811,
+      "efficiency": 86.6796875,
+      "encounters": 11.109375,
+      "gross": 2248.70703125,
+      "hard": 3.08984375,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 991.19921875,
+      "intake": 46547.6171875,
+      "late_acid_avoided": 0.05859375,
+      "late_crush_avoided": 0.0,
+      "late_open_gain": 0.30078125,
+      "learned": 183,
+      "motor": 141.92578125,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 16.0,
+      "positive_taps": 247,
+      "profitable": 146,
+      "reached_alive": 183,
+      "rent": 338.51953125,
+      "steps": 763.66796875,
+      "two_hop_fraction": null,
+      "worlds": 256
+    },
+    "early": {
+      "all": {
+        "acid": [
+          49,
+          21
+        ],
+        "breach": [
+          770,
+          970
+        ],
+        "count": 512,
+        "crushed": [
+          0,
+          0
+        ],
+        "hard": [
+          750,
+          969
+        ],
+        "hurt": [
+          240729,
+          244109
+        ],
+        "intact_minus_acid": [
+          701,
+          948
+        ],
+        "sour": [
+          1267,
+          570
+        ],
+        "steps": [
+          196608,
+          193152
+        ],
+        "taste": [
+          1751,
+          1887
+        ],
+        "value_net": [
+          9701840,
+          13120320
+        ]
+      },
+      "survivors": {
+        "acid": [
+          38,
+          17
+        ],
+        "breach": [
+          768,
+          969
+        ],
+        "count": 468,
+        "crushed": [
+          0,
+          0
+        ],
+        "hard": [
+          748,
+          968
+        ],
+        "hurt": [
+          237069,
+          236856
+        ],
+        "intact_minus_acid": [
+          710,
+          951
+        ],
+        "sour": [
+          1156,
+          538
+        ],
+        "steps": [
+          179712,
+          179712
+        ],
+        "taste": [
+          1727,
+          1873
+        ],
+        "value_net": [
+          9826400,
+          13161840
+        ]
+      }
+    },
+    "forced_rotation_90": {
+      "N768": 15.36223847987288,
+      "Nlive": 15.533819443669593,
+      "R": 15357.372881355932,
+      "acid": 0.13135593220338984,
+      "alive": 213,
+      "bundles_max": 16,
+      "bytes_x": 64.50805084745762,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0,
+      "crushed": 0.0,
+      "disconnected_internal": null,
+      "dynamic_x": 25.775953389830512,
+      "edge_peak_avg": 14.94915254237288,
+      "edges": 14.54822422815572,
+      "efficiency": 86.77542372881356,
+      "encounters": 11.474576271186441,
+      "gross": 5192.182203389831,
+      "hard": 3.2796610169491527,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 922.7966101694915,
+      "intake": 49289.957627118645,
+      "late_acid_avoided": 0.038135593220338986,
+      "late_crush_avoided": 0.0,
+      "late_open_gain": 0.3898305084745763,
+      "learned": 169,
+      "motor": 144.64830508474577,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 15.94915254237288,
+      "positive_taps": 228,
+      "profitable": 144,
+      "reached_alive": 169,
+      "rent": 337.6313559322034,
+      "steps": 759.5169491525423,
+      "two_hop_fraction": null,
+      "worlds": 236
+    },
+    "intact_paired": {
+      "N768": 15.446807861328125,
+      "Nlive": 15.598502280478284,
+      "R": 15427.6171875,
+      "acid": 0.15234375,
+      "alive": 232,
+      "bundles_max": 16,
+      "bytes_x": 64.710546875,
+      "contact_median_reached_only": 7.0,
+      "crush_rate": 0.0,
+      "crushed": 0.0,
+      "disconnected_internal": null,
+      "dynamic_x": 25.85673828125,
+      "edge_peak_avg": 15.0,
+      "edges": 14.574166906356576,
+      "efficiency": 87.2109375,
+      "encounters": 11.66796875,
+      "gross": 5451.48828125,
+      "hard": 3.3203125,
+      "hidden_peak_avg": 0.0,
+      "hops_max": 1,
+      "hurt": 951.34765625,
+      "intake": 49933.7890625,
+      "late_acid_avoided": 0.05078125,
+      "late_crush_avoided": 0.0,
+      "late_open_gain": 0.4921875,
+      "learned": 184,
+      "motor": 145.90234375,
+      "muscles_max": 2,
+      "peak": 16,
+      "peak_avg": 16.0,
+      "positive_taps": 246,
+      "profitable": 158,
+      "reached_alive": 184,
+      "rent": 338.09765625,
+      "steps": 760.53125,
+      "two_hop_fraction": null,
+      "worlds": 256
+    },
+    "learn_ratio": null,
+    "normalization": "LearnRef is development only. No paired holdout ratio."
+  }
+}

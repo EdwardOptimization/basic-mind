@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="988" viewBox="0 0 1440 988" role="img" aria-labelledby="title desc">
+<title id="title">Phase 9C · 重传入与跨容量外推</title>
+<desc id="desc">在独立旋转和反手性躯体上，神经肌肉映射能在没有奖励时建立。固定外周后，两种环境的平均盈余均在训练上限 16 胞处最高。</desc>
+<g font-family="DejaVu Sans, Noto Serif CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1440" height="988" rx="0" fill="#f0f4f3"/>
+<rect x="0" y="0" width="1440" height="158" rx="0" fill="#132e40"/>
+<text x="54" y="40" font-size="16" fill="#87d4c6" font-weight="700" text-anchor="start">BASIC MIND     /     V5     /     PHASE 9C                                          2D   ·   FIXED PERIPHERY</text>
+<text x="54" y="92" font-size="36" fill="#ffffff" font-weight="700" text-anchor="start">身体方向可以学会，扩容后的盈余却在下降</text>
+<text x="55" y="133" font-size="19" fill="#cee3e4" font-weight="400" text-anchor="start">冻结 80 B DNA    ·    16 束感觉外周    ·    单受精卵重长    ·    主臂训练上限 16 胞</text>
+<text x="1380" y="59" font-size="23" fill="#ffccaa" font-weight="700" text-anchor="end">二维未毕业    /    三维未开封</text>
+<text x="1380" y="99" font-size="23" fill="white" font-weight="700" text-anchor="end">必经  105 / 134</text>
+<text x="1380" y="133" font-size="17" fill="#cee3e4" font-weight="400" text-anchor="end">单侧 Holm    130 / 171</text>
+<rect x="36" y="180" width="674" height="368" rx="11" fill="white"/>
+<rect x="36" y="567" width="674" height="358" rx="11" fill="white"/>
+<rect x="730" y="180" width="674" height="368" rx="11" fill="white"/>
+<rect x="730" y="567" width="674" height="358" rx="11" fill="white"/>
+<text x="64" y="219" font-size="21" fill="#132e40" font-weight="700" text-anchor="start">01    净繁殖盈余 R</text>
+<circle cx="522.00" cy="212.00" r="6" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<text x="535" y="218" font-size="16" fill="#00786d" font-weight="700" text-anchor="start">W3</text>
+<circle cx="601.00" cy="212.00" r="6" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<text x="614" y="218" font-size="16" fill="#345bb2" font-weight="700" text-anchor="start">W4</text>
+<rect x="330.0" y="252" width="291.0" height="215" rx="0" fill="#f1f5fa"/>
+<polyline points="136.00,467.00 621.00,467.00" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="123" y="472.0" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">0</text>
+<polyline points="136.00,421.09 621.00,421.09" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="123" y="426.0909090909091" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">5,000</text>
+<polyline points="136.00,375.18 621.00,375.18" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="123" y="380.1818181818182" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">10,000</text>
+<polyline points="136.00,329.27 621.00,329.27" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="123" y="334.27272727272725" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">15,000</text>
+<polyline points="136.00,283.36 621.00,283.36" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="123" y="288.3636363636364" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">20,000</text>
+<polyline points="330.00,250.00 330.00,467.00" stroke="#8a97ab" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 6"/>
+<text x="136.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">1</text>
+<text x="233.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">4</text>
+<text x="330.0" y="492" font-size="15" fill="#132e40" font-weight="700" text-anchor="middle">16</text>
+<text x="427.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">64</text>
+<text x="524.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">256</text>
+<text x="621.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">1024</text>
+<polyline points="136.00,467.00 233.00,464.05 330.00,335.86 427.00,349.45 524.00,361.34 621.00,412.21" stroke="#00786d" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="136.00" cy="467.00" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="233.00" cy="464.05" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="330.00" cy="335.86" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="427.00" cy="349.45" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="524.00" cy="361.34" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="621.00" cy="412.21" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<text x="330.0" y="323.85867329545454" font-size="16" fill="#00786d" font-weight="700" text-anchor="middle">14,283</text>
+<text x="633.0" y="418.21259303977274" font-size="16" fill="#00786d" font-weight="700" text-anchor="start">5,967</text>
+<polyline points="136.00,467.00 233.00,466.88 330.00,281.67 427.00,322.89 524.00,346.43 621.00,380.72" stroke="#345bb2" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="7 5"/>
+<circle cx="136.00" cy="467.00" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="233.00" cy="466.88" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="330.00" cy="281.67" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="427.00" cy="322.89" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="524.00" cy="346.43" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="621.00" cy="380.72" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<text x="330.0" y="269.6677975852273" font-size="16" fill="#345bb2" font-weight="700" text-anchor="middle">20,185</text>
+<text x="633.0" y="386.7214673295455" font-size="16" fill="#345bb2" font-weight="700" text-anchor="start">9,397</text>
+<text x="64" y="528" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">每档 128 个配对世界。虚线右侧为超训练容量。</text>
+<text x="758" y="219" font-size="21" fill="#132e40" font-weight="700" text-anchor="start">02    全生命周期平均实存胞数</text>
+<circle cx="1216.00" cy="212.00" r="6" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<text x="1229" y="218" font-size="16" fill="#00786d" font-weight="700" text-anchor="start">W3</text>
+<circle cx="1295.00" cy="212.00" r="6" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<text x="1308" y="218" font-size="16" fill="#345bb2" font-weight="700" text-anchor="start">W4</text>
+<rect x="1024.0" y="252" width="291.0" height="215" rx="0" fill="#f1f5fa"/>
+<polyline points="830.00,467.00 1315.00,467.00" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="472.0" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">0</text>
+<polyline points="830.00,426.60 1315.00,426.60" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="431.6" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">100</text>
+<polyline points="830.00,386.20 1315.00,386.20" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="391.2" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">200</text>
+<polyline points="830.00,345.80 1315.00,345.80" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="350.8" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">300</text>
+<polyline points="830.00,305.40 1315.00,305.40" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="310.4" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">400</text>
+<polyline points="830.00,265.00 1315.00,265.00" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="817" y="270.0" font-size="14" fill="#445e6e" font-weight="400" text-anchor="end">500</text>
+<polyline points="1024.00,250.00 1024.00,467.00" stroke="#8a97ab" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 6"/>
+<text x="830.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">1</text>
+<text x="927.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">4</text>
+<text x="1024.0" y="492" font-size="15" fill="#132e40" font-weight="700" text-anchor="middle">16</text>
+<text x="1121.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">64</text>
+<text x="1218.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">256</text>
+<text x="1315.0" y="492" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">1024</text>
+<polyline points="830.00,466.62 927.00,465.61 1024.00,460.74 1121.00,443.88 1218.00,402.92 1315.00,302.00" stroke="#00786d" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="830.00" cy="466.62" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="927.00" cy="465.61" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="1024.00" cy="460.74" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="1121.00" cy="443.88" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="1218.00" cy="402.92" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="1315.00" cy="302.00" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<text x="1327.0" y="308.00154890950523" font-size="16" fill="#00786d" font-weight="700" text-anchor="start">408</text>
+<polyline points="830.00,466.63 927.00,465.60 1024.00,460.77 1121.00,444.55 1218.00,400.30 1315.00,285.50" stroke="#345bb2" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="7 5"/>
+<circle cx="830.00" cy="466.63" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="927.00" cy="465.60" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="1024.00" cy="460.77" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="1121.00" cy="444.55" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="1218.00" cy="400.30" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="1315.00" cy="285.50" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<text x="1327.0" y="291.50490690104164" font-size="16" fill="#345bb2" font-weight="700" text-anchor="start">449</text>
+<text x="758" y="528" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">按 768 拍计算，死亡后记零。最高容量达到实存 1,024 胞。</text>
+<text x="64" y="607" font-size="21" fill="#132e40" font-weight="700" text-anchor="start">03    无热量教学时的方向对齐</text>
+<text x="64" y="637" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">独立开阔水体台架，1,024 个身体，每点汇总 16 拍</text>
+<polyline points="109.00,838.00 567.00,838.00" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="97" y="844" font-size="15" fill="#445e6e" font-weight="400" text-anchor="end">0</text>
+<polyline points="109.00,757.50 567.00,757.50" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="97" y="763.5" font-size="15" fill="#445e6e" font-weight="400" text-anchor="end">0.5</text>
+<polyline points="109.00,677.00 567.00,677.00" stroke="#d9e3e5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="97" y="683" font-size="15" fill="#445e6e" font-weight="400" text-anchor="end">1</text>
+<text x="109.0" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">16</text>
+<text x="200.6" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">32</text>
+<text x="292.2" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">48</text>
+<text x="383.8" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">64</text>
+<text x="475.4" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">80</text>
+<text x="567.0" y="863" font-size="15" fill="#445e6e" font-weight="400" text-anchor="middle">96</text>
+<polyline points="109.00,783.73 200.60,703.75 292.20,684.22 383.80,683.88 475.40,683.93 567.00,683.95" stroke="#00786d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="109.00" cy="783.73" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="200.60" cy="703.75" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="292.20" cy="684.22" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="383.80" cy="683.88" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="475.40" cy="683.93" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<circle cx="567.00" cy="683.95" r="5" stroke="#fff" stroke-width="1.7" fill="#00786d"/>
+<text x="581" y="688.9529906213284" font-size="16" fill="#00786d" font-weight="700" text-anchor="start">完整</text>
+<polyline points="109.00,832.18 200.60,824.36 292.20,822.49 383.80,822.50 475.40,822.51 567.00,822.51" stroke="#345bb2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="109.00" cy="832.18" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="200.60" cy="824.36" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="292.20" cy="822.49" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="383.80" cy="822.50" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="475.40" cy="822.51" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<circle cx="567.00" cy="822.51" r="5" stroke="#fff" stroke-width="1.7" fill="#345bb2"/>
+<text x="581" y="818.5143639445305" font-size="16" fill="#345bb2" font-weight="700" text-anchor="start">断内边</text>
+<polyline points="109.00,838.00 200.60,838.00 292.20,838.00 383.80,838.00 475.40,838.00 567.00,838.00" stroke="#a84c22" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="109.00" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<circle cx="200.60" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<circle cx="292.20" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<circle cx="383.80" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<circle cx="475.40" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<circle cx="567.00" cy="838.00" r="5" stroke="#fff" stroke-width="1.7" fill="#a84c22"/>
+<text x="581" y="850.0" font-size="16" fill="#a84c22" font-weight="700" text-anchor="start">禁二因子</text>
+<text x="64" y="900" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">第 60 拍，完整体 1,021 / 1,024 个方向对齐分数为正。</text>
+<text x="758" y="607" font-size="21" fill="#132e40" font-weight="700" text-anchor="start">04    必经项通过数</text>
+<text x="758" y="637" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">10 个板块必须同时通过。深礁逐级增益为 0 / 18。</text>
+<text x="758" y="683" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">感官与追踪</text>
+<text x="1036" y="683" font-size="17" fill="#00786d" font-weight="700" text-anchor="end">7 / 7</text>
+<rect x="758" y="692" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="758" y="692" width="278.0" height="5" rx="2" fill="#00786d"/>
+<text x="758" y="732" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">光谱学习</text>
+<text x="1036" y="732" font-size="17" fill="#00786d" font-weight="700" text-anchor="end">16 / 16</text>
+<rect x="758" y="741" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="758" y="741" width="278.0" height="5" rx="2" fill="#00786d"/>
+<text x="758" y="781" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">组织切除</text>
+<text x="1036" y="781" font-size="17" fill="#00786d" font-weight="700" text-anchor="end">14 / 14</text>
+<rect x="758" y="790" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="758" y="790" width="278.0" height="5" rx="2" fill="#00786d"/>
+<text x="758" y="830" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">正交效应</text>
+<text x="1036" y="830" font-size="17" fill="#00786d" font-weight="700" text-anchor="end">3 / 3</text>
+<rect x="758" y="839" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="758" y="839" width="278.0" height="5" rx="2" fill="#00786d"/>
+<text x="758" y="879" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">大容量对照</text>
+<text x="1036" y="879" font-size="17" fill="#00786d" font-weight="700" text-anchor="end">24 / 24</text>
+<rect x="758" y="888" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="758" y="888" width="278.0" height="5" rx="2" fill="#00786d"/>
+<text x="1084" y="683" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">身体校准</text>
+<text x="1362" y="683" font-size="17" fill="#a84c22" font-weight="700" text-anchor="end">20 / 22</text>
+<rect x="1084" y="692" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="1084" y="692" width="252.72727272727272" height="5" rx="2" fill="#a84c22"/>
+<text x="1084" y="732" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">生内适应</text>
+<text x="1362" y="732" font-size="17" fill="#a84c22" font-weight="700" text-anchor="end">5 / 8</text>
+<rect x="1084" y="741" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="1084" y="741" width="173.75" height="5" rx="2" fill="#a84c22"/>
+<text x="1084" y="781" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">温和取芯</text>
+<text x="1362" y="781" font-size="17" fill="#a84c22" font-weight="700" text-anchor="end">6 / 10</text>
+<rect x="1084" y="790" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="1084" y="790" width="166.8" height="5" rx="2" fill="#a84c22"/>
+<text x="1084" y="830" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">传导延迟</text>
+<text x="1362" y="830" font-size="17" fill="#a84c22" font-weight="700" text-anchor="end">4 / 6</text>
+<rect x="1084" y="839" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="1084" y="839" width="185.33333333333334" height="5" rx="2" fill="#a84c22"/>
+<text x="1084" y="879" font-size="17" fill="#132e40" font-weight="400" text-anchor="start">容量外推</text>
+<text x="1362" y="879" font-size="17" fill="#a84c22" font-weight="700" text-anchor="end">6 / 24</text>
+<rect x="1084" y="888" width="278" height="5" rx="2" fill="#e8edef"/>
+<rect x="1084" y="888" width="69.5" height="5" rx="2" fill="#a84c22"/>
+<text x="42" y="963" font-size="16" fill="#445e6e" font-weight="400" text-anchor="start">预登记单次盲测    ·    调整后 p &lt; 0.05    ·    两次独立 16 线程复演，逐字节零差异</text>
+<text x="1398" y="963" font-size="16" fill="#445e6e" font-weight="700" text-anchor="end">9C     /     01</text>
+</g>
+</svg>

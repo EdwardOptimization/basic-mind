@@ -1,0 +1,15 @@
+{
+  "directory": "/content/phase9c_5657c92830c715",
+  "sources": {
+    "base.hpp": "46598e0b6fdff84b8587e4ccfe7b449ddb79f2e0301b9424e51e3d56eaab994f",
+    "batch.cu": "6a7d69c589d6d12f7f2f364acfa134d27d2202ef5942849b5aeca460220d0f71",
+    "build.sh": "a1c4121f132a8e70798e6e4c88c5b8508161378548ab9c9e4dfdfd578bd53ea6",
+    "cpu.cpp": "23dc848909ef853f7ce0bd66ab050900abf973f6a796bcc501ca0a073c7e1d21",
+    "evolve.py": "56bef8c3e44d8e7f187cf68589befa0f04c805e7a21dec1cfe62c4b611b1d523",
+    "kernel.hpp": "2898af73e02a12367633bab57fdf5525913e3c8646b169c12e68ddcc584f08d9",
+    "match.hpp": "a901be9cec039a59478850be18c5d2cf4d326fe6c96e2b38a0bf4945ed0223df",
+    "poisson.inc": "8105e5c8ce7f436840998b1f97fa620bed681008b98a8f173ba806c009303143",
+    "probe.py": "f5e9a0ea59db025668905f49f478e4c8c26b8e153744d74a5cfe1313f8611045",
+    "world2d.hpp": "eb6275bb713db6ef35fae2add865b442b3006dffd4c10bcef6cac219e488bf02"
+  }
+}

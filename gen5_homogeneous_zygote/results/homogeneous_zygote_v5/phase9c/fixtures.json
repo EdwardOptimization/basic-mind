@@ -1,0 +1,566 @@
+{
+  "archives": {
+    "organism.npz": "e3762904ab86ee36c33907e1c70585b17e07af135b9775ff1458ab96f113bf0b",
+    "scan3.npz": "a8ec6a5de0c2f995db8994e110a8d5c9fe0ba3490e77dfe10b4a26f3f076fb45",
+    "scan4.npz": "fd5c90f946e49e5d8767371716f4cd527afb19ddbbf91818232930ae2c8c8c85"
+  },
+  "ast": [
+    {
+      "fields": {
+        "Cell": [
+          "s",
+          "alpha",
+          "carry",
+          "quad",
+          "activity",
+          "dend",
+          "noise",
+          "na",
+          "degree",
+          "no",
+          "ca_max",
+          "last_ca",
+          "aff",
+          "out",
+          "in",
+          "flow_ema",
+          "synthesis",
+          "net"
+        ],
+        "Edge": [
+          "src",
+          "w",
+          "mu",
+          "trace",
+          "rw",
+          "rm"
+        ],
+        "Pool": [
+          "z",
+          "copy",
+          "rng",
+          "muscular",
+          "sensory",
+          "n",
+          "divisions",
+          "deaths",
+          "bonded",
+          "pruned",
+          "created",
+          "lost",
+          "frac",
+          "recycled"
+        ],
+        "Transit": [
+          "sensed",
+          "fired"
+        ]
+      },
+      "motor_reads": 1,
+      "nodes": {
+        "base.hpp": 964,
+        "kernel.hpp": 5591,
+        "match.hpp": 371,
+        "world2d.hpp": 4972
+      },
+      "untied": 0,
+      "violations": []
+    },
+    {
+      "fields": {
+        "Cell": [
+          "s",
+          "alpha",
+          "carry",
+          "quad",
+          "activity",
+          "dend",
+          "noise",
+          "na",
+          "degree",
+          "no",
+          "ca_max",
+          "last_ca",
+          "aff",
+          "out",
+          "in",
+          "flow_ema",
+          "synthesis",
+          "net",
+          "ac",
+          "bout",
+          "mus",
+          "recent",
+          "pre",
+          "oscillator"
+        ],
+        "Edge": [
+          "src",
+          "w",
+          "mu",
+          "trace",
+          "rw",
+          "rm",
+          "weight",
+          "elig",
+          "rem"
+        ],
+        "Pool": [
+          "z",
+          "copy",
+          "rng",
+          "muscular",
+          "sensory",
+          "n",
+          "divisions",
+          "deaths",
+          "bonded",
+          "pruned",
+          "created",
+          "lost",
+          "frac",
+          "recycled"
+        ],
+        "Transit": [
+          "sensed",
+          "fired"
+        ]
+      },
+      "motor_reads": 1,
+      "nodes": {
+        "base.hpp": 964,
+        "kernel.hpp": 5788,
+        "match.hpp": 371,
+        "world2d.hpp": 4972
+      },
+      "untied": 1,
+      "violations": []
+    }
+  ],
+  "barren": {
+    "N": 5.3989512125651045,
+    "survival": 1.0
+  },
+  "feasibility": {
+    "Fixed": {
+      "R": 0.0,
+      "W3": {
+        "R": 0.0,
+        "acid": 0.45703125,
+        "fraction": 0.0,
+        "hard": 0.0390625,
+        "n": 512,
+        "positive": 0
+      },
+      "W4": {
+        "R": 0.0,
+        "acid": 0.51171875,
+        "fraction": 0.0,
+        "hard": 0.06640625,
+        "n": 512,
+        "positive": 0
+      },
+      "acid": 0.484375,
+      "fraction": 0.0,
+      "hard": 0.052734375,
+      "n": 1024,
+      "positive": 0,
+      "reflected": {
+        "R": 0.0,
+        "acid": 0.478515625,
+        "fraction": 0.0,
+        "hard": 0.0390625,
+        "n": 512,
+        "positive": 0
+      },
+      "rotated": {
+        "R": 0.0,
+        "acid": 0.490234375,
+        "fraction": 0.0,
+        "hard": 0.06640625,
+        "n": 512,
+        "positive": 0
+      }
+    },
+    "Intact": {
+      "R": 13033.8212890625,
+      "W3": {
+        "R": 12387.126953125,
+        "acid": 0.11328125,
+        "fraction": 0.544921875,
+        "hard": 2.9140625,
+        "n": 512,
+        "positive": 279
+      },
+      "W4": {
+        "R": 13680.515625,
+        "acid": 0.10546875,
+        "fraction": 0.5546875,
+        "hard": 3.03515625,
+        "n": 512,
+        "positive": 284
+      },
+      "acid": 0.109375,
+      "fraction": 0.5498046875,
+      "hard": 2.974609375,
+      "n": 1024,
+      "positive": 563,
+      "reflected": {
+        "R": 13490.439453125,
+        "acid": 0.091796875,
+        "fraction": 0.5703125,
+        "hard": 3.01953125,
+        "n": 512,
+        "positive": 292
+      },
+      "rotated": {
+        "R": 12577.203125,
+        "acid": 0.126953125,
+        "fraction": 0.529296875,
+        "hard": 2.9296875,
+        "n": 512,
+        "positive": 271
+      }
+    },
+    "Isolate": {
+      "R": 0.0,
+      "W3": {
+        "R": 0.0,
+        "acid": 0.42578125,
+        "fraction": 0.0,
+        "hard": 0.0703125,
+        "n": 512,
+        "positive": 0
+      },
+      "W4": {
+        "R": 0.0,
+        "acid": 0.419921875,
+        "fraction": 0.0,
+        "hard": 0.056640625,
+        "n": 512,
+        "positive": 0
+      },
+      "acid": 0.4228515625,
+      "fraction": 0.0,
+      "hard": 0.0634765625,
+      "n": 1024,
+      "positive": 0,
+      "reflected": {
+        "R": 0.0,
+        "acid": 0.396484375,
+        "fraction": 0.0,
+        "hard": 0.064453125,
+        "n": 512,
+        "positive": 0
+      },
+      "rotated": {
+        "R": 0.0,
+        "acid": 0.44921875,
+        "fraction": 0.0,
+        "hard": 0.0625,
+        "n": 512,
+        "positive": 0
+      }
+    },
+    "NoAssoc": {
+      "R": 0.0,
+      "W3": {
+        "R": 0.0,
+        "acid": 0.416015625,
+        "fraction": 0.0,
+        "hard": 0.04296875,
+        "n": 512,
+        "positive": 0
+      },
+      "W4": {
+        "R": 0.0,
+        "acid": 0.4140625,
+        "fraction": 0.0,
+        "hard": 0.05859375,
+        "n": 512,
+        "positive": 0
+      },
+      "acid": 0.4150390625,
+      "fraction": 0.0,
+      "hard": 0.05078125,
+      "n": 1024,
+      "positive": 0,
+      "reflected": {
+        "R": 0.0,
+        "acid": 0.392578125,
+        "fraction": 0.0,
+        "hard": 0.0390625,
+        "n": 512,
+        "positive": 0
+      },
+      "rotated": {
+        "R": 0.0,
+        "acid": 0.4375,
+        "fraction": 0.0,
+        "hard": 0.0625,
+        "n": 512,
+        "positive": 0
+      }
+    },
+    "NoValue": {
+      "R": 94.7255859375,
+      "W3": {
+        "R": 63.275390625,
+        "acid": 1.05078125,
+        "fraction": 0.00390625,
+        "hard": 0.251953125,
+        "n": 512,
+        "positive": 2
+      },
+      "W4": {
+        "R": 126.17578125,
+        "acid": 1.046875,
+        "fraction": 0.00390625,
+        "hard": 0.349609375,
+        "n": 512,
+        "positive": 2
+      },
+      "acid": 1.048828125,
+      "fraction": 0.00390625,
+      "hard": 0.30078125,
+      "n": 1024,
+      "positive": 4,
+      "reflected": {
+        "R": 96.1328125,
+        "acid": 1.044921875,
+        "fraction": 0.005859375,
+        "hard": 0.318359375,
+        "n": 512,
+        "positive": 3
+      },
+      "rotated": {
+        "R": 93.318359375,
+        "acid": 1.052734375,
+        "fraction": 0.001953125,
+        "hard": 0.283203125,
+        "n": 512,
+        "positive": 1
+      }
+    },
+    "Single": {
+      "R": 0.0,
+      "W3": {
+        "R": 0.0,
+        "acid": 0.3671875,
+        "fraction": 0.0,
+        "hard": 0.033203125,
+        "n": 512,
+        "positive": 0
+      },
+      "W4": {
+        "R": 0.0,
+        "acid": 0.349609375,
+        "fraction": 0.0,
+        "hard": 0.052734375,
+        "n": 512,
+        "positive": 0
+      },
+      "acid": 0.3583984375,
+      "fraction": 0.0,
+      "hard": 0.04296875,
+      "n": 1024,
+      "positive": 0,
+      "reflected": {
+        "R": 0.0,
+        "acid": 0.333984375,
+        "fraction": 0.0,
+        "hard": 0.033203125,
+        "n": 512,
+        "positive": 0
+      },
+      "rotated": {
+        "R": 0.0,
+        "acid": 0.3828125,
+        "fraction": 0.0,
+        "hard": 0.052734375,
+        "n": 512,
+        "positive": 0
+      }
+    }
+  },
+  "latency": {
+    "cells": 1024,
+    "checksum": 500264,
+    "edges": 16384,
+    "p50_ns": 1122336,
+    "p95_ns": 1148186,
+    "p99_ns": 1194055,
+    "samples": 1200
+  },
+  "passed": true,
+  "rich": {
+    "1024": 993.4717203776041,
+    "16": 15.849772135416666,
+    "256": 250.623779296875,
+    "64": 63.037516276041664
+  },
+  "scans": {
+    "3": {
+      "blind_R": 0.0,
+      "double_R": 0,
+      "n": 81920,
+      "pvp": {
+        "R": {
+          "full_push": 30.923828125,
+          "idle": 0.0,
+          "learn": 35539.86328125,
+          "light": 235.28125,
+          "mono": 128.875,
+          "shallow": 0.0,
+          "single": 563.359375
+        },
+        "coverage": 0.75390625,
+        "sensitivity_scan": [
+          151.326171875,
+          151.326171875,
+          151.326171875,
+          247.95703125,
+          723.736328125,
+          1293.47265625,
+          486.828125,
+          150.501953125,
+          269.751953125,
+          234.6875,
+          167.876953125,
+          347.37109375,
+          255.259765625,
+          9.953125,
+          96.107421875,
+          122.724609375
+        ]
+      },
+      "solo": {
+        "R": {
+          "full_push": 2.267578125,
+          "idle": 0.0,
+          "learn": 35512.35546875,
+          "light": 96.236328125,
+          "mono": 129.484375,
+          "shallow": 0.0,
+          "single": 417.607421875
+        },
+        "coverage": 0.77734375,
+        "sensitivity_scan": [
+          583.58984375,
+          583.58984375,
+          583.58984375,
+          423.26171875,
+          414.650390625,
+          420.1484375,
+          677.662109375,
+          758.662109375,
+          558.876953125,
+          295.328125,
+          370.052734375,
+          556.849609375,
+          379.212890625,
+          226.38671875,
+          143.740234375,
+          163.798828125
+        ]
+      }
+    },
+    "4": {
+      "blind_R": 0.0,
+      "double_R": 0,
+      "n": 81920,
+      "pvp": {
+        "R": {
+          "full_push": 4.26953125,
+          "idle": 0.0,
+          "learn": 33680.556640625,
+          "light": 27.103515625,
+          "mono": 24.34375,
+          "shallow": 0.0,
+          "single": 794.6640625
+        },
+        "coverage": 0.76171875,
+        "sensitivity_scan": [
+          387.52734375,
+          387.52734375,
+          387.52734375,
+          824.548828125,
+          834.6796875,
+          490.626953125,
+          548.03515625,
+          364.537109375,
+          405.916015625,
+          404.517578125,
+          50.791015625,
+          118.533203125,
+          166.50390625,
+          214.556640625,
+          126.3984375,
+          51.529296875
+        ]
+      },
+      "solo": {
+        "R": {
+          "full_push": 65.271484375,
+          "idle": 0.0,
+          "learn": 35840.798828125,
+          "light": 269.380859375,
+          "mono": 52.4296875,
+          "shallow": 0.0,
+          "single": 601.259765625
+        },
+        "coverage": 0.77734375,
+        "sensitivity_scan": [
+          375.89453125,
+          375.89453125,
+          375.89453125,
+          683.724609375,
+          580.125,
+          352.93359375,
+          542.359375,
+          488.201171875,
+          286.11328125,
+          213.037109375,
+          190.7109375,
+          188.396484375,
+          403.19140625,
+          59.349609375,
+          235.37109375,
+          163.943359375
+        ]
+      }
+    }
+  },
+  "unit": [
+    {
+      "DNA_bytes": 80,
+      "cell": 276,
+      "core_checks": 29,
+      "edge": 12,
+      "fixed_bundles": 16,
+      "isolate_steps": 1536,
+      "leaked_bytes": 0,
+      "n": 1024,
+      "relabel_checks": 768,
+      "synaptic_hops": 2,
+      "synchronize_single": 768,
+      "thrust_max": 416,
+      "untied": 0
+    },
+    {
+      "DNA_bytes": 80,
+      "cell": 2048,
+      "core_checks": 29,
+      "edge": 108,
+      "fixed_bundles": 16,
+      "isolate_steps": 1536,
+      "leaked_bytes": 0,
+      "n": 1024,
+      "relabel_checks": 768,
+      "synaptic_hops": 2,
+      "synchronize_single": 768,
+      "thrust_max": 416,
+      "untied": 1
+    }
+  ]
+}

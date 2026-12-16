@@ -151,7 +151,19 @@ Removing `100%` of `Phase 9A`'s outer-Pool controllers (`0` `contacts.hpp`, `0` 
 
 ---
 
-## 10. One-Command Verification
+## 10. `Phase 9C`: Crutch-Free Reward-Free Open-Water Body Self-Calibration (`1,021 / 1,024` Aligned, `203/332` `>=60°` Misaligned Winners), `3/3` `2×2` Orthogonal Attribution & Empirical Proof of the Reef `16`-Cell Causal Ceiling ([V5_PHASE9C_HANDOFF.md](docs/V5_PHASE9C_HANDOFF.md))
+
+Keeping `100%` zero outer-Pool crutches (`0` `contacts.hpp`, `0` `terminal.hpp`, `0` `norm(u)` reward check, `0` mid-life `regraft()`), `Phase 9C` (`80 B` DNA, `6` arms × `98,304` = `589,824` births at `CAP_EVO = 16`, `134.4 MB` 3-backend `0`-diff private pools, `1,024`-cell `16,384`-edge **`p95 = 1.089 ms`**, `29,094,912 B` `2×` 16-thread replays `0`-diff, **`105/134` required gates, `130/171` Holm**, `science_conjunction_2d = false`, external `H1/H2/H3` strictly unopened) achieved two major scientific results ([bridge.json](results/homogeneous_zygote_v5/phase9c/development/bridge.json) · [factorial.csv](results/homogeneous_zygote_v5/phase9c/score/factorial.csv) · [capacity.csv](results/homogeneous_zygote_v5/phase9c/score/capacity.csv) · [overview.svg](results/homogeneous_zygote_v5/phase9c/overview.svg)):
+
+1. **Pre-Reward Open-Water Body Self-Calibration Breakthrough (`embodiment 20/22`, `factorial 3/3`, `senses 7/7`, `spectrum 16/16`, `tissue 14/14`, `controls 24/24`)**:
+   - Initializing `c.out` 16-contact weights to `0` with auto-shunting endplate exploration currents and coupling **2-factor predictive re-afference residuals** + **3-factor sub-LSB metabolic eligibility** inside homogeneous `Edge` contacts: on a **zero-reward open-water bench (`chem_error == 0`)**, the frozen `80 B` champion aligned **`1,021 / 1,024` (`99.7%`, `510/510` flipped-chirality, mean cosine `0.957` vs `0.000` `Fixed` / `0.000` `NoAssoc`)** continuous-angle bodies by tick 60!
+   - On unseen reefs, bodies misaligned by **`>= 60°` jumped from `0` winners in `9B` to `203 / 332` (`R = 15,059`) Solo & `189 / 329` (`R = 14,720`) 4P-PVP**, and the `2×2` matrix proved clean orthogonal main + interaction effects (`W8×C8 = 0`, `W9×C8 = 0`, `W8×C9 = 7,920`, **`W9×C9 = 15,772`**, all 3 $p_{\text{Holm}}=0.00171$).
+2. **Empirical Proof of the Reef `16`-Cell Causal Ceiling (`14,283 / 20,185` @ `16` $\rightarrow$ `5,967 / 9,397` @ `1,024` Despite Growing `408 / 449` Realized Cells!)**:
+   - Scale-free trophic homeostasis grew `408.4` (`W3`) and `449.3` (`W4`) mean lifetime cells at `cap = 1,024` (`1,793–1,916×` active byte compression) and beat `Random-DNA / Fixed / Isolate` across all large caps (`24/24`), yet post-`16` net surplus dropped (`0/18` increments) — directly confirming our `< 7 bit` stateless Reef depth diagnosis PLUS the `BUNDLES(16) == CAP_EVO(16)` zero-interneuron training blindspot (`appose ±128` birth shock on `na == 0` cells), motivating **`Phase 10A` Tidal Porous Shallow-Water Mass-Conserved Transport World (`World-2`)**.
+
+---
+
+## 11. One-Command Verification
 
 ```bash
 PYTHONPATH=. python3 -B scripts/verify_release.py

@@ -1,0 +1,61 @@
+{
+  "barren": {
+    "N768": 7.269917805989583,
+    "Nlive": 7.269917805989583,
+    "R": 0.0,
+    "acid": 0.0,
+    "alive": 128,
+    "bundles_max": 16,
+    "bytes_x": 93.350390625,
+    "contact_median_reached_only": null,
+    "crush_rate": null,
+    "crushed": 0.0,
+    "disconnected_internal": 0.05362116991643454,
+    "dynamic_x": 36.04521484375,
+    "edge_peak_avg": 26.5078125,
+    "edges": 6.227091471354167,
+    "efficiency": 0.0,
+    "encounters": 0.0,
+    "gross": -39815.078125,
+    "hard": 0.0,
+    "hidden_peak_avg": 11.21875,
+    "hops_max": 7,
+    "hurt": 0.0,
+    "intake": 67.8125,
+    "late_acid_avoided": 0.0,
+    "late_crush_avoided": 0.0,
+    "late_open_gain": 0.0,
+    "learned": 0,
+    "motor": 358.7421875,
+    "muscles_max": 2,
+    "peak": 160,
+    "peak_avg": 26.65625,
+    "positive_taps": 65,
+    "profitable": 0,
+    "reached_alive": 0,
+    "rent": 356.1484375,
+    "steps": 768.0,
+    "two_hop_fraction": 0.8565459610027855,
+    "worlds": 128
+  },
+  "orbit": [
+    0.6692640052901374,
+    0.022479719585842557,
+    0.01873877313401964
+  ],
+  "summary": {
+    "focal_live_ticks": 19564989,
+    "inactive_capacity": 1694,
+    "max_bundles": 16,
+    "max_cells": 1024,
+    "max_intrinsic_thrust": 416,
+    "max_units": 2,
+    "rows": 29568,
+    "same_history": 3072,
+    "scheduled_births": 55680
+  },
+  "transfer_ratio": {
+    "W3": 0.8777359061726453,
+    "W4": 1.0561853247304909
+  }
+}

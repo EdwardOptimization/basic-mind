@@ -82,6 +82,15 @@ def test_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit():
     assert res["p95_1024cell_ns"] < 1_500_000
 
 
+def test_phase9c_open_water_self_alignment_and_reef_ceiling_audit():
+    res = vr.check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit()
+    assert res["science_conjunction_2d"] is False and res["external_authorized"] is False
+    assert res["openwater_reward_free_aligned"].startswith("1021/1024")
+    assert res["replay_different_bytes"] == 0
+    assert res["p95_1024cell_ns"] < 1_500_000
+
+
+
 
 
 

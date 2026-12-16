@@ -1,0 +1,104 @@
+{
+  "blocks": {
+    "adaptation": {
+      "all": false,
+      "missing": [
+        "solo/avoidance",
+        "solo/late_crush_rate",
+        "pvp/late_crush_rate"
+      ],
+      "passed": 5,
+      "total": 8
+    },
+    "controls": {
+      "all": true,
+      "missing": [],
+      "passed": 24,
+      "total": 24
+    },
+    "delay": {
+      "all": false,
+      "missing": [
+        "solo/R/VelocityForce-Off",
+        "pvp/R/VelocityForce-Off"
+      ],
+      "passed": 4,
+      "total": 6
+    },
+    "embodiment": {
+      "all": false,
+      "missing": [
+        "solo/R/NoReaff-192",
+        "pvp/R/NoReaff-192"
+      ],
+      "passed": 20,
+      "total": 22
+    },
+    "extrapolation": {
+      "all": false,
+      "missing": [
+        "W3/16-64/R",
+        "W3/64-256/R",
+        "W3/256-1024/R",
+        "W3/16-64/hard",
+        "W3/64-256/hard",
+        "W3/256-1024/hard",
+        "W3/16-64/efficiency",
+        "W3/64-256/efficiency",
+        "W3/256-1024/efficiency",
+        "W4/16-64/R",
+        "W4/64-256/R",
+        "W4/256-1024/R",
+        "W4/16-64/hard",
+        "W4/64-256/hard",
+        "W4/256-1024/hard",
+        "W4/16-64/efficiency",
+        "W4/64-256/efficiency",
+        "W4/256-1024/efficiency"
+      ],
+      "passed": 6,
+      "total": 24
+    },
+    "factorial": {
+      "all": true,
+      "missing": [],
+      "passed": 3,
+      "total": 3
+    },
+    "gentle_harvest": {
+      "all": false,
+      "missing": [
+        "solo/R/Force-Off",
+        "solo/crush_vs_Plasticity-Off",
+        "pvp/R/Force-Off",
+        "pvp/crush_vs_Plasticity-Off"
+      ],
+      "passed": 6,
+      "total": 10
+    },
+    "senses": {
+      "all": true,
+      "missing": [],
+      "passed": 7,
+      "total": 7
+    },
+    "spectrum": {
+      "all": true,
+      "missing": [],
+      "passed": 16,
+      "total": 16
+    },
+    "tissue": {
+      "all": true,
+      "missing": [],
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "external_authorized": false,
+  "family": 171,
+  "holm_pass": 130,
+  "required": 134,
+  "required_pass": 105,
+  "science_conjunction_2d": false
+}

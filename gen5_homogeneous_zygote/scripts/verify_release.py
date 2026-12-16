@@ -1132,6 +1132,139 @@ def check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit() -> dict:
     }
 
 
+def check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit() -> dict:
+    src9c = ROOT / "homogeneous_zygote_v5" / "phase9c"
+    res9c = ROOT / "results" / "homogeneous_zygote_v5" / "phase9c"
+
+    # 1. Zero external imports, zero outer-Pool contacts.hpp/terminal.hpp crutches, & exact SHA-256 pins
+    forbidden = {
+        "lifelong_plasticity",
+        "embodied_plasticity_v2",
+        "developmental_plasticity_v3",
+        "native_embodied_brain_v4",
+        "fast_track",
+    }
+    for pf in sorted(src9c.rglob("*.py")):
+        tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for a in node.names:
+                    assert a.name.split(".")[0] not in forbidden, f"External import leak in {pf}: {a.name}"
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                assert node.module.split(".")[0] not in forbidden, f"External import leak in {pf}: {node.module}"
+
+    assert not (src9c / "contacts.hpp").exists() and not (src9c / "terminal.hpp").exists()
+    doc9c = ROOT / "docs" / "V5_PHASE9C_HANDOFF.md"
+    assert doc9c.is_file() and doc9c.stat().st_size > 8_000
+
+    prim = json.loads((res9c / "PRIMARY_STARTED.json").read_text(encoding="utf-8"))
+    pinned_code = 0
+    for rel_name, expected_sha in prim["inputs"]["code"].items():
+        target = src9c / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha, f"Phase 9C code SHA mismatch: {rel_name}"
+        pinned_code += 1
+    assert pinned_code == 28
+
+    frozen = json.loads((res9c / "FROZEN.json").read_text(encoding="utf-8"))["manifest"]
+    assert frozen["genome_updates"] == 0
+    for rel_name, expected_sha in frozen["analysis"].items():
+        target = src9c / rel_name
+        assert target.is_file() and sha256_file(target) == expected_sha
+    for dna_name, expected_sha in frozen["dnas"].items():
+        target = res9c / dna_name
+        assert target.is_file() and target.stat().st_size == 80 and sha256_file(target) == expected_sha
+
+    # 2. Live C++17 compilation & execution of unit.cpp (UNTIED=0 & 1), parity.cpp, & 1,024-cell 16,384-edge latency.cpp
+    with tempfile.TemporaryDirectory(prefix="gen5_9c_cpp_") as tmp:
+        tmp_dir = Path(tmp)
+        for untied in (0, 1):
+            u_bin = tmp_dir / f"unit9c_{untied}"
+            subprocess.run(
+                [
+                    "g++",
+                    "-std=c++17",
+                    "-O3",
+                    "-ffp-contract=off",
+                    "-fno-fast-math",
+                    f"-DUNTIED={untied}",
+                    "-Wall",
+                    "-Wextra",
+                    "-Wno-missing-field-initializers",
+                    str(src9c / "unit.cpp"),
+                    "-o",
+                    str(u_bin),
+                ],
+                cwd=str(src9c),
+                check=True,
+            )
+            u_out = json.loads(subprocess.check_output([str(u_bin)], text=True).strip())
+            assert u_out == json.loads((res9c / "development" / f"unit{untied}.json").read_text(encoding="utf-8"))
+
+        p_bin = tmp_dir / "parity9c"
+        subprocess.run(
+            ["g++", "-std=c++17", "-O2", str(src9c / "parity.cpp"), "-o", str(p_bin)],
+            cwd=str(src9c),
+            check=True,
+        )
+        p_out = json.loads(subprocess.check_output([str(p_bin)], text=True).strip())
+        assert p_out == json.loads((res9c / "development" / "parity.json").read_text(encoding="utf-8"))
+
+        lat_bin = tmp_dir / "lat9c"
+        subprocess.run(
+            [
+                "g++",
+                "-std=c++17",
+                "-O3",
+                "-ffp-contract=off",
+                "-fno-fast-math",
+                "-Wall",
+                "-Wextra",
+                "-Wno-missing-field-initializers",
+                str(src9c / "latency.cpp"),
+                "-o",
+                str(lat_bin),
+            ],
+            cwd=str(src9c),
+            check=True,
+        )
+        lat_out = json.loads(subprocess.check_output([str(lat_bin)], text=True).strip())
+        assert lat_out["cells"] == 1024 and lat_out["edges"] == 16384
+        p95_1024_ns = int(lat_out["p95_ns"])
+        assert p95_1024_ns < 1_500_000, f"Phase 9C 1024-cell p95 exceeded 1.5 ms: {p95_1024_ns}"
+
+    # 3. Verify 1,021/1,024 reward-free open-water self-alignment, 3/3 2x2 factorial, 105/134 required (130/171 Holm), Reef 16-cell ceiling (science_conjunction_2d == False, external_authorized == False), & 3x 16-thread 0-diff replay
+    bridge = json.loads((res9c / "development" / "bridge.json").read_text(encoding="utf-8"))
+    assert bridge["openwater"]["chem_error"] == 0
+    assert bridge["openwater"]["samples"]["intact"]["all"]["positive60"] == 1021
+    assert bridge["openwater"]["samples"]["fixed"]["all"]["positive60"] == 0
+
+    grad = json.loads((res9c / "score" / "graduation.json").read_text(encoding="utf-8"))
+    assert grad["science_conjunction_2d"] is False and grad["external_authorized"] is False
+    assert grad["required"] == 134 and grad["required_pass"] == 105
+    assert grad["family"] == 171 and grad["holm_pass"] == 130
+    assert grad["blocks"]["senses"]["all"] is True
+    assert grad["blocks"]["spectrum"]["all"] is True
+    assert grad["blocks"]["tissue"]["all"] is True
+    assert grad["blocks"]["factorial"]["all"] is True
+    assert grad["blocks"]["controls"]["all"] is True
+    assert grad["blocks"]["embodiment"]["passed"] == 20
+
+    rep = json.loads((res9c / "replay_audit.json").read_text(encoding="utf-8"))
+    assert len(rep) == 3 and len({r["pid"] for r in rep}) == 3
+    assert all(r["bytes"] == 29_094_912 and r["sha256"] == rep[0]["sha256"] for r in rep)
+    assert rep[1]["delta_bytes"] == 0 and rep[2]["delta_bytes"] == 0
+
+    return {
+        "pinned_code_verified": pinned_code,
+        "openwater_reward_free_aligned": "1021/1024 (vs 0/1024 fixed)",
+        "science_conjunction_2d": False,
+        "external_authorized": False,
+        "required_passed": "105/134 (130/171 Holm; senses 7/7, spectrum 16/16, tissue 14/14, factorial 3/3, controls 24/24, embodiment 20/22)",
+        "p95_1024cell_ns": p95_1024_ns,
+        "replay_different_bytes": 0,
+    }
+
+
 def main() -> None:
     c1 = check_1_no_external_imports_and_frozen_pins()
     c2 = check_2_dual_gpu_pedigree_and_overlap_replay()
@@ -1144,6 +1277,7 @@ def main() -> None:
     c9 = check_9_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy()
     c10 = check_10_phase9a_crutch_diagnostic_and_honest_falsification()
     c11 = check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit()
+    c12 = check_12_phase9c_open_water_self_alignment_and_reef_ceiling_audit()
     summary = {
         "pins": c1,
         "pedigree": c2,
@@ -1156,6 +1290,7 @@ def main() -> None:
         "phase8d_cross_physics_anatomy": c9,
         "phase9a_crutch_diagnostic": c10,
         "phase9b_alignment_bottleneck": c11,
+        "phase9c_self_alignment_and_reef_ceiling": c12,
     }
     print("[gen5_homogeneous_zygote] Release verification PASSED:", json.dumps(summary, ensure_ascii=False))
 

@@ -1,0 +1,170 @@
+{
+  "addresses": [
+    2018650000,
+    2018660000,
+    2018670000,
+    2018680000
+  ],
+  "holm": false,
+  "internal": [
+    {
+      "cap": 16,
+      "changed": 0,
+      "delta": 0.0,
+      "full": 18090.453125,
+      "full_N": 15.67364501953125,
+      "intact": 3.6875,
+      "losses": 0,
+      "mode": 3,
+      "n": 64,
+      "silenced": 18090.453125,
+      "silent_N": 15.67364501953125,
+      "silent_intact": 3.6875,
+      "wins": 0
+    },
+    {
+      "cap": 64,
+      "changed": 64,
+      "delta": -1106.46875,
+      "full": 13048.28125,
+      "full_N": 57.245463053385414,
+      "intact": 3.234375,
+      "losses": 24,
+      "mode": 3,
+      "n": 64,
+      "silenced": 14154.75,
+      "silent_N": 42.478108723958336,
+      "silent_intact": 3.375,
+      "wins": 28
+    },
+    {
+      "cap": 256,
+      "changed": 64,
+      "delta": -1030.78125,
+      "full": 13752.3125,
+      "full_N": 164.17584228515625,
+      "intact": 3.140625,
+      "losses": 24,
+      "mode": 3,
+      "n": 64,
+      "silenced": 14783.09375,
+      "silent_N": 127.57049560546875,
+      "silent_intact": 3.609375,
+      "wins": 20
+    },
+    {
+      "cap": 1024,
+      "changed": 64,
+      "delta": -4193.578125,
+      "full": 5311.875,
+      "full_N": 366.0073649088542,
+      "intact": 2.796875,
+      "losses": 23,
+      "mode": 3,
+      "n": 64,
+      "silenced": 9505.453125,
+      "silent_N": 334.28000895182294,
+      "silent_intact": 3.6875,
+      "wins": 9
+    },
+    {
+      "cap": 16,
+      "changed": 0,
+      "delta": 0.0,
+      "full": 17114.1875,
+      "full_N": 15.28094482421875,
+      "intact": 3.28125,
+      "losses": 0,
+      "mode": 4,
+      "n": 64,
+      "silenced": 17114.1875,
+      "silent_N": 15.28094482421875,
+      "silent_intact": 3.28125,
+      "wins": 0
+    },
+    {
+      "cap": 64,
+      "changed": 64,
+      "delta": 1194.828125,
+      "full": 12366.140625,
+      "full_N": 53.5858154296875,
+      "intact": 2.6875,
+      "losses": 22,
+      "mode": 4,
+      "n": 64,
+      "silenced": 11171.3125,
+      "silent_N": 38.021036783854164,
+      "silent_intact": 2.953125,
+      "wins": 24
+    },
+    {
+      "cap": 256,
+      "changed": 64,
+      "delta": -52.46875,
+      "full": 10040.421875,
+      "full_N": 131.73933919270834,
+      "intact": 2.40625,
+      "losses": 20,
+      "mode": 4,
+      "n": 64,
+      "silenced": 10092.890625,
+      "silent_N": 107.9931640625,
+      "silent_intact": 2.96875,
+      "wins": 21
+    },
+    {
+      "cap": 1024,
+      "changed": 64,
+      "delta": -3261.21875,
+      "full": 5131.171875,
+      "full_N": 283.10166422526044,
+      "intact": 2.25,
+      "losses": 15,
+      "mode": 4,
+      "n": 64,
+      "silenced": 8392.390625,
+      "silent_N": 271.37945556640625,
+      "silent_intact": 3.109375,
+      "wins": 13
+    }
+  ],
+  "main_sha256": "3e25b21df463ebb661d174eee17c0758a9c8df9030fc317acd6bc9649b2e18a1",
+  "post_hoc": true,
+  "selection": false,
+  "wall": {
+    "desert": {
+      "changed": 22,
+      "frozen": {
+        "N768": 6.6498769124348955,
+        "survivors": 255,
+        "tracking": 0.0
+      },
+      "n": 256,
+      "symmetric": {
+        "N768": 6.5785776774088545,
+        "survivors": 256,
+        "tracking": 0.0
+      }
+    },
+    "orbit": {
+      "changed": 4,
+      "frozen": {
+        "N768": 15.669906616210938,
+        "survivors": 236,
+        "tracking": 0.6768433054288229
+      },
+      "n": 256,
+      "symmetric": {
+        "N768": 15.679031372070312,
+        "survivors": 236,
+        "tracking": 0.6775222950511508
+      }
+    },
+    "original_fixture": {
+      "N768": 5.4050649007161455,
+      "changed_ledgers": 19,
+      "n": 256,
+      "survival": 1.0
+    }
+  }
+}

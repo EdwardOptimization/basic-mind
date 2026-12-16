@@ -1,0 +1,1 @@
+[bm-cell-a100] gpu-a100-hm-ass1c0-2vngyf1xeupt6 | Hardware: A100 | Shape: High-RAM | Variant: GPU | Status: IDLE

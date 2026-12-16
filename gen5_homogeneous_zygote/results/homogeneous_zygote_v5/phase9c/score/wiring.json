@@ -1,0 +1,554 @@
+{
+  "E8_C8": {
+    "all": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 111,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 62,
+      "earned": 15,
+      "exposed": 1773,
+      "net_vs_birth_mean": -39377.560546875,
+      "profit_count": 0,
+      "survived": 345,
+      "worlds": 512
+    },
+    "both": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 44,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 7,
+      "earned": 4,
+      "exposed": 560,
+      "net_vs_birth_mean": -39436.959064327486,
+      "profit_count": 0,
+      "survived": 116,
+      "worlds": 171
+    },
+    "near_direct": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 39,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 52,
+      "earned": 9,
+      "exposed": 718,
+      "net_vs_birth_mean": -39737.14893617021,
+      "profit_count": 0,
+      "survived": 27,
+      "worlds": 94
+    },
+    "reflected": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 59,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 10,
+      "earned": 5,
+      "exposed": 805,
+      "net_vs_birth_mean": -39392.622568093386,
+      "profit_count": 0,
+      "survived": 177,
+      "worlds": 257
+    },
+    "rotation_60plus": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 57,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 7,
+      "earned": 5,
+      "exposed": 810,
+      "net_vs_birth_mean": -39294.68373493976,
+      "profit_count": 0,
+      "survived": 257,
+      "worlds": 332
+    }
+  },
+  "E8_C9": {
+    "all": {
+      "R": 7919.900390625,
+      "R_total": 4054989,
+      "acids": 94,
+      "angle_curve": [
+        0.554658404296875,
+        0.916678275390625,
+        0.9480871484375,
+        0.93674741015625
+      ],
+      "core_loss": 216,
+      "earned": 1238,
+      "exposed": 5736,
+      "net_vs_birth_mean": -8209.12109375,
+      "profit_count": 214,
+      "survived": 435,
+      "worlds": 512
+    },
+    "both": {
+      "R": 6018.1578947368425,
+      "R_total": 1029105,
+      "acids": 40,
+      "angle_curve": [
+        0.5549901461988305,
+        0.9168063450292397,
+        0.9446731052631578,
+        0.9293329064327486
+      ],
+      "core_loss": 73,
+      "earned": 398,
+      "exposed": 1865,
+      "net_vs_birth_mean": -10146.245614035088,
+      "profit_count": 67,
+      "survived": 143,
+      "worlds": 171
+    },
+    "near_direct": {
+      "R": 8666.244680851063,
+      "R_total": 814627,
+      "acids": 13,
+      "angle_curve": [
+        0.548669159574468,
+        0.8980787340425532,
+        0.9471016276595745,
+        0.9452604893617021
+      ],
+      "core_loss": 43,
+      "earned": 238,
+      "exposed": 1043,
+      "net_vs_birth_mean": -5997.063829787234,
+      "profit_count": 43,
+      "survived": 81,
+      "worlds": 94
+    },
+    "reflected": {
+      "R": 7538.31906614786,
+      "R_total": 1937348,
+      "acids": 54,
+      "angle_curve": [
+        0.5582938715953307,
+        0.9186405680933852,
+        0.9463473151750973,
+        0.9318347626459145
+      ],
+      "core_loss": 104,
+      "earned": 620,
+      "exposed": 2854,
+      "net_vs_birth_mean": -8875.513618677043,
+      "profit_count": 100,
+      "survived": 220,
+      "worlds": 257
+    },
+    "rotation_60plus": {
+      "R": 7024.454819277108,
+      "R_total": 2332119,
+      "acids": 67,
+      "angle_curve": [
+        0.5537108192771084,
+        0.9204913704819278,
+        0.9479545421686747,
+        0.9343210271084338
+      ],
+      "core_loss": 142,
+      "earned": 778,
+      "exposed": 3704,
+      "net_vs_birth_mean": -9317.310240963856,
+      "profit_count": 138,
+      "survived": 277,
+      "worlds": 332
+    }
+  },
+  "E9_C8": {
+    "all": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 62,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 28,
+      "earned": 11,
+      "exposed": 868,
+      "net_vs_birth_mean": -39419.58984375,
+      "profit_count": 0,
+      "survived": 438,
+      "worlds": 512
+    },
+    "both": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 28,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 7,
+      "earned": 2,
+      "exposed": 278,
+      "net_vs_birth_mean": -39457.023391812865,
+      "profit_count": 0,
+      "survived": 142,
+      "worlds": 171
+    },
+    "near_direct": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 15,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 19,
+      "earned": 7,
+      "exposed": 306,
+      "net_vs_birth_mean": -39235.03191489362,
+      "profit_count": 0,
+      "survived": 71,
+      "worlds": 94
+    },
+    "reflected": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 42,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 8,
+      "earned": 4,
+      "exposed": 432,
+      "net_vs_birth_mean": -39475.653696498055,
+      "profit_count": 0,
+      "survived": 216,
+      "worlds": 257
+    },
+    "rotation_60plus": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 33,
+      "angle_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_loss": 8,
+      "earned": 2,
+      "exposed": 408,
+      "net_vs_birth_mean": -39447.72590361446,
+      "profit_count": 0,
+      "survived": 293,
+      "worlds": 332
+    }
+  },
+  "E9_C9": {
+    "all": {
+      "R": 15771.662109375,
+      "R_total": 8075091,
+      "acids": 70,
+      "angle_curve": [
+        0.577790873046875,
+        0.93290283984375,
+        0.957224263671875,
+        0.95302826171875
+      ],
+      "core_loss": 0,
+      "earned": 1719,
+      "exposed": 6037,
+      "net_vs_birth_mean": 6141.9296875,
+      "profit_count": 324,
+      "survived": 468,
+      "worlds": 512
+    },
+    "both": {
+      "R": 15765.812865497077,
+      "R_total": 2695954,
+      "acids": 28,
+      "angle_curve": [
+        0.5739913040935674,
+        0.9319336257309941,
+        0.959769052631579,
+        0.9667040467836258
+      ],
+      "core_loss": 0,
+      "earned": 584,
+      "exposed": 2058,
+      "net_vs_birth_mean": 6651.918128654971,
+      "profit_count": 109,
+      "survived": 157,
+      "worlds": 171
+    },
+    "near_direct": {
+      "R": 18022.882978723403,
+      "R_total": 1694151,
+      "acids": 10,
+      "angle_curve": [
+        0.5817246808510638,
+        0.9257351382978724,
+        0.9557431702127659,
+        0.9311242765957447
+      ],
+      "core_loss": 0,
+      "earned": 336,
+      "exposed": 1154,
+      "net_vs_birth_mean": 9661.45744680851,
+      "profit_count": 66,
+      "survived": 86,
+      "worlds": 94
+    },
+    "reflected": {
+      "R": 15865.155642023346,
+      "R_total": 4077345,
+      "acids": 38,
+      "angle_curve": [
+        0.5778890505836576,
+        0.9363023112840467,
+        0.9612933657587549,
+        0.9625615291828794
+      ],
+      "core_loss": 0,
+      "earned": 873,
+      "exposed": 3072,
+      "net_vs_birth_mean": 6524.953307392996,
+      "profit_count": 164,
+      "survived": 235,
+      "worlds": 257
+    },
+    "rotation_60plus": {
+      "R": 15058.882530120482,
+      "R_total": 4999549,
+      "acids": 50,
+      "angle_curve": [
+        0.574644078313253,
+        0.9318015271084338,
+        0.955804451807229,
+        0.9588941777108434
+      ],
+      "core_loss": 0,
+      "earned": 1094,
+      "exposed": 3869,
+      "net_vs_birth_mean": 5111.614457831325,
+      "profit_count": 203,
+      "survived": 304,
+      "worlds": 332
+    }
+  },
+  "Unicell": {
+    "all": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 167,
+      "angle_curve": [
+        0.062659798828125,
+        0.11863733984375,
+        0.142142341796875,
+        0.171106859375
+      ],
+      "core_loss": 0,
+      "earned": 19,
+      "exposed": 1557,
+      "net_vs_birth_mean": -39282.31640625,
+      "profit_count": 0,
+      "survived": 346,
+      "worlds": 512
+    },
+    "both": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 54,
+      "angle_curve": [
+        0.0723295321637427,
+        0.1409847777777778,
+        0.17380211695906433,
+        0.2001098245614035
+      ],
+      "core_loss": 0,
+      "earned": 4,
+      "exposed": 505,
+      "net_vs_birth_mean": -39637.461988304094,
+      "profit_count": 0,
+      "survived": 119,
+      "worlds": 171
+    },
+    "near_direct": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 29,
+      "angle_curve": [
+        0.05233860638297872,
+        0.08985002127659573,
+        0.10422025531914894,
+        0.13195156382978723
+      ],
+      "core_loss": 0,
+      "earned": 5,
+      "exposed": 351,
+      "net_vs_birth_mean": -39048.8085106383,
+      "profit_count": 0,
+      "survived": 65,
+      "worlds": 94
+    },
+    "reflected": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 80,
+      "angle_curve": [
+        0.05700457587548638,
+        0.11538296887159534,
+        0.15299310505836577,
+        0.18637700778210117
+      ],
+      "core_loss": 0,
+      "earned": 8,
+      "exposed": 744,
+      "net_vs_birth_mean": -39437.52140077821,
+      "profit_count": 0,
+      "survived": 178,
+      "worlds": 257
+    },
+    "rotation_60plus": {
+      "R": 0.0,
+      "R_total": 0,
+      "acids": 112,
+      "angle_curve": [
+        0.0749402469879518,
+        0.14081743975903616,
+        0.16078647289156625,
+        0.1853107048192771
+      ],
+      "core_loss": 0,
+      "earned": 10,
+      "exposed": 967,
+      "net_vs_birth_mean": -39411.2078313253,
+      "profit_count": 0,
+      "survived": 222,
+      "worlds": 332
+    }
+  },
+  "pvp": {
+    "all": {
+      "R": 14829.642578125,
+      "R_total": 7592777,
+      "acids": 85,
+      "angle_curve": [
+        0.5698121796875,
+        0.911938931640625,
+        0.93953905078125,
+        0.9327801484375
+      ],
+      "core_loss": 0,
+      "earned": 1657,
+      "exposed": 6025,
+      "net_vs_birth_mean": 3682.814453125,
+      "profit_count": 289,
+      "survived": 467,
+      "worlds": 512
+    },
+    "both": {
+      "R": 14811.03821656051,
+      "R_total": 2325333,
+      "acids": 27,
+      "angle_curve": [
+        0.5602728789808916,
+        0.9008229044585987,
+        0.9315160700636943,
+        0.9325108853503186
+      ],
+      "core_loss": 0,
+      "earned": 508,
+      "exposed": 1855,
+      "net_vs_birth_mean": 3600.394904458599,
+      "profit_count": 86,
+      "survived": 142,
+      "worlds": 157
+    },
+    "near_direct": {
+      "R": 13953.372093023256,
+      "R_total": 1199990,
+      "acids": 16,
+      "angle_curve": [
+        0.5673298139534884,
+        0.9056770348837209,
+        0.9302343953488372,
+        0.9214021046511628
+      ],
+      "core_loss": 0,
+      "earned": 272,
+      "exposed": 1027,
+      "net_vs_birth_mean": 1919.1279069767443,
+      "profit_count": 45,
+      "survived": 78,
+      "worlds": 86
+    },
+    "reflected": {
+      "R": 15257.374015748032,
+      "R_total": 3875373,
+      "acids": 40,
+      "angle_curve": [
+        0.5703437283464566,
+        0.9102146889763779,
+        0.9412994212598425,
+        0.9387454763779527
+      ],
+      "core_loss": 0,
+      "earned": 821,
+      "exposed": 2983,
+      "net_vs_birth_mean": 3736.799212598425,
+      "profit_count": 141,
+      "survived": 230,
+      "worlds": 254
+    },
+    "rotation_60plus": {
+      "R": 14719.595744680852,
+      "R_total": 4842747,
+      "acids": 56,
+      "angle_curve": [
+        0.5654985015197569,
+        0.909602349544073,
+        0.9367836048632219,
+        0.9310204042553192
+      ],
+      "core_loss": 0,
+      "earned": 1072,
+      "exposed": 3870,
+      "net_vs_birth_mean": 4062.8297872340427,
+      "profit_count": 189,
+      "survived": 301,
+      "worlds": 329
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "manifest": {
+    "analysis": {
+      "benchmark.py": "82088549409d5888e052feb2ebbc41d5108f84581c6db2a1487320644d3a1e91",
+      "design.py": "6a2f2ce32b704a4ae3e57be573eea93b008abeeb25d93b6e4a02b646abf825ba",
+      "pedigree.py": "6f5c01aee4c8f1e89c9d008cb79afe6a559e17ef98fc52f3a0d46275af18b08f",
+      "stats.py": "22a48aa7ac37b23f6cc27d71a0316698c6750291c6b18f1563c24abf46b5ca61"
+    },
+    "ancestry": "50bbffc01661d641f04b3aed3ec90ee6947bc929c40fea1dfd5c1bd721e2a963",
+    "base": 2040000000,
+    "dnas": {
+      "DNA_E8_C8.bin": "1abb31de78cb0b22393248a9c657eb9da4a17426ff25ccb55eb40387f4a0417e",
+      "DNA_E8_C9.bin": "8b6689870291072d34d738e897d003fea80e2c5293b067ad3bbe52717e30abf3",
+      "DNA_E9_C8.bin": "5639fed3f55ffe4be1608a9852f9ccf7406960dad1b0f61ad23763e55401838b",
+      "DNA_E9_C9.bin": "3e25b21df463ebb661d174eee17c0758a9c8df9030fc317acd6bc9649b2e18a1",
+      "DNA_InScale.bin": "e41706e58671cf023e45cce83691f0929bcd61aa65908c9908c5ef1ed181c7cc",
+      "DNA_Unicell.bin": "5639fed3f55ffe4be1608a9852f9ccf7406960dad1b0f61ad23763e55401838b"
+    },
+    "genome_updates": 0,
+    "origin": "651d0016e885d17dc301fe8ed54fad766e21d55c1e26f836a8c10af63e87506f",
+    "plan": "17defa3c18dbf47182f6dd612a1a13d2ac30f5ffbb711ca074ba6dbddb2a3f43",
+    "threads": 16
+  },
+  "utc": 1797390617.9561045
+}

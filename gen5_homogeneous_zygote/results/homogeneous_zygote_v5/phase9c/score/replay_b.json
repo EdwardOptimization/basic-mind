@@ -1,0 +1,18 @@
+{
+  "bytes": 29094912,
+  "delta_bytes": 0,
+  "focal_live_ticks": 19564989,
+  "inactive_capacity": 1694,
+  "max_bundles": 16,
+  "max_cells": 1024,
+  "max_intrinsic_thrust": 416,
+  "max_units": 2,
+  "pid": 723361,
+  "rows": 29568,
+  "same_history": 3072,
+  "scheduled_births": 55680,
+  "seconds": 13.931298070587218,
+  "sha256": "c6442841225df6d581fdf298dbd5f7d9fafdaecabb5b495882a869404b45de87",
+  "threads": 16,
+  "utc": 1797390661.828073
+}
