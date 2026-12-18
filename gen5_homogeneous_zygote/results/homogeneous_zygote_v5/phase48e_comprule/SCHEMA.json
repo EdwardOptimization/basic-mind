@@ -1,0 +1,423 @@
+{
+  "book": {
+    "dimensions": [
+      128,
+      "D+B",
+      25
+    ],
+    "fields": [
+      "initial",
+      "end",
+      "ticks",
+      "positive",
+      "negative",
+      "late_poison",
+      "first",
+      "choice",
+      "t_first16",
+      "K_all_first",
+      "K_neg_first",
+      "K_pos",
+      "K_neg",
+      "unsent_pos",
+      "unsent_neg",
+      "contacts",
+      "chem_contacts",
+      "base",
+      "maintenance",
+      "motion",
+      "net",
+      "position",
+      "velocity",
+      "pre_equal",
+      "residual"
+    ],
+    "notes": "All counts per episode. choice ±1 good/bad or 0 absent. t_first16, first and K_*_first use -1 if absent. contacts counts guided visits once per demonstration and all arm ticks per test. pre_equal counts verified prefix ticks. unsent_pos and unsent_neg are terminal chemical events. Demo initial already net of build. All ticks zero-based."
+  },
+  "byte_order": "little",
+  "evaluation": {
+    "2": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          84,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          84
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          2,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "24": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          876,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          876
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          5,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          5
+        ]
+      ]
+    ],
+    "8": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          300,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          300
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          5,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          5
+        ]
+      ]
+    ]
+  },
+  "grid_text": [
+    "id",
+    "controller",
+    "program",
+    "N",
+    "n_cells",
+    "M",
+    "clone"
+  ],
+  "preflight": "stimuli.bin f64[32,14]. synthetic.bin i8[2,5571]. parity.bin f64 by k={1,2,3,4,6}, program, tick then X, A_L,A_R,drive. occupancy.bin i32 count after each offered event. Eight fixture controllers on a single M=2 world.",
+  "programs": "int8[19,5571], row-major W1,b1,W2,b2,W3,b3, scale 1/16",
+  "raw": "raw/{id}.{trace,book,state}, float64 C order, no padding, D=5 main or 1 clone; B=1+7Q main or Q clone; T=36M+12. Read PLAN.layout.mapping for execution order.",
+  "raw_trajectory": "For each query reset position/velocity at zero, u=clip(drive). Reconstruct 48 steps with clip only on position. A demo uses PD and the tape, resetting at each 18-tick slot, at offset 16, and at final rest.",
+  "score_record": {
+    "averaging": "mean across matched unseen queries first",
+    "axes": [
+      "index.csv in stream order",
+      "128 worlds",
+      "metric"
+    ],
+    "columns": [
+      "P0",
+      "FirstChoice_pre",
+      "SurvRecov",
+      "alive",
+      "touch",
+      "wrong",
+      "wrong_recovered",
+      "AUC_K",
+      "K_neg",
+      "K_pos",
+      "K_total_delivered",
+      "unsent_pos",
+      "unsent_neg",
+      "K_all_first_mass",
+      "first16_mass",
+      "positive_bites",
+      "poison_bites",
+      "late_poison",
+      "D_contact",
+      "D_chem",
+      "build",
+      "demo_base",
+      "demo_motion",
+      "demo_maintenance",
+      "E_after_demo",
+      "test_ticks",
+      "test_base",
+      "test_motion",
+      "test_maintenance",
+      "E_final",
+      "R_test",
+      "D_chem_plus_K_total",
+      "D_contact_plus_K_total",
+      "neg_0",
+      "neg_1",
+      "neg_2",
+      "neg_4",
+      "neg_8",
+      "neg_16",
+      "all_15",
+      "all_16",
+      "all_18",
+      "all_20",
+      "all_24",
+      "all_32"
+    ],
+    "rates": "P0, FirstChoice_pre, SurvRecov, alive, touch, wrong, wrong_recovered, AUC_K and budget curves are percent. Mass columns have zero for failure; K_all_first and first16 are conditional after dividing by success probability.",
+    "type": "<f8",
+    "width": 45
+  },
+  "stage_tables": "CSV headings persisted in columns.json in fixed order. Rates in percent. No duplicate signs used as independent worlds.",
+  "state": {
+    "dimensions": [
+      128,
+      "D",
+      "10*n_cells for tissue or 489 for references"
+    ],
+    "reference": [
+      "W[4]",
+      "first",
+      "r",
+      "avert",
+      "copied",
+      "count",
+      "memory[96,5]=(w[4],context)"
+    ],
+    "tissue": "post-demo X in row-major cell order"
+  },
+  "tapes": "M{load}.bin one record per world, float64. Demo layout 0 = Limited/NoDemo/Mismatch, 1 = Full_Sh/Full_In. Channels [L4,R4,ctx2,guide] demo, query omits guide. First query Seen. Query label rows Shared, Indep.",
+  "teacher_data": "N{N}M{M}_{demo/query/avert}.f64 axes [512,T,14] / [512,2,8,14] / [512,2,2,14]. Order unseen then seen or contact left then right. M{M}_{arm}_labels.f64 [512,4], batches.bin <u2[250,16].",
+  "trace": {
+    "dimensions": [
+      128,
+      "D*T+B*48",
+      2
+    ],
+    "fields": [
+      "drive_before_external_control",
+      "energy_after_settlement"
+    ],
+    "order": "all demos then all queries",
+    "padding": "zero after death"
+  },
+  "train": {
+    "2": [
+      [
+        "demo",
+        "<f8",
+        [
+          1,
+          84,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          1,
+          84
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          2,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "4": [
+      [
+        "demo",
+        "<f8",
+        [
+          1,
+          156,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          1,
+          156
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          2,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          2
+        ]
+      ]
+    ]
+  },
+  "training": {
+    "batch": 16,
+    "batch_shape": [
+      250,
+      16
+    ],
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "course": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "curriculum": "PCG64(mix(287400006+step)).choice(512,16,replace=False)",
+    "dimensions": [
+      40,
+      56,
+      48,
+      11
+    ],
+    "dtype_theta": "<f4",
+    "eps": 1e-08,
+    "forward_backward_adam": "<f8",
+    "gradient_shape": [
+      250,
+      5571
+    ],
+    "init": "mix(287400000+c), roll in row-major W1,W2,W3 order, bound=min(1,sqrt(6/fan_in)); b=0",
+    "log_columns": [
+      "step",
+      "N",
+      "M",
+      "batch_key",
+      "STE",
+      "loss",
+      "loss_unseen",
+      "loss_seen",
+      "loss_avert",
+      "acc_unseen",
+      "acc_seen",
+      "acc_avert",
+      "grad_l2",
+      "clip_factor",
+      "theta_after_sha256",
+      "bytes_after_sha256"
+    ],
+    "logit_order": [
+      "unseen",
+      "seen",
+      "contact_L",
+      "contact_R"
+    ],
+    "logit_shape": [
+      250,
+      16,
+      4
+    ],
+    "loss": "BCE(mean8 unseen)+BCE(mean8 seen)+0.5 BCE(mean2 avert, both sides)",
+    "lr": 0.003,
+    "max_norm": 1.0,
+    "optimizer": "Adam descent",
+    "proxy": "Same post-demo state. Stationary query, zero applied force, live maintenance, feedback reset then delayed costs. Two synthetic opposite contact sides use the same two unseen frames, f=-1. No rule bit enters any controller.",
+    "rounding": "clamp(floor(float64(theta)*16+0.5),-128,127); ties toward +infinity",
+    "ste_first": 200,
+    "steps": 250,
+    "steps_per_condition": [
+      63,
+      63,
+      62,
+      62
+    ],
+    "teacher_order": [
+      "s_L[4]",
+      "s_R[4]",
+      "ctx[2]",
+      "contact_L",
+      "contact_R",
+      "e",
+      "f"
+    ]
+  },
+  "worlds": "worlds.json, Q is left-multiplied into column axes. Edge index = context*M + j. Contact side is observed after motion. Food side +1 right, -1 left."
+}

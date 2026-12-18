@@ -1,0 +1,10 @@
+family,unit,eligible,criteria,joint_gate,can_confirm,n_components,n_excluded,n_points_failed,n_simultaneous_positive_clusters,n_clusters
+L1_Ref,L1_Ref,1,pass,pass,1,10,0,0,0,1
+F_hand,F_hand,1,pass,pass,1,10,0,0,1,1
+F_auto_comp,F_auto_comp:N4:M2,1,joint_requirement_excluded,joint_requirement_excluded,0,3,3,1,0,6
+F_auto_comp,F_auto_comp:N16:M8,1,joint_requirement_excluded,joint_requirement_excluded,0,3,3,2,2,6
+F_auto_comp,F_auto_comp:N36:M24,1,joint_requirement_excluded,joint_requirement_excluded,0,3,3,2,2,6
+F_auto_scale,F_auto_scale:M2:N4-1,1,joint_requirement_excluded,joint_requirement_excluded,0,2,2,3,0,6
+F_auto_scale,F_auto_scale:M8:N16-4,1,joint_requirement_excluded,joint_requirement_excluded,0,2,2,3,2,6
+F_auto_scale,F_auto_scale:M24:N16-4,1,joint_requirement_excluded,joint_requirement_excluded,0,2,2,3,0,6
+F_auto_scale,F_auto_scale:M24:N36-16,1,joint_requirement_excluded,joint_requirement_excluded,0,2,2,4,1,6

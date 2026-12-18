@@ -1,0 +1,3 @@
+family,unit,eligible,criteria,joint_gate,can_confirm,n_components,n_excluded,n_points_failed,n_simultaneous_positive_clusters,n_clusters
+L1_Ref,L1_Ref,1,not_passed,not_passed,0,10,0,0,0,1
+F_hand,F_hand,0,pass,descriptive_only,0,10,0,0,1,1

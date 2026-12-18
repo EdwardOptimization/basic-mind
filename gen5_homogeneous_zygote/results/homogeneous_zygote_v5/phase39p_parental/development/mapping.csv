@@ -1,0 +1,15 @@
+mode,arm,h,co_slot,pre_slot,pre_sign,chemistry,adult_fixed,juvenile_snapshot,freeze,same,flipped
+R,Match,0,0,0,h0,1,0,1,1,0,1
+R,Match,7,4,1,h7,-1,0,5,5,1,0
+R,Mismatch,0,1,1,h7,1,0,2,2,0,1
+R,Mismatch,7,5,0,h0,-1,0,6,6,1,0
+R,Sham,0,2,2,neutral,1,0,3,3,0,1
+R,Sham,7,6,2,neutral,-1,0,7,7,1,0
+R,Solo,0,3,-1,absent,1,0,4,4,0,1
+R,Solo,7,7,-1,absent,-1,0,8,8,1,0
+N,Match,0,8,0,h0,0,1,9,9,0,1
+N,Match,7,9,1,h7,0,1,10,10,1,0
+N,Mismatch,0,9,1,h7,0,1,10,10,0,1
+N,Mismatch,7,8,0,h0,0,1,9,9,1,0
+N,Sham,0,10,2,neutral,0,1,11,11,0,1
+N,Sham,7,10,2,neutral,0,1,11,11,1,0

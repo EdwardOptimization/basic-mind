@@ -1,0 +1,12 @@
+unit,passed,comparisons,passed_comparisons,n_double_exclusions,all_comparisons_double_excluded
+A:Bio-Bio@16,0,2,0,0,0
+A:Bio-Bio@1024,0,2,0,2,1
+A:AdultRef+Bio@16,0,2,0,1,0
+A:AdultRef+Bio@1024,0,2,0,1,0
+A:AdultRef+JuvRef,0,2,0,0,0
+B1:64-16,0,1,0,0,0
+B1:256-16,0,1,0,1,1
+B1:1024-16,0,1,0,1,1
+B2:64-16,0,1,0,0,0
+B2:256-16,0,1,0,1,1
+B2:1024-16,0,1,0,1,1

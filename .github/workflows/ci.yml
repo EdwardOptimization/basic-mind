@@ -109,6 +109,26 @@ jobs:
           python3 -B scripts/verify_release.py
           pytest -q tests/test_release.py
 
+  verify-gen5-studies:
+    name: "Gen 5 studies · 11B–49P archive and capacity checks"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gen5_homogeneous_zygote
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check files, source variants, links and graph
+        run: python3 -B scripts/verify_studies.py
+      - name: Recompute the 48E and 49P comparisons from episode records
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+        run: |
+          python3 -m pip install "numpy>=2.0.0"
+          python3 -IB scripts/verify_capacity.py
+
   verify-gen5:
     name: "Gen 5 (V5 Phase 8B): 16-Byte Pure Homogeneous Single-Zygote Meta-Operator & Universal Socket"
     runs-on: ubuntu-latest

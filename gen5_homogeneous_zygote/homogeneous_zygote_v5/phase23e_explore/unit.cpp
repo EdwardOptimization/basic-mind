@@ -1,0 +1,61 @@
+#include "health.hpp"
+#include <cmath>
+#include <cstdio>
+#include <set>
+using namespace tide;
+static_assert(CAP==1024 && LENGTH==80 && M_UNITS==1 && BUNDLES==8);
+int main(){
+    auto owner=std::make_unique<Pool>();
+    auto& p=*owner;
+    std::set<U> keys;
+    double sum=0,ss=0;
+    for(int a=0;a<1024;a++){
+        int salt=1624100000+a;
+        assert(salt>=1620000000&&salt<=1624999999);
+        U key=birthkey(salt,0);assert(keys.insert(key).second);
+        germ(p,key);auto& c=p.z[0];
+        assert(p.n==1 && !c.degree && c.na==4 && c.no==4);
+        L mounted=0,reachable=0;wiring_health(p,mounted,reachable);
+        assert(mounted==1&&reachable==1);
+        U r=mix(key);for(int k=0;k<5;k++)roll(r);
+        assert(r==p.rng && c.oscillator==mix(key^1737));
+        U q=mix(c.oscillator^0x9e3779b9u);int perm[4]={};
+        for(int k=0;k<4;k++){int v=roll(q)%U(k+1);perm[k]=perm[v];perm[v]=k;}
+        U tex=mix(q);int side=(1+int(tex%4))*(tex&16?-1:1);
+        int dot0=0,norm1=0,norm2=0;
+        for(int i=0;i<4;i++){
+            int row=0,col=0;
+            for(int j=0;j<4;j++){
+                int target=dot(cardinal(i),cardinal(c.quad[j]))/4096;
+                int w=c.out.weight[4*i+j];
+                assert(c.aff.weight[4*j+i]==target);
+                row+=w;col+=c.out.weight[4*j+i];
+                if(UNALIGNED){
+                    int d=(4+perm[i]-c.quad[j])&3;
+                    assert(w==(d&1?side:10+int(tex%5))*(d>1?-1:1));
+                    assert((ab(w)>=10&&ab(w)<=14)||(ab(w)>=1&&ab(w)<=4));
+                }else{assert(w==target && ((w==16)==(i==c.quad[j])));}
+                dot0+=w*target;norm1+=w*w;norm2+=target*target;
+            }
+            assert(!row&&!col);
+        }
+        double cosine=dot0/std::sqrt(double(norm1)*norm2);
+        sum+=cosine;ss+=cosine*cosine;
+        if(!UNALIGNED)assert(cosine==1);
+        int bill=0;Cell blank{};p.muscular=0;p.sensory=255;
+        for(int j=0;j<4;j++)blank.quad[j]=c.quad[j];
+        blank.oscillator=c.oscillator;
+        attach(p,blank,bill,BIRTH);
+        assert(!blank.na && blank.no==4);
+    }
+    assert(!UNALIGNED||std::abs(sum/1024)<0.08);
+    germ(p,birthkey(1624100000,0));p.n=3;
+    p.z[1]=Cell{};p.z[2]=Cell{};
+    p.z[0].degree=1;p.z[0].in[0].src=1;
+    p.z[1].degree=1;p.z[1].in[0].src=2;
+    int extra=(slot(p.z[0].aff.src)+1)%8;
+    p.z[2].na=4;p.z[2].aff.src=aperture(extra);p.sensory|=1u<<extra;
+    L m=0,h=0;wiring_health(p,m,h);assert(m==2&&h==2);
+    p.z[1].degree=0;wiring_health(p,m,h);assert(m==2&&h==1);
+    std::printf("{\"birthkeys\":1024,\"min_seed\":1624100000,\"max_seed\":1624101023,\"zero_hop\":1024,\"bipolar\":1024,\"no_rng_shift\":1024,\"aligned\":%s,\"cosine\":%.15g,\"cosine_rms\":%.15g,\"reach_graph\":true}\n",UNALIGNED?"false":"true",sum/1024,std::sqrt(ss/1024));
+}

@@ -1,0 +1,4563 @@
+{
+  "HandLocalOp_sha256": "c2621212be87877060eb235e5c71b2530fe26e7b9d3b2982dea24ce7d585cb4d",
+  "compiler": "g++",
+  "conventions": {
+    "lock": "Pass L1 before locking. Only whole passing units and dependencies, all 7 references. Zero Auto passes: anchor_only with the Hand witness and necessary clones. Never promote unauthorized units. Remaining >= max(180,1.5*dev_elapsed*locked_nominal_ticks/dev_nominal_ticks). No physical or training rerun in the audit.",
+    "logical": "Only Limited and NoDemo unseen use exact twin signs. In_draw is the actual independent bit. Every DiD uses RB. Full_In and training are real draws. Seen is once physically. The Hand@36 M24 Independent recovery and survival point gates use In_draw. RB is additionally tabulated.",
+    "partial": "Any deficient nonconstant upper limit excludes its component and that conjunction only. All positive-direction constant estimates remain undecided. No extrapolation beyond this family.",
+    "public": "All references only receive spectra, two context ports, two contacts, e and f. Signed food vector sign(f)*observed. Use the nearest of right and inverted left in signed L1 within 0.45, same context first. LastOnly stores a single context-specific record. CopyDir repeats the most recent physically contacted side. Lin1CellRef uses first encountered context. Direction adds 0.125 before clipping, aversion overrides.",
+    "scope": "P0 and recovery are full-birth. Failed trials retained. Feedback budget thresholds are grid crossings only. All differences are paired at the world level. AUC_K uses {0,1,2,4,8}.",
+    "worlds": "PCG64(base+w). One Haar Q and ctx_swap per world. In ascending load order, sample F4 without replacement, anchor, iid observed bits, independent unobserved bits, queries and demonstrations. Training consumes the separate train_indep tape only for unobserved bits. No evaluation tape participates in training."
+  },
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-fopenmp",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "hand_byte_count": 5571,
+  "layout": {
+    "all_grid": [
+      15,
+      16,
+      18,
+      20,
+      24,
+      32
+    ],
+    "branch_columns": [
+      "demo",
+      "query_0_seen",
+      "label_1_shared_minus1_opposite_0_independent"
+    ],
+    "critical": {
+      "F_auto_comp": [
+        9,
+        2.821115106
+      ],
+      "F_auto_scale": [
+        8,
+        2.780714668
+      ],
+      "F_hand": [
+        10,
+        2.85690522
+      ],
+      "L1_Ref": [
+        10,
+        2.85690522
+      ]
+    },
+    "demonstrations": [
+      "Limited",
+      "NoDemo",
+      "Mismatch",
+      "Full_Sh",
+      "Full_In"
+    ],
+    "df": 127,
+    "grid": [
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 0,
+        "id": 0,
+        "n_cells": 1,
+        "name": "CompRef",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 0,
+        "id": 1,
+        "n_cells": 1,
+        "name": "CompRef",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 0,
+        "id": 2,
+        "n_cells": 1,
+        "name": "CompRef",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 1,
+        "id": 3,
+        "n_cells": 1,
+        "name": "ReplayMem",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 1,
+        "id": 4,
+        "n_cells": 1,
+        "name": "ReplayMem",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 1,
+        "id": 5,
+        "n_cells": 1,
+        "name": "ReplayMem",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 2,
+        "id": 6,
+        "n_cells": 1,
+        "name": "LastOnly",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 2,
+        "id": 7,
+        "n_cells": 1,
+        "name": "LastOnly",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 2,
+        "id": 8,
+        "n_cells": 1,
+        "name": "LastOnly",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 3,
+        "id": 9,
+        "n_cells": 1,
+        "name": "SingleItemOnly",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 3,
+        "id": 10,
+        "n_cells": 1,
+        "name": "SingleItemOnly",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 3,
+        "id": 11,
+        "n_cells": 1,
+        "name": "SingleItemOnly",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 4,
+        "id": 12,
+        "n_cells": 1,
+        "name": "CopyDir",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 4,
+        "id": 13,
+        "n_cells": 1,
+        "name": "CopyDir",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 4,
+        "id": 14,
+        "n_cells": 1,
+        "name": "CopyDir",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 5,
+        "id": 15,
+        "n_cells": 1,
+        "name": "NoMem",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 5,
+        "id": 16,
+        "n_cells": 1,
+        "name": "NoMem",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 5,
+        "id": 17,
+        "n_cells": 1,
+        "name": "NoMem",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 6,
+        "id": 18,
+        "n_cells": 1,
+        "name": "Lin1CellRef",
+        "program": -1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 6,
+        "id": 19,
+        "n_cells": 1,
+        "name": "Lin1CellRef",
+        "program": -1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 6,
+        "id": 20,
+        "n_cells": 1,
+        "name": "Lin1CellRef",
+        "program": -1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 21,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 22,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 23,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 24,
+        "n_cells": 4,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 25,
+        "n_cells": 4,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 26,
+        "n_cells": 4,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 27,
+        "n_cells": 16,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 28,
+        "n_cells": 16,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 29,
+        "n_cells": 16,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 30,
+        "n_cells": 36,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 31,
+        "n_cells": 36,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 32,
+        "n_cells": 36,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 33,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 34,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 35,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 36,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 37,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 38,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 39,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 40,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 41,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 42,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 43,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 44,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 45,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 46,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 47,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 48,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 49,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 50,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 51,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 52,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 53,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 54,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 55,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 56,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 57,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 58,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 59,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 60,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 61,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 62,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 63,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 64,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 65,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 66,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 67,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 68,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 69,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 70,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 71,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 72,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 73,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 74,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 75,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 76,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 77,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 78,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 79,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 80,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 81,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 82,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 83,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 84,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 85,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 86,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 87,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 88,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 89,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 90,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 91,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 92,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 93,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 94,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 95,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 96,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 97,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 98,
+        "n_cells": 4,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 99,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 100,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 101,
+        "n_cells": 16,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 102,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 103,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 104,
+        "n_cells": 36,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 105,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 106,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 107,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 108,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 109,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 110,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 111,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 112,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 113,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 114,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 115,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 116,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 7
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 117,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 118,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 119,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 120,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 121,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 122,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 123,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 124,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 125,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 126,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 127,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 128,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 8
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 129,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 130,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 131,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 132,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 133,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 134,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 135,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 136,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 137,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 138,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 139,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 140,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 9
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 141,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 142,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 143,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 144,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 145,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 146,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 147,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 148,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 149,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 150,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 151,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 152,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 10
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 153,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 154,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 155,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 156,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 157,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 158,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 159,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 160,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 161,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 162,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 163,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 164,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 11
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 165,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 166,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 167,
+        "n_cells": 1,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 168,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 169,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 170,
+        "n_cells": 4,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 171,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 172,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 173,
+        "n_cells": 16,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 174,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 175,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 176,
+        "n_cells": 36,
+        "name": "Auto-Indep",
+        "program": 12
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 177,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 178,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 179,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 180,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 181,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 182,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 183,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 184,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 185,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 186,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 187,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 0,
+        "controller": 7,
+        "id": 188,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 13
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 189,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 190,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 191,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 192,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 193,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 194,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 195,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 196,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 197,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 198,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 199,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 1,
+        "controller": 7,
+        "id": 200,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 14
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 201,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 202,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 203,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 204,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 205,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 206,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 207,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 208,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 209,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 210,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 211,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 2,
+        "controller": 7,
+        "id": 212,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 15
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 213,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 214,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 215,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 216,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 217,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 218,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 219,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 220,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 221,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 222,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 223,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 3,
+        "controller": 7,
+        "id": 224,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 16
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 225,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 226,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 227,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 228,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 229,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 230,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 231,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 232,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 233,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 234,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 235,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 4,
+        "controller": 7,
+        "id": 236,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 17
+      },
+      {
+        "M": 2,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 237,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 8,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 238,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 24,
+        "N": 1,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 239,
+        "n_cells": 1,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 240,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 241,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 24,
+        "N": 4,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 242,
+        "n_cells": 4,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 2,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 243,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 244,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 245,
+        "n_cells": 16,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 2,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 246,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 8,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 247,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 0,
+        "cluster": 5,
+        "controller": 7,
+        "id": 248,
+        "n_cells": 36,
+        "name": "RandInit",
+        "program": 18
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 249,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 250,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 251,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 252,
+        "n_cells": 1,
+        "name": "HandLocalOp",
+        "program": 0
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 253,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 254,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 255,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 0,
+        "controller": 7,
+        "id": 256,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 1
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 1,
+        "controller": 7,
+        "id": 257,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 1,
+        "controller": 7,
+        "id": 258,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 1,
+        "controller": 7,
+        "id": 259,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 1,
+        "controller": 7,
+        "id": 260,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 2
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 2,
+        "controller": 7,
+        "id": 261,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 2,
+        "controller": 7,
+        "id": 262,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 2,
+        "controller": 7,
+        "id": 263,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 2,
+        "controller": 7,
+        "id": 264,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 3
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 3,
+        "controller": 7,
+        "id": 265,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 3,
+        "controller": 7,
+        "id": 266,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 3,
+        "controller": 7,
+        "id": 267,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 3,
+        "controller": 7,
+        "id": 268,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 4
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 4,
+        "controller": 7,
+        "id": 269,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 4,
+        "controller": 7,
+        "id": 270,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 4,
+        "controller": 7,
+        "id": 271,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 4,
+        "controller": 7,
+        "id": 272,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 5
+      },
+      {
+        "M": 2,
+        "N": 4,
+        "clone": 1,
+        "cluster": 5,
+        "controller": 7,
+        "id": 273,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 8,
+        "N": 16,
+        "clone": 1,
+        "cluster": 5,
+        "controller": 7,
+        "id": 274,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 16,
+        "clone": 1,
+        "cluster": 5,
+        "controller": 7,
+        "id": 275,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      },
+      {
+        "M": 24,
+        "N": 36,
+        "clone": 1,
+        "cluster": 5,
+        "controller": 7,
+        "id": 276,
+        "n_cells": 1,
+        "name": "Auto-Shared",
+        "program": 6
+      }
+    ],
+    "in_draw": "index 0 if match_in, 1 otherwise when two slots; RB always takes their arithmetic mean",
+    "logical_columns": [
+      "comparison",
+      "environment",
+      "query",
+      "physical_slots"
+    ],
+    "mapping": {
+      "2": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              3
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              5
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              6
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              7
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      "24": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            4,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              3
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              9
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              17
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              21
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              25
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            2,
+            [
+              11
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            2,
+            [
+              18
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            2,
+            [
+              22
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            2,
+            [
+              26
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              5
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            3,
+            [
+              13
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            3,
+            [
+              19
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            3,
+            [
+              23
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            3,
+            [
+              27
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              7
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            4,
+            [
+              15
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            4,
+            [
+              20
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            4,
+            [
+              24
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            4,
+            [
+              28
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      "8": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            4,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              3
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              9
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              17
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              21
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              25
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            2,
+            [
+              11
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            2,
+            [
+              18
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            2,
+            [
+              22
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            2,
+            [
+              26
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              5
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            3,
+            [
+              13
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            3,
+            [
+              19
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            3,
+            [
+              23
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            3,
+            [
+              27
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              7
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            4,
+            [
+              15
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            4,
+            [
+              20
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            4,
+            [
+              24
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            4,
+            [
+              28
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "negative_grid": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "programs": [
+      [
+        "HandLocalOp",
+        0
+      ],
+      [
+        "Auto-Shared",
+        0
+      ],
+      [
+        "Auto-Shared",
+        1
+      ],
+      [
+        "Auto-Shared",
+        2
+      ],
+      [
+        "Auto-Shared",
+        3
+      ],
+      [
+        "Auto-Shared",
+        4
+      ],
+      [
+        "Auto-Shared",
+        5
+      ],
+      [
+        "Auto-Indep",
+        0
+      ],
+      [
+        "Auto-Indep",
+        1
+      ],
+      [
+        "Auto-Indep",
+        2
+      ],
+      [
+        "Auto-Indep",
+        3
+      ],
+      [
+        "Auto-Indep",
+        4
+      ],
+      [
+        "Auto-Indep",
+        5
+      ],
+      [
+        "RandInit",
+        0
+      ],
+      [
+        "RandInit",
+        1
+      ],
+      [
+        "RandInit",
+        2
+      ],
+      [
+        "RandInit",
+        3
+      ],
+      [
+        "RandInit",
+        4
+      ],
+      [
+        "RandInit",
+        5
+      ]
+    ],
+    "references": [
+      "CompRef",
+      "ReplayMem",
+      "LastOnly",
+      "SingleItemOnly",
+      "CopyDir",
+      "NoMem",
+      "Lin1CellRef"
+    ],
+    "units": [
+      "F_hand",
+      "F_auto_comp:N4:M2",
+      "F_auto_comp:N16:M8",
+      "F_auto_comp:N36:M24",
+      "F_auto_scale:M2:N4-1",
+      "F_auto_scale:M8:N16-4",
+      "F_auto_scale:M24:N16-4",
+      "F_auto_scale:M24:N36-16"
+    ],
+    "work": {
+      "cell_ticks": 1323448320,
+      "clone_demos": 3584,
+      "clone_logical_rows": 11648,
+      "clone_tests": 11648,
+      "demonstration_ticks": 68845056,
+      "main_demos": 159360,
+      "main_logical_rows": 924288,
+      "main_tests": 701184,
+      "nominal_ticks": 103060992,
+      "query_ticks": 34215936,
+      "slices": 277
+    }
+  },
+  "natural_selection": 0,
+  "original_sha256": "60fa7e3da4e43ba3ea58ff6c475d735bb4404750beda91ed8776e46483693f94",
+  "phase": "Phase48E-CompRule",
+  "physical": {
+    "cell": "public 40 -> 56 ReLU -> 48 ReLU -> 11, float64 AVX512 FMA",
+    "construction": "0.5*(N-1)",
+    "costs": "R_test=E_final-E_after_demo; administrative build is paid once, snapshots pay no second build",
+    "demo": "indices 9..14: PD(8*side), else recenter. 16+2 per visit, 12 final dark. Dark-padded to 36M+12.",
+    "dtype": "float64",
+    "feedback": "f=clip(dE_prev/6), one-tick causal delay. Terminal and killing bites undelivered.",
+    "initialization": 1000.0,
+    "maintenance": 0.002,
+    "metabolic": 0.2,
+    "position": "vel=.75*vel+u; pos=clip(pos+vel,-10,10), no reflection",
+    "propulsion": 0.2,
+    "recovery": "E>0 after 48 ticks, >=16 food and no poison at ticks 32..47",
+    "test": 48
+  },
+  "scope": "Public excerpt. Original checksum covers the complete local record.",
+  "training": {
+    "batch": 16,
+    "batch_shape": [
+      250,
+      16
+    ],
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "course": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "curriculum": "PCG64(mix(287400006+step)).choice(512,16,replace=False)",
+    "dimensions": [
+      40,
+      56,
+      48,
+      11
+    ],
+    "dtype_theta": "<f4",
+    "eps": 1e-08,
+    "forward_backward_adam": "<f8",
+    "gradient_shape": [
+      250,
+      5571
+    ],
+    "init": "mix(287400000+c), roll in row-major W1,W2,W3 order, bound=min(1,sqrt(6/fan_in)); b=0",
+    "log_columns": [
+      "step",
+      "N",
+      "M",
+      "batch_key",
+      "STE",
+      "loss",
+      "loss_unseen",
+      "loss_seen",
+      "loss_avert",
+      "acc_unseen",
+      "acc_seen",
+      "acc_avert",
+      "grad_l2",
+      "clip_factor",
+      "theta_after_sha256",
+      "bytes_after_sha256"
+    ],
+    "logit_order": [
+      "unseen",
+      "seen",
+      "contact_L",
+      "contact_R"
+    ],
+    "logit_shape": [
+      250,
+      16,
+      4
+    ],
+    "loss": "BCE(mean8 unseen)+BCE(mean8 seen)+0.5 BCE(mean2 avert, both sides)",
+    "lr": 0.003,
+    "max_norm": 1.0,
+    "optimizer": "Adam descent",
+    "proxy": "Same post-demo state. Stationary query, zero applied force, live maintenance, feedback reset then delayed costs. Two synthetic opposite contact sides use the same two unseen frames, f=-1. No rule bit enters any controller.",
+    "rounding": "clamp(floor(float64(theta)*16+0.5),-128,127); ties toward +infinity",
+    "ste_first": 200,
+    "steps": 250,
+    "steps_per_condition": [
+      63,
+      63,
+      62,
+      62
+    ],
+    "teacher_order": [
+      "s_L[4]",
+      "s_R[4]",
+      "ctx[2]",
+      "contact_L",
+      "contact_R",
+      "e",
+      "f"
+    ]
+  },
+  "version": "Phase48E-PLAN v1.2"
+}

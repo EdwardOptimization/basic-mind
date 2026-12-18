@@ -1,0 +1,397 @@
+{
+  "dev_work": 103060992,
+  "families": {
+    "F_auto_comp": [
+      9,
+      2.821115106
+    ],
+    "F_auto_scale": [
+      8,
+      2.780714668
+    ],
+    "F_hand": [
+      10,
+      2.85690522
+    ],
+    "L1_Ref": [
+      10,
+      2.85690522
+    ]
+  },
+  "locked_units": [
+    "F_hand"
+  ],
+  "mode": "anchor_only",
+  "original_sha256": "c3236c09271a74a3a7999fb282912f2492620b52b091f4b697cd4961188f695b",
+  "phase": "Phase48E-CompRule",
+  "programs": "bf6322021d6a74f04a81b1dcf038b1d4c74f1630720e4b2f966f84a4d9862fa2",
+  "scope": "Public excerpt. Original checksum covers the complete local record.",
+  "slices": [
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 0,
+      "id": 0,
+      "n_cells": 1,
+      "name": "CompRef",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 0,
+      "id": 1,
+      "n_cells": 1,
+      "name": "CompRef",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 0,
+      "id": 2,
+      "n_cells": 1,
+      "name": "CompRef",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 1,
+      "id": 3,
+      "n_cells": 1,
+      "name": "ReplayMem",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 1,
+      "id": 4,
+      "n_cells": 1,
+      "name": "ReplayMem",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 1,
+      "id": 5,
+      "n_cells": 1,
+      "name": "ReplayMem",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 2,
+      "id": 6,
+      "n_cells": 1,
+      "name": "LastOnly",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 2,
+      "id": 7,
+      "n_cells": 1,
+      "name": "LastOnly",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 2,
+      "id": 8,
+      "n_cells": 1,
+      "name": "LastOnly",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 3,
+      "id": 9,
+      "n_cells": 1,
+      "name": "SingleItemOnly",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 3,
+      "id": 10,
+      "n_cells": 1,
+      "name": "SingleItemOnly",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 3,
+      "id": 11,
+      "n_cells": 1,
+      "name": "SingleItemOnly",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 4,
+      "id": 12,
+      "n_cells": 1,
+      "name": "CopyDir",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 4,
+      "id": 13,
+      "n_cells": 1,
+      "name": "CopyDir",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 4,
+      "id": 14,
+      "n_cells": 1,
+      "name": "CopyDir",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 5,
+      "id": 15,
+      "n_cells": 1,
+      "name": "NoMem",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 5,
+      "id": 16,
+      "n_cells": 1,
+      "name": "NoMem",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 5,
+      "id": 17,
+      "n_cells": 1,
+      "name": "NoMem",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 6,
+      "id": 18,
+      "n_cells": 1,
+      "name": "Lin1CellRef",
+      "program": -1
+    },
+    {
+      "M": 8,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 6,
+      "id": 19,
+      "n_cells": 1,
+      "name": "Lin1CellRef",
+      "program": -1
+    },
+    {
+      "M": 24,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 6,
+      "id": 20,
+      "n_cells": 1,
+      "name": "Lin1CellRef",
+      "program": -1
+    },
+    {
+      "M": 2,
+      "N": 1,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 21,
+      "n_cells": 1,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 24,
+      "n_cells": 4,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 8,
+      "N": 4,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 25,
+      "n_cells": 4,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 24,
+      "N": 4,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 26,
+      "n_cells": 4,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 8,
+      "N": 16,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 28,
+      "n_cells": 16,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 24,
+      "N": 16,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 29,
+      "n_cells": 16,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 24,
+      "N": 36,
+      "clone": 0,
+      "cluster": 0,
+      "controller": 7,
+      "id": 32,
+      "n_cells": 36,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "clone": 1,
+      "cluster": 0,
+      "controller": 7,
+      "id": 249,
+      "n_cells": 1,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 8,
+      "N": 16,
+      "clone": 1,
+      "cluster": 0,
+      "controller": 7,
+      "id": 250,
+      "n_cells": 1,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 24,
+      "N": 16,
+      "clone": 1,
+      "cluster": 0,
+      "controller": 7,
+      "id": 251,
+      "n_cells": 1,
+      "name": "HandLocalOp",
+      "program": 0
+    },
+    {
+      "M": 24,
+      "N": 36,
+      "clone": 1,
+      "cluster": 0,
+      "controller": 7,
+      "id": 252,
+      "n_cells": 1,
+      "name": "HandLocalOp",
+      "program": 0
+    }
+  ],
+  "version": "Phase48E-PLAN v1.2",
+  "work": {
+    "cell_ticks": 58128384,
+    "clone_demos": 512,
+    "clone_logical_rows": 1664,
+    "clone_tests": 1664,
+    "demonstration_ticks": 8091648,
+    "main_demos": 17920,
+    "main_logical_rows": 105088,
+    "main_tests": 79744,
+    "nominal_ticks": 11999232,
+    "query_ticks": 3907584,
+    "slices": 32
+  }
+}

@@ -1,0 +1,44 @@
+family,gate,comparison,metric,scope,op,threshold,estimate,criterion,passed,shortfall,note
+L1-A,lower,RevBand Valid-NoDemo,P_pre,128 worlds,>=,40,67.1875,55.255400020269576,1,0,t
+L1-A,lower,RevBand Valid-NoDemo,Profit,128 worlds,>=,15,60.9375,48.59579085477601,1,0,t
+L1-A,upper,RevBand Valid-NoDemo,EffNeg,128 worlds,<=,-15,-215.0,-176.81728006486264,1,0,t
+L1-A,lower,RevBand Mismatch,SurvRecov,128 worlds,>=,60,0.0,0.0,0,60.0,constant_zero
+L1-A,lower,RevBand Mismatch,Alive320,128 worlds,>=,80,98.4375,96.36846232893129,1,0,t
+L1-A,lower,RevBand Mismatch,Exited_bad,128 worlds,>=,80,91.015625,86.45014833611,1,0,t
+L1-A,point,RevBand Valid,SurvRecov,128 worlds,>=,80,91.40625,91.40625,1,0,
+L1-A,point,RevBand Valid,AUC_ind,128 worlds,>=,80,0.0,0.0,0,80.0,
+L1-B,lower,RevBand-PubBand Mismatch,SurvRecov,128 worlds,>=,50,-1.171875,-2.8726338927235173,0,52.87263389272352,t
+L1-B,lower,RevBand-PubBand Mismatch,Alive320,128 worlds,>=,50,91.40625,86.72251934250326,1,0,t
+L1-B,lower,PubBand Mismatch,ResetPass_k32,128 worlds,>=,20,41.796875,32.82348454631031,1,0,t
+L1-B,lower,PubBand Mismatch,Gap_reset_inplace,128 worlds,>=,15,40.625,31.765368354602455,1,0,t
+L1-B,point,PubBand Mismatch,Alive320,128 worlds,<=,5,7.03125,7.03125,0,2.03125,
+L1-C,lower,RevBand-FleeNoMem Valid,SurvRecov,128 worlds,>=,30,66.40625,56.25550294000394,1,0,t
+L1-C,lower,RevBand-FleeNoMem Mismatch,SurvRecov,128 worlds,>=,30,-25.0,-33.715591395562384,0,63.715591395562384,t
+L1-C,point,FleeNoMem abs(Valid-Mismatch),SurvRecov,128 worlds,<=,10,0.0,0.0,1,0,
+L1-C,point,FleeNoMem abs(Valid-Mismatch),P_pre,128 worlds,<=,10,0.0,0.0,1,0,
+L1-C,exact,Drift0,Alive320,all five variants,==,100,100.0,100.0,1,0,
+L1-C,exact,Drift0,SurvRecov,all five variants,==,0,0.0,0.0,1,0,
+L1-C,exact,Drift0,P_pre,all five variants,==,0,0.0,0.0,1,0,
+L1-C,exact,Drift0,StaleExitRecov,all five variants,==,0,0.0,0.0,1,0,
+L1-C,exact,CopyDemo Valid,P_pre,96 changed,==,0,0.0,0.0,1,0,
+L1-C,exact,CopyDemo Valid,AUC_ind,96 changed,==,0,0.0,0.0,1,0,
+L1-C,exact,CopyDemo Valid,SurvRecov,96 changed,==,0,0.0,0.0,1,0,
+L1-C,point,CopyDemo abs(Valid-NoDemo),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,point,CopyDemo abs(Valid-NoDemo),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,point,CopyDemo abs(Valid-Independent),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,point,CopyDemo abs(Valid-Independent),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,exact,GeomCopy Valid,P_pre,96 changed,==,0,0.0,0.0,1,0,
+L1-C,exact,GeomCopy Valid,AUC_ind,96 changed,==,0,0.0,0.0,1,0,
+L1-C,exact,GeomCopy Valid,SurvRecov,96 changed,==,0,0.0,0.0,1,0,
+L1-C,point,GeomCopy abs(Valid-NoDemo),P_pre,128 worlds,<=,5,0.0,0.0,1,0,CopyDemo NoDemo shared
+L1-C,point,GeomCopy abs(Valid-NoDemo),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,CopyDemo NoDemo shared
+L1-C,point,GeomCopy abs(Valid-Independent),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,point,GeomCopy abs(Valid-Independent),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1-C,exact,CopyDemo=GeomCopy,cmd_equivalent,D3 co-trajectory,==,384,384,384,1,0,
+L1-C,exact,NoMem Valid-Independent,SurvRecov,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem Valid-Independent,P_pre,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem Valid-Independent,AUC_ind,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem Valid-Independent,Profit,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem Valid-Independent,Alive320,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem Valid-Independent,EffNeg,max absolute per world,==,0,0.0,0.0,1,0,
+L1-C,exact,NoMem,demo_deaths,all five variants,==,0,0,0,1,0,

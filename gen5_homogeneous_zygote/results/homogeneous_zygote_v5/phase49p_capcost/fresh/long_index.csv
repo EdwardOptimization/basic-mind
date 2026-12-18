@@ -1,0 +1,8 @@
+slice,program,condition,row_offset,row_count,level_fields
+4,Hand@16,Sh_Lim,0,5888,44
+5,Hand@16,In_draw_Lim,5888,5888,44
+8,Hand@36,Sh_Lim,11776,5888,44
+9,Hand@36,In_draw_Lim,17664,5888,44
+10,Hand@36,Sh_NoDemo,23552,5888,44
+11,Hand@36,Sh_Mismatch,29440,5888,44
+12,PureClone@36,Sh_Lim,35328,5888,44

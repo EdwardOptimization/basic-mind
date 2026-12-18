@@ -1,0 +1,374 @@
+{
+  "A": {
+    "D": "5 main or 1 clone",
+    "J": "1+7Q main or Q clone",
+    "T": "36M+12",
+    "book": [
+      256,
+      "D+J",
+      25
+    ],
+    "order": "All demos then all tests, PLAN.layout.mapping. Demo-end snapshots. Logical In_RB averages two physical scores. Actual In_draw selects the matching sign. Seen has two labels for a single physical trial.",
+    "reference": [
+      "W[4]",
+      "first",
+      "r",
+      "avert",
+      "copied",
+      "count",
+      "memory[96,5]=(w[4],context)"
+    ],
+    "state": [
+      256,
+      "D",
+      "10*n_cells or 489"
+    ],
+    "trace": [
+      256,
+      "D*T+J*48",
+      2
+    ]
+  },
+  "A_scores": {
+    "averaging": "mean queries first, then mean r",
+    "axes": [
+      "index.csv in stream order",
+      "128 worlds",
+      "metric"
+    ],
+    "columns": [
+      "P0",
+      "FirstChoice_pre",
+      "SurvRecov",
+      "alive",
+      "touch",
+      "wrong",
+      "wrong_recovered",
+      "AUC_K",
+      "K_neg",
+      "K_pos",
+      "K_total_delivered",
+      "unsent_pos",
+      "unsent_neg",
+      "K_all_first_mass",
+      "first16_mass",
+      "positive_bites",
+      "poison_bites",
+      "late_poison",
+      "D_contact",
+      "D_chem",
+      "build",
+      "demo_base",
+      "demo_motion",
+      "demo_maintenance",
+      "E_after_demo",
+      "test_ticks",
+      "test_base",
+      "test_motion",
+      "test_maintenance",
+      "E_final",
+      "R_test",
+      "D_chem_plus_K_total",
+      "D_contact_plus_K_total",
+      "neg_0",
+      "neg_1",
+      "neg_2",
+      "neg_4",
+      "neg_8",
+      "neg_16",
+      "all_15",
+      "all_16",
+      "all_18",
+      "all_20",
+      "all_24",
+      "all_32"
+    ],
+    "path": "A/world_scores.bin",
+    "rates": "P0, FirstChoice_pre, SurvRecov, alive, touch, wrong, wrong_recovered, AUC_K and budget curves in percent. Mass columns give zero for failure, conditional means divide by success probability.",
+    "type": "<f8",
+    "width": 45
+  },
+  "B": {
+    "book": [
+      256,
+      47,
+      25
+    ],
+    "delivery": "int8[256,23,50] previous chemical impulse delivered just before decision, +6/-7 or 0",
+    "feedback": "S is sum of within-item first-16 prefixes only when all present. T uses all preceding windows plus current prefix. F counts all delivered through current full window. Prefix totals are before first16 decision settlement. NA denotes undefined.",
+    "memory_bytes": {
+      "HandLocalOp_per_cell": 80,
+      "reference_external": 48000,
+      "reference_other": 72
+    },
+    "order": "876 demo then 23 times (48 query,2 dark). Book 0 demo, 2u-1 query and 2u dark. State 0 end demo, state u after dark at age 876+50u for u=1..23. No state erased or energy reset at transitions.",
+    "records": "Per reference slice [256,1200] structured records w[4]:<f8, context:<i8. Append-only bank, read exactly first count at checkpoint, zero all later records to reconstruct 9+1200*5=6009 fields.",
+    "reference": [
+      "W[4]",
+      "first",
+      "r",
+      "avert",
+      "copied",
+      "count"
+    ],
+    "state": [
+      256,
+      24,
+      "10*n_cells or 9"
+    ],
+    "trace": [
+      256,
+      2026,
+      2
+    ]
+  },
+  "B_scores": {
+    "axes": [
+      "long_index.csv in stream order",
+      "256 paired rows",
+      "23 levels",
+      "metric"
+    ],
+    "columns": [
+      "E_end",
+      "alive",
+      "R_all",
+      "SurvRecov",
+      "P0",
+      "FirstChoice_pre",
+      "touch",
+      "K_all_first",
+      "K_neg_first",
+      "K_all_full",
+      "K_neg_full",
+      "D_contact",
+      "D_chem",
+      "build",
+      "demo_end",
+      "base",
+      "maintenance",
+      "motion",
+      "positive",
+      "negative",
+      "unsent_pos",
+      "unsent_neg",
+      "test_ticks",
+      "dark_ticks",
+      "defined_S",
+      "defined_T",
+      "W16",
+      "positive_q",
+      "negative_q",
+      "unsent_pos_q",
+      "unsent_neg_q",
+      "t_first16",
+      "state_records",
+      "S_all_first",
+      "S_neg_first",
+      "F_all",
+      "F_neg",
+      "T_all",
+      "T_neg",
+      "D_chem_plus_T_all",
+      "D_chem_plus_F_all",
+      "D_contact_plus_T_all",
+      "D_contact_plus_F_all",
+      "D_chem_plus_S_all_first"
+    ],
+    "missing": "-1 only for undefined first16 times, counts and derived costs. E_end and demo_end are raw energies. W16 and defined_T denote first16 reached on current question. defined_S denotes all so far. Percent indicators 0/100. base, motion, maintenance, positive and negative include demo. S, T and F exclude demo unless explicitly added. Budget_steps holds all jumps, zero before first jump.",
+    "path": "B/levels.bin",
+    "type": "<f8",
+    "width": 44
+  },
+  "book": [
+    "initial",
+    "end",
+    "ticks",
+    "positive",
+    "negative",
+    "late_poison",
+    "first",
+    "choice",
+    "t_first16",
+    "K_all_first",
+    "K_neg_first",
+    "K_pos",
+    "K_neg",
+    "unsent_pos",
+    "unsent_neg",
+    "contacts",
+    "chem_contacts",
+    "base",
+    "maintenance",
+    "motion",
+    "net",
+    "position",
+    "velocity",
+    "pre_equal",
+    "residual"
+  ],
+  "byte_order": "little endian, C row-major, headerless, no padding. Float64 unless noted.",
+  "frame": [
+    "drive_before_external_control",
+    "energy_after_settlement"
+  ],
+  "grid": {
+    "A": [
+      "id",
+      "controller",
+      "program",
+      "N",
+      "n_cells",
+      "M",
+      "clone"
+    ],
+    "B": [
+      "id",
+      "controller",
+      "program",
+      "N",
+      "n_cells",
+      "M",
+      "clone",
+      "cond",
+      "demo"
+    ]
+  },
+  "inputs": {
+    "2": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          84,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          84
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          2,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "24": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          876,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          876
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          5,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          5
+        ]
+      ]
+    ],
+    "8": [
+      [
+        "demo",
+        "<f8",
+        [
+          2,
+          300,
+          11
+        ]
+      ],
+      [
+        "demo_food_side",
+        "<f8",
+        [
+          5,
+          300
+        ]
+      ],
+      [
+        "query",
+        "<f8",
+        [
+          5,
+          48,
+          10
+        ]
+      ],
+      [
+        "query_food_side",
+        "<f8",
+        [
+          2,
+          5
+        ]
+      ]
+    ]
+  },
+  "notes": "Unused frames zero after death. Episode books freeze residual energy. choice ±1 good/bad or 0 absent. t_first16,first,K_*_first are -1 if absent. contacts counts guided visits once per demonstration and all arm ticks per test. pre_equal counts verified pre-chemical prefix ticks. unsent_pos/neg are terminal chemical events. Demo initial net of single construction. Cell state is row-major X. Reference snapshot integer fields stored as exact float64 unless a records file.",
+  "program": "HandLocalOp.bin int8[5571] row-major W1,b1,W2,b2,W3,b3 /16.",
+  "raw": "stage/{A,B}/raw/{grid_id}.{trace,book,state,delivery,records}. delivery B only, records B references only.",
+  "replay": "Start each trial and transition at pos=vel=prev=0 if alive. Apply u=clip(drive) in test, zero in dark, PD in demo. Only position clips at ±10. Ignore padded frames after death. All CSV columns fixed in columns.json. World score tensors and tables carry explicit row indices. Percentages on [0,100].",
+  "rows": "256, row=2*w+child, child=0 for r=+1 and 1 for r=-1. Only w=0..127 independent.",
+  "sequence": [
+    [
+      "query",
+      "<f8",
+      [
+        23,
+        48,
+        10
+      ]
+    ],
+    [
+      "query_food_side",
+      "<f8",
+      [
+        2,
+        23
+      ]
+    ]
+  ],
+  "tapes": "M{load}.bin, one record per row. Demo 0 Limited/NoDemo/Mismatch, 1 Full_Sh/Full_In. Channels [L4,R4,ctx2,guide] for demo, [L4,R4,ctx2] for test. Food rows Shared, Indep. sequence.bin only on track B, same public query by item.",
+  "validation": "Preflight edges.book <f8[6,25] poison t=47 + dark, food t=47 + dark, fatal pair + stopped. equivalence.i32 <i4[7] terminal external counts by reference order.",
+  "worlds": "worlds.json, Q is left-multiplied into column axes. Edge=ctx*M+j, items and ticks zero based. Slots of query_ids include Seen first. sequence has only unseen items. Food side +1 right, -1 left."
+}

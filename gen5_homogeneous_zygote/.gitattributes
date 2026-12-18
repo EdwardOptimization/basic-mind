@@ -1,0 +1,23 @@
+.gitattributes text eol=lf
+docs/studies/** text eol=lf
+docs/studies/*.png binary
+scripts/verify_studies.py text eol=lf
+scripts/verify_capacity.py text eol=lf
+scripts/plot_payback.py text eol=lf
+homogeneous_zygote_v5/phase11[b-d]/** -text
+homogeneous_zygote_v5/phase1[2-9]*/** -text
+homogeneous_zygote_v5/phase[2-4][0-9]*/** -text
+results/homogeneous_zygote_v5/phase11[b-d]/** -text
+results/homogeneous_zygote_v5/phase1[2-9]*/** -text
+results/homogeneous_zygote_v5/phase[2-4][0-9]*/** -text
+# Archived experiments retain byte identity across clones. Generated kernels carry
+# significant source hashes, including the original end-of-file and blank-line spaces.
+homogeneous_zygote_v5/phase*/frozen/** -text whitespace=-blank-at-eol
+homogeneous_zygote_v5/phase36p_learncurve/probe.cpp -text whitespace=-blank-at-eol
+homogeneous_zygote_v5/phase4[0-9]*/*.cpp -text whitespace=-blank-at-eof
+homogeneous_zygote_v5/phase4[0-9]*/*.hpp -text whitespace=-blank-at-eof
+homogeneous_zygote_v5/phase4[0-9]*/trial.hpp -text whitespace=-blank-at-eof,-blank-at-eol
+homogeneous_zygote_v5/phase4[89]*/*.py -text whitespace=-blank-at-eof
+results/homogeneous_zygote_v5/phase*/**/*.bin binary
+results/homogeneous_zygote_v5/phase*/**/*.xz binary
+results/homogeneous_zygote_v5/phase*/**/*.npz binary

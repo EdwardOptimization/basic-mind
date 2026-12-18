@@ -1,0 +1,5 @@
+--- a/homogeneous_zygote_v5/phase11a/kernel.hpp
++++ b/homogeneous_zygote_v5/phase11a/kernel.hpp
+@@ -151 +151 @@
+-HD int resistance(int conduct){return 1+160/(16+conduct);}
++HD int resistance(int conduct){return 1;}

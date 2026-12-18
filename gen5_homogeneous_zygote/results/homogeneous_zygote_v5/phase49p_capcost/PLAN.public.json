@@ -1,0 +1,2098 @@
+{
+  "compiler": "g++",
+  "conventions": {
+    "A": "All formal differences use P0. demo=Limited-NoDemo, DiD=demo_Sh-demo_In_RB, scale=Limited_Sh_hi-lo, scale_net=demo_Sh_hi-lo. Independent/Mismatch safety and first choice are N36 M24, as in the signed reference. Same-fee points separately for all four pairs. First N distinct j in encounter order define the strata. Independently match occupied X[5]>0.5 to either sign of each rotated axis in L1<=0.45, -1 empty, -2 unknown. Coverage and order discrepancies remain visible, including low-only. Stratum results descriptive.",
+    "B": "Age 876+50U, U=1..23 including two dark ticks at the end. R_all requires alive and recovery in each question. S sums within-question first16 prefixes only if all present. F uses all deliveries. T uses previous F plus current first16. Exact 80 percent threshold needs 205/256 R_all births. Quantiles use empirical inverse CDF rank, >23 retained.",
+    "lock": "Only L1 pass permits exclusive 0444 lock. Dependencies as in layout. Remaining >= max(120,1.5*dev_elapsed*locked_nominal_ticks/dev_nominal_ticks). dev_elapsed includes tape creation, simulation, table reconstruction and stage hashes. No promotion from accompanying rows. Failure of fresh L1 only descriptive. No simulation rerun in audit.",
+    "logical": "A Limited and NoDemo unseen only use exact twin signs. In_draw selects actual bit, Seen is once physically. A DiD uses RB, B DiD uses fixed In_draw. No B sign or test reset of X or E.",
+    "partial": "Nonconstant bounds that rule out the threshold exclude the component and its conjunction only. All constant positive-direction tests remain undecided. Anti gates allow a constant <=0. No complete S means undecided for first16. No retrospective reassessment, training, selection or extrapolation.",
+    "sample": "One independent unit w, equal query means within r then equal r means within w, df=127. Paired 95 percent simultaneous two-sided t limits. Point gates tested separately.",
+    "scope": "Full birth. Unobserved decisions do not count as successes. AUC_K grid {0,1,2,4,8}. P0=SurvRecov and no actual negative delivered. FirstChoice_pre=first contact correct.",
+    "worlds": "PCG64(SeedSequence(base+w,spawn_key=address)). (0,) common Haar Q and ctx_swap. (M,0) axes, anchor, iid v0, Seen, unseen set, order/flips/guides/noise of Limited and Full. (M,3) B order. (M,h,0) fixed independent signs, (M,h,1,context,j) test flip and noise. h=1 means r=+1 and h=2 means r=-1. Same query in both tracks shares sensory tape."
+  },
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-fopenmp",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "hand_byte_count": 5571,
+  "layout": {
+    "A_demos": [
+      "Limited",
+      "NoDemo",
+      "Mismatch",
+      "Full_Sh",
+      "Full_In"
+    ],
+    "B_conditions": [
+      "Sh_Lim",
+      "In_draw_Lim",
+      "Sh_NoDemo",
+      "Sh_Mismatch"
+    ],
+    "all_grid": [
+      15,
+      16,
+      18,
+      20,
+      24,
+      32
+    ],
+    "branch_columns": [
+      "demo",
+      "query_0_seen",
+      "label_1_shared_minus1_opposite_0_independent"
+    ],
+    "critical": {
+      "F_cap": [
+        10,
+        2.85690522
+      ],
+      "F_payback": [
+        6,
+        2.68021347
+      ],
+      "L1_Ref": [
+        10,
+        2.85690522
+      ],
+      "U_star": [
+        23,
+        3.129312921
+      ]
+    },
+    "df": 127,
+    "grid": {
+      "A": [
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 0,
+          "id": 0,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 0,
+          "id": 1,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 0,
+          "id": 2,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 1,
+          "id": 3,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 1,
+          "id": 4,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 1,
+          "id": 5,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 2,
+          "id": 6,
+          "n_cells": 1,
+          "name": "LastOnly",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 2,
+          "id": 7,
+          "n_cells": 1,
+          "name": "LastOnly",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 2,
+          "id": 8,
+          "n_cells": 1,
+          "name": "LastOnly",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 3,
+          "id": 9,
+          "n_cells": 1,
+          "name": "SingleItemOnly",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 3,
+          "id": 10,
+          "n_cells": 1,
+          "name": "SingleItemOnly",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 3,
+          "id": 11,
+          "n_cells": 1,
+          "name": "SingleItemOnly",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 4,
+          "id": 12,
+          "n_cells": 1,
+          "name": "CopyDir",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 4,
+          "id": 13,
+          "n_cells": 1,
+          "name": "CopyDir",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 4,
+          "id": 14,
+          "n_cells": 1,
+          "name": "CopyDir",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 5,
+          "id": 15,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 5,
+          "id": 16,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 5,
+          "id": 17,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 6,
+          "id": 18,
+          "n_cells": 1,
+          "name": "Lin1CellRef",
+          "program": -1
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 6,
+          "id": 19,
+          "n_cells": 1,
+          "name": "Lin1CellRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 6,
+          "id": 20,
+          "n_cells": 1,
+          "name": "Lin1CellRef",
+          "program": -1
+        },
+        {
+          "M": 2,
+          "N": 1,
+          "clone": 0,
+          "controller": 7,
+          "id": 21,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 8,
+          "N": 1,
+          "clone": 0,
+          "controller": 7,
+          "id": 22,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "controller": 7,
+          "id": 23,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 2,
+          "N": 4,
+          "clone": 0,
+          "controller": 7,
+          "id": 24,
+          "n_cells": 4,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 8,
+          "N": 4,
+          "clone": 0,
+          "controller": 7,
+          "id": 25,
+          "n_cells": 4,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 4,
+          "clone": 0,
+          "controller": 7,
+          "id": 26,
+          "n_cells": 4,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 2,
+          "N": 16,
+          "clone": 0,
+          "controller": 7,
+          "id": 27,
+          "n_cells": 16,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 8,
+          "N": 16,
+          "clone": 0,
+          "controller": 7,
+          "id": 28,
+          "n_cells": 16,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 0,
+          "controller": 7,
+          "id": 29,
+          "n_cells": 16,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 2,
+          "N": 36,
+          "clone": 0,
+          "controller": 7,
+          "id": 30,
+          "n_cells": 36,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 8,
+          "N": 36,
+          "clone": 0,
+          "controller": 7,
+          "id": 31,
+          "n_cells": 36,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 0,
+          "controller": 7,
+          "id": 32,
+          "n_cells": 36,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 2,
+          "N": 4,
+          "clone": 1,
+          "controller": 7,
+          "id": 33,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 8,
+          "N": 16,
+          "clone": 1,
+          "controller": 7,
+          "id": 34,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 1,
+          "controller": 7,
+          "id": 35,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 1,
+          "controller": 7,
+          "id": 36,
+          "n_cells": 1,
+          "name": "HandLocalOp",
+          "program": 0
+        }
+      ],
+      "B": [
+        {
+          "M": 24,
+          "N": 4,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 0,
+          "n_cells": 4,
+          "name": "Hand@4",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 4,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 1,
+          "n_cells": 4,
+          "name": "Hand@4",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 4,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 7,
+          "demo": 1,
+          "id": 2,
+          "n_cells": 4,
+          "name": "Hand@4",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 4,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 7,
+          "demo": 2,
+          "id": 3,
+          "n_cells": 4,
+          "name": "Hand@4",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 4,
+          "n_cells": 16,
+          "name": "Hand@16",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 5,
+          "n_cells": 16,
+          "name": "Hand@16",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 7,
+          "demo": 1,
+          "id": 6,
+          "n_cells": 16,
+          "name": "Hand@16",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 16,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 7,
+          "demo": 2,
+          "id": 7,
+          "n_cells": 16,
+          "name": "Hand@16",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 8,
+          "n_cells": 36,
+          "name": "Hand@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 9,
+          "n_cells": 36,
+          "name": "Hand@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 7,
+          "demo": 1,
+          "id": 10,
+          "n_cells": 36,
+          "name": "Hand@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 7,
+          "demo": 2,
+          "id": 11,
+          "n_cells": 36,
+          "name": "Hand@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 1,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 12,
+          "n_cells": 1,
+          "name": "PureClone@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 1,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 7,
+          "demo": 0,
+          "id": 13,
+          "n_cells": 1,
+          "name": "PureClone@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 1,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 7,
+          "demo": 1,
+          "id": 14,
+          "n_cells": 1,
+          "name": "PureClone@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 36,
+          "clone": 1,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 7,
+          "demo": 2,
+          "id": 15,
+          "n_cells": 1,
+          "name": "PureClone@36",
+          "program": 0
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 0,
+          "demo": 0,
+          "id": 16,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 0,
+          "demo": 0,
+          "id": 17,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 0,
+          "demo": 1,
+          "id": 18,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 0,
+          "demo": 2,
+          "id": 19,
+          "n_cells": 1,
+          "name": "CompRef",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 1,
+          "demo": 0,
+          "id": 20,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 1,
+          "demo": 0,
+          "id": 21,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 1,
+          "demo": 1,
+          "id": 22,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 1,
+          "demo": 2,
+          "id": 23,
+          "n_cells": 1,
+          "name": "ReplayMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 0,
+          "condition": "Sh_Lim",
+          "controller": 5,
+          "demo": 0,
+          "id": 24,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 1,
+          "condition": "In_draw_Lim",
+          "controller": 5,
+          "demo": 0,
+          "id": 25,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 2,
+          "condition": "Sh_NoDemo",
+          "controller": 5,
+          "demo": 1,
+          "id": 26,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        },
+        {
+          "M": 24,
+          "N": 1,
+          "clone": 0,
+          "cond": 3,
+          "condition": "Sh_Mismatch",
+          "controller": 5,
+          "demo": 2,
+          "id": 27,
+          "n_cells": 1,
+          "name": "NoMem",
+          "program": -1
+        }
+      ]
+    },
+    "in_draw": "A index 0 if match_in, 1 otherwise when two slots. RB takes the arithmetic mean. B follows a single predetermined sequence.",
+    "locks": "L1 always takes its complete seven-reference panel. F_cap adds the complete capacity panel. Any B unit requires both shared 36/16 histories. Energy adds the other three 36 conditions, 16 independent and same-fee clone. All units pass: full grid. No screening of accompanying rows.",
+    "logical_columns": [
+      "comparison",
+      "environment",
+      "query",
+      "physical_slots"
+    ],
+    "mapping": {
+      "2": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              3
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              5
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              6
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              7
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      "24": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            4,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              3
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              9
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              17
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              21
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              25
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            2,
+            [
+              11
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            2,
+            [
+              18
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            2,
+            [
+              22
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            2,
+            [
+              26
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              5
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            3,
+            [
+              13
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            3,
+            [
+              19
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            3,
+            [
+              23
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            3,
+            [
+              27
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              7
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            4,
+            [
+              15
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            4,
+            [
+              20
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            4,
+            [
+              24
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            4,
+            [
+              28
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      "8": {
+        "branches": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            4,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            -1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "clone_logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              3
+            ]
+          ]
+        ],
+        "clone_tests": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "logical": [
+          [
+            "Limited",
+            "Sh",
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            1,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            1,
+            [
+              9
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            1,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            1,
+            [
+              17
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            1,
+            [
+              21
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            1,
+            [
+              25
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            2,
+            [
+              11
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            2,
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            2,
+            [
+              18
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            2,
+            [
+              22
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            2,
+            [
+              26
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            3,
+            [
+              5
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            3,
+            [
+              13
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            3,
+            [
+              13,
+              14
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            3,
+            [
+              19
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            3,
+            [
+              23
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            3,
+            [
+              27
+            ]
+          ],
+          [
+            "Limited",
+            "Sh",
+            4,
+            [
+              7
+            ]
+          ],
+          [
+            "Limited",
+            "In_RB",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "Limited",
+            "In_draw",
+            4,
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            "NoDemo",
+            "Sh",
+            4,
+            [
+              15
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_RB",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "NoDemo",
+            "In_draw",
+            4,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "Mismatch",
+            "Sh",
+            4,
+            [
+              20
+            ]
+          ],
+          [
+            "Full_Sh",
+            "Sh",
+            4,
+            [
+              24
+            ]
+          ],
+          [
+            "Full_In",
+            "In_draw",
+            4,
+            [
+              28
+            ]
+          ],
+          [
+            "Seen",
+            "Sh",
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            "Seen",
+            "In_draw",
+            0,
+            [
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "negative_grid": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "references": [
+      "CompRef",
+      "ReplayMem",
+      "LastOnly",
+      "SingleItemOnly",
+      "CopyDir",
+      "NoMem",
+      "Lin1CellRef"
+    ],
+    "units": [
+      "F_cap",
+      "F_payback_energy",
+      "F_payback_neg",
+      "F_payback_first16",
+      "F_payback_reversal"
+    ],
+    "work": {
+      "A": {
+        "cell_ticks": 155830272,
+        "clone_demos": 1024,
+        "clone_logical_rows": 3328,
+        "clone_tests": 3328,
+        "demonstration_ticks": 18287616,
+        "main_demos": 42240,
+        "main_logical_rows": 244992,
+        "main_tests": 185856,
+        "nominal_ticks": 27368448,
+        "query_ticks": 9080832,
+        "slices": 37
+      },
+      "B": {
+        "demonstration_ticks": 6279168,
+        "histories": 7168,
+        "nominal_ticks": 14522368,
+        "query_ticks": 7913472,
+        "slices": 28,
+        "transition_ticks": 329728
+      },
+      "nominal_ticks": 41890816
+    }
+  },
+  "natural_selection": 0,
+  "original_sha256": "d482b506b3be35e72eb40e0b15f7e8762f6a37a253ad71a00a0600f31030d08c",
+  "phase": "Phase49P-CapCost v1.1",
+  "physical": {
+    "cell": "40 -> 56 ReLU -> 48 ReLU -> 11, float64 AVX512 FMA, N-independent mean",
+    "construction": "0.5*(N-1)",
+    "costs": "R_test=E_final-E_after_demo. Build charged once, snapshot branches pay no second build. PureClone evaluates one isolated cell at the full billed N (equivalent identical isolated copies).",
+    "demo": "indices 9..14 PD(8*side), else recenter. 16+2 per visit, 12 final dark. Dark-padded to 36M+12.",
+    "dtype": "float64",
+    "feedback": "f=clip(dE_prev/6), one-tick causal delay. Terminal and killing bites undelivered. Delivery to a live decision counts even if later settlement kills the agent.",
+    "initialization": 1000.0,
+    "maintenance": 0.002,
+    "metabolic": 0.2,
+    "position": "vel=.75*vel+u, pos=clip(pos+vel,-10,10), no reflection",
+    "propulsion": 0.2,
+    "recovery": "E>0 after 48 ticks, >=16 food and no poison at ticks 32..47",
+    "state": "A reference.hpp unchanged, B reference_long.hpp only capacity 96->1200 and CHECK changed. External array 48000 bytes vs 80 bytes per Hand cell. B X and E retained through all 23 questions.",
+    "test": 48
+  },
+  "scope": "Public excerpt. Original checksum covers the complete local record.",
+  "training": 0,
+  "version": "Phase49P-PLAN v1.1"
+}

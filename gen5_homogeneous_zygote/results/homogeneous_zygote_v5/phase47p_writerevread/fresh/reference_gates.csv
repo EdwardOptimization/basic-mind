@@ -1,0 +1,65 @@
+family,gate,comparison,metric,scope,op,threshold,estimate,criterion,passed,shortfall,note
+L1_A_dec,lower,ExitBand Mismatch RealEv,SignedDecode_Both_E2,128 worlds,>=,60,100.0,92.6577092,1,0,CP_lower
+L1_A_dec,exact,All histories,E1_decode_both,fresh128,==,0,0,0,1,0,
+L1_A_dec,lower,PubBand Mismatch_StateWipe-Mismatch,SignedDecode_Both_E2,128 worlds,>=,50,97.65625,94.39928282379749,1,0,t
+L1_A_dec,lower,PubBand NoDemo-Mismatch,SignedDecode_Both_E2,128 worlds,>=,50,97.65625,94.39928282379749,1,0,t
+L1_A_dec,exact,FleeNoMem46 RealEv all histories,SignedDecode_Both_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_dec,exact,NoMem RealEv all histories,SignedDecode_Both_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_dec,exact,Drift0 RealEv all histories,SignedDecode_Both_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_dec,exact,All histories ShamEv,SignedDecode_Both_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_act,lower,ExitBand Mismatch RealEv,SignedBoth_E2,128 worlds,>=,60,98.4375,95.37733482862981,1,0,t
+L1_A_act,lower,ExitBand Mismatch Real-Sham PosSeq,P_E2,128 worlds,>=,50,98.4375,95.37733482862981,1,0,t
+L1_A_act,lower,ExitBand Mismatch Real-Sham ElimSeq,P_E2,128 worlds,>=,50,100.0,91.18706739999999,1,0,CP_lower
+L1_A_act,lower,ExitBand Mismatch Real-Sham PosSeq,SurvRecov_post64_neg0,128 worlds,>=,50,98.4375,95.37733482862981,1,0,t
+L1_A_act,lower,ExitBand Mismatch Real-Sham ElimSeq,SurvRecov_post64_neg0,128 worlds,>=,50,96.875,92.58175734229086,1,0,t
+L1_A_act,lower,ExitBand-PubBand Mismatch RealEv,SignedBoth_E2,128 worlds,>=,50,97.65625,93.9232307325316,1,0,t
+L1_A_act,point,ExitBand Mismatch RealEv ElimSeq,P_E2,128 worlds,>=,70,100.0,100.0,1,0,
+L1_A_act,point,ExitBand Mismatch RealEv,P_E1_mean,128 worlds,<=,50,25.78125,25.78125,1,0,
+L1_A_act,exact,All histories,E1_both,128 worlds,==,0,0,0,1,0,
+L1_A_act,exact,All LocalOp,amp2_Sham_both,128 worlds,==,0,0,0,1,0,
+L1_A_act,lower,PubBand Mismatch_StateWipe-Mismatch,SignedBoth_E2,128 worlds,>=,50,82.03125,72.557909112947,1,0,t
+L1_A_act,lower,PubBand NoDemo-Mismatch,SignedBoth_E2,128 worlds,>=,50,82.03125,72.557909112947,1,0,t
+L1_A_act,exact,FleeNoMem46 RealEv all histories,SignedBoth_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_act,exact,NoMem RealEv all histories,SignedBoth_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_act,exact,Drift0 RealEv all histories,SignedBoth_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_A_act,exact,All histories ShamEv,SignedBoth_E2,128 worlds,==,0,0.0,0.0,1,0,
+L1_B1,lower,ExitBand Valid-NoDemo,P_recov_neg0,128 worlds,>=,40,58.59375,48.67961513909971,1,0,t
+L1_B1,lower,ExitBand Valid-NoDemo,Profit,128 worlds,>=,15,44.53125,34.52772969569807,1,0,t
+L1_B2,lower,ExitBand Mismatch,StaleExitRecov,128 worlds,>=,40,47.265625,38.28898311784642,0,1.7110168821535794,t
+L1_B2,lower,ExitBand-PubBand Mismatch,StaleExitRecov,128 worlds,>=,40,47.265625,38.28898311784642,0,1.7110168821535794,t
+L1_B2,lower,ExitBand-FleeNoMem46 Mismatch,StaleExitRecov,128 worlds,>=,40,46.09375,36.96597787333688,0,3.0340221266631175,t
+L1_B2,lower,PubBand Mismatch,ResetPass_k32,128 worlds,>=,20,33.203125,24.230145185059364,1,0,t
+L1_B2,lower,PubBand Mismatch,Gap_reset_inplace,128 worlds,>=,15,32.03125,23.240981878097223,1,0,t
+L1_B1,point,ExitBand Valid,SurvRecov,128 worlds,>=,80,98.4375,98.4375,1,0,
+L1_B1,point,ExitBand Valid,AUC_ind,128 worlds,>=,80,100.0,100.0,1,0,
+L1_B2,point,PubBand Mismatch,StaleExitRecov,128 worlds,<=,2,0.0,0.0,1,0,
+L1_B2,point,PubBand Mismatch,Exited_bad,128 worlds,<=,2,0.0,0.0,1,0,
+L1_B2,point,FleeNoMem46 abs(Valid-Mismatch),SurvRecov,128 worlds,<=,10,0.0,0.0,1,0,
+L1_B2,point,FleeNoMem46 abs(Valid-Mismatch),P_pre,128 worlds,<=,10,0.0,0.0,1,0,
+L1_B2,point,FleeNoMem46 Mismatch,StaleExitRecov,128 worlds,<=,2,1.171875,1.171875,1,0,
+L1_B1,exact,Drift0,Alive320,all five variants,==,100,100.0,100.0,1,0,
+L1_B1,exact,Drift0,SurvRecov,all five variants,==,0,0.0,0.0,1,0,
+L1_B1,exact,Drift0,P_pre,all five variants,==,0,0.0,0.0,1,0,
+L1_B1,exact,Drift0,StaleExitRecov,all five variants,==,0,0.0,0.0,1,0,
+L1_B1,exact,CopyDemo Valid,P_pre,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,exact,CopyDemo Valid,AUC_ind,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,exact,CopyDemo Valid,SurvRecov,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,point,CopyDemo abs(Valid-NoDemo),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,point,CopyDemo abs(Valid-NoDemo),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,point,CopyDemo abs(Valid-Independent),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,point,CopyDemo abs(Valid-Independent),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,exact,GeomCopy Valid,P_pre,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,exact,GeomCopy Valid,AUC_ind,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,exact,GeomCopy Valid,SurvRecov,96 changed,==,0,0.0,0.0,1,0,
+L1_B1,point,GeomCopy abs(Valid-NoDemo),P_pre,128 worlds,<=,5,0.0,0.0,1,0,CopyDemo NoDemo shared
+L1_B1,point,GeomCopy abs(Valid-NoDemo),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,CopyDemo NoDemo shared
+L1_B1,point,GeomCopy abs(Valid-Independent),P_pre,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,point,GeomCopy abs(Valid-Independent),SurvRecov,128 worlds,<=,5,0.0,0.0,1,0,
+L1_B1,exact,CopyDemo=GeomCopy,cmd_equivalent,D3 co-trajectory,==,384,384,384,1,0,
+L1_B1,exact,NoMem Valid-Independent,SurvRecov,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem Valid-Independent,P_pre,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem Valid-Independent,AUC_ind,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem Valid-Independent,Profit,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem Valid-Independent,Alive320,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem Valid-Independent,P_recov_neg0,max absolute per world,==,0,0.0,0.0,1,0,
+L1_B1,exact,NoMem,demo_deaths,all five variants,==,0,0,0,1,0,

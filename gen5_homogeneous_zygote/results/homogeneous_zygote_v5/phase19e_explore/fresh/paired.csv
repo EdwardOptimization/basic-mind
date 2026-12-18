@@ -1,0 +1,2 @@
+stage,world,package,nw,reference,operator,evo_cap,eligible_for_shortlist,cap,island,n_worlds,R16,R_high,delta_R,high_minus_ref,small_minus_ref,R16_ref,R_high_ref,N16,N_high,delta_N,peak,survival,joint_islands,self_growth_islands,intact_minus_silent,same_direction_on_fresh,ref_self_lead
+fresh,W18,Ref-W18,16,Ref-W18,K1,16,True,64,all,256,134905.7021484375,131056.4697265625,-3849.232421875,0.0,0.0,134905.7021484375,131056.4697265625,10.429415384928385,35.33951187133789,24.910096486409504,47.94140625,0.6201171875,1,1,,False,False

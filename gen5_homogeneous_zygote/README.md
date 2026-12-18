@@ -1,4 +1,25 @@
-# `gen5_homogeneous_zygote`: V5 · Phase 8B → 8B-12 → 8C → 8D — Pure Homogeneous Single-Zygote Meta-Operators (`0.40–268 µs` `p95`), 2D Foundation Graduation (`61/71` Holm), Cross-Magnitude `1 → 256`-Cell Frozen-DNA Scaling Law (`58/58` Gates, `216×` Compression) & Zero-Shot 3D MuJoCo Cross-Physics `B → A` Causal Anatomy
+# Gen 5 · Digital genomes and shared cellular programs
+
+[Study archive, 11B–49P](docs/studies/README.md) · [中文索引](docs/studies/index.zh-CN.md) · [49P results](results/homogeneous_zygote_v5/phase49p_capcost/REPORT.md) · [Data formats and scope](docs/studies/data.md)
+
+## What changes when the same program has more cells?
+
+In the 49P recheck, 16 cells and 36 cells answered all 570 questions for which both grids had stored the necessary cues. The larger grid covered an additional 454 questions, yielding **245 more successes** without negative feedback. Both grids used the same hand-designed weights in a one-dimensional environment.
+
+![Energy of 36 cells relative to 16 over 23 questions. The lower confidence bound stays positive from question 6.](docs/studies/payback.svg)
+
+With a shared rule, repeated use repaid the cost of extra cells. With independent outcomes, the larger grid still had **82.76 less energy** after 23 questions. At 80% reliability, the total feedback budget through the last question's 16th food intake, including demonstrations, rose from **888 to 908**. [See the full comparison and limits](docs/studies/README.md).
+
+To check the public archive and recompute the 48E and 49P results from the archived ledgers, use Python 3.10+ and NumPy in this directory.
+
+```bash
+python3 -B scripts/verify_studies.py
+python3 -IB scripts/verify_capacity.py
+```
+
+---
+
+## Historical baseline · 8B through 11A
 
 > **Generation 5 / Pure Homogeneous Single-Zygote Baseline & Diagnostic Milestone ([V5_PHASE8B_HANDOFF.md](docs/V5_PHASE8B_HANDOFF.md))**: Strips away `100%` of `V4`'s human-partitioned compartments (zero `h_fast/h_slow` registers, zero preset `motor/silent` cell types, zero `GRU WorldModel`, zero offline `AdamW` sleep, zero `CEM DreamPlanner`, zero hand-coded `u_hold` or `Walsh-Hadamard` formulas). Every organism starts life as **`1` unlabeled 16-D zygote cell with `0` internal and `0` peripheral synapses**, running **one `16-byte` (`32 × 4-bit` signed nibble) integer C++/CUDA developmental & local plasticity operator** ([kernel.hpp](homogeneous_zygote_v5/phase8b/kernel.hpp)) at **`0.92–1.29 µs` 1-thread CPU `p95`** (`15.35 µs` full `8`-cell `296`-bundle graph) across **`12,582,912` Dual-GPU (`RTX 5080` + `A100 80GB`) scored births** (`256` overlapping generations = `0` disagreements) and **2× independent 16-thread replays (`185,856` episodes, `14,348,908` MuJoCo 4.0 substeps, `0` byte differences)**.
 
