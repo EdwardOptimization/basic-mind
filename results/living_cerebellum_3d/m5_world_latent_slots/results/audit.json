@@ -1,0 +1,23 @@
+{
+  "parameters": 17748,
+  "bytes": 70992,
+  "files": [
+    79893,
+    79893,
+    79893,
+    79893,
+    79893
+  ],
+  "slot_bytes": 16,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "max_diff": 0.0,
+  "mismatches": 0,
+  "prefix_mismatches": 0,
+  "training_replays": 720,
+  "closed_loop_replays": 480,
+  "channel12": "noise at input, all arrays byte compared",
+  "labels": "static source and interface check",
+  "peak_reserved": 318767104
+}

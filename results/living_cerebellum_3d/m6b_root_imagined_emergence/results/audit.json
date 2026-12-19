@@ -1,0 +1,30 @@
+{
+  "seconds": 1710.2298287046142,
+  "peak_reserved": 555745280,
+  "max_depth_mm": 14.765899650634719,
+  "training_peaks_mm": [
+    17.085639759898186,
+    17.424272373318672,
+    14.906820841133595,
+    17.187364399433136,
+    16.029199585318565
+  ],
+  "open_peak_mm": 18.476594239473343,
+  "weight_bytes": [
+    74676,
+    74676,
+    74712,
+    74712,
+    74676
+  ],
+  "se2": 0.0,
+  "transpose": 0.0,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "initial_mm": 0,
+  "pre_equal": true,
+  "frozen_change": 0,
+  "trajectories": 1680,
+  "steps": 1080000
+}

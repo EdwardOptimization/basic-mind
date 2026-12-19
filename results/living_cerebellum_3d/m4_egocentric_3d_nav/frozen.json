@@ -1,0 +1,21 @@
+{
+  "soup_3d_m4.py": "e0f4fca830127b2082f10565e4ec5bd4dddcbe15525c88ccc0484784a5a26221",
+  "slots_m4.py": "34dd49655c655fe65b13a0e700fc18d6413364047ad27a1224e0311ed9148428",
+  "waves.py": "cf98a016f2130ba2b4c0be00eeb6cd59a048e6bed186dc6a46ee496902859830",
+  "lock.py": "63ea6f54cab94e9a253f289d2c98887e97b80e0ffcc175003ca75f117fd522b2",
+  "run_m4.py": "1869c4f7e6db6244572110248bf540df96945fa8c101a9b3441c49c3c48ae3a6",
+  "dev.py": "e1fa8c44c731642d59061acf4b74d94fdd44b20f3fae25204156a131bb0330c4",
+  "egocortex_3d.py": "4ec3ba867ed842783ef96b187fcb4d5b0bd62442d184466e31efbe81c0536625",
+  "l1.py": "cda7092f8ebf50496927cadb722c015a6a9e202595eab4d24b4425b6dd15f385",
+  "LOCK.md": "6e121b11708293356035fcbded9290733e9867c6c91677750867fd34fde433cb",
+  "dev.csv": "ad0055f1d002d33d72a73c30101bb0e2ffc1ad35e371f0c3321b3cd5e6c0b50a",
+  "waves.csv": "7e000f23fa0118ae55d98b7d60db71f48167e7b61f89e646e326148c24f0b50e",
+  "physics_check.json": "5c5798b053035ce4898c8f483f8e68330584c96cd1a4374cbd51ae1ed03743a5",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/soup_3d.py": "63209c4c1e0cf69415e63ab7734f384ab9aee7699d0558baf164e2e146103aad",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/physics.json": "7390e040ea334ee769d7f59482aed4d12fa7517299600673d651eb024b84b81f",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/raw/31_SymNorm3D.pt": "4e83ac5f47288e7db02b1e56636501e99f0aed34d4153ff08166c1d4125ab9ae",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/raw/32_SymNorm3D.pt": "5150290e7959e497712adbd8478342b9c9fbbffc16668571ad7cf38d1d7f3fc4",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/raw/33_SymNorm3D.pt": "3e6f7c1c67663ff5632b2ad39303365bec9d4410043c0959e6417229863dd41b",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/raw/34_SymNorm3D.pt": "da4531848f2e568b160222d69979709ad4f8bed9eb6c13b3f2d91042a18acc36",
+  "/home/quyaonan/workspace/basic_mind/results/living_cerebellum_3d/m1_mujoco_soup_prior/raw/35_SymNorm3D.pt": "50393a58d3f0c9bcf3a1d634584b8700166076c6dd0def2efca42f112cd78ae9"
+}

@@ -1,0 +1,14 @@
+{
+  "seconds": 467.03085944615304,
+  "peak_reserved": 555745280,
+  "max_depth_mm": 21.340674178293412,
+  "se2": 0.0,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "initial_mm": 0,
+  "pre_equal": true,
+  "frozen_change": 0,
+  "trajectories": 1680,
+  "steps": 1080000
+}

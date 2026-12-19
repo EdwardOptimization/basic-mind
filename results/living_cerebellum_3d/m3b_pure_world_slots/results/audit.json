@@ -1,0 +1,37 @@
+{
+  "trajectories": 480,
+  "transitions": 604800,
+  "prewrite_pairs": 23330,
+  "initial_max": 0,
+  "depth_mm": [
+    13.477410617566212,
+    12.720333805562653,
+    15.532040969550449,
+    14.445071791221446,
+    13.477410617566212
+  ],
+  "peak_reserved": 155189248,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "prewrite_mismatch": 0,
+  "frozen_sha": "6c64af3dfe33cdef268894760132382e9b769d1b7c528461cb792fa0d3092f2e",
+  "physics": {
+    "open_loop": {
+      "Snake4": 0.0,
+      "Snake6": 0.0,
+      "Snake8": 0.0,
+      "Quad8": 0.0,
+      "Hex12": 0.0
+    },
+    "q": 1.1162607669830322,
+    "mujoco": "4.0.0"
+  },
+  "replay_files": 10,
+  "counter": {
+    "noisy_transitions": 10080,
+    "switches": 869,
+    "writes": 29,
+    "byte_mismatches": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "device": "NVIDIA GeForce RTX 5080",
+  "reserved": 65011712,
+  "q": 1.1162607669830322,
+  "zero_initial": 960,
+  "steps": 960000,
+  "depth_samples": 4800000,
+  "peak_m": [
+    0.010869632013856465,
+    0.012007128211581352,
+    0.012216317762904268,
+    0.013168375299901395,
+    0.010869632013856465
+  ],
+  "prefix_body_ticks": 23520,
+  "probe_ticks_per_polarity": 80,
+  "probe_ticks_per_pair": 40,
+  "sensor_decimals": 6,
+  "open_loop": {
+    "Snake4": 0.0,
+    "Snake6": 0.0,
+    "Snake8": 0.0,
+    "Quad8": 0.0,
+    "Hex12": 0.0
+  },
+  "se2_replay": "see verify.py for full L2 input/output byte comparison",
+  "allocation_cap_bytes": 1900000000,
+  "weights": "frozen.json",
+  "torque_proxy": true
+}
