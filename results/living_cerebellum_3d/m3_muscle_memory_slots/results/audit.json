@@ -1,0 +1,13 @@
+{
+  "runs": 15,
+  "trajectories": 720,
+  "max_mm": 18.70627608775938,
+  "initial_max": 0.0,
+  "peak_reserved": 150994944,
+  "q": 1.1162607669830322,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "matched_prefix": 63810,
+  "mismatches": 0
+}

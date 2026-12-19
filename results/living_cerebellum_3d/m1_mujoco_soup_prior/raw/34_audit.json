@@ -1,0 +1,1 @@
+{"peak": 557842432, "backward": 0, "grad": 0, "nonfinite": 0, "guard": "fail", "weights": "934792f955e27a82d8be681f7a141667e2361e008f197478b5af31c4623015ca", "gpu": "NVIDIA GeForce RTX 5080", "torch": "2.11.0+cu130"}

@@ -1,0 +1,28 @@
+{
+  "gates": [
+    true,
+    false,
+    true
+  ],
+  "maxdiff": 0.0,
+  "peak": 557842432,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "parameters": 17902,
+  "fp32_bytes": 71608,
+  "initial_placement_valid": true,
+  "depth_valid": false,
+  "max_open_depth_m": 0.027034755796194077,
+  "max_closed_depth_m": 0.021593318289201708,
+  "translated_bodies": 9,
+  "phase": "posthoc_placement",
+  "closed_replay_groups": 25,
+  "seeds": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ]
+}
