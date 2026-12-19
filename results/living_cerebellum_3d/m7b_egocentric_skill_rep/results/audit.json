@@ -1,0 +1,20 @@
+{
+  "se2_probe_max_diff": 0.0,
+  "sign_patterns": 256,
+  "weights": 5,
+  "transformed_decisions": 153600,
+  "reference_max_diff": 0.0,
+  "formal_wall_seconds": 767.37,
+  "ticks": 2284800,
+  "samples": 11424000,
+  "peak": 0.008592201288827747,
+  "gpu_reserved_bytes": 1281359872,
+  "seconds": 771.6588772805408,
+  "m1_error": 0.0,
+  "initial_depth": 0.0,
+  "preflip_equal": true,
+  "frozen_unchanged": true,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0
+}

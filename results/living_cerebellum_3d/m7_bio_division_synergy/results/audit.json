@@ -1,0 +1,19 @@
+{
+  "se2_max_diff": 0.0,
+  "sign_patterns": 256,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "initial_penetration_mm": 0.0,
+  "peak_mm": 11.102037855233123,
+  "peak_reserved_bytes": 1205862400,
+  "slot_bytes": 32,
+  "files": 30,
+  "tests": 16,
+  "simulation_seconds": 528.7778187748045,
+  "m1_max_error": 0.0,
+  "formal_ticks": 1920000,
+  "depth_samples": 9600000,
+  "preflip_equal": true,
+  "frozen_unchanged": true
+}
