@@ -1,0 +1,117 @@
+{
+  "hp": [
+    0.4,
+    0.01
+  ],
+  "pd": [
+    2,
+    0.35
+  ],
+  "lr": 2,
+  "scores": [
+    [
+      0.4910697340965271,
+      0.46399185061454773,
+      0.4528000056743622,
+      0.6530774235725403,
+      0.5535258054733276,
+      0.6237434148788452,
+      0.6034061908721924,
+      0.5626857876777649,
+      0.6516048908233643,
+      0.6000363826751709,
+      0.5792537927627563,
+      0.7127233743667603,
+      0.524580717086792,
+      0.5214950442314148,
+      0.526103675365448
+    ],
+    [
+      0.45726168155670166,
+      0.4542389512062073,
+      0.4414941966533661,
+      0.6339446306228638,
+      0.5531644821166992,
+      0.5627316832542419,
+      0.6495900750160217,
+      0.5155051946640015,
+      0.6114343404769897,
+      0.6003962755203247,
+      0.571404218673706,
+      0.6792348027229309,
+      0.534673810005188,
+      0.520679235458374,
+      0.5217064023017883
+    ]
+  ],
+  "sha": {
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e",
+    "../b1_morph_soup_model/frozen.json": "03a4812e19ad87aa65fd990fe7f9d1168afbd526cd209d1aa0fac7a8b2167b23",
+    "../b1c_residual_fastweights/raw/dev1.pt": "ed179a5235d32549b1d1f44d024b6740e4a2a1b60b4bcffc60c22c039e346361",
+    "../b1c_residual_fastweights/raw/dev2.pt": "2426cafa7c5632ead1a2199ffdb92a59028ebc0d101c042a3c507ab0421f1ecb",
+    "../b1c_residual_fastweights/frozen.json": "39de50d19c0827ef011afe2f3b80931664e1193565fbf344e64573bb90600106",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "../b1d_surprise_nlms/models.py": "46698a81b4f4e9bffe6ec8060266a08da3b6af6c31575028945fadeb5c2eda3a",
+    "LOCK.md": "4a1d7ead50e9324b74f055184ce500aa68e17240f29055ae3af026c7b17a87c6",
+    "dev.json": "04e4ea7b3c9f88060199aebe844b9e0802c1e8ebec92dc2c38ab85629dcfb436",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "models.py": "7a0a00be882e5ea55ab1f1026cf8f570a9e1dad1483da6a0527162814cd0b24f",
+    "controllers.py": "9093e8f08668e2f53da91b084332a42fbf2e6f95c939e600d20599b6bd8f47c6",
+    "run_b2.py": "10e9f835b2c0a01cfbe9844591cac8108f37af63fe6049f0a4ca858bc4f37ae5",
+    "lock.py": "55ed41596b087a546e03ce09783918754b450efb05ae918f13a03fcd9e21eccc"
+  },
+  "suites": {
+    "InDist": [
+      2,
+      3,
+      4
+    ],
+    "Scale": [
+      6,
+      8,
+      10
+    ],
+    "Topo": [
+      5,
+      7
+    ],
+    "JointLock": [
+      3,
+      6
+    ],
+    "SpringSnap": [
+      3,
+      6
+    ],
+    "PolarityFlip": [
+      3,
+      6
+    ],
+    "FrictionJump": [
+      3,
+      6
+    ]
+  },
+  "horizon": 6,
+  "K": 64,
+  "Nbody": 32,
+  "T": 240,
+  "mod": [
+    0.2,
+    2.5,
+    0.02
+  ],
+  "rls": [
+    0.97,
+    1
+  ],
+  "priorR": [
+    0.995,
+    10
+  ]
+}

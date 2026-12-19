@@ -1,0 +1,19 @@
+{
+ "lock": "8589fb2fa2b09a919a8427be3dd490242533d6088754745012326c7e92bd5018",
+ "gpu": "NVIDIA GeForce RTX 5080",
+ "torch": "2.11.0+cu130",
+ "tf32": [
+  false,
+  false
+ ],
+ "peak_bytes": 138412032,
+ "train": 10,
+ "cases": 480,
+ "nonfinite": 0,
+ "forbidden": 0,
+ "bp_backward": 16000,
+ "frozen_pairs": 80,
+ "leaks": 0,
+ "min_height": 0.0,
+ "max_lift": 0.0028227553702890873
+}

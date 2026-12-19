@@ -1,0 +1,337 @@
+{
+  "chosen": [
+    1.05,
+    16,
+    1.65,
+    0.1,
+    0.001,
+    8,
+    0.08
+  ],
+  "g0_sha256": "84689e9e7030c1ee04f03d080ccdc9778975a8ce7defc78ecea9c13eed47e93b",
+  "cases": [
+    [
+      31,
+      "A",
+      3,
+      5031003
+    ],
+    [
+      31,
+      "A",
+      4,
+      5031004
+    ],
+    [
+      31,
+      "A",
+      6,
+      5031006
+    ],
+    [
+      31,
+      "A",
+      8,
+      5031008
+    ],
+    [
+      31,
+      "A",
+      10,
+      5031010
+    ],
+    [
+      31,
+      "A",
+      5,
+      5031005
+    ],
+    [
+      31,
+      "A",
+      7,
+      5031007
+    ],
+    [
+      31,
+      "B",
+      4,
+      5031104
+    ],
+    [
+      31,
+      "B",
+      6,
+      5031106
+    ],
+    [
+      32,
+      "A",
+      3,
+      5032003
+    ],
+    [
+      32,
+      "A",
+      4,
+      5032004
+    ],
+    [
+      32,
+      "A",
+      6,
+      5032006
+    ],
+    [
+      32,
+      "A",
+      8,
+      5032008
+    ],
+    [
+      32,
+      "A",
+      10,
+      5032010
+    ],
+    [
+      32,
+      "A",
+      5,
+      5032005
+    ],
+    [
+      32,
+      "A",
+      7,
+      5032007
+    ],
+    [
+      32,
+      "B",
+      4,
+      5032104
+    ],
+    [
+      32,
+      "B",
+      6,
+      5032106
+    ],
+    [
+      33,
+      "A",
+      3,
+      5033003
+    ],
+    [
+      33,
+      "A",
+      4,
+      5033004
+    ],
+    [
+      33,
+      "A",
+      6,
+      5033006
+    ],
+    [
+      33,
+      "A",
+      8,
+      5033008
+    ],
+    [
+      33,
+      "A",
+      10,
+      5033010
+    ],
+    [
+      33,
+      "A",
+      5,
+      5033005
+    ],
+    [
+      33,
+      "A",
+      7,
+      5033007
+    ],
+    [
+      33,
+      "B",
+      4,
+      5033104
+    ],
+    [
+      33,
+      "B",
+      6,
+      5033106
+    ],
+    [
+      34,
+      "A",
+      3,
+      5034003
+    ],
+    [
+      34,
+      "A",
+      4,
+      5034004
+    ],
+    [
+      34,
+      "A",
+      6,
+      5034006
+    ],
+    [
+      34,
+      "A",
+      8,
+      5034008
+    ],
+    [
+      34,
+      "A",
+      10,
+      5034010
+    ],
+    [
+      34,
+      "A",
+      5,
+      5034005
+    ],
+    [
+      34,
+      "A",
+      7,
+      5034007
+    ],
+    [
+      34,
+      "B",
+      4,
+      5034104
+    ],
+    [
+      34,
+      "B",
+      6,
+      5034106
+    ],
+    [
+      35,
+      "A",
+      3,
+      5035003
+    ],
+    [
+      35,
+      "A",
+      4,
+      5035004
+    ],
+    [
+      35,
+      "A",
+      6,
+      5035006
+    ],
+    [
+      35,
+      "A",
+      8,
+      5035008
+    ],
+    [
+      35,
+      "A",
+      10,
+      5035010
+    ],
+    [
+      35,
+      "A",
+      5,
+      5035005
+    ],
+    [
+      35,
+      "A",
+      7,
+      5035007
+    ],
+    [
+      35,
+      "B",
+      4,
+      5035104
+    ],
+    [
+      35,
+      "B",
+      6,
+      5035106
+    ]
+  ],
+  "arms": {
+    "A": [
+      "Oracle-ZeroPrior",
+      "KinCausal-ZeroPrior",
+      "Causal-EndRoot-ZeroPrior",
+      "Causal-B4Root-ZeroPrior",
+      "NoGraph-ZeroA-ZeroPrior",
+      "B3c-Additive-ZeroPrior",
+      "FixedStanding"
+    ],
+    "B": [
+      "Oracle-ZeroPrior",
+      "KinCausal-ZeroPrior",
+      "Causal-EndRoot-ZeroPrior",
+      "Frozen-Oracle-ZeroPrior",
+      "Frozen-KinCausal-ZeroPrior",
+      "Frozen-Causal-EndRoot-ZeroPrior"
+    ]
+  },
+  "sha": {
+    "seal.py": "a588dbeacedd3241170465adf501ab7a27ec35fd55a720b6f3d645f9c84b78a5",
+    "LOCK.md": "4733e152d5281c074a843910330e8cfe45633a2cc1b75850df802a4c137a725c",
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "run_b5.py": "b237bc32c3804d6dcad80e98598cc135fcfdaba2f3228db6a6e80cb586263361",
+    "../b5_zero_prior_blind_loco/run_b5.py": "b237bc32c3804d6dcad80e98598cc135fcfdaba2f3228db6a6e80cb586263361",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "../b5_zero_prior_blind_loco/soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "models.py": "7d674a9d9a4fbd0efb91643993d98ec0c1f0e2f06f0984460151cd9ede50f0d6",
+    "../b5_zero_prior_blind_loco/models.py": "7d674a9d9a4fbd0efb91643993d98ec0c1f0e2f06f0984460151cd9ede50f0d6",
+    "controllers.py": "d1194cfd27e73eeb01a0e8a27dbf6c55ac350d17821af00c9c04eb4036c652df",
+    "../b5_zero_prior_blind_loco/controllers.py": "d1194cfd27e73eeb01a0e8a27dbf6c55ac350d17821af00c9c04eb4036c652df",
+    "guard.py": "4d7d23dd2ce898476d3c9206f579e0997f40127cec8b8827680980e6eb65dea8",
+    "../b5_zero_prior_blind_loco/guard.py": "4d7d23dd2ce898476d3c9206f579e0997f40127cec8b8827680980e6eb65dea8",
+    "blind_wrapper.py": "28f31de7af683f59ca4d331387fe992c64a3c7ab81ccfa6bafd7737fa9371cc7",
+    "../b5_zero_prior_blind_loco/blind_wrapper.py": "28f31de7af683f59ca4d331387fe992c64a3c7ab81ccfa6bafd7737fa9371cc7",
+    "claimer.py": "a82969ab4bfcefcf9f8805eaa37fc0b4ab060f1849a2d1a37e16cafc3ae9af6f",
+    "../b5_zero_prior_blind_loco/claimer.py": "a82969ab4bfcefcf9f8805eaa37fc0b4ab060f1849a2d1a37e16cafc3ae9af6f",
+    "cortex_l2.py": "7e7fdee7262689eeca2ca568b19747bc1315b72588a3799c47273d5f04ffdc18",
+    "../b5_zero_prior_blind_loco/cortex_l2.py": "7e7fdee7262689eeca2ca568b19747bc1315b72588a3799c47273d5f04ffdc18",
+    "additive.py": "f7ff575de459b5729926f8d6ba73e94e28e709ae9948ff95343198d0114097c5",
+    "../b5_zero_prior_blind_loco/additive.py": "f7ff575de459b5729926f8d6ba73e94e28e709ae9948ff95343198d0114097c5",
+    "../b5_zero_prior_blind_loco/LOCK.md": "c0d002f8cfbf5d70de80493569bb3d753c20a74d62d6c8bfdf7c615dd52dfa78",
+    "../b5_zero_prior_blind_loco/REPORT.md": "84f504629d90d5f04745b8660b6636ea67a6177c12fb4f50a71686d2dbb02851",
+    "../b5_zero_prior_blind_loco/results/audit.json": "c05d696f1b8962e1e6777254383a811c1b5ac6950d76debab201a1c942f32aa9",
+    "../b5_zero_prior_blind_loco/dev.py": "0130f2d4c322a579200ba330a96cb34a6f52982358d080b3ec295997f0731115",
+    "../b5_zero_prior_blind_loco/scan4.py": "fd5c6193cd07d3c69fd8e586f134aeb3c5346aa64997d4be7339007f40ef156d",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  }
+}

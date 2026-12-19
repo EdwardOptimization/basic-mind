@@ -1,0 +1,44 @@
+{
+  "lock": "c74e5acfee3ed3396baa2ba5f52bde0effeb83e93a58ff1161a6eeca27b39fb2",
+  "physics": {
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d"
+  },
+  "errors": {
+    "clean": 0.0,
+    "JointLock": 0.0,
+    "SpringSnap": 0.0,
+    "PolarityFlip": 0.0,
+    "FrictionJump": 0.0
+  },
+  "open_loop_max": 0.0,
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "autograd": {
+    "grad": 0,
+    "backward": 0
+  },
+  "nonfinite": 0,
+  "peak_reserved": 562036736,
+  "tf32": false,
+  "deterministic": true,
+  "dtype": "float32",
+  "batches": 55,
+  "trauma_batches": 20,
+  "frozen_byte_mismatches": 0,
+  "updated_frozen_ticks": 0,
+  "arms": [
+    "L2+NoZ-MPC",
+    "SingleLayer-L1",
+    "L2+Causal-NoInterrupt",
+    "Full-3Layer",
+    "Frozen-3Layer",
+    "L2+PureReflex",
+    "Babble+Reflex"
+  ]
+}

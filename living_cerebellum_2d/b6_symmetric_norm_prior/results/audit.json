@@ -1,0 +1,57 @@
+{
+  "physics": {
+    "C2": 0.0,
+    "C3": 0.0,
+    "C4": 0.0,
+    "C5": 0.0,
+    "C6": 0.0,
+    "C7": 0.0,
+    "C8": 0.0,
+    "C9": 0.0,
+    "C10": 0.0,
+    "Y5": 0.0,
+    "Tree7": 0.0
+  },
+  "params": {
+    "B1-Orig": 12313,
+    "NormDir-Chain": 12393,
+    "SymNorm-Chain": 15257,
+    "SymNorm-Motif4": 15257
+  },
+  "reroot": {
+    "B1-Orig": 1.972554326057434,
+    "NormDir-Chain": 2.0141749382019043,
+    "SymNorm-Chain": 2.0712614059448242e-06,
+    "SymNorm-Motif4": 3.993511199951172e-06
+  },
+  "stars": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "raw_stars": [
+    1.9073486328125e-06,
+    0.0,
+    2.288818359375e-05
+  ],
+  "canonical": {
+    "SymNorm-Chain": 0.0,
+    "SymNorm-Motif4": 0.0
+  },
+  "peak": 218103808,
+  "nonfinite": 0,
+  "calls": {
+    "grad": 0,
+    "backward": 0
+  },
+  "tf32": false,
+  "deterministic": true,
+  "fp32": true,
+  "archive_trace_max": 0.0,
+  "archive_speed_delta": [
+    0.015716880707513717,
+    0.12492540583446145
+  ],
+  "batches": 382,
+  "gpu": "NVIDIA GeForce RTX 5080"
+}

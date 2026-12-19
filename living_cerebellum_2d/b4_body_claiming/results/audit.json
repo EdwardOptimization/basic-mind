@@ -1,0 +1,32 @@
+{
+  "open_loop_max_error": 0.0,
+  "errors": {
+    "clean": 0.0,
+    "JointLock": 0.0,
+    "SpringSnap": 0.0,
+    "PolarityFlip": 0.0,
+    "FrictionJump": 0.0
+  },
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "parameters": 12313,
+  "cases": 85,
+  "bodies": 2040,
+  "max_reserved_bytes": 150994944,
+  "calls": {
+    "grad": 0,
+    "backward": 0
+  },
+  "nonfinite": 0,
+  "static_blind": true,
+  "interference_tests": 85,
+  "replayed_claims": 2040,
+  "frozen_l1_byte_pairs": 480,
+  "tf32": false,
+  "deterministic": true
+}

@@ -1,0 +1,27 @@
+{
+  "stage": "formal",
+  "formal_batches": 45,
+  "part_A": 35,
+  "part_B": 10,
+  "peak_reserved_bytes": 222298112,
+  "open_loop_max": 0.0,
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "nonfinite": 0,
+  "grad": 0,
+  "backward": 0,
+  "interference_batches": 45,
+  "balanced_probe_batches": 45,
+  "frozen_tick_checks": 6000,
+  "static_ast": true,
+  "tf32": false,
+  "deterministic": true,
+  "torch": "2.11.0+cu130",
+  "device": "NVIDIA GeForce RTX 5080",
+  "g0_sha256": "84689e9e7030c1ee04f03d080ccdc9778975a8ce7defc78ecea9c13eed47e93b"
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "Dev",
+  "batches": 13,
+  "peak_reserved_bytes": 260046848,
+  "open_loop_max": 0.0,
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "nonfinite": 0,
+  "grad": 0,
+  "backward": 0,
+  "interference_batches": 4,
+  "formal_batches": 0
+}

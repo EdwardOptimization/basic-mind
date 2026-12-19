@@ -1,0 +1,104 @@
+{
+  "cfg": [
+    8,
+    15.707963267948966,
+    1.15,
+    1.55,
+    8,
+    0.08,
+    0.003,
+    0.25
+  ],
+  "options": [
+    [
+      6,
+      12.566370614359172,
+      1.05,
+      1.15,
+      8,
+      0.08,
+      0.002,
+      0.32
+    ],
+    [
+      8,
+      15.707963267948966,
+      1.15,
+      1.55,
+      8,
+      0.08,
+      0.003,
+      0.25
+    ]
+  ],
+  "dev": [
+    [
+      -0.0025773774832487106,
+      0.0007522473460994661
+    ],
+    [
+      -0.007470414973795414,
+      -0.0048150839284062386
+    ],
+    [
+      -0.004655149299651384,
+      -0.0017302632331848145
+    ],
+    [
+      -0.0043243360705673695,
+      -0.0027833483181893826
+    ]
+  ],
+  "arms": [
+    "GraphCPG-Full",
+    "GraphCPG-Synced",
+    "DepthWave-SymCortex",
+    "FixedStanding",
+    "Frozen-GraphCPG"
+  ],
+  "labels": [
+    "C4",
+    "C6",
+    "Y5",
+    "Tree7",
+    "Spider9",
+    "JointLock-C6",
+    "JointLock-Tree7"
+  ],
+  "g0": [
+    1.05,
+    16,
+    1.65,
+    0.1,
+    0.001,
+    8,
+    0.08
+  ],
+  "sha": {
+    "dev/1_C4.npz": "c83d5ef7b654919f0d4b99504714add1884404c3bab4e33fa2ef117059677c40",
+    "dev/1_Fork4.npz": "2e9486ef07d0922e4d1d1a7558a966583ffe39a8f2a1775088802121537570f8",
+    "dev/2_C4.npz": "8f29286e950eb7fdccfb39681ffb0991d6a6a592d0e4793af0918da01a85e15f",
+    "dev/2_Fork4.npz": "48164041ec040c247030b2b079b823637c520ab46d14c5fdcf306404912407db",
+    "run_b7.py": "518aa2b069476ff7627146f3be40c5af18760c48f8e28a63ff620f3110856da7",
+    "freeze.py": "5f4419f38bd8d6465dbd11190c8edeec0254b2e08e11338dc89a8359564d590e",
+    "controllers.py": "7b2d5cbf962a74379b429f71a84117f6a14d0fa2a26f969647ebd6a766db7c66",
+    "engine.py": "626f51b6e78658a16997fed7c7ac3f2cc53c4fd4b75a02640ca18ad5ca49b867",
+    "prior.py": "ec56247fcd3526a274db65735cbc48e06fb6de21ec59fdcd7229ce90a64d60ab",
+    "graph_cpg.py": "33c3552052ebf9deef56acc3565835f36be0ed7432219d34a7a8a17aa22b5374",
+    "export.py": "039c4a266fef4dc46ec99e01753cf3c7031b7748ef713b508d1e82ace7dbd503",
+    "models.py": "7d674a9d9a4fbd0efb91643993d98ec0c1f0e2f06f0984460151cd9ede50f0d6",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "soup_env.py": "567a56ca520a3e382bd3686f99a24f9bb1f537b0ccdbc9935c04ce3eecea30c7",
+    "cortex_l2.py": "7e7fdee7262689eeca2ca568b19747bc1315b72588a3799c47273d5f04ffdc18",
+    "guard.py": "4d7d23dd2ce898476d3c9206f579e0997f40127cec8b8827680980e6eb65dea8",
+    "weights.sha256": "4bf8bb16730b6e30ca9f5a8aec454066d52d6df37fbb8a28ef261c1333d3b962",
+    "LOCK.md": "9feaef7ce703b31d8717bb8beed8f364874c3e2929e2f24fb301249b971a6058",
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "../b6_symmetric_norm_prior/raw/31_SymNormChain.pt": "74939cdf1bff160f069d3291b691c0891f33aeee3e27974260c26edb48b85ac3",
+    "../b6_symmetric_norm_prior/raw/32_SymNormChain.pt": "5bb645f8c53adf38112aba4ed8d7ac0de81724d5a43f8d474a721686964d5886",
+    "../b6_symmetric_norm_prior/raw/33_SymNormChain.pt": "8b7ece23c0ddf687bf09987dfd19a58b52e901cec1895ce9ac34d42503afe7dc",
+    "../b6_symmetric_norm_prior/raw/34_SymNormChain.pt": "7eb2d7ab3fd28e9c771915b3860e745d06c4cb0eae95d1a2041dd0e80e9a97e7",
+    "../b6_symmetric_norm_prior/raw/35_SymNormChain.pt": "b39225e63da5d9c346544eddc89ddb5794a3516d1004420ed16e96522c8eec80"
+  }
+}

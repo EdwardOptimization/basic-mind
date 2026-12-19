@@ -1,0 +1,59 @@
+{
+  "world": "SOUP_V1",
+  "red": [
+    2.16,
+    1.5,
+    33
+  ],
+  "dev": [
+    1,
+    2
+  ],
+  "seeds": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "steps": 480,
+  "H": 16,
+  "best": {
+    "RLS": [
+      0.97,
+      1.0
+    ],
+    "BP": 0.01,
+    "Fast": 0.003
+  },
+  "test": {
+    "C2": 91000,
+    "C3": 91001,
+    "C4": 91002,
+    "C6": 91003,
+    "C8": 91004,
+    "C10": 91005,
+    "Y": 91006,
+    "Limbs": 91007,
+    "JointLock3": 91008,
+    "JointLock6": 91009,
+    "SpringSnap3": 91010,
+    "SpringSnap6": 91011,
+    "PolarityFlip3": 91012,
+    "PolarityFlip6": 91013,
+    "FrictionJump3": 91014,
+    "FrictionJump6": 91015
+  },
+  "sha": {
+    "soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "LOCK.md": "ef03309be5fc7da986937740944bfa6a500a9efe54f8653f81855bf1c2a5bb37",
+    "models.py": "5b2b1c7f68891e92399b862b05a398239ac41b209d40edb1923a836c416d31b1",
+    "train_eval.py": "bd30a123e67d23a0ff29678abeb2fd9055ff46f25b8f1db85ac59dd5e269b3ef"
+  },
+  "arms": [
+    "Homeo",
+    "Persist"
+  ],
+  "R": 4,
+  "trajectory": 128
+}

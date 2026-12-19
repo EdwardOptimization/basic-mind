@@ -1,0 +1,46 @@
+{
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "open_loop": {
+    "clean": 0.0,
+    "JointLock": 0.0,
+    "SpringSnap": 0.0,
+    "PolarityFlip": 0.0,
+    "FrictionJump": 0.0
+  },
+  "peak_bytes": 482344960,
+  "batches": 55,
+  "injury": 20,
+  "backward": 0,
+  "autograd_grad": 0,
+  "nonfinite": 0,
+  "freeze_byte_mismatches": 0,
+  "b3b_max_abs": {
+    "Global-Full": 0.0,
+    "L2+PureReflex": 0.0,
+    "Babble+Reflex": 0.0
+  },
+  "standing_first50_max_abs": [
+    0.0002142190933227539,
+    0.0,
+    0.0,
+    0.0007648468017578125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "local": [
+    32,
+    32
+  ],
+  "global_K": 64,
+  "H": 6
+}

@@ -1,0 +1,78 @@
+{
+  "sha": {
+    "LOCK.md": "65d5fb088fae3d1f90ded5430849925ceba6643ab2a4377368d7ff43fc923659",
+    "dev.json": "7e619aef3a58cf18945b62f48aee6a30cb0aecc3686e16be83a00bd0503a2678",
+    "guard.py": "4d7d23dd2ce898476d3c9206f579e0997f40127cec8b8827680980e6eb65dea8",
+    "dev.py": "80ecd14c0351e9dddce224e97dc37f08b767aae9c5a7f252c4812c50cbadacaf",
+    "cortex_l2.py": "85ca15a167012936cd318d4b5599a1f8caba331a6afeb9ab70a8b61857c87893",
+    "run_b3b.py": "11b7d723dda630e50410e366ee71df2372e921c323b9af57d038b7db1ff971a0",
+    "lock.py": "b58932ee976c022c2c81fdf82f7920f81fb8b4975bb282e949eead3a52d4db56",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "controllers.py": "87c233735308638c57f78dca6a4a00440d5bdf7f1c41e9b6b3418284bcb2333b",
+    "models.py": "7a0a00be882e5ea55ab1f1026cf8f570a9e1dad1483da6a0527162814cd0b24f",
+    "analysis.py": "276db49b96651b3052801c9695ac9e7befea313a37737e0c8b57501699167cbe",
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e",
+    "../b1c_residual_fastweights/raw/dev1.pt": "ed179a5235d32549b1d1f44d024b6740e4a2a1b60b4bcffc60c22c039e346361",
+    "../b1c_residual_fastweights/raw/dev2.pt": "2426cafa7c5632ead1a2199ffdb92a59028ebc0d101c042a3c507ab0421f1ecb"
+  },
+  "chosen": [
+    50,
+    0.3,
+    0.006,
+    0.08,
+    8,
+    0.002,
+    1,
+    0.48,
+    0.97
+  ],
+  "params": [
+    0.005,
+    0.6,
+    0,
+    0.01,
+    0
+  ],
+  "suites": {
+    "InDist": [
+      3,
+      4
+    ],
+    "Scale": [
+      6,
+      8,
+      10
+    ],
+    "Topo": [
+      5,
+      7
+    ],
+    "PolarityFlip": [
+      4,
+      6
+    ],
+    "JointLock": [
+      4,
+      6
+    ]
+  },
+  "arms": [
+    "L2+NoZ-MPC",
+    "SingleLayer-L1",
+    "L2+Causal-NoInterrupt",
+    "Full-3Layer",
+    "Frozen-3Layer",
+    "L2+PureReflex",
+    "Babble+Reflex"
+  ],
+  "T": 600,
+  "B": 24,
+  "H": 6,
+  "K": 64
+}

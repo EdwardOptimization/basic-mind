@@ -1,0 +1,57 @@
+{
+  "world": "SOUP_V1",
+  "red": [
+    2.16,
+    1.5,
+    33
+  ],
+  "dev": [
+    1,
+    2
+  ],
+  "seeds": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "steps": 480,
+  "H": 16,
+  "best": {
+    "RLS": [
+      0.97,
+      1.0
+    ],
+    "BP": 0.01,
+    "Fast": 0.003
+  },
+  "test": {
+    "C2": 91000,
+    "C3": 91001,
+    "C4": 91002,
+    "C6": 91003,
+    "C8": 91004,
+    "C10": 91005,
+    "Y": 91006,
+    "Limbs": 91007,
+    "JointLock3": 91008,
+    "JointLock6": 91009,
+    "SpringSnap3": 91010,
+    "SpringSnap6": 91011,
+    "PolarityFlip3": 91012,
+    "PolarityFlip6": 91013,
+    "FrictionJump3": 91014,
+    "FrictionJump6": 91015
+  },
+  "sha": {
+    "LOCK.md": "8387f64fd2dab93a3f724f0a7a7018e50906e2edce95cacef2094636cdcadf56",
+    "soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "physical.py": "25dae85f79ede66af7e4fca2fe388bc88d5d851c0235754562dae4bc7e78491e",
+    "models.py": "4f3ccdaa2a0777bddb17abd9848dce30340a1c784dcee79104a8144e169e8971",
+    "train_eval.py": "de4b31d0c778edd0b57051ff0185b4d562edb720f923e494431ac9e92006e321",
+    "dev.json": "f6846ada42ce4667d68853dcd70b034aae341c8fe77322cf0077e760c2f361d3",
+    "physics.json": "baf1015bb401135a5f666463adba1e3e841bd5a714a474cfa6e5048023d4eab3",
+    "freeze.py": "27ac8f14a5e827e0c68700be4f69f86c56a5757ba70b573bb45a371473a324fd"
+  }
+}

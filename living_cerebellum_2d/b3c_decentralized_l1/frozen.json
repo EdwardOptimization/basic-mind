@@ -1,0 +1,90 @@
+{
+  "chosen": [
+    1.0,
+    0.8,
+    0.35,
+    4,
+    0.01
+  ],
+  "base": [
+    50,
+    0.3,
+    0.006,
+    0.08,
+    8,
+    0.002,
+    1,
+    0.48,
+    0.97
+  ],
+  "suites": {
+    "InDist": [
+      3,
+      4
+    ],
+    "Scale": [
+      6,
+      8,
+      10
+    ],
+    "Topo": [
+      5,
+      7
+    ],
+    "PolarityFlip": [
+      4,
+      6
+    ],
+    "JointLock": [
+      4,
+      6
+    ]
+  },
+  "sha": {
+    "guard.py": "4d7d23dd2ce898476d3c9206f579e0997f40127cec8b8827680980e6eb65dea8",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "models.py": "7a0a00be882e5ea55ab1f1026cf8f570a9e1dad1483da6a0527162814cd0b24f",
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e",
+    "../b1c_residual_fastweights/raw/dev1.pt": "ed179a5235d32549b1d1f44d024b6740e4a2a1b60b4bcffc60c22c039e346361",
+    "../b1c_residual_fastweights/raw/dev2.pt": "2426cafa7c5632ead1a2199ffdb92a59028ebc0d101c042a3c507ab0421f1ecb",
+    "LOCK.md": "39a5f6996894a1ff3a7500f8bf7371b379b018004eb4ef0b47e5ab4d289bb932",
+    "dev.json": "3c523545eefd40eb8480d279a5126b1519ed0cca8cb04bfe17efecd5fe43e2cb",
+    "dev.py": "71de52af55d56509ff116ff5740269a9b14422032e93b39744eb9d37a238acec",
+    "lock.py": "24c551dc233d0ce2c30158c2e9c8b3e8f7bff57dcd9607c4f6b40a78c0646b79",
+    "run_b3c.py": "240ac531582f30d6a88f6292ae7a0010114daf9ef676cd3a1028db2d6ae01831",
+    "controllers.py": "e8b953c8bb9941cdc6130ec4c33549b9408c2b283d5453aefdd3e348ca3ba05e",
+    "cortex_l2.py": "312598d9f3d34e7276df09942ff36c8ee5d2a646828e4e200b8287b607e80fb6",
+    "../b3b_isomorphic_l2/frozen.json": "c74e5acfee3ed3396baa2ba5f52bde0effeb83e93a58ff1161a6eeca27b39fb2",
+    "amend.py": "37aea83a7e328235911e25420e81858676547db28d65df927270013651f1cd81",
+    "invalid/frozen.json": "ce186848978df4f9a092444a17094b8c6399ffb1126de53f7f1d2935530dd095",
+    "probe.py": "f201a0c9a184bd87c7d1f4bbb489fc02515cee27ffdb8d973d60b54ffcae9221"
+  },
+  "T": 600,
+  "B": 24,
+  "H": 6,
+  "K": 64,
+  "clean": [
+    "Decent-NoZ-MPC",
+    "Global-Full",
+    "Global-ZeroPrior",
+    "Decent-ZeroPrior",
+    "Decent-FixedStanding",
+    "Decent-Full",
+    "L2+PureReflex",
+    "Babble+Reflex"
+  ],
+  "injured": [
+    "Decent-NoZ-MPC",
+    "Global-Full",
+    "Decent-Full",
+    "Decent-Frozen",
+    "L2+PureReflex",
+    "Babble+Reflex"
+  ]
+}

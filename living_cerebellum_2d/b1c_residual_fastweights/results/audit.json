@@ -1,0 +1,18 @@
+{
+  "suites": 16,
+  "weights": 5,
+  "parameters": 12313,
+  "baseline": 240,
+  "frozen": 80,
+  "guarded_non_bp": 400,
+  "forbidden_calls": 0,
+  "nonfinite": 0,
+  "dev": 100,
+  "homeo": "da0a5a6b9fb623933dabeba09dd07f2dc9e7b3fd29463fa4968612ff0105794b",
+  "lock": "39de50d19c0827ef011afe2f3b80931664e1193565fbf344e64573bb90600106",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.11.0+cu130",
+  "tf32": false,
+  "deterministic": true,
+  "peak": 438304768
+}

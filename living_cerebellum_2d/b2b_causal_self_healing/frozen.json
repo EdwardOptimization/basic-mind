@@ -1,0 +1,95 @@
+{
+  "params": [
+    0.005,
+    0.6,
+    0.12,
+    0.01,
+    0
+  ],
+  "sha": {
+    "../b1_morph_soup_model/soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e",
+    "../b1_morph_soup_model/frozen.json": "03a4812e19ad87aa65fd990fe7f9d1168afbd526cd209d1aa0fac7a8b2167b23",
+    "../b1c_residual_fastweights/raw/dev1.pt": "ed179a5235d32549b1d1f44d024b6740e4a2a1b60b4bcffc60c22c039e346361",
+    "../b1c_residual_fastweights/raw/dev2.pt": "2426cafa7c5632ead1a2199ffdb92a59028ebc0d101c042a3c507ab0421f1ecb",
+    "../b1c_residual_fastweights/frozen.json": "39de50d19c0827ef011afe2f3b80931664e1193565fbf344e64573bb90600106",
+    "../b1d_surprise_nlms/frozen.json": "314ddcb4e1c76ab1870b0b9ffc6b61656ae7214e764ddd9b17dc51fd01063576",
+    "../b1d_surprise_nlms/models.py": "46698a81b4f4e9bffe6ec8060266a08da3b6af6c31575028945fadeb5c2eda3a",
+    "../b2_reflex_cerebellum_loop/soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "../b2_reflex_cerebellum_loop/models.py": "7a0a00be882e5ea55ab1f1026cf8f570a9e1dad1483da6a0527162814cd0b24f",
+    "../b2_reflex_cerebellum_loop/controllers.py": "9093e8f08668e2f53da91b084332a42fbf2e6f95c939e600d20599b6bd8f47c6",
+    "../b2_reflex_cerebellum_loop/run_b2.py": "10e9f835b2c0a01cfbe9844591cac8108f37af63fe6049f0a4ca858bc4f37ae5",
+    "LOCK.md": "8ce595c682fa8789495f8704bb41aea7c9a4ce1eccc57a179259d2eb5837b0f5",
+    "lock.py": "58d4932e2454577a7292a489b93009f041880e5815f5f0db532f4314560a84c0",
+    "dev.json": "d2a2a8c28cc06d56d980fda4c1e09ed339144a66737138104c3b8ada5a554cdc",
+    "controllers.py": "91132f29b6675eb65a855aefe015dc45b546ba091f1d6e32d4a4fc1e50dd9e2d",
+    "run_b2b.py": "310b239ef0a6e3145a4a3b4ba622da4087ed10775cac4395cfd8c681e7e5e618",
+    "models.py": "7a0a00be882e5ea55ab1f1026cf8f570a9e1dad1483da6a0527162814cd0b24f",
+    "soup_step.py": "e1050ae6140574dc2d7cda0e0c316b5d9e1626e4b9c552e6fa817da05c56fb19",
+    "../b2_reflex_cerebellum_loop/checksums.sha256": "af896ecf996c4f2e5f622a8eebafadeab5284fce7d056db26e7628501e1bad04",
+    "../b2_reflex_cerebellum_loop/frozen.json": "409fa617d9df073336f8ca2a84a5bac0f4050e6374e473f36ad934db843c125b"
+  },
+  "arms": [
+    "Causal+Probe",
+    "Causal-Only",
+    "Frozen-Causal",
+    "Pure-Reflex",
+    "NoZ-MPC",
+    "Logit",
+    "B2-Mod",
+    "B2-Prior-RLS"
+  ],
+  "suites": {
+    "InDist": [
+      2,
+      3,
+      4
+    ],
+    "Scale": [
+      6,
+      8,
+      10
+    ],
+    "Topo": [
+      5,
+      7
+    ],
+    "JointLock": [
+      3,
+      6
+    ],
+    "SpringSnap": [
+      3,
+      6
+    ],
+    "PolarityFlip": [
+      3,
+      6
+    ],
+    "FrictionJump": [
+      3,
+      6
+    ]
+  },
+  "horizon": 6,
+  "K": 64,
+  "Nbody": 32,
+  "T": 240,
+  "mod": [
+    0.2,
+    2.5,
+    0.02
+  ],
+  "hp": [
+    0.4,
+    0.01
+  ],
+  "pd": [
+    2,
+    0.35
+  ]
+}

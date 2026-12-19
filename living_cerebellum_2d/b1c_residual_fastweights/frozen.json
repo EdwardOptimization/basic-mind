@@ -1,0 +1,65 @@
+{
+  "test": {
+    "C2": 91000,
+    "C3": 91001,
+    "C4": 91002,
+    "C6": 91003,
+    "C8": 91004,
+    "C10": 91005,
+    "Y": 91006,
+    "Limbs": 91007,
+    "JointLock3": 91008,
+    "JointLock6": 91009,
+    "SpringSnap3": 91010,
+    "SpringSnap6": 91011,
+    "PolarityFlip3": 91012,
+    "PolarityFlip6": 91013,
+    "FrictionJump3": 91014,
+    "FrictionJump6": 91015
+  },
+  "seeds": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "steps": 480,
+  "dev": [
+    1,
+    2
+  ],
+  "world": "SOUP_V1",
+  "best": {
+    "RLS": [
+      0.97,
+      1.0
+    ],
+    "BP": 0.01,
+    "Fast": 0.003,
+    "PriorN": [
+      0.05,
+      0.001,
+      1.0
+    ],
+    "PriorR": [
+      0.995,
+      10.0
+    ]
+  },
+  "sha": {
+    "LOCK.md": "368095fb3233e852bb89d499f183a256e6977de0ae963f2e34f15955b9947f4c",
+    "dev.jsonl": "c9646045a4645a46e42b89c962c36ee239e472e09d0edf6fef381e9535289683",
+    "soup_env.py": "4d06bccc516f4f948bd4cb85bd50092a7bae6ed0b08c4b63b5f9de43d85dc81d",
+    "models.py": "bd64245c881c5c24263907b3792c2404d39c63551a18e453e5627d17be00c0f7",
+    "train_eval.py": "b097c70c57973e74aae50963cd46dcd938a326810c7e3d7fd7b5f7a77f700ec2",
+    "raw/dev1.pt": "ed179a5235d32549b1d1f44d024b6740e4a2a1b60b4bcffc60c22c039e346361",
+    "raw/dev2.pt": "2426cafa7c5632ead1a2199ffdb92a59028ebc0d101c042a3c507ab0421f1ecb",
+    "../b1_morph_soup_model/frozen.json": "03a4812e19ad87aa65fd990fe7f9d1168afbd526cd209d1aa0fac7a8b2167b23",
+    "../b1_morph_soup_model/raw/31_NoZ.pt": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "../b1_morph_soup_model/raw/32_NoZ.pt": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "../b1_morph_soup_model/raw/33_NoZ.pt": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "../b1_morph_soup_model/raw/34_NoZ.pt": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "../b1_morph_soup_model/raw/35_NoZ.pt": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  }
+}

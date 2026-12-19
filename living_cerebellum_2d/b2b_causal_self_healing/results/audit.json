@@ -1,0 +1,27 @@
+{
+  "open_loop": {
+    "clean": 0.0,
+    "JointLock": 0.0,
+    "SpringSnap": 0.0,
+    "PolarityFlip": 0.0,
+    "FrictionJump": 0.0
+  },
+  "serial_delta_error": 2.3283064365386963e-10,
+  "batches": 80,
+  "peak_reserved_bytes": 622854144,
+  "backward": 0,
+  "autograd_grad": 0,
+  "nonfinite": 0,
+  "freeze_byte_mismatches": 0,
+  "B2_max_difference": 0,
+  "weights": {
+    "31": "c9059b2cf8ccefe1e274e5d686d440d87effc43d206ca8994d31bee8bbec517b",
+    "32": "f9ced2f1c60bf5288a2a16e304fa50d992f4f8e618b3720280f68bc91f9f0636",
+    "33": "ab9c4bbaa49e4895209df30d0ec3c781fa5a7d6092f8ad63286ddbece081f113",
+    "34": "5afb5828a51c62ba40c70f4f86a4689dd90b4e7e4541616836f3c0345ebf199f",
+    "35": "61e031a73fdcfd69e7d0c4ffd9ca18fff2fd8011a73bfd5307999e00798a711e"
+  },
+  "lock": "78f9674c4ed0b29d6557c2754948533fd0e542984ac28b7b9d414aeb64144ffc",
+  "torch": "2.11.0+cu130",
+  "device": "NVIDIA GeForce RTX 5080"
+}

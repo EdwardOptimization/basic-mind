@@ -1,0 +1,34 @@
+{
+  "B1_open_loop": {
+    "C4": 0.0,
+    "C6": 0.0,
+    "Y5": 0.0,
+    "Tree7": 0.0,
+    "Spider9": 0.0,
+    "JointLock-C6": 0.0,
+    "JointLock-Tree7": 0.0
+  },
+  "amendment": "0a033a074404565526f506c06b9dadc9836a79d326a4919f1e63a7a839f1cb33",
+  "injury_replays": 10,
+  "weights": {
+    "31": "74939cdf1bff160f069d3291b691c0891f33aeee3e27974260c26edb48b85ac3",
+    "32": "5bb645f8c53adf38112aba4ed8d7ac0de81724d5a43f8d474a721686964d5886",
+    "33": "8b7ece23c0ddf687bf09987dfd19a58b52e901cec1895ce9ac34d42503afe7dc",
+    "34": "7eb2d7ab3fd28e9c771915b3860e745d06c4cb0eae95d1a2041dd0e80e9a97e7",
+    "35": "b39225e63da5d9c346544eddc89ddb5794a3516d1004420ed16e96522c8eec80"
+  },
+  "parameters": 15257,
+  "max_reserved_bytes": 203423744,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "orientation_error": 0,
+  "reflected_search_error": 0,
+  "depth_free_full": true,
+  "paired_noise_windows": 700,
+  "phase_step_max_error": 3.0517578125e-05,
+  "locked_max_normalized_speed": 8.308888027386274e-06,
+  "pre_mismatch_bytes": 0,
+  "post_mismatch_bytes": 0,
+  "lock": "a204a2ef1678f0f39f333110bb83019f3f51059753fe17743caa9499fc0cabd8"
+}
