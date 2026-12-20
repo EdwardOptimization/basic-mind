@@ -1,0 +1,23 @@
+{
+  "runs": 120,
+  "substeps": 3960000,
+  "initial_depth": 0,
+  "max_depth_m": 0.011197750776378905,
+  "mujoco": "4.0.0",
+  "mujoco_backward": 0,
+  "nonfinite": 0,
+  "torque_counterfactual_max": 0.0,
+  "injected_full_runs": 120,
+  "live_prefix_checks": 10,
+  "loser_updates": 0,
+  "sleep_updates": 0,
+  "holm_tests": 20,
+  "locked_enumeration": 22,
+  "family_size_corrected_after_lock": true,
+  "ecm_limits": {
+    "noise": 0.9975202716484743,
+    "signal": 0.20000000000000082,
+    "zero": 0.9999828268960546
+  },
+  "status": "PASS"
+}

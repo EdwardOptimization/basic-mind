@@ -1,0 +1,10 @@
+{
+  "ticks": 2178000,
+  "depth_samples": 10890000,
+  "max_depth_m": 0.011578935924795804,
+  "peak_reserved_B": 1304428544,
+  "prewrite_pairs": 76500,
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0
+}

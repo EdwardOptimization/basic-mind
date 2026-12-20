@@ -1,0 +1,28 @@
+{
+  "torque_max_delta": 0.0,
+  "bit_exact_runs": 120,
+  "independent_replays": 120,
+  "substeps": 21600000,
+  "max_depth_mm": 7.4937915453218835,
+  "audit": "FAIL",
+  "science": {
+    "C0": true,
+    "C1": "INVALID",
+    "C2": false,
+    "C3": false,
+    "C4": false
+  },
+  "clean_dev": true,
+  "ecm_direction": true,
+  "mujoco_backward": 0,
+  "nonfinite_trace_values": 786416,
+  "invalid_runs": 20,
+  "initial_depth_mm": 0,
+  "hashes": {
+    "raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/random_dna.pt": "570138f796d1e99dd35bd21711fe1b772f806ddab211825dbecd320ebdd3f2d3",
+    "dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0"
+  },
+  "global_tests": 20,
+  "formal": 120
+}

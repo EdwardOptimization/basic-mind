@@ -1,0 +1,29 @@
+{
+  "device": "RTX 5080 training / CPU evaluation",
+  "peak_reserved": 134217728,
+  "timing": "single sample, tensors ready through numpy output, no physics or optimizer",
+  "p99_ms": {
+    "Unseen-InRange/G3b-InnateFast": 0.32525921999999996,
+    "Unseen-InRange/G3b-NoFastTrace": 0.3291612799999996,
+    "Unseen-InRange/G3b-RandomBrain": 0.31687556999999944,
+    "Unseen-InRange/Online-Scratch": 0.4634684899999963,
+    "Unseen-InRange/Passive": 0.0,
+    "Alien5-5DOF/G3b-InnateFast": 0.34459964000000004,
+    "Alien5-5DOF/G3b-NoFastTrace": 0.47080509000000037,
+    "Alien5-5DOF/G3b-RandomBrain": 0.35740871000000013,
+    "Alien5-5DOF/Online-Scratch": 0.48741616000000065,
+    "Alien5-5DOF/Passive": 0.0,
+    "Spider10-10DOF/G3b-InnateFast": 0.4822771500000008,
+    "Spider10-10DOF/G3b-NoFastTrace": 0.31772653000000006,
+    "Spider10-10DOF/G3b-RandomBrain": 0.35127271000000015,
+    "Spider10-10DOF/Online-Scratch": 0.5123497200000003,
+    "Spider10-10DOF/Passive": 0.0
+  },
+  "state_bytes": {
+    "5": 488,
+    "6": 672,
+    "8": 1136,
+    "10": 1728
+  },
+  "parameters": 2864
+}

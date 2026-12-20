@@ -1,0 +1,482 @@
+{
+  "Rand1001": {
+    "initial": 0,
+    "peak_mm": 11.454653105429001,
+    "self": 1276,
+    "limb": 1276,
+    "steps": 128460,
+    "reject": 1
+  },
+  "Rand1002": {
+    "initial": 0,
+    "peak_mm": 7.032735708241051,
+    "self": 2594,
+    "limb": 2594,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1003": {
+    "initial": 0,
+    "peak_mm": 9.34004211811035,
+    "self": 23,
+    "limb": 23,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1004": {
+    "initial": 0,
+    "peak_mm": 5.1355568393331685,
+    "self": 1272,
+    "limb": 1272,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1005": {
+    "initial": 0,
+    "peak_mm": 6.72972635395298,
+    "self": 438,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1006": {
+    "initial": 0,
+    "peak_mm": 8.564251134791128,
+    "self": 17,
+    "limb": 17,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1007": {
+    "initial": 0,
+    "peak_mm": 11.134834410919115,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1008": {
+    "initial": 0,
+    "peak_mm": 11.698981852032578,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1009": {
+    "initial": 0,
+    "peak_mm": 7.599433931258156,
+    "self": 16081,
+    "limb": 16081,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1010": {
+    "initial": 0,
+    "peak_mm": 8.506220610448072,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1011": {
+    "initial": 0,
+    "peak_mm": 8.21028219845358,
+    "self": 25863,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1012": {
+    "initial": 0,
+    "peak_mm": 8.784877194928768,
+    "self": 14975,
+    "limb": 14975,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1013": {
+    "initial": 0,
+    "peak_mm": 9.262931873475221,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1014": {
+    "initial": 0,
+    "peak_mm": 8.02149535032266,
+    "self": 323,
+    "limb": 323,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1015": {
+    "initial": 0,
+    "peak_mm": 9.169440268818398,
+    "self": 243,
+    "limb": 243,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1016": {
+    "initial": 0,
+    "peak_mm": 10.46387347713094,
+    "self": 2695,
+    "limb": 2695,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1017": {
+    "initial": 0,
+    "peak_mm": 8.758340084227507,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 1
+  },
+  "Rand1018": {
+    "initial": 0,
+    "peak_mm": 10.277031012120217,
+    "self": 1130,
+    "limb": 1130,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1019": {
+    "initial": 0,
+    "peak_mm": 9.457868247484981,
+    "self": 2850,
+    "limb": 2850,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1020": {
+    "initial": 0,
+    "peak_mm": 7.253576440689771,
+    "self": 4444,
+    "limb": 4444,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1021": {
+    "initial": 0,
+    "peak_mm": 9.774300551215646,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1022": {
+    "initial": 0,
+    "peak_mm": 7.049742754805057,
+    "self": 42451,
+    "limb": 2338,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1023": {
+    "initial": 0,
+    "peak_mm": 10.049786108851947,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Rand1024": {
+    "initial": 0,
+    "peak_mm": 4.680607122440204,
+    "self": 0,
+    "limb": 0,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82001": {
+    "initial": 0,
+    "peak_mm": 10.694541912211502,
+    "self": 6561,
+    "limb": 6561,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82002": {
+    "initial": 0,
+    "peak_mm": 7.263762524618661,
+    "self": 11164,
+    "limb": 11164,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82003": {
+    "initial": 0,
+    "peak_mm": 8.378444273835818,
+    "self": 6514,
+    "limb": 6514,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82004": {
+    "initial": 0,
+    "peak_mm": 8.064484392938581,
+    "self": 7734,
+    "limb": 7734,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82005": {
+    "initial": 0,
+    "peak_mm": 8.207064271986853,
+    "self": 4058,
+    "limb": 4058,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82006": {
+    "initial": 0,
+    "peak_mm": 7.719708316233059,
+    "self": 4656,
+    "limb": 4656,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82007": {
+    "initial": 0,
+    "peak_mm": 10.303664381787595,
+    "self": 3439,
+    "limb": 3439,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82008": {
+    "initial": 0,
+    "peak_mm": 6.932247787333593,
+    "self": 7167,
+    "limb": 7167,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82009": {
+    "initial": 0,
+    "peak_mm": 5.956627500525832,
+    "self": 6149,
+    "limb": 6149,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82010": {
+    "initial": 0,
+    "peak_mm": 9.439653223861349,
+    "self": 8470,
+    "limb": 8470,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82011": {
+    "initial": 0,
+    "peak_mm": 8.243194961197961,
+    "self": 6677,
+    "limb": 6677,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Quad82012": {
+    "initial": 0,
+    "peak_mm": 8.202473456482313,
+    "self": 5573,
+    "limb": 5573,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122101": {
+    "initial": 0,
+    "peak_mm": 8.756960946786716,
+    "self": 57755,
+    "limb": 57755,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122102": {
+    "initial": 0,
+    "peak_mm": 9.93908671738309,
+    "self": 43692,
+    "limb": 43692,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122103": {
+    "initial": 0,
+    "peak_mm": 10.466424792446695,
+    "self": 51534,
+    "limb": 51534,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122104": {
+    "initial": 0,
+    "peak_mm": 7.709471167186569,
+    "self": 47663,
+    "limb": 47663,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122105": {
+    "initial": 0,
+    "peak_mm": 10.912779558756194,
+    "self": 58697,
+    "limb": 58697,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122106": {
+    "initial": 0,
+    "peak_mm": 9.886851794485143,
+    "self": 43192,
+    "limb": 43192,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122107": {
+    "initial": 0,
+    "peak_mm": 7.6408655938720145,
+    "self": 41305,
+    "limb": 41305,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122108": {
+    "initial": 0,
+    "peak_mm": 11.566024788997671,
+    "self": 50600,
+    "limb": 50600,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122109": {
+    "initial": 0,
+    "peak_mm": 10.754834928478791,
+    "self": 48482,
+    "limb": 48482,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122110": {
+    "initial": 0,
+    "peak_mm": 8.565109581299124,
+    "self": 48542,
+    "limb": 48542,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122111": {
+    "initial": 0,
+    "peak_mm": 8.421194488470677,
+    "self": 35638,
+    "limb": 35638,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Hex122112": {
+    "initial": 0,
+    "peak_mm": 9.152924835046113,
+    "self": 56061,
+    "limb": 56061,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72201": {
+    "initial": 0,
+    "peak_mm": 13.425809193002872,
+    "self": 18604,
+    "limb": 18604,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72202": {
+    "initial": 0,
+    "peak_mm": 12.23669071757422,
+    "self": 20896,
+    "limb": 20896,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72203": {
+    "initial": 0,
+    "peak_mm": 12.390378859735808,
+    "self": 17724,
+    "limb": 17724,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72204": {
+    "initial": 0,
+    "peak_mm": 11.147039868794003,
+    "self": 23577,
+    "limb": 23577,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72205": {
+    "initial": 0,
+    "peak_mm": 13.784881590767332,
+    "self": 16621,
+    "limb": 16621,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72206": {
+    "initial": 0,
+    "peak_mm": 13.299036195988856,
+    "self": 12553,
+    "limb": 12553,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72207": {
+    "initial": 0,
+    "peak_mm": 11.570174895000621,
+    "self": 3251,
+    "limb": 3251,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72208": {
+    "initial": 0,
+    "peak_mm": 13.194047495904675,
+    "self": 11684,
+    "limb": 11684,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72209": {
+    "initial": 0,
+    "peak_mm": 9.434617453657275,
+    "self": 12351,
+    "limb": 12351,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72210": {
+    "initial": 0,
+    "peak_mm": 11.10217799034376,
+    "self": 9586,
+    "limb": 9586,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72211": {
+    "initial": 0,
+    "peak_mm": 15.65674766454693,
+    "self": 9977,
+    "limb": 9977,
+    "steps": 128460,
+    "reject": 0
+  },
+  "Mantis72212": {
+    "initial": 0,
+    "peak_mm": 10.664683307451343,
+    "self": 14906,
+    "limb": 14906,
+    "steps": 128460,
+    "reject": 0
+  }
+}

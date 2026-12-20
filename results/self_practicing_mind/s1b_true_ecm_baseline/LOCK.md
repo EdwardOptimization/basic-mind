@@ -1,0 +1,19 @@
+# S1b prospective protocol
+
+Local CPU rollouts, RTX 5080 metric audit only (2.5 GiB cap). Dev 1,2 only. All literals including physics, architecture, thresholds and analysis frozen by SHA-256 before opening 101..112. No selection, exclusions, or formal retuning. Mode IDs 0 TrueECM, 1 Dissolved, 3 Adam, 4 Static, 5 No-Imagination. TrueECM and No-Imagination use the same law. Dissolved has identical learning and gating machinery with effective stiffness exactly 0.1 throughout. A separate maturity statistic follows the same relaxation for eligibility in both groups to avoid mechanically disabling recruitment and sleep. Its input depends on each arm's own trajectory. Adam retains S1's sleep proxy. For Adam and Static stiffness columns are proxies only and SNR placeholders are zero.
+Continuous 4500/750/2250/750 at 50 Hz. One queued action, 4×5 ms. Every 150 frames random reachable arm target or Bot height [.22,.34] and two gravity projections ±.218. Bot error 1−Rzz + 5|Δz| + L2 tilt mismatch. Arm Euclidean m. Sensor SD .0025 and last body external force SD .18 N per axis, both ×10 in noise. Injury all delayed commands −.5u+.16. Return first 600 repeat healthy last 600 targets. Separate after S1 and S3 frozen 600-frame healthy probes from same fresh initial state, same targets/forces, clean observations, reset routing scores/history and first index zero, no exploration. No probe feedback.
+Local 32-wide branches, eight independent cells, gated by winner at action time. Per-weight EMA SNR ECM, per-cell directional coherence of joint velocity innovation times queued input including intercept. One inhibited candidate via fixed random priority, crossing .5 enters with tied score. One minibatch per six awake events, sleep conditions in models.py. AdamW width 256 dense. Static healthy pretraining 20×600 ±15% mass/friction/gain, recurrent filtered innovations (state differences) with learned readout. No-Imagination uses TD action advantage only, retaining predictive routing.
+
+# Decisions
+20 primary contrasts, ten per body. Two-sided paired t (unadjusted 95% t CI on mean) and exact two-sided Wilcoxon signed rank (drop zeros, midranks, enumerate signs). Holm separately across all 20 for each method. Positive effect and both adjusted p < .05 required for superiority. Constant differences use t limit p=0 if nonzero else 1. Both bodies required. Errors use comparator minus TrueECM. S1 and S3 last 600 frames, S2 full, r2 first 100, r5 first 250 descriptive.
+* C1 S1 vs No-Imagination, duty first minus last 600 S1 updates/frame. Require late sleep and all run p99 act below 1 ms.
+* C2 S3 recruitment count increment and assembly 0 mean stiffness S2 minus late S1. Require all seeds one active through S2, exactly two after injury with nonzero index winning >50% late S3, first 0 in S4 <200 ms after actual displacement, and nonnegative stiffness change per seed. Equality satisfies maintenance only. Report tests separately for increase.
+* C3 noise degradation (S2 minus late S1), r2, frozen probe degradation (post minus pre) each vs Adam and Dissolved. Require both noise and r2 vs both. Probe superiority separately, literal no loss requires post <= pre for every seed.
+* C4 late S3 vs Static.
+
+# Development
+Dev trials (dynamics/other learning rates, beta, tau, elementwise clip) in order
+1. .0018/.00085, 1.5, 55, .01 (premature saturation of available slots)
+2. .00065/.00032, 1.5, 410, .01 (late or missing recruitment)
+3. .00045/.00018, .8, 150, .01 (premature recruitment)
+4. calibration .00055/.00006, .8, 300, .002 selected to limit early recruitment while maintaining injury responsiveness. No perfect dev gate assumed. Initial c=.25, floor=.1, beta_m=.9, beta_v=.92, S_max=5, eps_v=1e-12, eps_step=1e-7. Log equal-weight mean of six tensor means per assembly, held between updates.

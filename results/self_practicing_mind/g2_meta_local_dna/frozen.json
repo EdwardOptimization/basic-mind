@@ -1,0 +1,50 @@
+{
+  "iteration": 210,
+  "params": 229,
+  "dev": [
+    1,
+    2
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "selected": {
+    "adam": 0.0003,
+    "dna": 0.0004,
+    "recruit": 0.009,
+    "rest": 0.28
+  },
+  "protocol": "# G2 prospective formal lock\n\nThe synthetic pilot with a delta predictor failed the prediction gate because resting displacement vanished. After changing to absolute state, stronger damping and weaker policy feedback, gate seed 81101 (32 bodies) requires each S1 MSE at most half of passive and each last-ten S3 MSE below 70% of both passive and own first ten. Validation 81002 (32 bodies) selects minimum four-stage mean summed MSE including initialization. Training seeds 90001\u201390025 with 24 systems each and 12 simultaneous trajectories per system. Each 160-step lifetime spans 10 consecutive blocks of 16 with full graph within each block and one clipped outer AdamW step per block. Synthetic inner gradients use differentiable tracking plus prediction against the observed label, including the action input. Physical gradients apply only in simulation during breeding. Signed and two even states, 229 FP32 parameters, initial and selected snapshots sealed before dev. C0 requires gate, symmetry and zero drift below 1e-6, at least 25% lower validation loss than initialization and positive mean gain on both sustained unit signs at mod .5. Probes use .002 for comparability. Compare final 32 mean absolute steps at matched amplitudes.\n\nG2-MetaDNA and G2-RandomDNA share the same rate. Dev only 1,2 on each body. For each of two shared recruitment/sleep settings, minimize mean late S1 error (Arm divided by .5, Bot unchanged) plus .25 per assembly over three for MetaDNA and AdamW separately, then choose lowest summed score including TrueECM. Grids and selected values in calibrate.py and frozen.json. No update of the DNA. Same eight-cell predictive competition shell for modes 0 through 3. Maturity proxy 1\u2212.75 exp(\u2212updates/220), current winner only, sampled 32 from last 320 every six awake frames. TrueECM .00055/.00006, standard AdamW default decay. Static-RMA uses 20 healthy randomized pretraining episodes with frozen weights and recurrent latent during exam.\nContinuous 4500/750/2250/750 at 50 Hz. One queued action, 4\u00d75 ms. Every 150 frames random reachable arm target or Bot height [.22,.34] and two gravity projections \u00b1.218. Bot error 1\u2212Rzz + 5|\u0394z| + L2 tilt mismatch. Arm Euclidean m. Sensor SD .0025 and last body external force SD .18 N per axis, both \u00d710 in noise. Injury all delayed commands \u2212.5u+.16. Return first 600 repeat healthy last 600 targets. Separate after S1 and S3 frozen 600-frame healthy probes from same fresh initial state, same targets/forces, clean observations, reset routing scores/history and first index zero, no exploration. No probe feedback.\n\nAll 101\u2013112 paired by seed. One family of 18 two-sided comparisons, Holm across all 18 for paired t and separately all 18 for exact signed rank (drop zeros, midranks, enumerate signs). Win requires positive mean benefit and both adjusted p < .05. Report marginal paired 95% t intervals. No equality claims from nulls. Comparator minus MetaDNA error except upright where MetaDNA minus comparator. Require every individual run forward p99 <1 ms. S1/S3 last 600. \n* C1 both S1 errors vs Random.\n* C2 S1 and Bot late S1 upright vs each hand rule. Require all three wins over TrueECM and no worse mean on all three vs AdamW plus latency. Descriptive matching does not establish equivalence.\n* C3 both noise degradation and immediate recovery vs both hand rules on both bodies, all eight. Matched frozen probe change is secondary, paired estimates and intervals outside the 18 tests.\n* C4 late S3 vs Static on both bodies.\n",
+  "hash": {
+    "raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/random_dna.pt": "570138f796d1e99dd35bd21711fe1b772f806ddab211825dbecd320ebdd3f2d3",
+    "dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0",
+    "meta_arena.py": "f6a9d1dd3330e60c0b185161833e7bfd6b690c5b7f4a0001b6e19dc21067c68a",
+    "results/breeding_curve.csv": "bb0f3f0d82d436d23fd05df0dc033b2dc8dc9b6c8dc47c04cea1c454f9053487",
+    "results/arena_gate.json": "20f5835805dfc4c62d982f42a0283f4ccd47ad4d1546d10fe1d2823f5f39ec9f",
+    "models.py": "5ef799a9489c81b49e9f7a66481858311bbf77aa27d9dbf2e4f3a055aec5806f",
+    "envs_3d.py": "7f62eb2d9964fceff610bbf04460646ccf898ed4ece3d62d5d35b4cbd438977c",
+    "run_g2.py": "02a66f43545eab7ba232cbb545d5ff14d3acfa728c10ef06e8bfcadd4555aa41",
+    "calibrate.py": "dc959277fe2032d2f2b8a2fb5467f49cfbbba6456668239776ef16132609f51b",
+    "freeze.py": "6bd07914ecb113822d75bb5556ac32ef5bc3fd63788ccd2be65b140bf45ac552",
+    "seal.py": "d47c2b9aaa8cbb2318c4a284c3f5807c1815cb55f7ea52243f53ab293c8dc881",
+    "counter.py": "e9395e6b1fe92d06ffb7f5978a8ce45a617bbb3e954dcb6fb43cd7cf90ac8ef6",
+    "analysis.py": "84b4682a3ff718913bf007f3da8397c7a443c142faa196047a1001993b0df42a",
+    "probe.py": "cbf8ec4e413c052e3b9918109d61e022254743ea5a038ea825302eaa9f67cf58",
+    "LOCK.md": "f438c12f5955397e41c82fe5cd04a643dc408903d90a17e6bb15c81301ebcbce",
+    "results/dev.json": "f1e32d41f128d7d5b951e01b3d790603f77712e6ee10491c9beb8bd283afdc99",
+    "results/seal.json": "295da7332b13ca2adabb6573d25dfed8652a563a368ac33e7a754bb1d8c4ddc5",
+    "results/dna_probe.csv": "7232322360cf89fdc65a51280301dd414421dd48b9003aac4d0c417de9de71b8"
+  }
+}

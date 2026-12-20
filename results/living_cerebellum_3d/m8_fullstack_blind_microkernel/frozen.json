@@ -1,0 +1,15 @@
+{
+  "LOCK.md": "1390848628eb39e3e26024ebb486cb434bf104d3b3f8eb9fdfaa6eeb4686b757",
+  "config.json": "95b1993705cb8a77768cd29269e0a9dad1524ab5da5146d0d769c7ee08ea9276",
+  "physics_check.json": "d74c1a3addec57cf0bfe95c502765717575fa8c8181849b9ae71e38b0381cc7e",
+  "priors.sha256": "6357e964f5e90adf044281409a71d40fa7ca236ae4d61ab57cc8736ac90ba0f7",
+  "run_m8.py": "e61afda4883135bf5430c9e60680023ef2f8814f664ea92064763c590e8cfcaa",
+  "analysis.py": "1cf70725aaa03cbcfda31449b6675b1d4bc8bb999773ccf3c176895c40b7076d",
+  "claiming_root.py": "e80cec9ee6f1815dbde0e5d5c3334fe7490741567c0de7c0c3822cf2632d69da",
+  "soup_3d_m8.py": "aabc797b95663cd45f1805a550736255a5ae4cd00e05151bb05d419d51cf5aa5",
+  "slots_m8.py": "e4e500bf91dca9160775dfade15bfabad7f300827dfe25f00b55195f24442834",
+  "l1_microkernel.py": "42b9b4d35f001552990c0390b250a57ebc0f50f88e5ed6a13283f7a4e3ae934e",
+  "l2_repertoire.py": "efecd341c3cca5904223602085c89cf1ac8045792a17e4340f332d6561a63444",
+  "../m6b_root_imagined_emergence/model_root_3d.py": "c8dbb4f1a6fafc8702df8619e481cd337d85c89d9eecff0bef829a861f1b262d",
+  "../m1_mujoco_soup_prior/soup_3d.py": "63209c4c1e0cf69415e63ab7734f384ab9aee7699d0558baf164e2e146103aad"
+}

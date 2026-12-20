@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "formal": 120,
+  "substeps": 3960000,
+  "initial_ground_m": 0,
+  "max_ground_mm": 10.855148590030998,
+  "ecm": {
+    "noise": 0.9975202716484743,
+    "signal": 0.20000000000000082,
+    "zero": 0.9999828268960546
+  },
+  "torque_counterfactual_max": 0.0,
+  "backward_physics": 0,
+  "sleep_updates": 0,
+  "loser_updates": 0,
+  "holm_tests": 18,
+  "arena_mujoco_imports": 0,
+  "dna_sha256": "ff11cfdb786fbdf03ebd20e2343e10a587802f5db102986a3c7c8ee94307b79d",
+  "params": 163,
+  "max_run_p99_ms": 0.1285789100000001,
+  "median_run_p99_ms": 0.07536678,
+  "breeding_peak_reserved_bytes": 142606336,
+  "dna_fp32_bytes": 652
+}

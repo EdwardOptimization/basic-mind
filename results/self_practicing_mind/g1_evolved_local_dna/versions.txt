@@ -1,0 +1,7 @@
+3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:25:55) [GCC 14.3.0]
+torch 2.11.0
+mujoco 4.0.0
+numpy 2.4.3
+pandas 3.0.1
+scipy 1.17.1
+matplotlib 3.10.8

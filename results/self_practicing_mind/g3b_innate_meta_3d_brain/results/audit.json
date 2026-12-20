@@ -1,0 +1,19 @@
+{
+  "integrity": "PASS",
+  "trajectories": 200,
+  "substeps": 800000,
+  "torque_noise_max_diff": 0.0,
+  "bitwise_frozen_actions": 120000,
+  "initial_penetration": 0.0,
+  "max_depth_mm": 7.945036495618465,
+  "equivariance_max": 1.4901161193847656e-07,
+  "p99_ms": {
+    "Unseen-InRange": 0.32525921999999996,
+    "Alien5-5DOF": 0.34459964,
+    "Spider10-10DOF": 0.4822771500000008
+  },
+  "physics_backward": 0,
+  "nonfinite": 0,
+  "frozen_weight_changes": 0,
+  "holm_tests": 16
+}

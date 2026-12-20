@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "formal": 120,
+  "criteria": {
+    "C0": true,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+  },
+  "primary_wins": 1,
+  "substeps": 3960000,
+  "initial_ground_m": 0,
+  "max_ground_mm": 10.86035249298721,
+  "ecm": {
+    "noise": 0.9975202716484743,
+    "signal": 0.20000000000000082,
+    "zero": 0.9999828268960546
+  },
+  "torque_counterfactual_max": 0.0,
+  "backward_physics": 0,
+  "sleep_updates": 0,
+  "loser_updates": 0,
+  "holm_tests": 18,
+  "arena_mujoco_imports": 0,
+  "arena_gate": "PASS",
+  "symmetry_max": 0.0,
+  "zero_drift": 0.0,
+  "dna_sha256": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+  "params": 229,
+  "max_run_p99_ms": 0.1490946700000001,
+  "median_run_p99_ms": 0.087407415,
+  "breeding_peak_reserved_bytes": 35651584,
+  "dna_fp32_bytes": 916
+}

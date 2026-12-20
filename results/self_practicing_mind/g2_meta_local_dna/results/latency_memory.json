@@ -1,0 +1,6 @@
+{
+  "max_run_p99_ms": 0.1490946700000001,
+  "median_run_p99_ms": 0.087407415,
+  "breeding_peak_reserved_bytes": 35651584,
+  "dna_fp32_bytes": 916
+}

@@ -50,3 +50,14 @@
 - `m6b_root_imagined_emergence/` — `M6b` 74.7 KiB `SymNorm3DRoot.pt`（带躯干质心节点与多步自回归）
 - `m7_bio_division_synergy/` — `M7` 真实生物分工：L1 冻结小脑 + L2 图谱协同探索与 360° 星芒诊断
 - `m7b_egocentric_skill_rep/` — `M7b` 100 B 自发现 `{GO, LEFT, RIGHT}` 技能库、0% 倒置偏轴趋近与固定技能反相自愈
+- `m8_fullstack_blind_microkernel/` — `M8` 全栈 86 s 盲测微内核闭环
+- `m9_causal_attribution/` — `M9` 3×6 传感×算法因果归因决战
+
+---
+
+## 四、后续独立批判评审与因果归因勘误（必读）
+
+> **重要科学勘误**：在 `M8` 完成后，团队对 `B1–M8` 全部 4,343 个文件开展了严格的只读独立同行评审（见 [INDEPENDENT_REVIEW_B1_M8.zh-CN.md](INDEPENDENT_REVIEW_B1_M8.zh-CN.md)），并紧接着完成了决定性的 3×6 因果归因实验 `M9`（见 [UNIVERSAL_3D_DRIVER_AND_META_DNA.zh-CN.md](UNIVERSAL_3D_DRIVER_AND_META_DNA.zh-CN.md)）。评审与 `M9` 实证发现：
+> 1. `M1–M8` 中的无噪力矩读数（`qfrc_actuator/2`）提供了过强的单步代数捷径，不应据此宣称“任意无力矩硬件即插即用”；
+> 2. 相对同信息 4 拍直辨识经典底座 `C2`（6.4 KiB / 0.7 ms），永久执行器增益记忆槽在三档传感下均未检出显著重访收益（0/6），且彻底无力矩（A3）下经典 `C2` 均值优于 70 KiB GNN；70 KiB 神经小脑的统计显著优势（-14.0%，Holm $p=0.00427$）仅在含噪延迟电流（A2）条件下成立，且付出 16× 延迟代价；
+> 3. 后续无力矩通用驱动（`U1`）与零规则元学习局部塑性 DNA（`S0–G3b`）的完整演进已接续记录于 [UNIVERSAL_3D_DRIVER_AND_META_DNA.zh-CN.md](UNIVERSAL_3D_DRIVER_AND_META_DNA.zh-CN.md)。

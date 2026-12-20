@@ -1,0 +1,41 @@
+{
+  "dev": [
+    1,
+    2
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "arms": [
+    "S1-PredDNA",
+    "S1-Dissolved",
+    "S1-NoEnsemble",
+    "Online-Adam",
+    "Static-RMA",
+    "No-Imagination"
+  ],
+  "bodies": [
+    "Arm4-3D",
+    "Bot6-3D"
+  ],
+  "frames": [
+    4500,
+    750,
+    2250,
+    750
+  ],
+  "hash": {
+    "LOCK.md": "6a0e046fd30512dbd548cff1ac38ba49b312ef5eca0e7dbabdcd9a20966c4043",
+    "analysis.py": "5590f440372177d6ab9db7620892858cb98c3e897fa639179bc8e432926ca460",
+    "run_s1.py": "6fdea9681ceda974dd592048a20135efb57d2a68b57246292b163545c1251b4c",
+    "models.py": "f6f1a22f827dbfcfa44d642935441021b2209525f1a7f086df139399289fad7f",
+    "envs_3d.py": "7f62eb2d9964fceff610bbf04460646ccf898ed4ece3d62d5d35b4cbd438977c"
+  }
+}

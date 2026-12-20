@@ -1,0 +1,54 @@
+{
+  "locked": "2026-12-20T05:31:17.488359+00:00",
+  "dev_seeds": [
+    1,
+    2
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "modes": [
+    0,
+    1,
+    3,
+    4,
+    5
+  ],
+  "ecm": {
+    "beta_m": 0.9,
+    "beta_v": 0.92,
+    "eps_v": 1e-12,
+    "S_max": 5,
+    "beta_ecm": 0.8,
+    "tau_c": 300,
+    "initial": 0.25,
+    "c_min": 0.1,
+    "eps_step": 1e-07,
+    "lr": [
+      0.00055,
+      6e-05
+    ],
+    "clip": 0.002
+  },
+  "hash": {
+    "LOCK.md": "4e4470d6618b54d5326001257a1920d80b5453185da270101935256a3690e298",
+    "models.py": "89438faef049f869ff622a8a6e42b70b1aab128014b8507a025d2482149aaf3f",
+    "envs_3d.py": "7f62eb2d9964fceff610bbf04460646ccf898ed4ece3d62d5d35b4cbd438977c",
+    "analysis.py": "623edc166b19f5e03ef398a0b37e15c50040b3fe2ce13c98580d46fc1a6d4ef2",
+    "run_s1b.py": "476a75bc66e9e0ef192109f04f8659cfe02eb8e2ea66ea5fd26cda2337273ed5",
+    "counter.py": "c9fd97462bb42c32fc72062e4fa5b3addddb26bef09317a45e41d033e05cf052",
+    "calibration.log": "36de69637dcfcfc92989bc1e4aa770be08f667c1e624487001062dd3125fe9c3",
+    "freeze.py": "95c40da5ef644d79c3f854b2cffe51cd4fb924609fba13d02d3daa7bc734df06"
+  }
+}

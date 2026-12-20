@@ -1,0 +1,21 @@
+{
+  "physical_steps": 7707600,
+  "peak_ground_mm": 15.65674766454693,
+  "limb_contact_points": 883314,
+  "zero_limb_event_bodies": 10,
+  "all_under_one_ms": false,
+  "machines": 60,
+  "paired_prefixes": 120,
+  "permutation_SE2_noise_ticks": 250200,
+  "independent_substep_replay": [
+    1001,
+    2001,
+    2101,
+    2201
+  ],
+  "backward": 0,
+  "grad": 0,
+  "nonfinite": 0,
+  "stats": true,
+  "source": true
+}

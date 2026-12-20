@@ -1,0 +1,23 @@
+{
+  "runs": 96,
+  "steps": 792000,
+  "updates": 88563,
+  "counter_seed": 101,
+  "counter_runs": 12,
+  "action_diff": 0.0,
+  "state_diff": 0.0,
+  "weight_diff": 0.0,
+  "mujoco_backward": 0,
+  "initial": 0.0,
+  "max_depth_m": 0.011592673944037166,
+  "replay_seed": 102,
+  "replay_substeps": 396000,
+  "nonfinite": 0,
+  "sleep_updates": 0,
+  "params": [
+    6784,
+    12416
+  ],
+  "contrasts": 48,
+  "statistics": "exact CSV + independent signed ranks, t, CI, Holm"
+}

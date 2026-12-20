@@ -1,0 +1,11 @@
+{
+  "iteration": 210,
+  "hash": {
+    "raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/random_dna.pt": "570138f796d1e99dd35bd21711fe1b772f806ddab211825dbecd320ebdd3f2d3",
+    "dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0",
+    "meta_arena.py": "f6a9d1dd3330e60c0b185161833e7bfd6b690c5b7f4a0001b6e19dc21067c68a",
+    "results/breeding_curve.csv": "bb0f3f0d82d436d23fd05df0dc033b2dc8dc9b6c8dc47c04cea1c454f9053487",
+    "results/arena_gate.json": "20f5835805dfc4c62d982f42a0283f4ccd47ad4d1546d10fe1d2823f5f39ec9f"
+  }
+}

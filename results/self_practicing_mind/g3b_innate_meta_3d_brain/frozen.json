@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-20T06:19:17.600082+00:00",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "tests": 16,
+  "holm": "max of paired t and exact Wilcoxon",
+  "sha256": {
+    "LOCK.md": "6eaa8b42e7c48a0f9d0f467f97f8bd4653f668db067c6e13c515286c822fb105",
+    "innate_brain.pt": "180cea7f665c35ac8166b63613fe3801776b52d2b2617ab9e3898f73343662be",
+    "results/train_curve.csv": "c09dfccd5337101e150c27b61f7685982e766bd69993e77ffba7ddd8c61d851c",
+    "raw/innate_fast.pt": "180cea7f665c35ac8166b63613fe3801776b52d2b2617ab9e3898f73343662be",
+    "raw/no_fast_trace.pt": "f2ac282c206465d02f38dcc034241b234b152cd3c310e5bbc6c60d8943ac4e09",
+    "raw/random_brain.pt": "9b54adadd45f710655dafda400fc7780782427409aab13a537d03a08129a0d5d",
+    "morph_gen.py": "9e2ccb019c6a51d46e53d917a37aca97fba7f3a3de8ea76922b6a0b6c9322883",
+    "envs_3d.py": "7eee73edf0b8cc184df3536a3c7cd0a1e18e6f4e46cd0324f9416783feea797d",
+    "brain.py": "6240302c54b9bf610be338203da9ba586d98ee08d732b77ba98a854352368647",
+    "train_g3b.py": "a1ba331d9d77db615ac22ce477a852f91bd9eb0f7ff5ac048c9964eb75e9bf6d",
+    "eval_g3b.py": "88cb4600169c69fb605e080541163956e302dc434963980d7cb7a5b58a184cc0",
+    "freeze.py": "666fda9bcd30b780b76241ef3bb1d073b6f783ec00d946253a5e410d3accda9b",
+    "analyze.py": "c6cf56402771cdb605aa20f3f584672ae3d6e728201dd4f10b351472a879038e",
+    "diagnostics.py": "e886c54f422514c25d1de719c3327033505295156ddedcb46e17a3020e3813d9"
+  }
+}

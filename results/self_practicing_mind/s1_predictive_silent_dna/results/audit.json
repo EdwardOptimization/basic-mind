@@ -1,0 +1,16 @@
+{
+  "runs": 96,
+  "substeps": 3168000,
+  "initial_depth": 0,
+  "max_depth_m": 0.009767582918270682,
+  "mujoco": "4.0.0",
+  "mujoco_backward": 0,
+  "nonfinite": 0,
+  "torque_counterfactual_max": 0.0,
+  "injected_full_runs": 96,
+  "live_prefix_checks": 12,
+  "loser_updates": 0,
+  "sleep_updates": 0,
+  "holm_tests": 24,
+  "status": "PASS"
+}

@@ -1,0 +1,195 @@
+{
+  "dev": [
+    1,
+    2
+  ],
+  "formal": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "steps": [
+    9000,
+    2000,
+    4000,
+    3000
+  ],
+  "arms": [
+    "G3a-MetaDNA",
+    "G3a-RandomDNA",
+    "Hand-AdamW",
+    "Hand-TrueECM",
+    "Static-RMA",
+    "Passive"
+  ],
+  "lr": [
+    0.016,
+    0.016,
+    0.012,
+    0.003
+  ],
+  "dna": {
+    "raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/random_dna.pt": "570138f796d1e99dd35bd21711fe1b772f806ddab211825dbecd320ebdd3f2d3",
+    "dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0"
+  },
+  "tests": [
+    [
+      "C0",
+      "Arm4-3D",
+      "S1",
+      "Hand-AdamW",
+      "Passive"
+    ],
+    [
+      "C1",
+      "Arm4-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "G3a-RandomDNA"
+    ],
+    [
+      "C1",
+      "Arm4-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Passive"
+    ],
+    [
+      "C2",
+      "Arm4-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C2",
+      "Arm4-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Arm4-3D",
+      "noise",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Arm4-3D",
+      "noise",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C3",
+      "Arm4-3D",
+      "return20",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Arm4-3D",
+      "return20",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C4",
+      "Arm4-3D",
+      "S3",
+      "G3a-MetaDNA",
+      "Static-RMA"
+    ],
+    [
+      "C0",
+      "Bot6-3D",
+      "S1",
+      "Hand-AdamW",
+      "Passive"
+    ],
+    [
+      "C1",
+      "Bot6-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "G3a-RandomDNA"
+    ],
+    [
+      "C1",
+      "Bot6-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Passive"
+    ],
+    [
+      "C2",
+      "Bot6-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C2",
+      "Bot6-3D",
+      "S1",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Bot6-3D",
+      "noise",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Bot6-3D",
+      "noise",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C3",
+      "Bot6-3D",
+      "return20",
+      "G3a-MetaDNA",
+      "Hand-AdamW"
+    ],
+    [
+      "C3",
+      "Bot6-3D",
+      "return20",
+      "G3a-MetaDNA",
+      "Hand-TrueECM"
+    ],
+    [
+      "C4",
+      "Bot6-3D",
+      "S3",
+      "G3a-MetaDNA",
+      "Static-RMA"
+    ]
+  ],
+  "files": {
+    "envs_3d.py": "91caf32a9e4c57ca15676019548b9b4075bc66e3b800b8788949809a02298a90",
+    "learners.py": "88e789a52886c4cca5b846532b5572e7e781e7eb0b0dde67cdfcac95a9425178",
+    "run_g3a.py": "7a7b489531a9cf25c484131f812fb3e31430eb1c3265607005506e996f20f112",
+    "LOCK.md": "594cd74dd4d88a69dc64236efe95f705b655e1204e8659c259ea3f62985847f0",
+    "results/clean_base_gate.json": "1a582522ea2bc0dc13a3f829a5ee7dbb619be95acd04c9a001145f910ae977af",
+    "freeze.py": "92af932fefc04590375dc24861b1688459aa2160d26eee3728f498937a1f077f"
+  },
+  "mujoco": "4.0.0",
+  "torch": "2.11.0+cu130"
+}
