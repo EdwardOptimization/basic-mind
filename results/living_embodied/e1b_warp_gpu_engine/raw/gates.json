@@ -1,0 +1,111 @@
+{
+  "gate1": {
+    "symmetry": {
+      "value": 0.0,
+      "op": "<",
+      "threshold": 1e-06,
+      "passed": true
+    },
+    "healthy_mean": {
+      "value": 493.3265838623047,
+      "op": ">=",
+      "threshold": 450,
+      "passed": true
+    },
+    "health_updates": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "storm_lives": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "return_ms": {
+      "value": 40.0,
+      "op": "<=",
+      "threshold": 200,
+      "passed": true
+    },
+    "p99_ms": {
+      "value": 0.033629290759563446,
+      "op": "<",
+      "threshold": 0.2,
+      "passed": true
+    },
+    "max_torque": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    }
+  },
+  "gate2": {
+    "gain": {
+      "value": 5.041855023552973,
+      "op": ">=",
+      "threshold": 25,
+      "passed": false
+    },
+    "pure_median": {
+      "value": 0.16832401355107623,
+      "op": ">=",
+      "threshold": 60,
+      "passed": false
+    },
+    "pure_mean": {
+      "value": -11.110483060280481,
+      "op": ">=",
+      "threshold": 75,
+      "passed": false
+    },
+    "late_mean": {
+      "value": 7.281134128570556,
+      "op": ">=",
+      "threshold": 80,
+      "passed": false
+    },
+    "pure40": {
+      "value": 0.0,
+      "op": ">=",
+      "threshold": 6,
+      "passed": false
+    },
+    "vs_frozen": {
+      "value": 17.48962104320526,
+      "op": ">=",
+      "threshold": 40,
+      "passed": false
+    },
+    "vs_random": {
+      "value": -31.946821639935173,
+      "op": ">=",
+      "threshold": 30,
+      "passed": false
+    },
+    "vs_hand": {
+      "value": -63.93299312689082,
+      "op": ">=",
+      "threshold": 15,
+      "passed": false
+    },
+    "climb": {
+      "value": -9.68676354487737,
+      "op": ">=",
+      "threshold": 20,
+      "passed": false
+    }
+  },
+  "pass1": true,
+  "pass2": false,
+  "prior_mean": 4.270944857348999,
+  "validation_mean": 9.312799880901972,
+  "symmetry_trials": 100000,
+  "zero_backprop": true,
+  "bytes": 208,
+  "archive_bytes": 468,
+  "formal_lives": 0
+}

@@ -1,0 +1,89 @@
+{
+  "training_ranking": {
+    "selected_front": 121.5182480880751,
+    "selected_crawler": 220.48584291766565,
+    "rank_front": 4,
+    "rank_crawler": 4,
+    "quad_only_id": 114,
+    "quad_only_front": 129.8013448792477,
+    "quad_only_crawler": 169.9940103706233,
+    "feasible": 108,
+    "front_crawler_correlation": 0.1846340312938404
+  },
+  "solver_limit_messages": 217,
+  "line_search_limit_messages": 3,
+  "max_replay_error": [
+    2.220446049250313e-14,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "raw_late_mean": 74.77735016926404,
+  "raw_hand_gain": 27.2743135403138,
+  "development": [
+    {
+      "seed": 101,
+      "explore_last30": 5.558898581269758,
+      "pure_raw": 12.057056746894583,
+      "pure_active": 1500.0,
+      "pure_caps": 1.0,
+      "fall_time_s": 60.440000000000005
+    },
+    {
+      "seed": 102,
+      "explore_last30": 97.67423165165773,
+      "pure_raw": 0.6817947209945736,
+      "pure_active": 1500.0,
+      "pure_caps": 0.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 103,
+      "explore_last30": 93.95193057264703,
+      "pure_raw": 141.7672346437183,
+      "pure_active": 1500.0,
+      "pure_caps": 7.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 104,
+      "explore_last30": 71.00805377272886,
+      "pure_raw": 7.025605049839712,
+      "pure_active": 1500.0,
+      "pure_caps": 0.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 105,
+      "explore_last30": 39.560268407067724,
+      "pure_raw": 155.6905258582301,
+      "pure_active": 1500.0,
+      "pure_caps": 9.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 106,
+      "explore_last30": 36.41661257834868,
+      "pure_raw": 1.2372504077013733,
+      "pure_active": 1500.0,
+      "pure_caps": 0.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 107,
+      "explore_last30": 146.7073214619319,
+      "pure_raw": 152.9067280750669,
+      "pure_active": 1500.0,
+      "pure_caps": 7.0,
+      "fall_time_s": null
+    },
+    {
+      "seed": 108,
+      "explore_last30": 64.7856968271799,
+      "pure_raw": 169.40839335294754,
+      "pure_active": 1500.0,
+      "pure_caps": 7.0,
+      "fall_time_s": null
+    }
+  ]
+}

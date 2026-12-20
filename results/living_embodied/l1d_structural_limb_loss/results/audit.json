@@ -1,0 +1,22 @@
+{
+  "integrity": "PASS",
+  "runs": 50,
+  "continuous_substeps": 3300000,
+  "probe_substeps": 600000,
+  "dead_noise_substeps": 2400000,
+  "gear": 0,
+  "dead_generalized_torque_abs_max": 0,
+  "shadow_qpos_qvel_qacc_bit_diff": 0,
+  "initial_penetration_mm": 0,
+  "max_mm": 11.241385267858838,
+  "stream_backward": 0,
+  "stream_grad": 0,
+  "stream_replay": 0,
+  "mujoco_backward": 0,
+  "finite": true,
+  "stats": "paired t, exact permutation signed-rank, global Holm 28",
+  "C0": true,
+  "C1": false,
+  "C2": true,
+  "C3_resolved": 0
+}

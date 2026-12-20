@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "mujoco": "4.0.0",
+  "runs": 50,
+  "substeps": 3300000,
+  "injured_noise_substeps": 2400000,
+  "bit_differences": 0,
+  "max_abs_broken_generalized_torque": 0.0,
+  "initial_pen_mm": 0,
+  "max_pen_mm": 12.174095687900698,
+  "nonfinite": 0,
+  "explore_updates": 0,
+  "stage3_compact_gate_and_noise_equal": true,
+  "matched_probes": 50,
+  "holm_family": 32,
+  "significant": 0,
+  "C0": true,
+  "C1": false,
+  "C2": false,
+  "C3_snap_pass": {
+    "L1e-StreamDNA": true,
+    "L1e-StreamHand": true,
+    "L1e-Dense1032": false,
+    "Explore-Frozen": false
+  }
+}

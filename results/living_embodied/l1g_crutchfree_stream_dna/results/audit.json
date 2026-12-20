@@ -1,0 +1,410 @@
+{
+  "status": "DEV_STOP",
+  "formal_lives": 0,
+  "rear_performance_lives": 0,
+  "dna_sha256": "a563f8cf4c07f2ecbadca8c5fbb35c5cefa5ac1f1380defba181dbf7deb53313",
+  "warm_sha256": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+  "quad_sha256": "ea45d91422cefb2437b71c59b9cf798cb4af82e05b5148f98ff9ae8f7321d13a",
+  "bytes": 324,
+  "symmetry_residue": 0,
+  "backward": 0,
+  "autograd_grad": 0,
+  "B": 1,
+  "all_search_lives": 9948,
+  "validation_and_finalist_reruns": 244,
+  "dev_lives": 20,
+  "physical_checks": [
+    {
+      "file": "d20_CrutchFree-StreamDNA_101.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_101.npy",
+      "dead": [
+        5,
+        7
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_102.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_102.npy",
+      "dead": [
+        5,
+        7
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_103.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_103.npy",
+      "dead": [
+        5,
+        7
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_104.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_CrutchFree-StreamDNA_104.npy",
+      "dead": [
+        5,
+        7
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Explore-Frozen_101.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Explore-Frozen_102.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Explore-Frozen_103.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Explore-Frozen_104.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_RandomDNA_101.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_RandomDNA_102.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_RandomDNA_103.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_RandomDNA_104.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Frozen-Base_101.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Frozen-Base_102.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Frozen-Base_103.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "d20_Frozen-Base_104.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "L1e-HandRef_101.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "L1e-HandRef_102.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "L1e-HandRef_103.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    },
+    {
+      "file": "L1e-HandRef_104.npy",
+      "dead": [
+        1,
+        3
+      ],
+      "commands": 16500,
+      "bad_torque_checks": 192000,
+      "shadow_bit_difference": 0,
+      "torque_sensor_difference": 0
+    }
+  ],
+  "gate": {
+    "healthy_min": {
+      "value": 465.5396758083235,
+      "limit": 450,
+      "passed": true
+    },
+    "upright_min": {
+      "value": 1.0,
+      "limit": 1,
+      "passed": true
+    },
+    "updates_max": {
+      "value": 0.0,
+      "limit": 0.01,
+      "passed": true
+    },
+    "storm_total": {
+      "value": 0.0,
+      "limit": 1,
+      "passed": true
+    },
+    "lag_survivors": {
+      "value": 120.0,
+      "limit": 200,
+      "passed": true
+    },
+    "forget_total": {
+      "value": 0.0,
+      "limit": 0,
+      "passed": true
+    },
+    "p99_max": {
+      "value": 0.014614230000000006,
+      "limit": 0.5,
+      "passed": true
+    },
+    "validation_gain": {
+      "value": 4.358771863950839,
+      "limit": 25,
+      "passed": false
+    },
+    "late": {
+      "value": 35.96030988960615,
+      "limit": 85,
+      "passed": false
+    },
+    "vs_explore": {
+      "value": 38.71914786425254,
+      "limit": 35,
+      "passed": true
+    },
+    "vs_random": {
+      "value": 1.5902021984250236,
+      "limit": 35,
+      "passed": false
+    },
+    "pure": {
+      "value": 27.55193968710477,
+      "limit": 70,
+      "passed": false
+    },
+    "rise": {
+      "value": -12.543194591441694,
+      "limit": 25,
+      "passed": false
+    }
+  },
+  "holm": "synthetic self-check only",
+  "native_control_p99_ms": [
+    0.013880270000000049,
+    0.014614230000000006,
+    0.011950210000000005,
+    0.012417390000000052
+  ],
+  "recovery": [
+    {
+      "seed": 101,
+      "fallen": false,
+      "lag_ms_or_censored": 120,
+      "silent_probes": 1494,
+      "different_actions": 0,
+      "early_sigma": 0.20218081399546645,
+      "late_sigma": 0.23571377330025037,
+      "early_tau_steps": 26.092080570220947,
+      "late_tau_steps": 25.91986341603597
+    },
+    {
+      "seed": 102,
+      "fallen": true,
+      "lag_ms_or_censored": 30000,
+      "silent_probes": 1377,
+      "different_actions": 0,
+      "early_sigma": 0.24064878360461445,
+      "late_sigma": 0.32286890610059105,
+      "early_tau_steps": 26.388077789306642,
+      "late_tau_steps": 26.749933948516844
+    },
+    {
+      "seed": 103,
+      "fallen": false,
+      "lag_ms_or_censored": 80,
+      "silent_probes": 1496,
+      "different_actions": 0,
+      "early_sigma": 0.2600810250369832,
+      "late_sigma": 0.29656772450357677,
+      "early_tau_steps": 26.66669256210327,
+      "late_tau_steps": 26.472876066843668
+    },
+    {
+      "seed": 104,
+      "fallen": false,
+      "lag_ms_or_censored": 60,
+      "silent_probes": 1497,
+      "different_actions": 0,
+      "early_sigma": 0.15150396611937322,
+      "late_sigma": 0.24462266523608317,
+      "early_tau_steps": 26.20917174720764,
+      "late_tau_steps": 26.15395439147949
+    }
+  ],
+  "hardware": "RTX 5080 for evolution, Ryzen 9 9950X3D for physical lives",
+  "native_builds_matched": 3,
+  "forbidden_file_tests": 3,
+  "handref_separate_process": true,
+  "dev_pure_nonzero_updates": 0,
+  "dev_pure_nonzero_sigma": 0,
+  "dead_torque_abs_max": 0,
+  "output_comparison": "float32 byte equality at identical input after silencing"
+}

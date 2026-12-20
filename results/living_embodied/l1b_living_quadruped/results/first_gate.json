@@ -1,0 +1,97 @@
+{
+  "innate": [
+    {
+      "mm_s": 484.23495598212537,
+      "captures": 23,
+      "upright": 1.0,
+      "peak_mm": 10.335937787314279
+    },
+    {
+      "mm_s": 496.3654076626828,
+      "captures": 25,
+      "upright": 1.0,
+      "peak_mm": 9.679874942907695
+    }
+  ],
+  "innate_checkpoint": 540,
+  "teacher": [
+    {
+      "mm_s": 465.8946021259304,
+      "captures": 23,
+      "upright": 1.0,
+      "peak_mm": 9.122159985752727
+    },
+    {
+      "mm_s": 485.35538825868224,
+      "captures": 25,
+      "upright": 1.0,
+      "peak_mm": 11.450869205707919
+    }
+  ],
+  "teacher_checkpoint": 540,
+  "rma": [
+    {
+      "mm_s": 402.37959161092,
+      "captures": 20,
+      "upright": 0.8766666666666667,
+      "peak_mm": 11.806274869460767
+    },
+    {
+      "mm_s": 486.5736263325824,
+      "captures": 25,
+      "upright": 1.0,
+      "peak_mm": 10.608062919295572
+    }
+  ],
+  "rma_injured": [
+    {
+      "mm_s": 105.23119496770045,
+      "captures": 5,
+      "upright": 1.0,
+      "peak_mm": 11.52563923448588
+    },
+    {
+      "mm_s": 18.54723499339013,
+      "captures": 1,
+      "upright": 1.0,
+      "peak_mm": 5.842856715837411
+    }
+  ],
+  "passive": [
+    {
+      "mm_s": 6.994405055138486e-13,
+      "captures": 0,
+      "upright": 1.0,
+      "peak_mm": 1.150250000000054
+    },
+    {
+      "mm_s": -8.511709855459533e-14,
+      "captures": 0,
+      "upright": 1.0,
+      "peak_mm": 1.150250000000054
+    }
+  ],
+  "seeds": [
+    1,
+    2
+  ],
+  "checks": [
+    {
+      "innate": true,
+      "teacher": true,
+      "rma": false,
+      "drop": true,
+      "passive": true,
+      "penetration": true
+    },
+    {
+      "innate": true,
+      "teacher": true,
+      "rma": true,
+      "drop": true,
+      "passive": true,
+      "penetration": true
+    }
+  ],
+  "base_pass": false
+}

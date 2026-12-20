@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "one": {
+    "health": 477.1941294931275,
+    "upright": 1.0,
+    "updates": 0.0,
+    "mismatch": 0.0,
+    "storm_wake": 0.0,
+    "switch": 140.0,
+    "p99": 0.010899100000000002,
+    "silent_mismatch": 0.0,
+    "explained": 0.6815082091790889
+  },
+  "two": {
+    "validation": 27.332224281532753,
+    "late": 105.96283298090651,
+    "pure": 125.96480559182407,
+    "over_frozen": 82.51992426315843,
+    "over_random": 37.73795297460062,
+    "climb": 61.07485960498204
+  },
+  "stream": {
+    "odd_feedback": 0.0,
+    "odd_eligibility": 0.0,
+    "zero_drift": 0.0,
+    "frozen_Q_changes": 0.0,
+    "probe_w_changes": 0.0,
+    "health_nonzero_W": 0.0,
+    "stream_differences": 0.0,
+    "max_Q_orthogonality_error": 1.2212453270876722e-15,
+    "explained": [
+      0.6715163681458561,
+      0.6680354479669112,
+      0.6927019922897306,
+      0.6937790283138583
+    ]
+  },
+  "access": {
+    "files": [
+      "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt",
+      "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py"
+    ],
+    "modules": [],
+    "pid": 1633002,
+    "selection": "69bfbf9e23b0559b6289e08e251ed8735e53c2cebb651ab65d432327bd6a882a"
+  }
+}

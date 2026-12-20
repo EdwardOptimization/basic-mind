@@ -1,0 +1,285 @@
+{
+  "dna_sha256": "9b24325689e674c9d4dc225839c631fe77e2308e108407308d4e7f51969cf7af",
+  "symmetry": {
+    "samples": 100000,
+    "odd": 0.0,
+    "zero": 0.0,
+    "inactive": 0.0,
+    "double_check": 5.669708078026581e-09
+  },
+  "gen0": 4.3129945146154425,
+  "prior_samples": 48,
+  "validation_raw_means": [
+    4.4114155143882465,
+    52.28517684559625
+  ],
+  "dev": {
+    "EvoDNA": {
+      "falls": 1,
+      "pure_raw": 53.43643549207885,
+      "pure": 53.48627974667681,
+      "median": 21.783399292467383,
+      "late": 63.908564764087984,
+      "early": 36.638504486519345
+    },
+    "Explore-Frozen": {
+      "falls": 2,
+      "pure_raw": -8.459928190061364,
+      "pure": -8.48604391195298,
+      "median": -6.9835246195024565,
+      "late": 4.854890695500553,
+      "early": 35.5538717357909
+    },
+    "RandomDNA": {
+      "falls": 1,
+      "pure_raw": 32.232855337416645,
+      "pure": 32.232813246889776,
+      "median": 0.05351537782855578,
+      "late": 32.05647746383495,
+      "early": 13.77271680177358
+    },
+    "Frozen-Base": {
+      "falls": 1,
+      "pure_raw": -5.482392089718354,
+      "pure": -5.482412405797628,
+      "median": 0.0012550435534201352,
+      "late": -6.738446542674344,
+      "early": -1.1700025827857798
+    },
+    "L1e-HandRef": {
+      "falls": 3,
+      "pure_raw": 43.43604631670507,
+      "pure": 37.59065644331379,
+      "median": 0.12042837956418027,
+      "late": 42.67184783885138,
+      "early": 21.263778581965028
+    }
+  },
+  "selected": 52.06950724093879,
+  "gate1": {
+    "prefix_falls": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "payload_bytes": {
+      "value": 208.0,
+      "test": "<",
+      "threshold": 1024,
+      "passed": true
+    },
+    "odd": {
+      "value": 0.0,
+      "test": "<",
+      "threshold": 1e-06,
+      "passed": true
+    },
+    "zero": {
+      "value": 0.0,
+      "test": "<",
+      "threshold": 1e-06,
+      "passed": true
+    },
+    "inactive": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "p99_ms": {
+      "value": 0.02858974039554596,
+      "test": "<",
+      "threshold": 0.2,
+      "passed": true
+    },
+    "healthy_v": {
+      "value": 485.87017873105407,
+      "test": ">=",
+      "threshold": 450,
+      "passed": true
+    },
+    "upright_min": {
+      "value": 0.952520640824633,
+      "test": ">",
+      "threshold": 0,
+      "passed": true
+    },
+    "updates": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "healthy_diff": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "healthy_awake": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "storm_n": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "return_ms": {
+      "value": 60.0,
+      "test": "<=",
+      "threshold": 200,
+      "passed": true
+    },
+    "silent_diff": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "torque": {
+      "value": 0.0,
+      "test": "==",
+      "threshold": 0,
+      "passed": true
+    }
+  },
+  "gate2": {
+    "validation_gain": {
+      "value": 47.75651272632335,
+      "test": ">=",
+      "threshold": 25,
+      "passed": true
+    },
+    "pure_median": {
+      "value": 21.783399292467383,
+      "test": ">=",
+      "threshold": 60,
+      "passed": false
+    },
+    "pure_mean": {
+      "value": 53.48627974667681,
+      "test": ">=",
+      "threshold": 75,
+      "passed": false
+    },
+    "late_mean": {
+      "value": 63.908564764087984,
+      "test": ">=",
+      "threshold": 80,
+      "passed": false
+    },
+    "pure_ge40": {
+      "value": 3.0,
+      "test": ">=",
+      "threshold": 6,
+      "passed": false
+    },
+    "late_vs_explore": {
+      "value": 59.05367406858744,
+      "test": ">=",
+      "threshold": 40,
+      "passed": true
+    },
+    "late_vs_random": {
+      "value": 31.852087300253032,
+      "test": ">=",
+      "threshold": 30,
+      "passed": true
+    },
+    "pure_vs_hand": {
+      "value": 15.895623303363013,
+      "test": ">=",
+      "threshold": 15,
+      "passed": true
+    },
+    "climb": {
+      "value": 27.27006027756864,
+      "test": ">=",
+      "threshold": 20,
+      "passed": true
+    }
+  },
+  "passed": false,
+  "replay": {
+    "v_abs": 1.7763568394002505e-13,
+    "pos_abs": 0.0,
+    "up_abs": 0.0,
+    "torque": 0.0
+  },
+  "counterfactual": {
+    "frames": 132000,
+    "changed": 0,
+    "max_abs": 0.0
+  },
+  "lineage": {
+    "generations": 160,
+    "training_lives": 30720,
+    "updates": 160,
+    "all_infeasible": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      60
+    ],
+    "unsafe_center_generations": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "feasible_with_falls": 2906,
+    "tournament_size": 191,
+    "tournament_eligible": 146,
+    "winner": 183,
+    "eligible_front_peak_mean": 77.39813207548698,
+    "eligible_front_peak_median": 76.98089339431928,
+    "train_front": {
+      "falls": 1,
+      "healthy_awake": 0,
+      "storm_awake": 0,
+      "return_ms": 100.0,
+      "pure_mean": 75.99541915033558,
+      "pure_median": 76.98089339431928,
+      "late_mean": 71.542349243617
+    },
+    "train_mix": {
+      "falls": 3,
+      "healthy_awake": 0,
+      "storm_awake": 0,
+      "return_ms": 80.0,
+      "pure_mean": 95.31370002062333,
+      "pure_median": 80.44395854474716,
+      "late_mean": 96.98678772123057
+    },
+    "validation": {
+      "falls": 1,
+      "healthy_awake": 0,
+      "storm_awake": 0,
+      "return_ms": 100.0,
+      "pure_mean": 52.06950724093879,
+      "pure_median": 58.43580662971092,
+      "late_mean": 56.47200710754902
+    }
+  }
+}

@@ -1,0 +1,11 @@
+claim,metric,against,n,mean_diff,p_t,p_w,holm_t,holm_w,supported,status
+C1,late,Explore-Frozen,4,38.71914786425254,,,,,,descriptive_dev
+C1,cap,Explore-Frozen,4,3.0,,,,,,descriptive_dev
+C1,pure,Frozen-Base,4,39.422677991243276,,,,,,descriptive_dev
+C1,rise,zero,4,-12.543194591441694,,,,,,descriptive_dev
+C2,late,RandomDNA,4,1.5902021984250236,,,,,,descriptive_dev
+C2,cap,RandomDNA,4,0.75,,,,,,descriptive_dev
+C3,late,L1e-HandRef,4,-38.92388997756518,,,,,,descriptive_dev
+C3,pure,L1e-HandRef,4,-48.98636276467032,,,,,,descriptive_dev
+C4,late,Explore-Frozen,0,,,,,,,sealed
+C4,cap,Explore-Frozen,0,,,,,,,sealed

@@ -1,0 +1,1 @@
+{"mode": 1, "arm": "Newborn-StreamDNA", "seed": 101, "hash": "2cfcb474aa2ca176fd89f36f5b0fff872fc2075a7109486a20b5d8170d3c3e4e", "initial_ncon": [0, 0], "leg_ground_substeps": 0, "dead_substeps": 48000, "max_torque": 0.0, "p99_ms": 0.02859}

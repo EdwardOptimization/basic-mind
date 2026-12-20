@@ -1,0 +1,28 @@
+{
+  "max_p99_ms": {
+    "Explore-Frozen": 0.4210702500000003,
+    "Frozen-Base": 0.07607530000000026,
+    "L1e-Dense1032": 0.23487274000000014,
+    "L1e-StreamDNA": 0.4408802000000004,
+    "L1e-StreamHand": 0.23200847000000094
+  },
+  "timing": "observation to action including gate and prediction, excluding noise generation, weight update and physics",
+  "dna_fp32_bytes": 896,
+  "plastic_parameters": [
+    40,
+    40,
+    1032,
+    0,
+    0
+  ],
+  "streaming_core_bytes_w_e_xi_local_state": [
+    1920,
+    960,
+    24768
+  ],
+  "replay": 0,
+  "backward": 0,
+  "autograd_grad": 0,
+  "mujoco_backward": 0,
+  "evidence": "Forbidden torch calls trapped in deployment. Independent online reproduction of all actions and update norms from one current sample, no history access by Stream. Core counts active arrays only, excluding logging, fixed models, scratch and unused state."
+}

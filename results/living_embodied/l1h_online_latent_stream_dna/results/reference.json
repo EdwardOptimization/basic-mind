@@ -1,0 +1,10 @@
+{
+  "pid": 1633003,
+  "sources": {
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py": "ea45d91422cefb2437b71c59b9cf798cb4af82e05b5148f98ff9ae8f7321d13a",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/synergy_stream.py": "b0855368d681fa3008a5048300d023e7b8df0f9ed7b13a70084a62bf3fcb9948",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/raw/healthy_basis.npz": "e1fa316813d9140c91d622da017aa81897928e1ff692e15c992eebac640a2606",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/common.py": "979824364b28604d9b568b2c6242a80f9f3eefd7107ad0e6347e58cdfb5d56d4"
+  }
+}

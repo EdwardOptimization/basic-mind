@@ -1,0 +1,13 @@
+{
+  "p99_ms": {
+    "G4c-FullCausal": 0.33521216000000026,
+    "G4c-JointOnly": 0.2331764200000001,
+    "G4c-NoFastTrace": 0.12273631000000006,
+    "G4c-RandomBrain": 0.3172648000000004
+  },
+  "frozen_weight_changes": 0,
+  "device": "CPU",
+  "peak_reserved_bytes": 0,
+  "mujoco": "4.0.0",
+  "torch": "2.11.0+cu130"
+}

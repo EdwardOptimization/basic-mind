@@ -1,0 +1,14 @@
+{
+  "device": "CPU",
+  "reserved_bytes": 0,
+  "max_p99_ms": {
+    "Frozen-Base": 0.021845840000000064,
+    "MetaCritic": 0.05094,
+    "Online-Adam": 0.03612008000000002,
+    "StreamDNA": 0.03803765000000001,
+    "StreamHand": 0.02741832000000003
+  },
+  "plastic_weights": 1096,
+  "local_state_floats": 3288,
+  "dna_bytes": 960
+}

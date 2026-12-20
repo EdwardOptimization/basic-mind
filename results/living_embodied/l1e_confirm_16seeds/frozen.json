@@ -1,0 +1,38 @@
+{
+  "protocol": "# L1e-Confirm | prospective lock\nSingle local CPU run, 10 workers, OMP and BLAS 1. All seeds 201 through 216 inclusive paired in order across k=1 StreamLowD (Hand), 2 Dense1032, 3 Explore-Frozen, 4 Frozen-Base. No replacement, tuning, DNA, refit or calibration. Assets and complete executable constants bound by frozen.json. Unmodified Quad and Stream. Only load actor, predictor and PCA. No stage input. Fresh adaptation per lifetime.\n\nContinuous 50 Hz with previous command lag, 4 \u00d7 5 ms per step. Healthy [0,30), noise [30,60), damaged [60,300), restored [300,330). Gaussian SD .0005 observation and .2 N xyz, both \u00d710 only in noise stage, seed+20000. Gear 0 and damping 10 on motors 1,3 throughout damage. Gate speed <.017 for >=8 ticks with cumulative prediction error >.105 \u00d7 count on >=2 channels, off on one masked speed >.08. Frozen base bypasses gate. Perturbation RNG seed+50000, redraw every 35 ticks, sigma .13, applied only while awake. K=3 clipped \u00b13 plus bias and tanh residual per channel or dense trunk+bias norm 2.2. B=1 scalar closure error against running baseline rate .004, trace rate .15, lr .006, clip \u00b1.9. Frozen arms never change weights.\n\nPrimary n=16. Late [240,300) mean closure before respawn mm/s then total captures, Stream minus Explore (#1,2), Base (#3,4), Dense (#5,6). #7 Stream late speed minus early [60,80). Two-sided paired Student t (15 df, unadjusted 95% CI) and exhaustive two-sided signed ranks (omit zeros, midranks, doubled smaller inclusive tail capped at one). Holm separately over seven per method. Win iff positive mean and both adjusted p <.05. Secondary descriptive split by Stream upright throughout late window (alignment >.7), same seeds across arms. Report flips separately by nonpositive alignment. No subset inference.\n\nC0 requires hashes, exact independent substep and broken-control shadow equality, zero broken actuator generalized torque, zero torque sensor effect, no gradients/backward or replay, no frozen updates, all finite, zero initial penetration, sampled max <26 mm, every forward p99 <1 ms, each arm healthy mean >=450 mm/s and every healthy tick upright and asleep. C1 wins 1\u20134 and 7. C2 wins 5\u20136. C3 Stream any awake step in noise on <=1 seed, maximum time to sustained silence from 300 s <200 ms (20 ms per tick through last awake tick), all 16 final-mask frozen no-exploration matched first 30 s probes bit exact. Audit all arms. Integrity checked independently of scientific outcomes.\n",
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216
+  ],
+  "source": {
+    "quad_env.py": "ea45d91422cefb2437b71c59b9cf798cb4af82e05b5148f98ff9ae8f7321d13a",
+    "synergy_stream.py": "b0855368d681fa3008a5048300d023e7b8df0f9ed7b13a70084a62bf3fcb9948",
+    "common.py": "979824364b28604d9b568b2c6242a80f9f3eefd7107ad0e6347e58cdfb5d56d4",
+    "run_l1e.py": "983b93caee47d2d942a7edc05ca773a27ddd236ed3ffb808237a723fba616fb5",
+    "frozen.json": "1cbc538fe9b256c18081286df4954b604c50f81275d0ffc722027f1734bc7be8"
+  },
+  "hashes": {
+    "synergy_stream.py": "b0855368d681fa3008a5048300d023e7b8df0f9ed7b13a70084a62bf3fcb9948",
+    "quad_env.py": "ea45d91422cefb2437b71c59b9cf798cb4af82e05b5148f98ff9ae8f7321d13a",
+    "stats.py": "f8debfce273fbff832fb5c14aa22afb54304f7d11c8b0b2c7059f337a2f50530",
+    "run_confirm.py": "f21293b410e81441e15f90fbf00bdf33fff7eddc8975a62a23c55f3578e8512e",
+    "common.py": "f63203198e59c9110ccfa67c65970f6fd6c80a8fe8afaeedb2a361197813162d",
+    "assets/healthy_basis.npz": "e1fa316813d9140c91d622da017aa81897928e1ff692e15c992eebac640a2606",
+    "assets/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "LOCK.md": "95bdc8e50ec4a31d81140b954df4b132464e33563a11ee76e74267028a9677b1"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "precheck": {
+    "passed": true,
+    "one": {
+      "health": 477.1941294931275,
+      "upright": 1.0,
+      "updates": 0.0,
+      "mismatch": 0.0,
+      "storm_wake": 0.0,
+      "switch": 140.0,
+      "p99": 0.010899100000000002,
+      "silent_mismatch": 0.0,
+      "explained": 0.6815082091790889
+    },
+    "two": {
+      "validation": 27.332224281532753,
+      "late": 105.96283298090651,
+      "pure": 125.96480559182407,
+      "over_frozen": 82.51992426315843,
+      "over_random": 37.73795297460062,
+      "climb": 61.07485960498204
+    },
+    "stream": {
+      "odd_feedback": 0.0,
+      "odd_eligibility": 0.0,
+      "zero_drift": 0.0,
+      "frozen_Q_changes": 0.0,
+      "probe_w_changes": 0.0,
+      "health_nonzero_W": 0.0,
+      "stream_differences": 0.0,
+      "max_Q_orthogonality_error": 1.2212453270876722e-15,
+      "explained": [
+        0.6715163681458561,
+        0.6680354479669112,
+        0.6927019922897306,
+        0.6937790283138583
+      ]
+    },
+    "access": {
+      "files": [
+        "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt",
+        "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py"
+      ],
+      "modules": [],
+      "pid": 1633002,
+      "selection": "69bfbf9e23b0559b6289e08e251ed8735e53c2cebb651ab65d432327bd6a882a"
+    }
+  },
+  "C0": {
+    "passed": true,
+    "access": {
+      "pid": 1633500,
+      "files": [
+        "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt",
+        "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py"
+      ],
+      "modules": []
+    },
+    "hand_pid": 1633501,
+    "dna": "17833ce044efc1794f5ab76b4b60cc05b19964cbf0370faa24f82d3cae198275",
+    "genetic_bytes": 104,
+    "archive_bytes": 368,
+    "shadow_lives": 128,
+    "bad_channel_checks": 12288000,
+    "shadow_max": {
+      "torque": 0.0,
+      "gear": 0.0,
+      "obs": 0.0,
+      "actor": 0.0,
+      "torque_counterfactual": 0.0,
+      "v": 1.7763568394002505e-13,
+      "xy": 0.0,
+      "capture_or_orientation": 0.0
+    },
+    "stream_max": {
+      "Q_changes": 0.0,
+      "probe_changes": 0.0,
+      "nonzero_W": 0.0,
+      "replay_diff": 0.0,
+      "ortho_error": 8.881784197001252e-16
+    }
+  },
+  "C5": {
+    "front": {
+      "health_mean": 498.27971275399193,
+      "min_upright": 1.0,
+      "updates": 0.0,
+      "health_diff": 0.0,
+      "storm_lives": 0,
+      "max_switch_ms": 160.0,
+      "n_survive": 14,
+      "max_p99_ms": 0.01166701,
+      "silent_diff": 0.0,
+      "mean_explained": 0.6563807673809079,
+      "Q_samples_min": 1500.0,
+      "pass": true
+    },
+    "rear": {
+      "health_mean": 498.27971275399193,
+      "min_upright": 1.0,
+      "updates": 0.0,
+      "health_diff": 0.0,
+      "storm_lives": 0,
+      "max_switch_ms": 180.0,
+      "n_survive": 14,
+      "max_p99_ms": 0.053262910000000045,
+      "silent_diff": 0.0,
+      "mean_explained": 0.6563807673809079,
+      "Q_samples_min": 1500.0,
+      "pass": true
+    }
+  },
+  "groups": {
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+  },
+  "lock": "3d77fbaaae4d71bb98b95b473733f0d765094d4a2e1617b6140145fd84f4bd83"
+}

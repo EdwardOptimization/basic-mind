@@ -1,0 +1,9 @@
+{
+  "dna": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+  "gate_reproduced": true,
+  "passed": false,
+  "formal_files": 0,
+  "innate": "f15fcaece7306ac30cfcea342f355e4ed10162941ad16e10f684b4de59f26533",
+  "static": "5034b4536711afcb44181522cdd4304600fd3ff7cc55ab9e1d808c394b6b2acb",
+  "status": "BLOCKED_BASE_GATE"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "formal_episodes": 200,
+  "substeps_replayed": 800000,
+  "initial_penetration": 0,
+  "max_depth_mm": 14.001918965976023,
+  "permutation_max": 3.814697265625e-06,
+  "torque_decoy_max": 0.0,
+  "mujoco_backward": 0,
+  "nonfinite": 0,
+  "primary_wins": 0,
+  "locked_hashes": 15,
+  "p99_ms": {
+    "G4b-CausalFast": 0.17575891000000018,
+    "G4b-PPOOnlyFast": 0.1454443800000003,
+    "G4b-NoFastTrace": 0.10422568000000014,
+    "G4b-RandomBrain": 0.1520168200000002
+  },
+  "frozen_weight_changes": 0,
+  "device": "CPU",
+  "peak_reserved_bytes": 0,
+  "mujoco": "4.0.0",
+  "torch": "2.11.0+cu130"
+}

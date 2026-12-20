@@ -1,0 +1,20 @@
+{
+  "episodes": 200,
+  "substeps": 800000,
+  "initial_depth": 0,
+  "max_depth_mm": 10.618305036776976,
+  "permutation_max": 1.1920928955078125e-07,
+  "torque_noise_max": 0.0,
+  "frozen_weight_changes": 0,
+  "mujoco_backward": 0,
+  "nonfinite": 0,
+  "tests": 17,
+  "wins": 2,
+  "p99_ms": {
+    "G4c-FullCausal": 0.33521216000000026,
+    "G4c-JointOnly": 0.2331764200000001,
+    "G4c-NoFastTrace": 0.12273631000000006,
+    "G4c-RandomBrain": 0.3172648000000004
+  },
+  "audit": "PASS"
+}

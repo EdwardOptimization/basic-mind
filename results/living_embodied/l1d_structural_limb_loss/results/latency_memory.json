@@ -1,0 +1,45 @@
+{
+  "device": "CPU",
+  "torch_peak_reserved_VRAM_bytes": 0,
+  "workers": 8,
+  "forward_p99_max_ms": 0.424966760000002,
+  "stream_parameter_bytes": 968,
+  "G2_parameter_bytes": 916,
+  "per_arm_max": {
+    "Frozen-Base": {
+      "p99_ms": 0.013186190000000026,
+      "buffer": 0,
+      "backward": 0,
+      "grad": 0,
+      "ag_backward": 0
+    },
+    "L1d-ReplayMetaDNA": {
+      "p99_ms": 0.424966760000002,
+      "buffer": 11992,
+      "backward": 2226,
+      "grad": 0,
+      "ag_backward": 2226
+    },
+    "L1d-StreamDNA": {
+      "p99_ms": 0.03802795000000004,
+      "buffer": 0,
+      "backward": 0,
+      "grad": 0,
+      "ag_backward": 0
+    },
+    "L1d-StreamHand": {
+      "p99_ms": 0.030311010000000003,
+      "buffer": 0,
+      "backward": 0,
+      "grad": 0,
+      "ag_backward": 0
+    },
+    "Online-Adam": {
+      "p99_ms": 0.15093579000000013,
+      "buffer": 13490,
+      "backward": 2506,
+      "grad": 0,
+      "ag_backward": 2506
+    }
+  }
+}

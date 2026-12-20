@@ -1,0 +1,94 @@
+{
+  "gate": true,
+  "configs": {
+    "L1b-LivingMind": {
+      "lr": 3e-05,
+      "threshold": 1.6,
+      "interval": 8,
+      "capacity": 1024
+    },
+    "L1b-SplitAdam": {
+      "lr": 5e-06,
+      "threshold": 1.6,
+      "interval": 8,
+      "capacity": 1024
+    },
+    "Online-Adam": {
+      "lr": 5e-06,
+      "threshold": 1.6,
+      "interval": 8,
+      "capacity": 1024
+    }
+  },
+  "tests": [
+    [
+      "Passive",
+      "healthy"
+    ],
+    [
+      "Passive",
+      "healthy_caps"
+    ],
+    [
+      "Static-RMA",
+      "late"
+    ],
+    [
+      "Static-RMA",
+      "late_caps"
+    ],
+    [
+      "Passive",
+      "late"
+    ],
+    [
+      "Passive",
+      "late_caps"
+    ],
+    [
+      "Online-Adam",
+      "noise"
+    ],
+    [
+      "Online-Adam",
+      "immediate"
+    ],
+    [
+      "Online-Adam",
+      "post"
+    ],
+    [
+      "L1b-SplitAdam",
+      "late"
+    ],
+    [
+      "L1b-SplitAdam",
+      "late_caps"
+    ],
+    [
+      "L1b-SplitAdam",
+      "noise"
+    ]
+  ],
+  "hashes": {
+    "run_l1b.py": "6a499af47d3335d62689bede16b0f52a4e72e852e2e7c8a7f0b79b41eff2af12",
+    "train_base.py": "8ff53fbac7d29c2e0f13ff66ef5fa255298a234204524e71b772e5072f62395d",
+    "quad_env.py": "e871038c4a3cd7efd0060fbb006c8e4b4fe1991d788ecdf82fc9363b8d069f2a",
+    "sweep.py": "551ca9ad705b55cccce1807f93ac212ae3ff90416dbd9e1500a0998fef7e9bbb",
+    "warm.py": "3a25fe0af89ed0924c92b15dbf44d2bc0d334617ba19fef1a96377e08b449363",
+    "analysis.py": "9fd5e923fc1a272b25e743d0fc4e9a0a10188e8e87163141000fff1727b72c03",
+    "prepare.py": "93f19d0a3916fc7c639ac8ebdf5e332d20b1397063356874b9985c32f4be2d63",
+    "freeze.py": "4b32c1479ed9d80f526b6e97acb3ca7494f69fafb53702c6fd7af4481d369f0f",
+    "gate.py": "b2f196504ddfd3eace2ae9ca8c34c5042f09eda2c37bb0cc69d78a776f452f4f",
+    "formal.py": "2865c4ea3a0d0fa0ed989b455efc9ffc4b3c6328cfa0ebe8482f775a1ab9fcab",
+    "living_mind.py": "57bccf39b22a7f11a68e117a81ec860eb189ec71569b689f655be4547a09f31a",
+    "calibrate.py": "af7b3167d79b4cc1c787ca4339fc46b83b5e0d0afb135089b091f0f3e4549d47",
+    "raw/innate_base.pt": "e4d6453415260d681e6ffaaa99889ec7031e222ca40ea04a4057b163785a14ff",
+    "raw/static_rma.pt": "64bf806b140a6202e26af17ca4b6f875793ecdb1ae8ff7afa3087581df5f2d10",
+    "raw/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "results/base_gate.json": "ba307ec5b06467af39c178ba7a26dfb35ef3aff699b40a271c4fa63b60b3a70c",
+    "LOCK.md": "f60724b5471543a093e2c6c2f6f6022c80b794342e7fb99674e7be8fc37a22fd",
+    "../../self_practicing_mind/g2_meta_local_dna/dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0",
+    "../../self_practicing_mind/g2_meta_local_dna/raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96"
+  }
+}

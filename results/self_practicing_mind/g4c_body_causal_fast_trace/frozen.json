@@ -1,0 +1,34 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "hashes": {
+    "raw/full_causal.pt": "c00c38970fbe45891790721364284815ed8684142d4da5e8dd03e2afda7e30c6",
+    "raw/joint_only.pt": "1ac632ed3206b7fdc82c7ce5d98d11ed657de4a97d8ae0d462c1c543b672abd5",
+    "raw/no_fast_trace.pt": "424402a6e04dd54945d42c5f3e57467820bb97b5198076757458f11da473cb1a",
+    "raw/random_brain.pt": "073d4cd112797899b22d6ac8070e1c89bbc14ca2156558c1480c1202cfdce9da",
+    "brain.py": "db293786e6835f229ca9c51126f2505a687582bbe8b70df60fc7f35a09091500",
+    "train_g4c.py": "f69444ac9fce6c70a46471a3e7ec3ff3946b85d9403f082ca3747e9ed4bf5074",
+    "eval_g4c.py": "32e48cb087a9e9db9208d9821f3435dc14d09c252fc325c3e95b00ed1ea76e9e",
+    "envs_3d.py": "203efec66694c4c2040dbdf2c86c2e7296cb6e49af4f17946ef64066a8a92f47",
+    "verify.py": "a04f6e0ee3996dade43c75659f7e9559b62b146bceee85a3bb6f836fbe123fa1",
+    "gate.py": "6ce9b04e6c4456fb769663c24ddd08e56ed682f606ebab03a4c31beb672b09a3",
+    "morph_gen.py": "929642c94e9b9ebf713417094fcaa220e5c0d38dc3725039126a9c474b78337b",
+    "analyze.py": "80551f8cdcf1a556d3471689e5ee4558951c97ae627b55c765874a4a310189b1",
+    "LOCK.md": "56c7017c90afc4711145e37e9edda1d1544f2020334ec49008526df0b6b4c9f1",
+    "results/train_curve.csv": "2aa8cf8ad4550e814b0a5a6e1597dc666bbca1f736f55b3efda26ece21614149",
+    "results/dev.json": "157775ae20f3132a26818b55b15130da3a38d3866c80818769d8843b2e7997dd",
+    "results/task_gate.json": "b780c57369fe28150e6292577df98d1f781cefd91c6035149cd84fbaa0b1af26"
+  },
+  "steps": 2592000,
+  "tests": 17
+}

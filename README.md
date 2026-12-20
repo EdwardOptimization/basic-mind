@@ -4,6 +4,14 @@
 
 CI workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml) · North Star 2.0 Charter: [docs/NORTH_STAR_V2_DIGITAL_GENOME.md](docs/NORTH_STAR_V2_DIGITAL_GENOME.md) · Roadmap: [docs/LIFELONG_PLASTICITY_DIRECTION.md](docs/LIFELONG_PLASTICITY_DIRECTION.md) · License: [MIT](LICENSE)
 
+## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E3`) · `208 B` Pure-Stream `EvoDNA` Cross-Morphology Milestone
+
+[中文里程碑总览 (LIVING_EMBODIED_STAGE1_EVODNA.zh-CN.md)](docs/LIVING_EMBODIED_STAGE1_EVODNA.zh-CN.md) · [`E2-Formal` 3-Arena Report](results/living_embodied/e2_formal_three_arenas/REPORT.md) · [`E3-Scale500k` Scaling Boundary](results/living_embodied/e3_scale500k_multimorph/REPORT.md)
+
+Using **MuJoCo Warp 4.2** closed-loop GPU evolution (`8.63M` substeps/s on a single RTX 5080, `1.825e-6` bit-aligned to C++ FP64) with zero replay buffer (`B=1`), zero online backprop, zero torque sensors, zero offline SVD, and zero hand-written gating, a frozen **208-byte (52 float32) `EvoDNA`** (`SHA-256: af63a664...`) passed **8/10 global dual-Holm formal tests** across 176 full 330 s C++ FP64 lives (`E2-Formal`, `verify.py` exit `0`, `p99 = 0.0257 ms`, `0` healthy updates, `0` storm wakes, `0.0` bad-channel torque across 21.5M steps) — including a **`16/16` zero-shot cross-morphology knockout** on a cryptographically unseen 12-joint 3D Hexapod (`Hex12`, **`183.08 mm/s` pure noise-off median**, `+139.06 mm/s` over frozen baseline, $p_{\text{Holm}}=0.00012 / 0.000305$). Scaling the same 208 B rule to **503,808 multi-morphology lives** (`E3-Scale500k`) achieved a new dev pure median (`74.40 mm/s`) while revealing capacity saturation and noise-off drops on 3/8 `Quad8` seeds, motivating an independent Codex audit and capacity expansion beyond 208 B.
+
+---
+
 ## Gen 5 update · How much does extra memory cost?
 
 [Research summary and graph](gen5_homogeneous_zygote/docs/studies/README.md) · [中文研究索引 11B–49P](gen5_homogeneous_zygote/docs/studies/index.zh-CN.md) · [Data and verification](gen5_homogeneous_zygote/docs/studies/data.md)

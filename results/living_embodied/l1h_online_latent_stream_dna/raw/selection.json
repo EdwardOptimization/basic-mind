@@ -1,0 +1,38 @@
+{
+  "device": "NVIDIA GeForce RTX 5080",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.4.3",
+  "mujoco": "4.0.0",
+  "mode": 0,
+  "candidate": "center6",
+  "scores": {
+    "center6": 47.8230963676386,
+    "center13": 46.16222280534886,
+    "center20": 44.22740536340837,
+    "center27": 42.661169331057266,
+    "champ6": 36.69829899437586,
+    "champ13": 35.62987709960931,
+    "champ20": 36.14890407315164,
+    "champ27": 19.274495943957348,
+    "avg13": 45.032904516189845,
+    "avg20": 43.163290983275964,
+    "avg27": 38.02917283169076
+  },
+  "access": [
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py"
+  ],
+  "sha": {
+    "brain.cpp": "5bf703874187bd81138b7841b6ff0e3a310112404a2ac789f3499323a0b0f93f",
+    "brain.so": "edea99dfee8da301e5c6f8a3f34b113c2b78769987630f938e7df9ab527f1cb1",
+    "build.sh": "ff76d610957a2bd73402940ede9fb577044bc9f5cbed567c76d35dc7579a9b4d",
+    "engine.py": "18ce0b9634aa536dca34335866b8830251ab8adfaf312fe2800535d30a17f475",
+    "guard.py": "f0a6252f0563eed61f4b4ddc1d891d2a485f87cd752b9ceb50763f7964124ba0",
+    "choose.py": "516dd395f4dc8466b0ee8a170928c766f81fbf3afe1c1476044a62720090b97a",
+    "breed.py": "f1d6d0b5732589f7bae88e8ac63763cca54e28afd8801d2d97518ef5be796ffe",
+    "raw/generations.npz": "9a97300871e18931666dcb56e2f39475a27681136bdb676494501ad088d4207e",
+    "results/training.csv": "c9bf7b63729392103128c99b9eca6d3873a8d813433aadbb10e4eeb650b6840f",
+    "results/retest.csv": "957b6931aba879fac171cef21cc931d21995d0f0768ff8d47e84c3f47ad7780c",
+    "raw/stream_dna.npz": "17833ce044efc1794f5ab76b4b60cc05b19964cbf0370faa24f82d3cae198275"
+  }
+}

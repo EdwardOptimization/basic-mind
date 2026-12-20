@@ -1,0 +1,35 @@
+{
+  "units": "ms, bytes",
+  "timer": "net, gate, action, prediction only",
+  "memory_scope": "Array payloads only, not peak RSS. Excludes scratch, gate, logging and unused DNA state.",
+  "shared_actor_predictor_bytes": 128696,
+  "shared_mu_proj_bytes": 4096,
+  "StreamLowD": {
+    "p50_ms": 0.02631,
+    "pooled_p99_ms": 0.092838,
+    "worst_run_p99_ms": 0.13354914,
+    "allocated_w_e_xi_bytes": 960,
+    "trainable_parameters": 40
+  },
+  "Dense1032": {
+    "p50_ms": 0.022564,
+    "pooled_p99_ms": 0.083438,
+    "worst_run_p99_ms": 0.10498152000000004,
+    "allocated_w_e_xi_bytes": 24768,
+    "trainable_parameters": 1032
+  },
+  "Explore-Frozen": {
+    "p50_ms": 0.025906,
+    "pooled_p99_ms": 0.09112206000000005,
+    "worst_run_p99_ms": 0.13486480000000003,
+    "allocated_w_e_xi_bytes": 960,
+    "trainable_parameters": 0
+  },
+  "Frozen-Base": {
+    "p50_ms": 0.003969,
+    "pooled_p99_ms": 0.011487070000000066,
+    "worst_run_p99_ms": 0.014969190000000004,
+    "allocated_w_e_xi_bytes": 960,
+    "trainable_parameters": 0
+  }
+}

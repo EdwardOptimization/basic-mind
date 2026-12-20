@@ -1,0 +1,48 @@
+{
+  "sealed_ns": 1797754836997239297,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "arms": [
+    "L1d-StreamDNA",
+    "L1d-StreamHand",
+    "L1d-ReplayMetaDNA",
+    "Online-Adam",
+    "Frozen-Base"
+  ],
+  "lr": 0.002,
+  "dead": [
+    1,
+    3
+  ],
+  "gear": 0,
+  "damping": 10,
+  "criteria": "# L1d | confirmatory protocol\nCPU only, 8 workers, MuJoCo 4.0.0. All code and weights defining the intervention are bound by frozen.json. Retain all seeds 101\u2013110 for every arm, no replacement. Dev 1\u20132 only. Discarded damping 80 after solver resets during random breeding. Final joint indices 1,3 (both front knees) have gear exactly zero and passive damping 10 during [60,300), no angle teleport. Initial state and waypoint generator follow Quad. Zero-mean Gaussian observation SD 0.0005 and torso force SD 0.2 N independently per axis per control step, both \u00d710 throughout [30,60). Four 5 ms steps per previous command. Healthy reference is the supplied checkpoint with tanh hidden layers. Upright means body z alignment >0.7.\n \nFor each 330 s run record closure mm/s (pre-respawn), captures and upright fraction for healthy [0,30), noise [30,60), injured [60,300), early [60,80), late [240,300), immediate [300,305) and return [300,330). Climb = late minus early speed. Snap = first continuously silent step through end relative to 300 s, censored at 30 s. False wake means any active noise step. Probe = 30 s paired initial healthy rollout vs deployed end policy on same seeded healthy reset with gate state held and learning and exploration off, reporting post speed and exact equality. All arms sleep until predictor alarm except permanently frozen. Adam latches on forever and updates the whole actor. Isolated arms switch back to unchanged actor. No stage or mask input. StreamDNA uses 242 FP32 shared weights controlling trace decay and gain, selected by 4 rounds of 1+4 on seeds 501\u2013516, score mean closure m/s + 0.2 upright fraction. Hand parameters selected for late speed on dev. Replay G2 actor rate chosen by mean dev late speed among 0.0001/0.0005/0.002 and critic rate triple. No policy selection on formal data.\n\nC0 requires aggregate Frozen injury speed <=25% healthy, all arm means healthy >=450, every healthy step upright and no weight updates, each run p99 <1 ms, all integrity constraints including exact noise replay and stream counters. C1 requires DNA and Replay each beat Frozen on late speed and captures and have positive climb. C2 requires each beat Adam on immediate and post probe speed, all matched probes exact for those two arms and each has at most one false wake seed and all snaps <200 ms. C3 compares DNA to Hand and Replay on late speed and captures without assuming a direction. No equivalence inference. For 14 contrasts use two-sided paired t and exhaustive sign-flip Wilcoxon with average ranks and zeros dropped. Holm over all 28 p-values at .05, require both tests and intended direction for superiority. Report unadjusted paired 95% t intervals. No scientific failure invalidates traces. Mechanical isolation does not by itself separate learning from exploration.\n",
+  "hashes": {
+    "../l1b_living_quadruped/raw/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "../../self_practicing_mind/g2_meta_local_dna/raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/stream_dna.pt": "82a4779f03ec1d6c7e2ca7f16e9695fc2a06281327d923ea1ecbd101471aa73f",
+    "LOCK.md": "d229a28b50c8d1734ba593f1a344100b31cacd7b57ea7a57e2e2356126298f5b",
+    "results/injury_gate.json": "b4b44f22ef24a6c2cbc196c56a2fc4cbf5f93f4a7d78ef06c393dd3763eb597f",
+    "results/breeding_curve.csv": "ec7d05eca919ab821dbae511c4cfc6f13f4f50981d114258b81fc45f97b3050e",
+    "../../self_practicing_mind/g2_meta_local_dna/dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0",
+    "../l1b_living_quadruped/quad_env.py": "e871038c4a3cd7efd0060fbb006c8e4b4fe1991d788ecdf82fc9363b8d069f2a",
+    "dev.py": "640b2a1065bc3f4aaa28812ba159f4e8a3ea5f89ba4adc2072c5c19ddce928d2",
+    "screen.py": "bc2b862848bc13db223f95715e4c59b9e5fbdbaa5ed64b0d6e4ffe522193a89a",
+    "quad_env.py": "ac252e6ba719e7b2c1409629b131c1fd194b3e08cd2d7db40b502d16de4ee125",
+    "postnatal_dna.py": "dc41b9c0aeb4c1b17d21e79067bf489d67175d9120909f6f0674370c876d1b9a",
+    "replay.py": "ee625067f5f4e087fc313cd3aa1877a57654d0e9fdee749da8b770f26314aba8",
+    "breed_stream_dna.py": "c02634aab686e88aab4e7bb30129e6978a6913975d73009727ef20dbb6e4083c",
+    "run_l1d.py": "54eaa69950ed70b66427ac0114653a7521315484f414a9bc7d78ddea85228079",
+    "seal.py": "f2651aa97bae35afa4c74fa8745e88c94d338ad400c0ee37afa8bd586d197dd5"
+  }
+}

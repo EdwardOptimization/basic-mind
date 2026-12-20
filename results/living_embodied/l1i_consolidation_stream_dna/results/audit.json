@@ -1,0 +1,166 @@
+{
+  "run": 3,
+  "dev_pass": false,
+  "gates": {
+    "healthy_mean": {
+      "value": 489.33257414586836,
+      "threshold": 450,
+      "pass": true
+    },
+    "healthy_falls": {
+      "value": 0.0,
+      "threshold": 0,
+      "pass": true
+    },
+    "updates": {
+      "value": 0.0,
+      "threshold": 0,
+      "pass": true
+    },
+    "healthy_diff": {
+      "value": 0.0,
+      "threshold": 0,
+      "pass": true
+    },
+    "storm_lives": {
+      "value": 0.0,
+      "threshold": 0,
+      "pass": true
+    },
+    "return_max": {
+      "value": 320.0,
+      "threshold": 200,
+      "pass": false
+    },
+    "return_diff": {
+      "value": 10.0,
+      "threshold": 0,
+      "pass": false
+    },
+    "max_p99": {
+      "value": 0.023531651,
+      "threshold": 0.2,
+      "pass": true
+    },
+    "valid_gain": {
+      "value": -11.342927092182505,
+      "threshold": 25,
+      "pass": false
+    },
+    "pure_median": {
+      "value": -0.05061718413902255,
+      "threshold": 60,
+      "pass": false
+    },
+    "pure_mean": {
+      "value": -0.07380598351002592,
+      "threshold": 75,
+      "pass": false
+    },
+    "late_mean": {
+      "value": 0.9041290446891129,
+      "threshold": 80,
+      "pass": false
+    },
+    "pure_ge40": {
+      "value": 0.0,
+      "threshold": 6,
+      "pass": false
+    },
+    "vs_explore": {
+      "value": -13.72088613022907,
+      "threshold": 35,
+      "pass": false
+    },
+    "vs_random": {
+      "value": 23.99650250663104,
+      "threshold": 30,
+      "pass": false
+    },
+    "climb": {
+      "value": -1.632409527277245,
+      "threshold": 20,
+      "pass": false
+    }
+  },
+  "train_lives_each": 5808,
+  "validation_replayed": 240,
+  "gpu_lineage_replay": true,
+  "seed_sets": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ]
+  ],
+  "formal_lives": 0,
+  "rear_lives": 0,
+  "dna_bytes": 176,
+  "antisymmetry": 0.0,
+  "zero_drift": 0.0,
+  "samples_each": 100000,
+  "cpp_conditions": [
+    "nonlin",
+    "rate != 0",
+    "!probe && learn"
+  ],
+  "access": {
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1b_living_quadruped/raw/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "/home/quyaonan/workspace/basic_mind/results/living_embodied/l1e_lowdim_synergy_stream/quad_env.py": "ea45d91422cefb2437b71c59b9cf798cb4af82e05b5148f98ff9ae8f7321d13a"
+  },
+  "dev_lives": 40,
+  "surviving_consol": 7,
+  "dead_checks": 3840000,
+  "max_torque": 0,
+  "torque_counterfactual_and_shadow": "bitwise equal except timer",
+  "independent_replay_max_mm_s": 6.10138686170103e-05,
+  "versions": [
+    "4.0.0",
+    "2.11.0+cu130",
+    "2.4.3"
+  ],
+  "source": {
+    "brain.hpp": "a50b7f12d4a5aed6a5bc59a3ccf5b90303291e7dac8a21de4cc53fc2d0f9b664",
+    "engine.cpp": "bbe33ec5eea18252fb3b43893a4e824402cd4979a5fcc71462753f0d159c366a",
+    "engine.so": "4ea4dc1f6bbc5cd6cd802ffe1f3c07791619c40a6bc5c930983d03757d7f0784",
+    "lab.py": "b0b26a31ca29049880f2ae7e26a526ee9a6a5d74f41520bef14b02446c48e8c3",
+    "evaluate.py": "f0e05c202a2f3714809a171121848b72938f6e5be8a6eb0451012065de5427ba",
+    "breed.py": "6041c4312f6f99549853db324199d480203522063f3f96e32194128e5746f05d",
+    "replay.py": "17cb5fcb3104c226e99016071b20d8c53b1431a1406ad1dd9e008b92f673fdc8",
+    "audit.py": "095600bdfda87ba3b96d0bc60fdf22309fbe8ce4db61596b962b148899070430",
+    "ancestry.py": "a25d426ce190a50ac353cd3298bdae29c477542ce21e646dc4be2f04bdfa8127"
+  }
+}

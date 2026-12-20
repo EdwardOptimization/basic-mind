@@ -1,0 +1,31 @@
+{
+  "integrity": "PASS",
+  "gates": {
+    "C0": true,
+    "C1": false,
+    "C2": false,
+    "C3": false
+  },
+  "lifetimes": 64,
+  "physics_substeps": 4224000,
+  "injury_shadow_substeps": 3072000,
+  "matched_probes": 64,
+  "matched_exact": 64,
+  "max_broken_generalized_torque": 0.0,
+  "state_bit_differences": 0,
+  "torque_sensor_action_max_delta": 0.0,
+  "shared_xi_bit_differences": 0,
+  "nonfinite": 0,
+  "initial_penetration": 0,
+  "max_pen_mm": 11.9641423779248,
+  "replay_buffer": 0,
+  "backward": 0,
+  "autograd_grad": 0,
+  "mujoco_backward": 0,
+  "frozen_updates": 0,
+  "versions": [
+    "2.4.3",
+    "4.0.0",
+    "2.11.0+cu130"
+  ]
+}

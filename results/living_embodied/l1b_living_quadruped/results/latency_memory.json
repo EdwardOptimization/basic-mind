@@ -1,0 +1,227 @@
+{
+  "switches": [
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 101,
+      "prior": 1,
+      "snap_ms": 20,
+      "stage3_updates": 1106,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 102,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1100,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 103,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1072,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 104,
+      "prior": 1,
+      "snap_ms": 20,
+      "stage3_updates": 1081,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 105,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1100,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 106,
+      "prior": 1,
+      "snap_ms": 40,
+      "stage3_updates": 1107,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 107,
+      "prior": 1,
+      "snap_ms": 40,
+      "stage3_updates": 1073,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 108,
+      "prior": 1,
+      "snap_ms": 20,
+      "stage3_updates": 1061,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 109,
+      "prior": 1,
+      "snap_ms": 120,
+      "stage3_updates": 1065,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 110,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1081,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 101,
+      "prior": 1,
+      "snap_ms": 40,
+      "stage3_updates": 1094,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 102,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1091,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 103,
+      "prior": 1,
+      "snap_ms": 40,
+      "stage3_updates": 1075,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 104,
+      "prior": 1,
+      "snap_ms": 120,
+      "stage3_updates": 1077,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 105,
+      "prior": 1,
+      "snap_ms": 60,
+      "stage3_updates": 1103,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 106,
+      "prior": 1,
+      "snap_ms": 20,
+      "stage3_updates": 1090,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 107,
+      "prior": 1,
+      "snap_ms": 120,
+      "stage3_updates": 1045,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 108,
+      "prior": 1,
+      "snap_ms": 120,
+      "stage3_updates": 1048,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 109,
+      "prior": 1,
+      "snap_ms": 120,
+      "stage3_updates": 1059,
+      "duty": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 110,
+      "prior": 1,
+      "snap_ms": 40,
+      "stage3_updates": 1072,
+      "duty": 0.0
+    }
+  ],
+  "peak_reserved_bytes": 29360128,
+  "reflex_p99_ms": {
+    "L1b-LivingMind": [
+      0.08113223,
+      0.08418898000000002,
+      0.09654062000000004,
+      0.08748233000000001,
+      0.09054469000000018,
+      0.0780932300000001,
+      0.09149316000000005,
+      0.08972781000000006,
+      0.09596619000000002,
+      0.08231444
+    ],
+    "L1b-SplitAdam": [
+      0.09664832000000001,
+      0.07223943000000001,
+      0.08304163000000003,
+      0.06871336000000003,
+      0.0715891,
+      0.07333647000000007,
+      0.07322640000000002,
+      0.06921676000000002,
+      0.07254200999999999,
+      0.07151419000000002
+    ],
+    "Online-Adam": [
+      0.08700608000000003,
+      0.07422232000000001,
+      0.07512023000000001,
+      0.07685552000000004,
+      0.07226301000000004,
+      0.06684240000000001,
+      0.07000776000000002,
+      0.07254471000000005,
+      0.06981255000000001,
+      0.06635732000000001
+    ],
+    "Static-RMA": [
+      0.194583,
+      0.18296614,
+      0.182136,
+      0.14271460000000005,
+      0.20163752000000004,
+      0.14026331,
+      0.18780686000000013,
+      0.15335011999999998,
+      0.1541311,
+      0.14618965000000003
+    ],
+    "Passive": [
+      0.009338330000000008,
+      0.00817001,
+      0.008873100000000004,
+      0.008982100000000003,
+      0.010649120000000003,
+      0.009070100000000003,
+      0.010812,
+      0.009111,
+      0.04646535000000047,
+      0.009176320000000007
+    ]
+  }
+}

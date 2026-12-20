@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "primary": 19,
+  "holm": "global per test method two sided",
+  "windows": [
+    [
+      200,
+      500
+    ],
+    [
+      600,
+      1000
+    ]
+  ],
+  "sha256": {
+    "raw/causal_fast.pt": "76622abc3c29f70b246733e83966378109029d1d444771345468f67d7a3398ad",
+    "raw/ppo_only_fast.pt": "d812904147e8b03c9241f6357e728fbfb26c569b8e57b1e3bdd9b2398212ed98",
+    "raw/no_fast_trace.pt": "c46df9eb4712faf8236b447f0311a2fee69c388cf66d4e8ad3946b6ad3752e5e",
+    "raw/random_brain.pt": "9a1baddcca90a4d2bb11e8d7e725adfadceb63a0bef5b50519d23d9046a43545",
+    "LOCK.md": "cc92a2581f49cef8f7f4a9c4aea45667930fe5c543e61850d3e11355f33a4806",
+    "results/task_gate.json": "b780c57369fe28150e6292577df98d1f781cefd91c6035149cd84fbaa0b1af26",
+    "results/train_curve.csv": "582512c14bfe88672d6df8717ddaad73eef8dcc6ccc42b7edba40d325d58483e",
+    "analyze.py": "888b6396d41152dfff32abdbc2b19018f8d036f3e9723a0d37aa914f96c08d4d",
+    "brain.py": "3405c79032c58a71a31517b2237c2ae93915a4e46b8070105f60d29b8783dbcd",
+    "envs_3d.py": "4b50f97081d19e648415d71a1d3983beac8d90d8611b9a1a1b3b2beb90a7a4d9",
+    "eval_g4b.py": "8986728a272d527a5cfd32536b842e6c96aa5d82893acad6ee2b336886629242",
+    "freeze.py": "1eeb2008a404b84bd3479ce83c3e7ffa8752d2150daf62706fe88f0293bdd652",
+    "gate.py": "6ce9b04e6c4456fb769663c24ddd08e56ed682f606ebab03a4c31beb672b09a3",
+    "morph_gen.py": "929642c94e9b9ebf713417094fcaa220e5c0d38dc3725039126a9c474b78337b",
+    "train_g4b.py": "6ef794617321e322dfe66d7f5188a34e8ee98377980a3514f725d1103c5748a9"
+  }
+}

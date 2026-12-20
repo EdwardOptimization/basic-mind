@@ -1,0 +1,13 @@
+{
+  "p99_ms": {
+    "G4b-CausalFast": 0.17575891000000018,
+    "G4b-PPOOnlyFast": 0.1454443800000003,
+    "G4b-NoFastTrace": 0.10422568000000014,
+    "G4b-RandomBrain": 0.1520168200000002
+  },
+  "frozen_weight_changes": 0,
+  "device": "CPU",
+  "peak_reserved_bytes": 0,
+  "mujoco": "4.0.0",
+  "torch": "2.11.0+cu130"
+}

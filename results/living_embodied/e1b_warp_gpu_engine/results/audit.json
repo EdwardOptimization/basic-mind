@@ -1,0 +1,283 @@
+{
+  "gate1": {
+    "symmetry": {
+      "value": 0.0,
+      "op": "<",
+      "threshold": 1e-06,
+      "passed": true
+    },
+    "healthy_mean": {
+      "value": 493.3265838623047,
+      "op": ">=",
+      "threshold": 450,
+      "passed": true
+    },
+    "health_updates": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "storm_lives": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    },
+    "return_ms": {
+      "value": 40.0,
+      "op": "<=",
+      "threshold": 200,
+      "passed": true
+    },
+    "p99_ms": {
+      "value": 0.033629290759563446,
+      "op": "<",
+      "threshold": 0.2,
+      "passed": true
+    },
+    "max_torque": {
+      "value": 0.0,
+      "op": "==",
+      "threshold": 0,
+      "passed": true
+    }
+  },
+  "gate2": {
+    "gain": {
+      "value": 5.041855023552973,
+      "op": ">=",
+      "threshold": 25,
+      "passed": false
+    },
+    "pure_median": {
+      "value": 0.16832401355107623,
+      "op": ">=",
+      "threshold": 60,
+      "passed": false
+    },
+    "pure_mean": {
+      "value": -11.110483060280481,
+      "op": ">=",
+      "threshold": 75,
+      "passed": false
+    },
+    "late_mean": {
+      "value": 7.281134128570556,
+      "op": ">=",
+      "threshold": 80,
+      "passed": false
+    },
+    "pure40": {
+      "value": 0.0,
+      "op": ">=",
+      "threshold": 6,
+      "passed": false
+    },
+    "vs_frozen": {
+      "value": 17.48962104320526,
+      "op": ">=",
+      "threshold": 40,
+      "passed": false
+    },
+    "vs_random": {
+      "value": -31.946821639935173,
+      "op": ">=",
+      "threshold": 30,
+      "passed": false
+    },
+    "vs_hand": {
+      "value": -63.93299312689082,
+      "op": ">=",
+      "threshold": 15,
+      "passed": false
+    },
+    "climb": {
+      "value": -9.68676354487737,
+      "op": ">=",
+      "threshold": 20,
+      "passed": false
+    }
+  },
+  "pass1": true,
+  "pass2": false,
+  "prior_mean": 4.270944857348999,
+  "validation_mean": 9.312799880901972,
+  "symmetry_trials": 100000,
+  "zero_backprop": true,
+  "bytes": 208,
+  "archive_bytes": 468,
+  "formal_lives": 0,
+  "training_lives": 131072,
+  "training_ticks": 1212416000,
+  "training_substeps": 4849664000,
+  "generations": 64,
+  "crn_per_generation": 8,
+  "track_seeds": [
+    17,
+    24
+  ],
+  "train_seconds": 1179.6130304671824,
+  "dev_lives": 40,
+  "cpu_dev_damage_torque_checks": 3840000,
+  "first_action_max": 1.1920928955078125e-07,
+  "first_qpos_max": 1.4901161193847656e-08,
+  "sim2sim": [
+    {
+      "split": "track",
+      "metric": "healthy_v",
+      "n": 40,
+      "gpu_mean": 485.2764404296875,
+      "cpu_mean": 487.229014078776,
+      "delta": -1.9525736490885464,
+      "mae": 16.03911539713542,
+      "rmse": 18.733790248571285,
+      "pearson": -0.32202064256884727,
+      "disagreement": null
+    },
+    {
+      "split": "track",
+      "metric": "storm_on",
+      "n": 40,
+      "gpu_mean": 0.0,
+      "cpu_mean": 0.0,
+      "delta": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "pearson": null,
+      "disagreement": 0
+    },
+    {
+      "split": "track",
+      "metric": "pure_v",
+      "n": 40,
+      "gpu_mean": -0.1567253986994423,
+      "cpu_mean": 5.188670968015988,
+      "delta": -5.345396366715431,
+      "mae": 34.89482920269171,
+      "rmse": 50.691627940260574,
+      "pearson": 0.049876503551543945,
+      "disagreement": null
+    },
+    {
+      "split": "track",
+      "metric": "late_v",
+      "n": 40,
+      "gpu_mean": 9.332819787661233,
+      "cpu_mean": 16.122258047262825,
+      "delta": -6.789438259601593,
+      "mae": 36.43346210718155,
+      "rmse": 48.83158680902887,
+      "pearson": 0.05352013467479799,
+      "disagreement": null
+    },
+    {
+      "split": "dev",
+      "metric": "healthy_v",
+      "n": 8,
+      "gpu_mean": 495.5841420491536,
+      "cpu_mean": 493.3265838623047,
+      "delta": 2.257558186848968,
+      "mae": 12.744862874348968,
+      "rmse": 15.010930495244363,
+      "pearson": 0.7550033157977006,
+      "disagreement": null
+    },
+    {
+      "split": "dev",
+      "metric": "storm_on",
+      "n": 8,
+      "gpu_mean": 0.0,
+      "cpu_mean": 0.0,
+      "delta": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "pearson": null,
+      "disagreement": 0
+    },
+    {
+      "split": "dev",
+      "metric": "pure_v",
+      "n": 8,
+      "gpu_mean": 7.448472688595453,
+      "cpu_mean": -11.110483060280481,
+      "delta": 18.558955748875935,
+      "mae": 28.966549803813294,
+      "rmse": 46.74031024652795,
+      "pearson": -0.2694854447434145,
+      "disagreement": null
+    },
+    {
+      "split": "dev",
+      "metric": "late_v",
+      "n": 8,
+      "gpu_mean": 16.318054248889286,
+      "cpu_mean": 7.281134128570556,
+      "delta": 9.03692012031873,
+      "mae": 26.135839094718296,
+      "rmse": 41.00668625411147,
+      "pearson": -0.3443260379030884,
+      "disagreement": null
+    }
+  ],
+  "speed": [
+    {
+      "B": 1024,
+      "phys": 6.021689233469725,
+      "low": 6.000643111038133,
+      "high": 6.0515346608208995,
+      "loop": 3.200501448563074,
+      "life": 86.50003915035335,
+      "ratio": 2.025633828204477,
+      "retain": 0.5314956193312106,
+      "other": "1664833"
+    },
+    {
+      "B": 2048,
+      "phys": 8.77144233970873,
+      "low": 8.714656728074718,
+      "high": 9.010195096556224,
+      "loop": 4.875742288987102,
+      "life": 131.776818621273,
+      "ratio": 3.0859128411310772,
+      "retain": 0.5558655122105047,
+      "other": "1664833"
+    },
+    {
+      "B": 4096,
+      "phys": 13.399531723292064,
+      "low": 13.189048116381498,
+      "high": 13.447685304445747,
+      "loop": 6.79395638273365,
+      "life": 183.62044277658512,
+      "ratio": 4.299972394135221,
+      "retain": 0.5070293890139376,
+      "other": "1664833"
+    },
+    {
+      "B": 8192,
+      "phys": 15.060019034193957,
+      "low": 14.991281435758406,
+      "high": 15.084012203704056,
+      "loop": 8.640768617144914,
+      "life": 233.53428694986255,
+      "ratio": 5.468840896927161,
+      "retain": 0.5737554911136529,
+      "other": "1664833"
+    }
+  ],
+  "dev_max_control_ms": 0.0958461,
+  "dev_max_total_ms": 0.2111963,
+  "evo_max_total_ms": 0.07675611227750778,
+  "solver_limit_log_lines": 87,
+  "peak_pool_MiB": 248.5030336380005,
+  "dna_sha256": "0c90d5ec3f4f07914c40524421b1456fb46e85e7e42cc0677ab1ddbb7b3bcbdd",
+  "last_gpu_check": {
+    "gpu": "NVIDIA GeForce RTX 5080, 31, 565, 15413",
+    "other_pids": ""
+  },
+  "all_arms_total_p99_under_0_2": false,
+  "empty_physics_sps": [
+    16589028.342180628
+  ]
+}

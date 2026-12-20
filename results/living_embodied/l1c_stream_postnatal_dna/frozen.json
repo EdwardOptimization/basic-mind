@@ -1,0 +1,57 @@
+{
+  "hash": {
+    "../l1b_living_quadruped/raw/warm.pt": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+    "../../self_practicing_mind/g2_meta_local_dna/raw/evolved_dna.pt": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+    "raw/stream_dna.pt": "11f68f8c4dbffdfba679e7eb2d05e0bbffd468ba0e4da80e5e8fd85cb36d45db",
+    "LOCK.md": "dff1ed45c364915d193f9a508af70fc3cc284b1ad652afe92dd3313bf4d1b1a9",
+    "results/injury_gate.json": "9901169477e32388c99945f8ccb504162a7b58d44cfdbb199b8689e789c539ee",
+    "results/breeding_curve.csv": "7861e3c9ac34c541f9b8633c0eaf1a58eb1ab227162b9380a17e69529debd52a",
+    "core.py": "f13c257d529626828caeb595c851d856005d1428cac6150279566528e5d94172",
+    "quad_env.py": "e871038c4a3cd7efd0060fbb006c8e4b4fe1991d788ecdf82fc9363b8d069f2a",
+    "run_l1c.py": "02396648bfb3abc33b84427dda40c4bf9cf4b9462610036785bf6dda5f6d2af5",
+    "critic.py": "bcfbdb09de7d7bebdce6902d74d9d02b341e045ab00722ece5a1f7802b3511ee",
+    "breed_stream_dna.py": "58a67ba249ee7b71e8f21659cac8135ed04860d1cab7305af42b1dfd08b2d24b",
+    "postnatal_dna.py": "04fc2d2db3a4d4fd25fb11dc651636c65785102c526345d22b6160f0d72a1078",
+    "dna.py": "a498845726745a04c7db9000da53b05441f6fbb6f0931256b7d92c650d32d8c0"
+  },
+  "arms": [
+    "StreamDNA",
+    "StreamHand",
+    "MetaCritic",
+    "Online-Adam",
+    "Frozen-Base"
+  ],
+  "dev": [
+    1,
+    2
+  ],
+  "breed": [
+    501,
+    516
+  ],
+  "formal": [
+    101,
+    110
+  ],
+  "injury": {
+    "gear": -1,
+    "indices": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "interval": [
+      60,
+      240
+    ]
+  },
+  "protocol": "# L1c 预注册\n仅本机 CPU，8 进程，单线程 BLAS。开发 1、2，选育 501–516，每代两个新情景，父代加四对反向扰动择优。正式 101–110 每臂全保留。源码 SHA 固定全部超参数。stream_dna.pt 是 240 个裸 float32。未重训基座。只依据授权权重和环境重建 L1b 接口，不能独立核验出生训练历史。\n \nQuad8 原始 XML 和环境。每步 20 ms，上一拍控制。30/30/180/30 秒，第三段索引 1,3,5,7 的 gear 同时变 -1，其余参数不变。选育最多三通道。观测独立高斯 σ=.001，三轴外力 σ=.2 N，第二段均乘十。直立为身体 z 轴竖直投影 >.7。每段速度取有符号距离缩短率均值 mm/s。早期 60–80 s，晚期 180–240 s，立即返回 240–245 s。回切为 240 s 后首次连续 10 拍关闭调制的起点，未发生记 30000 ms。Adam 无隔离，Frozen 无调制，均不定义回切。探针为同种子无扰动 30 秒闭环，前后各自冻结参数和门状态，检测完整动作序列逐位相等。p99 包含前向与门控分支，排除探索采样和学习。\n \n两流式臂共用感觉误差门、局部极性逆模型先验与调制前传出副本。基座输出指 tanh 前 logit。DNA 学习调制三因子和局部校准的系数，共 1096 可塑权重，三状态。预测为健康预测加 H 对延迟命令的修正，健康分支残差触发门控。两反传臂均加共享形式的可学习逐通道增益，作用在上一拍命令输入和输出，感觉误差校准损失加负 Q，无动作 BC。MetaCritic 另存隔离副本，AdamW 原地更新。故比较的是整套系统，不能归因为优化器单独作用。反传臂每 8 拍训练双 Q，每 16 拍训练策略。正式重复全程写入随机力矩噪声，只写不读，除计时外逐位比较。\n \nC0 按种子均值，Frozen 健康 ≥450 且全伤期和晚期 ≤40，DNA 健康 ≥450、全部直立、更新 <5%，每次 p99 <1 ms，流式零回放零反传。C1 要求 DNA 对 Frozen 晚速、捕获及自身爬升三项显著为正。C2 分臂要求对 Adam 立即或探针显著为正，全部探针逐位一致且每次回切 <200 ms，另报第二段误唤醒。C3 双向直接比较，无等效界值。\n \n共 15 个双侧配对检验，差值按左减右。每项取配对 t 和精确 Wilcoxon 两者较大 p，统一 Holm 0.05，两法各自也报 Holm。删除零差后平均秩全符号枚举，全零 p=1。95% 配对 t 区间未校正。D H M A F 按 run_l1c.arms 顺序。late、caps 各测 D-F、D-H、D-M、H-M。climb 测 D、H、M 各自晚减早。immediate、probe 各测 D-A、M-A。审计与科学结论独立。\n",
+  "lr": [
+    null,
+    null,
+    1e-05,
+    1e-05,
+    null
+  ]
+}

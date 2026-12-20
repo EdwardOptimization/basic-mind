@@ -1,0 +1,17 @@
+{
+  "audit": "PASS",
+  "runs": 50,
+  "formal_steps": 675000,
+  "independent_mujoco_substeps": 2700000,
+  "initial_penetration": 0,
+  "max_mm": 11.280451986991528,
+  "max_p99_ms": 0.05094,
+  "torque_cf_max": 0.0,
+  "stream_replay": 0,
+  "stream_backward": 0,
+  "stream_grad": 0,
+  "mujoco_backward": 0,
+  "nonfinite": 0,
+  "tests": 15,
+  "VRAM_reserved": 0
+}

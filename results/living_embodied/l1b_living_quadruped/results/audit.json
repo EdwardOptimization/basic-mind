@@ -1,0 +1,413 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 101,
+      "replay_error": 0.0,
+      "peak": 11.555271610570982,
+      "p99": 0.08113223,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 102,
+      "replay_error": 0.0,
+      "peak": 11.88559052025745,
+      "p99": 0.08418898000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 103,
+      "replay_error": 0.0,
+      "peak": 11.986932585245135,
+      "p99": 0.09654062000000004,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 104,
+      "replay_error": 0.0,
+      "peak": 11.834564767824734,
+      "p99": 0.08748233000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 105,
+      "replay_error": 0.0,
+      "peak": 11.376806972946012,
+      "p99": 0.09054469000000018,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 106,
+      "replay_error": 0.0,
+      "peak": 13.099850856317069,
+      "p99": 0.0780932300000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 107,
+      "replay_error": 0.0,
+      "peak": 11.80692383326283,
+      "p99": 0.09149316000000005,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 108,
+      "replay_error": 0.0,
+      "peak": 12.62370820796769,
+      "p99": 0.08972781000000006,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 109,
+      "replay_error": 0.0,
+      "peak": 11.45263858803195,
+      "p99": 0.09596619000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 110,
+      "replay_error": 0.0,
+      "peak": 11.593846440077895,
+      "p99": 0.08231444,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 101,
+      "replay_error": 0.0,
+      "peak": 10.65900606211627,
+      "p99": 0.09664832000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 102,
+      "replay_error": 0.0,
+      "peak": 11.554210656419178,
+      "p99": 0.07223943000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 103,
+      "replay_error": 0.0,
+      "peak": 11.783573988192707,
+      "p99": 0.08304163000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 104,
+      "replay_error": 0.0,
+      "peak": 12.304049145415433,
+      "p99": 0.06871336000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 105,
+      "replay_error": 0.0,
+      "peak": 11.757776081930176,
+      "p99": 0.0715891,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 106,
+      "replay_error": 0.0,
+      "peak": 12.36111880349256,
+      "p99": 0.07333647000000007,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 107,
+      "replay_error": 0.0,
+      "peak": 10.615989472377338,
+      "p99": 0.07322640000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 108,
+      "replay_error": 0.0,
+      "peak": 11.511913105104604,
+      "p99": 0.06921676000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 109,
+      "replay_error": 0.0,
+      "peak": 12.297219041947603,
+      "p99": 0.07254200999999999,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 110,
+      "replay_error": 0.0,
+      "peak": 12.09094144680229,
+      "p99": 0.07151419000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 101,
+      "replay_error": 0.0,
+      "peak": 11.899281985445986,
+      "p99": 0.08700608000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 102,
+      "replay_error": 0.0,
+      "peak": 12.104280318603006,
+      "p99": 0.07422232000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 103,
+      "replay_error": 0.0,
+      "peak": 12.340767600006817,
+      "p99": 0.07512023000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 104,
+      "replay_error": 0.0,
+      "peak": 12.542507064450946,
+      "p99": 0.07685552000000004,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 105,
+      "replay_error": 0.0,
+      "peak": 11.43308503660518,
+      "p99": 0.07226301000000004,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 106,
+      "replay_error": 0.0,
+      "peak": 12.486662254120075,
+      "p99": 0.06684240000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 107,
+      "replay_error": 0.0,
+      "peak": 12.067409603937207,
+      "p99": 0.07000776000000002,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 108,
+      "replay_error": 0.0,
+      "peak": 13.191643170853931,
+      "p99": 0.07254471000000005,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 109,
+      "replay_error": 0.0,
+      "peak": 10.591568767743107,
+      "p99": 0.06981255000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 110,
+      "replay_error": 0.0,
+      "peak": 12.059528480125973,
+      "p99": 0.06635732000000001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 101,
+      "replay_error": 0.0,
+      "peak": 10.585773650483619,
+      "p99": 0.194583,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 102,
+      "replay_error": 0.0,
+      "peak": 11.96378762441369,
+      "p99": 0.18296614,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 103,
+      "replay_error": 0.0,
+      "peak": 11.635366028801851,
+      "p99": 0.182136,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 104,
+      "replay_error": 0.0,
+      "peak": 9.766884427921063,
+      "p99": 0.14271460000000005,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 105,
+      "replay_error": 0.0,
+      "peak": 11.325308441703472,
+      "p99": 0.20163752000000004,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 106,
+      "replay_error": 0.0,
+      "peak": 11.679674373228991,
+      "p99": 0.14026331,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 107,
+      "replay_error": 0.0,
+      "peak": 11.139655264806828,
+      "p99": 0.18780686000000013,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 108,
+      "replay_error": 0.0,
+      "peak": 10.17795597947014,
+      "p99": 0.15335011999999998,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 109,
+      "replay_error": 0.0,
+      "peak": 11.375657702171111,
+      "p99": 0.1541311,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Static-RMA",
+      "seed": 110,
+      "replay_error": 0.0,
+      "peak": 9.910527847777038,
+      "p99": 0.14618965000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 101,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.009338330000000008,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 102,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.00817001,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 103,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.008873100000000004,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 104,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.008982100000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 105,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.010649120000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 106,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.009070100000000003,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 107,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.010812,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 108,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.009111,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 109,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.04646535000000047,
+      "counter_error": 0.0
+    },
+    {
+      "arm": "Passive",
+      "seed": 110,
+      "replay_error": 0.0,
+      "peak": 1.150250000000054,
+      "p99": 0.009176320000000007,
+      "counter_error": 0.0
+    }
+  ],
+  "genome_sha": "f21c8fa15d1de9545ff7f48c3431b3d1c46f22091390d07a1183a00c96620e96",
+  "locked_hashes": true,
+  "statistics": true,
+  "sleep_updates": 0,
+  "split_gradients": 0,
+  "initial_penetration": 0,
+  "birth_check": "source and training assertions",
+  "backward_check": "black-box NumPy boundary"
+}

@@ -1,0 +1,41 @@
+{
+  "tests": {
+    "n": 100000,
+    "odd": 0,
+    "zero": 0,
+    "counterfactual_diff": 0
+  },
+  "training": {
+    "A": {
+      "training": 1680,
+      "validation": 200,
+      "generation": 18,
+      "bytes": 96,
+      "sha256": "acde90db5c84333b1650360264647994d1ab12f0ec637a73c8e3a1fe9d50cec5"
+    },
+    "B": {
+      "training": 1680,
+      "validation": 200,
+      "generation": 6,
+      "bytes": 96,
+      "sha256": "49d491aeeb46b0dd2eed8e6227ab26b2183990f48ab0a0c8f1d6c4d3772fffcc"
+    },
+    "AB": {
+      "training": 1680,
+      "validation": 200,
+      "generation": 6,
+      "bytes": 96,
+      "sha256": "f1caa9e2c7b90cb1f16ba7214c180d43f4000df9985fa0c1435f1f2c5ed0d677"
+    }
+  },
+  "dev": {
+    "lives": 88,
+    "max_error": 1.7763568394002505e-10,
+    "tau_checks": 8448000,
+    "native_shadows": 80,
+    "handref_shadows": 8
+  },
+  "winner": null,
+  "warm": "d525c99ff76c59bf78650b66fc47d911bd403c522b856ce8de7020e92d1b325d",
+  "status": "DEV_STOP"
+}

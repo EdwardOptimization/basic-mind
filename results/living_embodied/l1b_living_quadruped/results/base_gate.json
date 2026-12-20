@@ -1,0 +1,435 @@
+{
+  "innate": [
+    {
+      "mm_s": 484.23495598212537,
+      "captures": 23,
+      "upright": 1.0,
+      "peak_mm": 10.335937787314279
+    },
+    {
+      "mm_s": 496.3654076626828,
+      "captures": 25,
+      "upright": 1.0,
+      "peak_mm": 9.679874942907695
+    }
+  ],
+  "innate_checkpoint": 540,
+  "teacher": [
+    {
+      "mm_s": 465.8946021259304,
+      "captures": 23,
+      "upright": 1.0,
+      "peak_mm": 9.122159985752727
+    },
+    {
+      "mm_s": 485.35538825868224,
+      "captures": 25,
+      "upright": 1.0,
+      "peak_mm": 11.450869205707919
+    }
+  ],
+  "teacher_checkpoint": 540,
+  "rma": [
+    {
+      "mm_s": 442.5261628841,
+      "captures": 22,
+      "upright": 1.0,
+      "peak_mm": 9.601518100435595
+    },
+    {
+      "mm_s": 482.67200509544904,
+      "captures": 24,
+      "upright": 1.0,
+      "peak_mm": 9.97885811748965
+    }
+  ],
+  "rma_injured": [
+    {
+      "mm_s": 114.49990134758673,
+      "captures": 5,
+      "upright": 1.0,
+      "peak_mm": 9.525361465362522
+    },
+    {
+      "mm_s": 19.902440039462515,
+      "captures": 1,
+      "upright": 1.0,
+      "peak_mm": 6.7955741764220425
+    }
+  ],
+  "passive": [
+    {
+      "mm_s": 6.994405055138486e-13,
+      "captures": 0,
+      "upright": 1.0,
+      "peak_mm": 1.150250000000054
+    },
+    {
+      "mm_s": -8.511709855459533e-14,
+      "captures": 0,
+      "upright": 1.0,
+      "peak_mm": 1.150250000000054
+    }
+  ],
+  "seeds": [
+    1,
+    2
+  ],
+  "checks": [
+    {
+      "innate": true,
+      "teacher": true,
+      "rma": true,
+      "drop": true,
+      "passive": true,
+      "penetration": true
+    },
+    {
+      "innate": true,
+      "teacher": true,
+      "rma": true,
+      "drop": true,
+      "passive": true,
+      "penetration": true
+    }
+  ],
+  "base_pass": true,
+  "online_dev": [
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 1,
+      "cfg": {
+        "lr": 3e-05,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 465.6989932956233,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 478.99364610146927,
+          "caps": 25,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 112.43323091489236,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 1,
+          "updates": 717,
+          "win": 0.8896666666666667
+        },
+        {
+          "speed": 170.1874332982395,
+          "caps": 17,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 361,
+          "win": 0.9836666666666667
+        },
+        {
+          "speed": 476.37164671660867,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 5,
+          "win": 0.013333333333333334
+        }
+      ],
+      "peak": 12.038973641543368,
+      "snap": 40,
+      "p99": 0.08709482000000006,
+      "probe_equal": true
+    },
+    {
+      "arm": "L1b-LivingMind",
+      "seed": 2,
+      "cfg": {
+        "lr": 3e-05,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 503.1178746300003,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 494.90295813364025,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 113.5944944989075,
+          "caps": 24,
+          "upright": 1.0,
+          "recruit": 1,
+          "updates": 735,
+          "win": 0.8801666666666667
+        },
+        {
+          "speed": 147.2983402110731,
+          "caps": 14,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 356,
+          "win": 0.983
+        },
+        {
+          "speed": 492.05904268762083,
+          "caps": 27,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 1,
+          "win": 0.006666666666666667
+        }
+      ],
+      "peak": 11.270905488302306,
+      "snap": 40,
+      "p99": 0.08290095000000004,
+      "probe_equal": true
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 1,
+      "cfg": {
+        "lr": 5e-06,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 465.6989932956233,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 478.99364610146927,
+          "caps": 25,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 129.55436106149668,
+          "caps": 27,
+          "upright": 1.0,
+          "recruit": 1,
+          "updates": 708,
+          "win": 0.7661666666666667
+        },
+        {
+          "speed": 145.41517849462537,
+          "caps": 14,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 356,
+          "win": 0.9186666666666666
+        },
+        {
+          "speed": 498.8788090880736,
+          "caps": 25,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 3,
+          "win": 0.024666666666666667
+        }
+      ],
+      "peak": 13.597807687388324,
+      "snap": 40,
+      "p99": 0.06838276000000001,
+      "probe_equal": true
+    },
+    {
+      "arm": "L1b-SplitAdam",
+      "seed": 2,
+      "cfg": {
+        "lr": 5e-06,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 503.1178746300003,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 494.90295813364025,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 141.32160142570362,
+          "caps": 30,
+          "upright": 1.0,
+          "recruit": 1,
+          "updates": 713,
+          "win": 0.8091666666666667
+        },
+        {
+          "speed": 167.3027704304251,
+          "caps": 16,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 349,
+          "win": 0.9226666666666666
+        },
+        {
+          "speed": 483.9606328534033,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 2,
+          "win": 0.021333333333333333
+        }
+      ],
+      "peak": 12.764690448288096,
+      "snap": 20,
+      "p99": 0.06860062000000003,
+      "probe_equal": true
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 1,
+      "cfg": {
+        "lr": 5e-06,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 465.6989932956233,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 478.99364610146927,
+          "caps": 25,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 120.96117887486118,
+          "caps": 25,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 698,
+          "win": 0.0
+        },
+        {
+          "speed": 150.32554098562494,
+          "caps": 15,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 342,
+          "win": 0.0
+        },
+        {
+          "speed": 476.8915116637272,
+          "caps": 23,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 5,
+          "win": 0.0
+        }
+      ],
+      "peak": 11.758965880491571,
+      "snap": 0,
+      "p99": 0.06382133000000001,
+      "probe_equal": false
+    },
+    {
+      "arm": "Online-Adam",
+      "seed": 2,
+      "cfg": {
+        "lr": 5e-06,
+        "threshold": 1.6,
+        "interval": 8,
+        "capacity": 1024
+      },
+      "segments": [
+        {
+          "speed": 503.1178746300003,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 494.90295813364025,
+          "caps": 26,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 0,
+          "win": 0.0
+        },
+        {
+          "speed": 113.04620458061652,
+          "caps": 24,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 726,
+          "win": 0.0
+        },
+        {
+          "speed": 123.05434896446124,
+          "caps": 12,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 353,
+          "win": 0.0
+        },
+        {
+          "speed": 505.9434875031966,
+          "caps": 27,
+          "upright": 1.0,
+          "recruit": 0,
+          "updates": 3,
+          "win": 0.0
+        }
+      ],
+      "peak": 11.763073731322065,
+      "snap": 0,
+      "p99": 0.06489432,
+      "probe_equal": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"mode": 2, "arm": "Babble-Only", "seed": 103, "hash": "34f24a3be90cd4194e5f4cb92d58b2618c57c26df00f2f907136b4e4cdd3d47d", "initial_ncon": [0, 0], "leg_ground_substeps": 0, "dead_substeps": 48000, "max_torque": 0.0, "p99_ms": 0.01515}
