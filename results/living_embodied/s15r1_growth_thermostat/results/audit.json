@@ -1,0 +1,31 @@
+{
+  "engineering": "PASS",
+  "training_lives": 143360,
+  "selection_lives": 1024,
+  "blind_base_lives": 1600,
+  "clones": 1600,
+  "identical_second_lives": 800,
+  "independent_atlas_lives": 1824,
+  "atlas_max_error": 1.1102230246251565e-15,
+  "max_disconnected_torque": 0.0,
+  "math": {
+    "permutation_max": 1.3877787807814457e-15,
+    "odd_max": 0.0,
+    "drift_max": 0.0,
+    "pose_mirror_max": 2.7755575615628914e-17,
+    "pose_min_response": 0.0005944370637306629,
+    "y1": 0.0010402486880951578,
+    "y2": 0.00104024868809513,
+    "y4": 0.0005944370637306629,
+    "y5": 0.0005944370637306629
+  },
+  "slowest_p99_ms": 0.019063809886574842,
+  "holm_tests": 78,
+  "scientific": {
+    "growth": false,
+    "relearning": false,
+    "transfer": false,
+    "overall": false,
+    "evolved_over_8413": false
+  }
+}

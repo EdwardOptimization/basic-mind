@@ -1,0 +1,13 @@
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e3_scale500k_multimorph/raw/quad.xml
+77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228  ../e3_scale500k_multimorph/raw/crawler.xml
+9bf9cf22063e17397ff1b898bb5f7605469ca4659825273d7d9df9b4fb85f60e  ../s15_gpu_engine/gpu_engine.py
+59b3d11aaf3ea8a1fc4d3bf060a8f1948ad639b9fd8abe15d5913c8050db1d08  ../s15_gpu_engine/warp_brain.py
+babbdeddc171766416fd1022414ed0ee2631bc631b8f733d5151f44428ddfa8c  ../s15_gpu_engine/atlas.py
+8f6422a2a85a42c192e1940def7dd341c15f5d614f6f4d9a305e1850897c7247  ../s15_gpu_engine/runtime.py
+624ef8e39067c30167d3ce54f638c227e321a1fe949ac4e3fbf5efdf0298a061  ../s15_gpu_engine/USAGE.md
+d5d1a3ea1fe27c198c2388311bc36a2a9e54cda19709ac377b4bf8308ebc52fb  ../s15r1_growth_thermostat/brain.hpp
+30ff31645a5357774b5d5518a0732569057438580d517200d9b16c7b08959466  ../s15r1_growth_thermostat/life.hpp
+d79d55fa83cb9d4f6c4d484ae4d5ee171716ecfaa91f7ed14f6c42a38faf9362  ../s15r1_growth_thermostat/world.hpp
+e62b26aac3b56e329684421487dfc60e95a035fa2f83efe4c782c67d00cc0b32  ../s15r1_growth_thermostat/build.sh
+b12d04b1a42452e4209a10b222a2151ab603fde6614ae7be9829ac34d48f5112  ../s15r1_growth_thermostat/LOCK.initial.md
+d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8  ../../../.venvs/gpu_physics/lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0

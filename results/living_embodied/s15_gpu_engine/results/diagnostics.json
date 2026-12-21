@@ -1,0 +1,42 @@
+{
+  "atlas": {
+    "centered_volume_rho_K_max_error": 3.329174700361648e-07,
+    "cap": 24,
+    "frontier_after_seconds": 6
+  },
+  "fields": {
+    "quad": {
+      "first_tick_qvel": 6.053735310262987e-08,
+      "actuator_max_error": 2.0861625676937834e-08,
+      "worlds": 3,
+      "nacon": 12,
+      "nefc": 12,
+      "overflow": 0,
+      "checks": 32,
+      "nonzero": 0,
+      "solver_limit_worlds": 0
+    },
+    "crawler": {
+      "first_tick_qvel": 6.446203396071049e-08,
+      "actuator_max_error": 0.0,
+      "worlds": 1,
+      "nacon": 3,
+      "nefc": 9,
+      "overflow": 0,
+      "checks": 16,
+      "nonzero": 0,
+      "solver_limit_worlds": 0
+    },
+    "quad_calm": {
+      "first_tick_qvel": 6.053735310262987e-08,
+      "actuator_max_error": 0.0,
+      "worlds": 3,
+      "nacon": 12,
+      "nefc": 12,
+      "overflow": 0,
+      "checks": 0,
+      "nonzero": 0,
+      "solver_limit_worlds": 0
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "math": {
+    "streams": {
+      "8_synthetic": {
+        "action": 2.234496043425349e-06,
+        "synapse": [
+          2.5405769796815747e-05,
+          2.4868925964496857e-05,
+          3.1553838101341936e-06,
+          3.836541477272859e-06,
+          2.0285181325241375e-06
+        ],
+        "perm": 5.960464477539063e-08
+      },
+      "8_real": {
+        "action": 1.321324410885616e-06,
+        "synapse": [
+          6.11169055786398e-06,
+          3.5927727262796694e-05,
+          3.3272108116016996e-06,
+          2.1632531916615516e-06,
+          1.3184550203618195e-06
+        ],
+        "perm": 1.043081283569336e-07
+      },
+      "6_synthetic": {
+        "action": 1.908828585236999e-06,
+        "synapse": [
+          1.1553425016463947e-05,
+          2.2256144770339825e-05,
+          2.3842342771404623e-06,
+          2.4534036006107485e-06,
+          1.8008182618295399e-06
+        ],
+        "perm": 7.450580596923828e-08
+      },
+      "6_real": {
+        "action": 1.5215685144898128e-06,
+        "synapse": [
+          7.792558538388672e-06,
+          2.3154775005355954e-05,
+          1.8393060614851908e-06,
+          1.7791598280331167e-06,
+          1.3110690667145208e-06
+        ],
+        "perm": 7.450580596923828e-08
+      }
+    },
+    "permutations": 48,
+    "ticks": 500,
+    "cases": 100000,
+    "odd": 0.0,
+    "drift": 0.0,
+    "posture": [
+      0.25,
+      0.25,
+      0.05000000074505806,
+      0.05000000074505806
+    ],
+    "mirror": 0.0
+  },
+  "diagnostics": {
+    "atlas": {
+      "centered_volume_rho_K_max_error": 3.329174700361648e-07,
+      "cap": 24,
+      "frontier_after_seconds": 6
+    },
+    "fields": {
+      "quad": {
+        "first_tick_qvel": 6.053735310262987e-08,
+        "actuator_max_error": 2.0861625676937834e-08,
+        "worlds": 3,
+        "nacon": 12,
+        "nefc": 12,
+        "overflow": 0,
+        "checks": 32,
+        "nonzero": 0,
+        "solver_limit_worlds": 0
+      },
+      "crawler": {
+        "first_tick_qvel": 6.446203396071049e-08,
+        "actuator_max_error": 0.0,
+        "worlds": 1,
+        "nacon": 3,
+        "nefc": 9,
+        "overflow": 0,
+        "checks": 16,
+        "nonzero": 0,
+        "solver_limit_worlds": 0
+      },
+      "quad_calm": {
+        "first_tick_qvel": 6.053735310262987e-08,
+        "actuator_max_error": 0.0,
+        "worlds": 3,
+        "nacon": 12,
+        "nefc": 12,
+        "overflow": 0,
+        "checks": 0,
+        "nonzero": 0,
+        "solver_limit_worlds": 0
+      }
+    }
+  },
+  "replay": [
+    {
+      "worlds": 24,
+      "nacon": 96,
+      "nefc": 14,
+      "overflow": 0,
+      "checks": 1536000,
+      "nonzero": 0
+    },
+    {
+      "worlds": 8,
+      "nacon": 24,
+      "nefc": 11,
+      "overflow": 0,
+      "checks": 768000,
+      "nonzero": 0
+    }
+  ],
+  "validation": [
+    {
+      "worlds": 288,
+      "nacon": 1095,
+      "nefc": 14,
+      "overflow": 0,
+      "checks": 18432000,
+      "nonzero": 0,
+      "solver_limit_worlds": 3
+    },
+    {
+      "worlds": 96,
+      "nacon": 288,
+      "nefc": 12,
+      "overflow": 0,
+      "checks": 9216000,
+      "nonzero": 0,
+      "solver_limit_worlds": 0
+    }
+  ],
+  "training": {
+    "max_nacon_by_body": [
+      3072,
+      769
+    ],
+    "max_nefc_by_body": [
+      30,
+      24
+    ],
+    "overflow": 0,
+    "torque_checks": 14745600000,
+    "nonzero": 0,
+    "solver_limit_lives": 148
+  },
+  "input_sha256": {
+    "results/living_embodied/e3_scale500k_multimorph/raw/quad.xml": "e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990",
+    "results/living_embodied/e3_scale500k_multimorph/raw/crawler.xml": "77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228",
+    "results/living_embodied/s15b2_exam_formal_showdown/infant.hpp": "d657ad711282bfbd861ae12571f05673e6e6c4517801dd36ff7d1c21b0db7816",
+    "results/living_embodied/s15b2_exam_formal_showdown/raw/infant_streamdna.npz": "bd9694fe1f190ede1158f1c036d13e505e1000df57a3db3741b98f555299ea6f",
+    "results/living_embodied/s15c2_agc_abc_synaptogenesis/world.hpp": "da624bd71ff4497402e943a8fc7e52e83a3186488fa497c206979db126af2c46",
+    "results/living_embodied/s15r0_mastery_rho_coverage/brain.hpp": "eb8412f4ca71e267f0f0648d5d28fb1d4b7743c81192ed023909ac108117d545",
+    "results/living_embodied/s15r0_mastery_rho_coverage/life.hpp": "a6397840a6d0419a3590843b11e6100abf3d15fd75c67836d739df5202034101",
+    "results/living_embodied/s15r0_mastery_rho_coverage/world.hpp": "d79d55fa83cb9d4f6c4d484ae4d5ee171716ecfaa91f7ed14f6c42a38faf9362",
+    "results/living_embodied/s15b2_exam_formal_showdown/arena.hpp": "cf3ad6457a938f2d81a975ce9ef378b725c4ae904e049151aae25f48daefabb5",
+    "results/living_embodied/s15b2_exam_formal_showdown/main.cpp": "cc57328802882c94a7ce7403c455113fb8847a43a1856d8182a3fdcac147d46c",
+    "results/living_embodied/s15b2_formal_infant_streamdna/LOCK.initial.md": "4ae066ba2c4e7a9b8e0c98b6b0978212d286a49de3c2b4da9c4181c9bf7cf428",
+    "results/living_embodied/s15b2_formal_infant_streamdna/main.cpp": "cc57328802882c94a7ce7403c455113fb8847a43a1856d8182a3fdcac147d46c",
+    "results/living_embodied/s15b2_formal_infant_streamdna/evolve_repaired.py": "a21b1033c18ab68c06d574099806c182196dce0e44cf3fb728072bc41d105989",
+    ".venvs/gpu_physics/lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0": "d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8"
+  },
+  "replay_regression_guard": "each backend >=24/32 successes, every arena mean >=40 mm/s and pooled mean gap <40 mm/s"
+}

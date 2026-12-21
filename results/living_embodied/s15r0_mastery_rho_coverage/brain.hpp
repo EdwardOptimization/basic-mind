@@ -1,0 +1,188 @@
+#pragma once
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <vector>
+namespace infant {
+constexpr int G = 60, K = 8, J = 21;
+using Vec = std::array<double, 3>;
+using Z = std::array<double, 4>;
+using Field = std::array<double, 12>;
+inline double soft(double x) { return x / std::sqrt(1 + x * x); }
+inline double gate(double x) { return .5 + .5 * std::tanh(x); }
+struct Gene {
+  double b[G], leak, fast, slow, bal, trace, rate, rho, white, initial, pull,
+      sharpen, cs, sn, mix, link, base, damp;
+  explicit Gene(const float *g) {
+    for (int i = 0; i < G; i++)
+      b[i] = 2 * std::tanh(.5 * g[i]);
+    leak = .00001 + .00044 * gate(b[28] - .6);
+    fast = .01 + .28 * gate(b[29]);
+    slow = .0004 + .022 * gate(b[30]);
+    bal = .015 + 1.8 * gate(b[31] - .85);
+    trace = .48 + .51 * gate(.64 + b[34]);
+    rate = .01 + .17 * gate(b[44] - .45);
+    rho = .96 * gate(.72 + b[45]);
+    white = std::sqrt(1 - rho * rho);
+    initial = .18 + 1.64 * gate(b[46] - .45);
+    pull = .006 * gate(b[47] - .55);
+    sharpen = .002 + .056 * gate(b[48]);
+    double radius = 1.035 + .39 * gate(b[52] - .26),
+           angle = .19 + .65 * gate(b[53] - .15);
+    cs = radius * std::cos(angle);
+    sn = radius * std::sin(angle);
+    mix = .53 + .465 * gate(.54 + b[54]);
+    link = .036 * b[55];
+    base = .004 + .09 * gate(b[58] - .45);
+    damp = .6 * gate(b[59] - .64);
+  }
+  // A single bias-free odd recurrent cell. Context holds even variables only.
+  inline Vec change(double w, double s1, double s2, double ue, double ctx,
+                    double tau) const {
+    double z[4];
+    for (int i = 0; i < 4; i++) {
+      auto a = b + 4 * i;
+      z[i] = soft(.003 * a[0] * w + .075 * a[1] * s1 + .16 * a[2] * s2 +
+                  12 * a[3] * ue);
+    }
+    auto read = [&](int k) {
+      return soft(b[k] * z[0] + b[k + 1] * z[1] + b[k + 2] * z[2] +
+                  b[k + 3] * z[3]);
+    };
+    return {tau * (ctx * .038 * read(16) - leak * w),
+            tau * fast * (read(20) - s1), tau * slow * (read(24) - s2)};
+  }
+};
+struct Syn {
+  double w = 0, s1 = 0, s2 = 0, e = 0, lag = 0;
+};
+struct Channel {
+  Syn syn[J]{};
+  double q = 0, prev = 0, power = .0004, cross = .0004, r = 0, color = 0;
+};
+struct Brain {
+  Gene g;
+  int n;
+  std::vector<Channel> a;
+  Field center[K]{};
+  double beta[K]{}, baseline = 0, smooth = 0, mu[K]{}, h[K][2]{}, feat[J]{};
+  explicit Brain(int count, const float *dna) : g(dna), n(count), a(n) {
+    constexpr double basis[4][4] = {
+        {1, 1, 1, 1}, {1, -1, 1, -1}, {1, 1, -1, -1}, {1, -1, -1, 1}};
+    for (int k = 0; k < K; k++) {
+
+      double sign = k < 4 ? 1 : -1;
+      center[k][k % 4] = sign;
+      for (int j = 0; j < 4; j++)
+        center[k][4 + j] = .105 * basis[j][k % 4] * sign;
+      h[k][0] = .56;
+      beta[k] = g.initial;
+    }
+  }
+  // The two booleans are external interventions only.
+  double tick(const float *x, const double *noise, double *out, bool adapt,
+              bool plastic, const Z &z, double bounce, double loss) {
+    const auto y = x + 3 * n;
+    auto b = g.b;
+
+    Field f{z[0], z[1], z[2], z[3], .35 * y[1], .35 * y[2]};
+    for (int j = 0; j < 6; j++)
+      f[6 + j] = .2 * y[4 + j];
+    double err = 0, variance = 0;
+    Z inst{4. * y[7], 4. * y[8], 5. * y[6], bounce};
+    for (int j = 0; j < 4; j++)
+      err += (inst[j] - z[j]) * (inst[j] - z[j]);
+    double v = -std::sqrt(err), deficit = 1. - y[0];
+    double mod = std::tanh(b[56] * (v - baseline) + 2 * b[57] * deficit);
+    double pooled = 0, randomSum = 0;
+    for (int i = 0; i < n; i++) {
+      auto &c = a[i];
+      if (adapt) {
+        double u = .68 * c.prev - c.q, d = x[i] - c.q;
+        c.power += g.rate * (u * u - c.power);
+        c.cross += g.rate * (u * d - c.cross);
+        c.r = soft(3 * c.cross / (c.power + .000025));
+        c.q = x[i];
+        c.prev = x[2 * n + i];
+        c.color = g.rho * c.color + g.white * noise[i];
+      }
+      pooled += c.r;
+      randomSum += c.color;
+    }
+    double mean = double(pooled / n);
+    if (adapt) {
+      baseline += g.base * (v - baseline);
+      smooth += g.rate * (v - smooth);
+    }
+    double speed = soft(smooth), tilt = soft(6 * deficit);
+    double ctx = loss * 2 * gate(b[32] * speed + b[33] * tilt);
+    double target = .18 + 3.9 * gate(b[49] + b[50] * speed + b[51] * tilt);
+    double top = -1e100, total = 0;
+    for (int k = 0; k < K; k++) {
+      double d = 0;
+      for (int j = 0; j < 12; j++) {
+        double e = f[j] - center[k][j];
+        d += e * e;
+      }
+      mu[k] = -beta[k] * d;
+      top = std::max(top, mu[k]);
+    }
+    for (auto &p : mu) {
+      p = std::exp(p - top);
+      total += p;
+    }
+    for (int k = 0; k < K; k++) {
+      double p = mu[k] /= total;
+      double e = h[k][0], i = h[k][1];
+      // Shared rhythm modulation, no channel-specific oscillator or input
+      // index.
+      double jitter = adapt ? .04 * gate(b[39]) * loss *
+                                  soft(randomSum / std::sqrt(double(n)))
+                            : 0;
+      h[k][0] +=
+          g.mix *
+          (std::tanh(g.cs * e - (g.sn + jitter) * i + g.link * (p + y[1])) - e);
+      h[k][1] +=
+          g.mix *
+          (std::tanh((g.sn + jitter) * e + g.cs * i + g.link * (y[2] - p)) - i);
+      if (adapt) {
+        beta[k] += g.sharpen * p * (target - beta[k]);
+        for (int j = 0; j < 12; j++)
+          center[k][j] += g.pull * p * (f[j] - center[k][j]);
+      }
+      feat[2 * k] = p * h[k][0];
+      feat[2 * k + 1] = p * h[k][1];
+    }
+    feat[16] = y[1];
+    feat[17] = y[2];
+    for (int j = 0; j < 3; j++)
+      feat[18 + j] = .2 * y[4 + j];
+    for (int i = 0; i < n; i++) {
+      auto &c = a[i];
+      auto ch = [&](int j) {
+        return gate(b[j] + b[j + 1] * c.r + b[j + 2] * mean);
+      };
+      double m = .12 + 2.48 * ch(35),
+             sigma = adapt ? loss * (.012 + .203 * ch(38)) : 0,
+             p = .02 + 1.98 * ch(41);
+      variance += sigma * sigma;
+      double xi = adapt ? sigma * c.color : 0., u = 0;
+      for (int j = 0; j < J; j++) {
+        auto &s = c.syn[j];
+        u += s.w * feat[j];
+        if (plastic) {
+          s.e = g.trace * s.e + s.lag;
+          s.lag = feat[j] * xi;
+          Vec d = g.change(s.w, s.s1, s.s2, mod * p * s.e, ctx,
+                           j < 16 ? 1. : g.bal);
+          s.w += d[0];
+          s.s1 += d[1];
+          s.s2 += d[2];
+        }
+      }
+      out[i] = std::tanh(m * u - g.damp * x[n + i] + xi);
+    }
+    return variance / n;
+  }
+};
+} // namespace infant

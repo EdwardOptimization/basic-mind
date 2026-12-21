@@ -1,0 +1,8 @@
+b5badca3b7ee5128095ffe7e5727c0b502da1a057c1e412e85ab61c7cb433c3a  LOCK.initial.md
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e3_scale500k_multimorph/raw/quad.xml
+77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228  ../e3_scale500k_multimorph/raw/crawler.xml
+d657ad711282bfbd861ae12571f05673e6e6c4517801dd36ff7d1c21b0db7816  ../s15b2_exam_formal_showdown/infant.hpp
+da624bd71ff4497402e943a8fc7e52e83a3186488fa497c206979db126af2c46  ../s15c2_agc_abc_synaptogenesis/world.hpp
+79d401c859e15ee801c90fbb56b2c87526a3607265ba03f2b214680c7f9c6432  ../s15c2_agc_abc_synaptogenesis/exam.cpp
+01a431456f45cb76f6c2b054735b865de73bbf7e14fa5d7534b0b6393b7d401a  ../s15c2_agc_abc_synaptogenesis/exam.py
+d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8  ../../../.venvs/gpu_physics/lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0

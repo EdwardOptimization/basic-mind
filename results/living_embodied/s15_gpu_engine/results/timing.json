@@ -1,0 +1,9 @@
+{
+  "source": "filesystem creation times for initial stdout, final atomic training checkpoint and frozen NPZ",
+  "start": "2026-12-21 17:20:40.002600797 +0800",
+  "training_end": "2026-12-21 18:25:25.898727997 +0800",
+  "freeze": "2026-12-21 18:25:43.212961396 +0800",
+  "elapsed_training_s": 3885.896127,
+  "elapsed_through_freeze_s": 3903.210361,
+  "replayed_generation_zero_based": 2
+}
