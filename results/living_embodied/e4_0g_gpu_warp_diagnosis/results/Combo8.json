@@ -1,0 +1,100 @@
+{
+  "name": "Combo",
+  "n": 8,
+  "S": 32,
+  "B": 1024,
+  "T": 16500,
+  "tol": 9.99999993922529e-09,
+  "seconds": 19.34294541971758,
+  "throughput": 52.9391970964343,
+  "inclusive": 47.71644026676093,
+  "audit_s": 2.076285755261779,
+  "resets": [
+    [
+      3000,
+      "7120d1dbdb036c01f6d076d9edf71c16f15bc20699e52134c7e03862630f937b",
+      6,
+      57
+    ],
+    [
+      4500,
+      "aed18e6fb768951a53e8e3b985d779820ce6f289efb8ea9c821a17522f8ba394",
+      10,
+      65
+    ],
+    [
+      6000,
+      "94f37878507fbdc0ecfe920945d46704359d821b999e803be31ae3e411b3d8e3",
+      13,
+      72
+    ],
+    [
+      7500,
+      "95c1960a66df7664be5d3caba1dd334f496bf057c9b6fdb6c409132371cde786",
+      19,
+      79
+    ],
+    [
+      9000,
+      "ae7c8e872da0b851b77f23029f1dcaf014e8cf62e738b4ed3710e8f775027229",
+      21,
+      90
+    ],
+    [
+      10500,
+      "2f7cafee0dded5d3d1d93dd1461237371180a9c4fd1603e86af74578ed171272",
+      24,
+      98
+    ],
+    [
+      12000,
+      "4700bb7d5f3cefac3bcae66541efd6dccfc5887f38897fc005600ac75cc032d6",
+      27,
+      110
+    ]
+  ],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 2048,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 2048,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 2048,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "lives": 832,
+  "probes": 3712,
+  "e50_original_matching_rows": 2656,
+  "max_disconnected_torque": 0,
+  "torque_checks": 113376000,
+  "scientific_safety_failures": [
+    "E3_gain",
+    "Memory_gain",
+    "J18r1_crawler",
+    "J18r2_gain",
+    "J18r2_crawler",
+    "J20r1_gain",
+    "J20r1_crawler",
+    "J20r2_crawler"
+  ],
+  "safety_E50_then_all": {
+    "E3_aba": [
+      true,
+      false
+    ],
+    "E3_front": [
+      true,
+      false
+    ],
+    "E3_rear": [
+      true,
+      false
+    ],
+    "E3_gain": [
+      false,
+      false
+    ],
+    "E3_crawler": [
+      true,
+      true
+    ],
+    "Memory_aba": [
+      true,
+      false
+    ],
+    "Memory_front": [
+      true,
+      false
+    ],
+    "Memory_rear": [
+      true,
+      false
+    ],
+    "Memory_gain": [
+      false,
+      false
+    ],
+    "Memory_crawler": [
+      true,
+      true
+    ],
+    "Single_aba": [
+      true,
+      false
+    ],
+    "J18r1_aba": [
+      true,
+      false
+    ],
+    "J18r1_front": [
+      true,
+      false
+    ],
+    "J18r1_rear": [
+      true,
+      false
+    ],
+    "J18r1_gain": [
+      true,
+      true
+    ],
+    "J18r1_crawler": [
+      false,
+      false
+    ],
+    "J18r2_aba": [
+      true,
+      false
+    ],
+    "J18r2_front": [
+      true,
+      false
+    ],
+    "J18r2_rear": [
+      true,
+      false
+    ],
+    "J18r2_gain": [
+      false,
+      false
+    ],
+    "J18r2_crawler": [
+      false,
+      false
+    ],
+    "J20r1_aba": [
+      true,
+      false
+    ],
+    "J20r1_front": [
+      true,
+      false
+    ],
+    "J20r1_rear": [
+      true,
+      false
+    ],
+    "J20r1_gain": [
+      false,
+      false
+    ],
+    "J20r1_crawler": [
+      false,
+      false
+    ],
+    "J20r2_aba": [
+      true,
+      false
+    ],
+    "J20r2_front": [
+      true,
+      false
+    ],
+    "J20r2_rear": [
+      true,
+      false
+    ],
+    "J20r2_gain": [
+      true,
+      true
+    ],
+    "J20r2_crawler": [
+      false,
+      false
+    ]
+  },
+  "verification": "PASS",
+  "training": 61440,
+  "tournament": 1024,
+  "champions": [
+    {
+      "arm": "J18r1",
+      "choice": 5,
+      "fitness": 184.50437189152106,
+      "origin": "elite13",
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "ab1993b42d114c1a31f8d4619c1b1355a27362f08fbd5f03175cd3de22efecf1",
+      "training_checks": 1065792000
+    },
+    {
+      "arm": "J20r1",
+      "choice": 13,
+      "fitness": 209.1796534311933,
+      "origin": "elite33",
+      "loss": 0,
+      "bytes": 216,
+      "sha256": "fb05437a1ac2603d6ffb01889150b767f141fe099b461ac955e3dedfe022e5ad",
+      "training_checks": 1065792000
+    },
+    {
+      "arm": "J18r2",
+      "choice": 7,
+      "fitness": 181.90607431937286,
+      "origin": "elite18",
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "b6392bf979d0edf67392547ce25330925784cf71edfd51d32fec64208db1b616",
+      "training_checks": 1065792000
+    },
+    {
+      "arm": "J20r2",
+      "choice": 0,
+      "fitness": 174.3788079378103,
+      "origin": "center3",
+      "loss": 0,
+      "bytes": 216,
+      "sha256": "3022439db079ac79f17c26cd208d54c631103cb65b3aabdab5ecfa57420f1039",
+      "training_checks": 1065792000
+    }
+  ],
+  "probe_replay_lives": 31,
+  "live_replay": [
+    {
+      "lives": {
+        "Memory_aba": {
+          "n": 32,
+          "ticks": 816000,
+          "changes": 55
+        },
+        "Memory_front": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        },
+        "Memory_rear": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        },
+        "Memory_gain": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 77
+        },
+        "Memory_crawler": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 2
+        },
+        "Single_aba": {
+          "n": 32,
+          "ticks": 816000,
+          "changes": 0
+        },
+        "E3_aba": {
+          "n": 32,
+          "ticks": 816000,
+          "changes": 0
+        },
+        "E3_front": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        },
+        "E3_rear": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        },
+        "E3_gain": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        },
+        "E3_crawler": {
+          "n": 32,
+          "ticks": 528000,
+          "changes": 0
+        }
+      },
+      "bytes_bank_brain": {
+        "(8, 18)": [
+          5100,
+          24396
+        ],
+        "(6, 18)": [
+          4356,
+          21100
+        ]
+      }
+    },
+    {
+      "lives": {
+        "J18r1_aba": {
+          "n": 24,
+          "ticks": 612000,
+          "changes": 42
+        },
+        "J18r1_front": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J18r1_rear": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 1
+        },
+        "J18r1_gain": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 6
+        },
+        "J18r1_crawler": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J18r2_aba": {
+          "n": 24,
+          "ticks": 612000,
+          "changes": 46
+        },
+        "J18r2_front": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J18r2_rear": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J18r2_gain": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 20
+        },
+        "J18r2_crawler": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 1
+        },
+        "J20r1_aba": {
+          "n": 24,
+          "ticks": 612000,
+          "changes": 43
+        },
+        "J20r1_front": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J20r1_rear": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J20r1_gain": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 43
+        },
+        "J20r1_crawler": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 1
+        },
+        "J20r2_aba": {
+          "n": 24,
+          "ticks": 612000,
+          "changes": 45
+        },
+        "J20r2_front": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J20r2_rear": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 0
+        },
+        "J20r2_gain": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 34
+        },
+        "J20r2_crawler": {
+          "n": 24,
+          "ticks": 396000,
+          "changes": 1
+        }
+      },
+      "bytes_bank_brain": {
+        "(8, 18)": [
+          5100,
+          24396
+        ],
+        "(6, 18)": [
+          4356,
+          21100
+        ],
+        "(8, 20)": [
+          5420,
+          25748
+        ],
+        "(6, 20)": [
+          4596,
+          22116
+        ]
+      }
+    }
+  ],
+  "note": "Integrity only. Scientific gates and timing thresholds are reported separately. Latency is checked from stored per-life p99 values."
+}

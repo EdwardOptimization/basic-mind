@@ -1,0 +1,57 @@
+{
+  "name": "Det",
+  "n": 6,
+  "S": 8,
+  "B": 256,
+  "T": 16500,
+  "tol": 9.999999974752427e-07,
+  "seconds": 113.27223647851497,
+  "throughput": 2.2600418951607533,
+  "inclusive": 2.258305497877069,
+  "audit_s": 0.07104977639392018,
+  "resets": [],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 384,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 384,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 384,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 384,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 384,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

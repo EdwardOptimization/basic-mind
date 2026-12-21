@@ -1,0 +1,80 @@
+{
+  "lives": 960,
+  "blocks": 16000,
+  "swapped_mask_lives": 40,
+  "identical_other_lives": 920,
+  "fork_pairs": 128,
+  "torque_checks": 150720000,
+  "torque_max": 0.0,
+  "unchanged_bank_comparisons": 86671901,
+  "silent_max": 0.0,
+  "holm": 32,
+  "holm_rejections": 7,
+  "cases": [
+    [
+      "J18r1-FastDrop",
+      "aba",
+      5126
+    ],
+    [
+      "J18r1-FastDrop",
+      "front",
+      5101
+    ],
+    [
+      "J18r1-FastDrop",
+      "rear",
+      5102
+    ],
+    [
+      "J18r1-FastDrop",
+      "gain",
+      5117
+    ],
+    [
+      "J18r1-FastDrop",
+      "crawler",
+      5102
+    ],
+    [
+      "J18r1-FastDrop",
+      "transfer",
+      5101
+    ],
+    [
+      "J18r1-Orig",
+      "aba",
+      5101
+    ],
+    [
+      "E3",
+      "rear",
+      5121
+    ],
+    [
+      "Explore-Frozen",
+      "gain",
+      5125
+    ],
+    [
+      "Frozen-Base",
+      "transfer",
+      5101
+    ]
+  ],
+  "native_blocks_exact": 177,
+  "status": "PASS",
+  "control_threads": 28,
+  "targets": {
+    "reached_historical_count": false,
+    "retained_historical_fraction": false,
+    "zero_timeouts": false,
+    "hard_safety": false
+  },
+  "scientific_pass": false,
+  "development_pass": false,
+  "source_crosscheck": {
+    "all_dev_non_timing_rows": 3320,
+    "orig_vs_e55_native_rows": 664
+  }
+}

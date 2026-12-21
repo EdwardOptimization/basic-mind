@@ -1,0 +1,81 @@
+{
+  "training": 76800,
+  "selection": 960,
+  "training_replay": 16,
+  "training_checks": 5132160000,
+  "champion": "S1_r2",
+  "lives": 1152,
+  "clones": 4608,
+  "substep_checks": 171648000,
+  "torque_max": 0,
+  "repair_events": 1344,
+  "invariants": {
+    "S1_r1": {
+      "cases": 100000,
+      "odd": 0.0,
+      "drift": 0.0
+    },
+    "S1_r2": {
+      "cases": 100000,
+      "odd": 0.0,
+      "drift": 0.0
+    },
+    "E3": {
+      "cases": 100000,
+      "odd": 0.0,
+      "drift": 0.0
+    },
+    "J18r1": {
+      "cases": 100000,
+      "odd": 0.0,
+      "drift": 0.0
+    }
+  },
+  "paired": 76,
+  "holm": 16,
+  "replays": 36,
+  "inactive_slot_byte_check": true,
+  "integrity": "PASS",
+  "repair_sensitivity": [
+    {
+      "arm": "S1",
+      "test": "all",
+      "subset": "all",
+      "n": 224,
+      "late": 1,
+      "max_ms": 260.0
+    },
+    {
+      "arm": "S1",
+      "test": "all",
+      "subset": "life",
+      "n": 192,
+      "late": 0,
+      "max_ms": 200.0
+    },
+    {
+      "arm": "S1",
+      "test": "all",
+      "subset": "prefix",
+      "n": 199,
+      "late": 1,
+      "max_ms": 260.0
+    },
+    {
+      "arm": "S1",
+      "test": "all",
+      "subset": "window",
+      "n": 199,
+      "late": 1,
+      "max_ms": 260.0
+    }
+  ],
+  "scientific_gates": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Fixed",
+  "n": 8,
+  "S": 8,
+  "B": 256,
+  "T": 16500,
+  "tol": 9.99999993922529e-09,
+  "seconds": 17.591166514437646,
+  "throughput": 14.552758612675994,
+  "inclusive": 14.092573917464849,
+  "audit_s": 0.5502812345512211,
+  "resets": [],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "winners": [
+    {
+      "arm": "S1_r1",
+      "choice": 17,
+      "origin": "elite89",
+      "fitness": 119.07022634921908,
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "ec9feb2802c97bb52bff97f6b6b76db4c1d9dee8ce2b29f47c843a351d5f92c0"
+    },
+    {
+      "arm": "S1_r2",
+      "choice": 15,
+      "origin": "elite80",
+      "fitness": 137.38076189713078,
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "085b1017014263ab3acd07fd1b623101e9ef7b63005298d04679aae02798c54f"
+    }
+  ],
+  "best": "S1_r2"
+}

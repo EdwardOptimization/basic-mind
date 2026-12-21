@@ -1,0 +1,58 @@
+{
+  "deterministic": 2,
+  "name": "OrdMulti",
+  "n": 6,
+  "S": 32,
+  "B": 1024,
+  "T": 16500,
+  "tol": 9.99999993922529e-09,
+  "seconds": 22.083844747394323,
+  "throughput": 46.36873749625603,
+  "inclusive": 42.13694280663729,
+  "audit_s": 2.1721794535405934,
+  "resets": [],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

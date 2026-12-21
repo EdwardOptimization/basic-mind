@@ -1,0 +1,11 @@
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e3_scale500k_multimorph/raw/quad.xml
+7937f1dea91f52fbee91b34d3ef08c314ab1d839a94fbbd0f931ab77aa5a5ecb  ../e3_scale500k_multimorph/raw/net.bin
+77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228  ../e3_scale500k_multimorph/raw/crawler.xml
+ae2f798b93ea5fec24dcbb717bba0899348d83cd257d7d0ff72320f79277a434  ../e3_scale500k_multimorph/raw/crawler.bin
+31a01827059f475917824b1c30e84a568dd5bcd12b31a6b8d39e4e26e8dc97dc  ../e3_scale500k_multimorph/raw/evo_dna_500k.npz
+864d1f676eec6d845001b76d85d47d2423f9a26f33808355660a4b9ab84c7e5d  ../e3_scale500k_multimorph/core.hpp
+d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8  /home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/bin/../lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0
+01bba400fd22a735d054105e6703f4eb8e52067616033cc1942ed2546c3d01e8  ../e5_0_stage1_graduation_audit/run.py
+9bf319a28a7713621d82abba5ba27d85b716be9f2cc9ef00e135fd391ec3a0e6  ../e5_0_stage1_graduation_audit/stage.cpp
+7900806cd15a616b703d342b90dbedc01440401995bcf53a6991726c331dd940  ../e5_0_stage1_graduation_audit/world.hpp
+0d14eff9713745c4cc4b5c255853182660fbf0b0d974b7624de6fa5d5329b70d  ../e5_0_stage1_graduation_audit/LOCK.md

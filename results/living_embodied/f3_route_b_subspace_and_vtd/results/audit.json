@@ -1,0 +1,101 @@
+{
+  "integrity": "PASS",
+  "independent": {
+    "lives": 1024,
+    "blocks": 15360,
+    "probe_pairs": 2048,
+    "flip": 70,
+    "McNemar": 30,
+    "holm_significant": 0,
+    "max_p99_ms": 0.07010437548160553,
+    "max_full_p99_ms": 0.07010437548160553,
+    "checks": 116736000,
+    "torque": 0.0,
+    "silent": 0.0,
+    "max_energy_error": 3.333779445835461e-07,
+    "healthy_active": 0,
+    "storm_events": [
+      "crawler 7132 F3-00 37",
+      "crawler 7132 F3-10 37",
+      "crawler 7132 F3-01 37",
+      "crawler 7132 F3-11 37",
+      "crawler 7132 F3-ShuffledJ 37",
+      "crawler 7132 E3 52",
+      "crawler 7132 Explore-Frozen 37"
+    ],
+    "arm_gates": {
+      "F3-00": {
+        "storm_clear": false,
+        "gain_all_within_200ms": false,
+        "latency_ok": true
+      },
+      "F3-10": {
+        "storm_clear": false,
+        "gain_all_within_200ms": true,
+        "latency_ok": true
+      },
+      "F3-01": {
+        "storm_clear": false,
+        "gain_all_within_200ms": false,
+        "latency_ok": true
+      },
+      "F3-11": {
+        "storm_clear": false,
+        "gain_all_within_200ms": false,
+        "latency_ok": true
+      },
+      "F3-ShuffledJ": {
+        "storm_clear": false,
+        "gain_all_within_200ms": false,
+        "latency_ok": true
+      },
+      "E3": {
+        "storm_clear": false,
+        "gain_all_within_200ms": false,
+        "latency_ok": true
+      },
+      "Explore-Frozen": {
+        "storm_clear": false,
+        "gain_all_within_200ms": true,
+        "latency_ok": true
+      },
+      "Frozen-Base": {
+        "storm_clear": true,
+        "gain_all_within_200ms": true,
+        "latency_ok": true
+      }
+    }
+  },
+  "native_replay": {
+    "dev_lives": 64,
+    "exam_lives": 1024,
+    "matched_non_timing_fields": true,
+    "reference_actions_bitwise": true,
+    "reference_arms": [
+      "F3-00",
+      "E3",
+      "Explore-Frozen",
+      "Frozen-Base"
+    ],
+    "reference_source": "../f2_cerebellum_basal_ganglia/core.hpp",
+    "reference_lives": 512
+  },
+  "design": {
+    "frozen_dna_bytes": 208,
+    "slots": 4,
+    "readout": 18,
+    "threads": 28,
+    "controller": "FP32",
+    "physics": "MuJoCo 4.2 FP64",
+    "runtime": "B=1",
+    "review": "controller input signature and per-tick assertions; no simulator labels, torque feedback, clock, replay, reverse pass or value gradient in state"
+  },
+  "scientific_gate": "FAIL",
+  "deployment_gate": "FAIL",
+  "reasons": [
+    "No Holm rejection",
+    "Storm false openings",
+    "Gain repair deadline missed by F3-11"
+  ],
+  "decision": "Close F3 route B. Do not replace J18r1 or deploy."
+}

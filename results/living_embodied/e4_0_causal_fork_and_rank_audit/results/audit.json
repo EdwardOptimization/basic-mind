@@ -1,0 +1,30 @@
+{
+  "lives": 80,
+  "fork_windows": 608,
+  "R_ticks": 120000,
+  "maxima": {
+    "health_diff": 0.0,
+    "health_neq": 0.0,
+    "storm_diff": 0.0,
+    "storm_neq": 0.0,
+    "orig_diff": 0.0,
+    "orig_neq": 0.0,
+    "clone_diff": 0.0,
+    "clone_neq": 0.0,
+    "torque": 0.0,
+    "time_diff": 2.0031620806548744e-10,
+    "freeze_neq": 0.0,
+    "ref_torque": 0.0,
+    "R_diff": 0.0,
+    "R_neq": 0.0
+  },
+  "rank_lives": 2048,
+  "rank_torque": 0.0,
+  "solver": 0,
+  "linesearch": 0,
+  "gpu_saved": 4,
+  "warp_pass": {
+    "WarpLong": false,
+    "WarpShort": false
+  }
+}

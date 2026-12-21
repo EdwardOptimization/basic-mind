@@ -1,0 +1,100 @@
+{
+  "name": "Shoot",
+  "n": 8,
+  "S": 8,
+  "B": 256,
+  "T": 16500,
+  "tol": 9.99999993922529e-09,
+  "seconds": 18.918555865529925,
+  "throughput": 13.531688244050294,
+  "inclusive": 13.103223569850707,
+  "audit_s": 0.6004741657525301,
+  "resets": [
+    [
+      3000,
+      "f82a0ddbb9c055248939eb643792f9e6e728906fdf39bef207a5fd96751bc84d",
+      46,
+      54
+    ],
+    [
+      4500,
+      "4edbbc6531f9deed3825dd72714ce2af83e954d039786c6c4c52e68b55c5ddeb",
+      50,
+      64
+    ],
+    [
+      6000,
+      "4f90daeafa728e9ad23b2f35b957e327a6a092de52d71dfdaea2faa639240d04",
+      54,
+      70
+    ],
+    [
+      7500,
+      "b68e403c7748775b72016ccfa34a4d4f657cb3bb9045ecd7e699719c32f74be5",
+      56,
+      77
+    ],
+    [
+      9000,
+      "c19d9e79ae6d45606f64df5113bccd79e2033e3d3c2fe555b2f4bb202add9468",
+      57,
+      88
+    ],
+    [
+      10500,
+      "7dc768047431b002c979fdb960b93bb5a1a414c32cf9316f7ee3c7726b69b0b6",
+      58,
+      101
+    ],
+    [
+      12000,
+      "ed6d2d05a6f3cc73d9c4a5617ae508c1bc95750e905633225efe76d44b3155d9",
+      59,
+      109
+    ]
+  ],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

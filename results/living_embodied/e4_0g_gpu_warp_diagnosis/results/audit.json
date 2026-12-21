@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "candidate_hashes": 32,
+  "truth_lives": 512,
+  "ranking_pairs": 44,
+  "half_pairs": 4,
+  "repeat_pairs": 20,
+  "rank_rows": 1408,
+  "checkpoints": 96,
+  "open_rows": 96000,
+  "gates": {
+    "Historical": {
+      "passed": false,
+      "ideal": false
+    },
+    "Baseline": {
+      "passed": false,
+      "ideal": false
+    },
+    "Fixed": {
+      "passed": false,
+      "ideal": false
+    },
+    "Multi": {
+      "passed": false,
+      "ideal": false
+    },
+    "Shoot": {
+      "passed": false,
+      "ideal": false
+    },
+    "Combo": {
+      "passed": false,
+      "ideal": false
+    },
+    "Det": {
+      "passed": false,
+      "ideal": false
+    },
+    "OrdFixed": {
+      "passed": false,
+      "ideal": false
+    },
+    "OrdMulti": {
+      "passed": false,
+      "ideal": false
+    },
+    "OrdShoot": {
+      "passed": false,
+      "ideal": false
+    },
+    "OrdCombo": {
+      "passed": false,
+      "ideal": false
+    }
+  }
+}

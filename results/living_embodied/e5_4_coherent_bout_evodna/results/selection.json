@@ -1,0 +1,45 @@
+{
+  "winners": [
+    {
+      "arm": "Bout-Full_r1",
+      "choice": 12,
+      "origin": "center33",
+      "fitness": 106.9356552597127,
+      "loss": 0,
+      "bytes": 136,
+      "sha256": "ebe9d5f08b40a68960d0e2faa795685d775106ac9f4d7c8e6c234dcd3a1c6ac6"
+    },
+    {
+      "arm": "Bout-NoRatchet_r1",
+      "choice": 4,
+      "origin": "center13",
+      "fitness": 95.33013379294665,
+      "loss": 0,
+      "bytes": 136,
+      "sha256": "4104db6e2d3328855a16e8be04f988cbf73e9280a38a3e5856891abc4a73c18e"
+    },
+    {
+      "arm": "Bout-Full_r2",
+      "choice": 3,
+      "origin": "elite8",
+      "fitness": 105.55494736107019,
+      "loss": 0,
+      "bytes": 136,
+      "sha256": "d9e51b881e926417db2cb5586aa0c12672b56db951d5621e2d5e2921c9b2849d"
+    },
+    {
+      "arm": "Bout-NoRatchet_r2",
+      "choice": 6,
+      "origin": "center18",
+      "fitness": 111.85098650201545,
+      "loss": 0,
+      "bytes": 136,
+      "sha256": "2d126c6c8b84f10caf680e1b5dd845a5beb11d175ae9d947d7bf9dc3cb5800c6"
+    }
+  ],
+  "champion": "Bout-NoRatchet_r2",
+  "by_arm": {
+    "Bout-Full": "Bout-Full_r1",
+    "Bout-NoRatchet": "Bout-NoRatchet_r2"
+  }
+}

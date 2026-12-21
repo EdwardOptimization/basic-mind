@@ -1,0 +1,17 @@
+arm,test,fall,slow,no_cap,ok,zero_ok
+E3,front,4,7,0,21,3
+E3,rear,3,16,0,13,5
+E3,gain,1,9,0,22,18
+E3,crawler,11,7,0,14,10
+E1c,front,3,14,0,15,5
+E1c,rear,2,18,0,12,5
+E1c,gain,0,11,0,21,21
+E1c,crawler,10,8,0,14,10
+Explore-Frozen,front,3,24,1,4,4
+Explore-Frozen,rear,2,26,0,4,4
+Explore-Frozen,gain,1,18,0,13,13
+Explore-Frozen,crawler,9,11,0,12,12
+Frozen-Base,front,4,28,0,0,0
+Frozen-Base,rear,2,30,0,0,0
+Frozen-Base,gain,0,32,0,0,0
+Frozen-Base,crawler,6,20,0,6,6

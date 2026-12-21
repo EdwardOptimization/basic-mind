@@ -1,0 +1,57 @@
+{
+  "name": "Baseline",
+  "n": 8,
+  "S": 8,
+  "B": 256,
+  "T": 16500,
+  "tol": 9.999999974752427e-07,
+  "seconds": 16.420250840950757,
+  "throughput": 15.590504827219632,
+  "inclusive": 15.125035581992114,
+  "audit_s": 0.49006868805736303,
+  "resets": [],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 512,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 0,
+      "worlds": 256,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

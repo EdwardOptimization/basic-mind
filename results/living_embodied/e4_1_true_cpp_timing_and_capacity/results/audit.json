@@ -1,0 +1,85 @@
+{
+  "integrity": "PASS",
+  "scope_complete": false,
+  "missing": [
+    "L1e-HandRef"
+  ],
+  "champion": "A",
+  "representatives": {
+    "A": 2,
+    "Atau": 2,
+    "B": 0,
+    "C": 1
+  },
+  "timing": "A",
+  "iso": false,
+  "training_lives": 196608,
+  "selection_lives": 3072,
+  "training_steps": 12976128000,
+  "selection_steps": 202752000,
+  "training_seconds": 5311.4988044742495,
+  "selection_seconds": 89.65326422126964,
+  "training_and_selection_p99_max_ms": 0.6302930414676666,
+  "main_lives": 1152,
+  "confirm_lives": 192,
+  "forks": 96,
+  "replay_count": 28,
+  "invariant_samples": 100000,
+  "max_residual": 0.0,
+  "shadow_max_error": 0.0,
+  "max_torque": 0.0,
+  "next_stage": false,
+  "main_p99_max_ms": 0.08210865780711174,
+  "main_hard_failures": {
+    "A": 2,
+    "Atau": 4,
+    "B": 2,
+    "C": 3,
+    "E1c": 3,
+    "E3": 0,
+    "Explore-Frozen": 1,
+    "Frozen-Base": 0
+  },
+  "confirm_p99_max_ms": 0.03076903522014618,
+  "confirm_hard_failures": {
+    "A": 4,
+    "E1c": 9,
+    "E3": 4,
+    "Explore-Frozen": 4
+  },
+  "extra_training_recompute_lives": 512,
+  "latency": {
+    "A": {
+      "pool_max": 0.07866742089390755,
+      "generations_over": 0,
+      "final_pool_max": 0.032111071050167084,
+      "final_pool_over": 0,
+      "selected_max": 0.031244009733200073,
+      "main_max": 0.039629172533750534
+    },
+    "Atau": {
+      "pool_max": 0.11089444160461426,
+      "generations_over": 0,
+      "final_pool_max": 0.030941329896450043,
+      "final_pool_over": 0,
+      "selected_max": 0.029305927455425262,
+      "main_max": 0.03738654777407646
+    },
+    "B": {
+      "pool_max": 0.21642446517944336,
+      "generations_over": 3,
+      "final_pool_max": 0.10253302752971649,
+      "final_pool_over": 0,
+      "selected_max": 0.08545583114027977,
+      "main_max": 0.08210865780711174
+    },
+    "C": {
+      "pool_max": 0.6302930414676666,
+      "generations_over": 33,
+      "final_pool_max": 0.32153166830539703,
+      "final_pool_over": 11,
+      "selected_max": 0.15292828902602196,
+      "main_max": 0.04935404285788536
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "xml": "../e2_formal_three_arenas/raw/hex12.xml",
+  "bin": "../e2_formal_three_arenas/raw/hex12.bin",
+  "mask": 170,
+  "joints": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "frozen_sha256": "11717500418b0c680bc5bc99bc5318d58bc8936ccccfc893ca3853c48019747b"
+}

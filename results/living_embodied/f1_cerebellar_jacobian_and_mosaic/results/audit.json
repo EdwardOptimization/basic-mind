@@ -1,0 +1,18 @@
+{
+  "late_full": 15,
+  "fit_count": 929846,
+  "worst_p99_ms": 0.03649899736046791,
+  "torque_checks": 10394112,
+  "audit": "PASS",
+  "science": "STOP_GATE_1",
+  "dev_lives": 96,
+  "replayed_lives": 96,
+  "trace_without_scalar_shadow": 96,
+  "paired_directions": 2304,
+  "null_repeats": 3456,
+  "torque_max": 0,
+  "silent_max": 0,
+  "blind_n": 0,
+  "holm": "not applicable, no blind contrasts",
+  "return_code": 2
+}

@@ -1,0 +1,78 @@
+{
+  "transitions": 256000,
+  "holdout": 25600,
+  "sampling_torque_checks": 819200,
+  "trajectory_hashes": 320,
+  "r2_rechecks": 4,
+  "unit_groups": 400000,
+  "odd": 0,
+  "zero": 0,
+  "worst_tick_error": 1.6987323760986328e-06,
+  "sequence_peak": 1.6689300537109375e-06,
+  "calibration": {
+    "lives": 16384,
+    "calibrated": 12,
+    "core_frozen": true,
+    "torque_checks": 1118208000,
+    "arms": [
+      "2B-Calibrated",
+      "Random-2B-Calibrated"
+    ]
+  },
+  "validation_lives": 576,
+  "replayed_lives": 24,
+  "replay_seed": 3201,
+  "clones": 2304,
+  "validation_torque_checks": 62640000,
+  "bad_channel_max": 0.0,
+  "primary_p": 0.9274063110351562,
+  "early_falls": [
+    {
+      "arm": "2B-ZeroShot",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": 11940
+    },
+    {
+      "arm": "2B-Calibrated",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": 11940
+    },
+    {
+      "arm": "Random-2B-Calibrated",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": 11940
+    },
+    {
+      "arm": "E3",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": 11460
+    },
+    {
+      "arm": "Explore-Frozen",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": 11460
+    },
+    {
+      "arm": "Frozen-Base",
+      "test": "crawler",
+      "seed": 3217,
+      "fall_ms": 11300,
+      "gate_ms": null
+    }
+  ],
+  "statistics": "PASS",
+  "integrity": "PASS",
+  "scientific_breakthrough": false,
+  "runtime": "MuJoCo 4.2.0 FP64 / float32 control / OpenMP 28",
+  "prelocked_hashes": "PASS"
+}

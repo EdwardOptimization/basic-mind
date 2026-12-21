@@ -1,0 +1,31 @@
+{
+  "arms": [
+    "A",
+    "Atau",
+    "B",
+    "C"
+  ],
+  "champion": "A",
+  "rep": 2,
+  "sha256": "b0a9641c0fa07645f37d04bc38859fa25fd10af10ccb2074ff7ac6037d42b0b8",
+  "steps": [
+    [
+      "Atau",
+      "A",
+      "A",
+      false
+    ],
+    [
+      "B",
+      "A",
+      "A",
+      false
+    ],
+    [
+      "C",
+      "B",
+      "A",
+      false
+    ]
+  ]
+}

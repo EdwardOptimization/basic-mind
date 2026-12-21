@@ -4,7 +4,17 @@
 
 CI workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml) · North Star 2.0 Charter: [docs/NORTH_STAR_V2_DIGITAL_GENOME.md](docs/NORTH_STAR_V2_DIGITAL_GENOME.md) · Roadmap: [docs/LIFELONG_PLASTICITY_DIRECTION.md](docs/LIFELONG_PLASTICITY_DIRECTION.md) · License: [MIT](LICENSE)
 
-## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E3`) · `208 B` Pure-Stream `EvoDNA` Cross-Morphology Milestone
+## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E5.6 → F1–F3 → S1.5-A/A2`)
+
+### Milestone #3 (`E4.0 → E5.6 → F1–F3 → S1.5-A/A2`) · Stage-1 Graduation Audit, Four Mathematical Walls & Zero-PPO Infant Pivot
+
+[中文里程碑总览 (LIVING_EMBODIED_STAGE1_5_CRUTCH_AUDIT.zh-CN.md)](docs/LIVING_EMBODIED_STAGE1_5_CRUTCH_AUDIT.zh-CN.md) · [Codex Audit #1](docs/CODEX_STAGE1_RETROSPECTIVE.zh-CN.md) · [Codex Overnight Verdict #2](docs/CODEX_OVERNIGHT_STAGE1_VERDICT.zh-CN.md) · [`E5.5` Showdown](results/living_embodied/e5_5_stage1_grand_showdown/REPORT.md) · [`F1b` Online `J`](results/living_embodied/f1b_clean_snr_jacobian_and_mosaic/REPORT.md) · [`S1.5-A` Zero-PPO](results/living_embodied/s15a_cpg_j_allocator/REPORT.md)
+
+Across **16 independently verified C++ MuJoCo 4.2 FP64 experiments** (`E4.0–E5.6`, `F1–F3`, `S1.5-A/A2`, plus two independent Codex third-party audits recomputing 97,952 raw rows & 6,176 mother lives), we rigorously settled the Stage 1.0 boundary and mapped **four coupled mathematical walls**:
+- **Stage 1.0 Graduation & Multi-Slot Memory (`E4.0–E5.6`)**: Proved learned weights are massively causal (`E4.0` `P−Z = +80.4 / +87.2 mm/s`), `J=18` Walsh is 100% expressive under an offline oracle (`E5.3` `30/30` upright, `90–325 mm/s`), and zero-label 4-slot sensory memory solves upright `A→B→A` addressing (`E5.1` `19/19 = 100%`, `J18r1` peaking at `78/128` across 4 arenas + `23/32` unseen `Hex12`), while falsifying Warp/short-horizon primary ranking (`0.755 s` contact chaos), `208 B → 576 B` 0th-order widening, `0.4 s` surrogate BPTT (`2,648 B`), `NodePert/Cons`, `1.2 s` bouts, and early freezing (`Hold150` drops Rear retention `13/15 → 4/15`).
+- **Explicit Crutch Audits (`F1–F3`, `S1.5-A/A2`)**: Achieved clean online `B=1` 20 ms causal Jacobian identification (`F1b/F2` blind `cos = 0.63–0.77`, `15+ bits`) while proving myopic cyclic sign-inversion (`F1b` Rear `2/32`) and the observational-vs-interventional value-gradient gap (`F2` `r = -0.03/+0.08`), closing frozen-PPO patching (`F3` `0/100` Holm). Removing the frozen PPO straitjacket (`S1.5-A`) achieved **first zero-PPO, morphology-blind, channel-permutation-exact (`0.0` error) autonomous walking & storm survival (`8/8` upright on both `Quad8` & `Crawler6`, `p99 = 1.57 μs`, `38/40` injured upright, `8/8` Gain, `5/8–7/8` `Crawler6 mask 40`)** with just 15 scalars — while `S1.5-A/A2` exposed the fragility of explicit "identify-then-invert" linear matrices under contact nonlinearity, directly motivating **Infant-Style Unified Sensorimotor `StreamDNA-1.5`** (sensing = adjusting via soft neural-fuzzy overlapping microcircuits growing coarse-to-fine under controllable reachable-space Empowerment).
+
+### Milestone #2 (`G4b → L1–L1j → E1–E3`) · `208 B` Pure-Stream `EvoDNA` Cross-Morphology Milestone
 
 [中文里程碑总览 (LIVING_EMBODIED_STAGE1_EVODNA.zh-CN.md)](docs/LIVING_EMBODIED_STAGE1_EVODNA.zh-CN.md) · [`E2-Formal` 3-Arena Report](results/living_embodied/e2_formal_three_arenas/REPORT.md) · [`E3-Scale500k` Scaling Boundary](results/living_embodied/e3_scale500k_multimorph/REPORT.md)
 

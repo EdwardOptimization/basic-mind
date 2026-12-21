@@ -1,0 +1,106 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/e4_0g_gpu_warp_diagnosis/cache/warp/1.20.1
+6 orig
+Module reset_data__locals__reset_xfrc_applied_d00e3d16 d00e3d1 load on device 'cuda:0' took 1.06 ms  (cached)
+Module reset_data__locals__reset_M_0560fc3a 0560fc3 load on device 'cuda:0' took 3.17 ms  (cached)
+Module reset_data__locals__reset_mocap_915e57cc 915e57c load on device 'cuda:0' took 2.07 ms  (cached)
+Module reset_data__locals__reset_contact_28f13893 28f1389 load on device 'cuda:0' took 3.35 ms  (cached)
+Module reset_data__locals__reset_sleep_13bc5ba2 13bc5ba load on device 'cuda:0' took 3.58 ms  (cached)
+Module reset_data__locals__reset_nworld_01993715 0199371 load on device 'cuda:0' took 2.10 ms  (cached)
+Module __main__ ea437d1 load on device 'cuda:0' took 1149.89 ms  (compiled)
+Module _kinematics_lanes__locals__kernel_24822c0d b0a0dae load on device 'cuda:0' took 2.42 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_4c0a576e 4c0a576 load on device 'cuda:0' took 3.46 ms  (cached)
+Module _geom_local_to_global__locals__kernel_d83700e9 d83700e load on device 'cuda:0' took 1.90 ms  (cached)
+Module _subtree_com__locals__kernel_4981e6b3 4981e6b load on device 'cuda:0' took 3.37 ms  (cached)
+Module mujoco_warp._src.smooth 244f415 load on device 'cuda:0' took 4.02 ms  (cached)
+Module _cinert__locals__kernel_c95eb8eb c95eb8e load on device 'cuda:0' took 2.48 ms  (cached)
+Module _cdof__locals__kernel_ac9bf790 ac9bf79 load on device 'cuda:0' took 1.89 ms  (cached)
+Module _nxn_broadphase__locals__kernel_200062e2 200062e load on device 'cuda:0' took 1.89 ms  (cached)
+Module _nxn_broadphase__locals__kernel_200062e2 e823f59 load on device 'cuda:0' took 1.90 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_0ec0ed0a 0ec0ed0 load on device 'cuda:0' took 3.57 ms  (cached)
+Module mujoco_warp._src.constraint c6f4d4f load on device 'cuda:0' took 2.32 ms  (cached)
+Module _friction_dof__locals__kernel_7a150ea0 7a150ea load on device 'cuda:0' took 0.80 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_1fcb32f6 1fcb32f load on device 'cuda:0' took 0.77 ms  (cached)
+Module _efc_contact_init__locals__kernel_979b4ce7 979b4ce load on device 'cuda:0' took 1.47 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_ea3c4e25 623bc74 load on device 'cuda:0' took 3.04 ms  (cached)
+Module _efc_contact_update__locals__kernel_70e218f6 70e218f load on device 'cuda:0' took 1.47 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_f5e0e718 f5e0e71 load on device 'cuda:0' took 15.51 ms  (cached)
+Module _crb_subtree__locals__kernel_85bf7ee3 85bf7ee load on device 'cuda:0' took 3.80 ms  (cached)
+Module _M__locals__kernel_d8f2685d d8f2685 load on device 'cuda:0' took 0.96 ms  (cached)
+Module _transmission__locals__kernel_ca2c607a ca2c607 load on device 'cuda:0' took 0.90 ms  (cached)
+Module mujoco_warp._src.forward d87f864 load on device 'cuda:0' took 1.01 ms  (cached)
+Module _comvel_branch__locals__kernel_011cd618 fb554e8 load on device 'cuda:0' took 0.75 ms  (cached)
+Module mujoco_warp._src.passive 0bac752 load on device 'cuda:0' took 0.91 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_fd75e5c4 fd75e5c load on device 'cuda:0' took 3.52 ms  (cached)
+Module _cacc_branch__locals__kernel_a946deaa 93a55a5 load on device 'cuda:0' took 3.78 ms  (cached)
+Module _cfrc__locals__kernel_fc4022f8 fc4022f load on device 'cuda:0' took 3.39 ms  (cached)
+Module _cfrc_subtree__locals__kernel_89f6171b 89f6171 load on device 'cuda:0' took 3.57 ms  (cached)
+Module _qfrc_bias__locals__kernel_4d23bd26 4d23bd2 load on device 'cuda:0' took 3.52 ms  (cached)
+Module _actuator_force__locals__kernel_c58fdfc3 c58fdfc load on device 'cuda:0' took 5.68 ms  (cached)
+Module _qfrc_actuator__locals__kernel_7c7d94ac 7c7d94a load on device 'cuda:0' took 3.50 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_52a6392b 52a6392 load on device 'cuda:0' took 3.82 ms  (cached)
+Module _qfrc_smooth__locals__kernel_3d48b19b 3d48b19 load on device 'cuda:0' took 3.43 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_ae36ecc1 ae36ecc load on device 'cuda:0' took 3.16 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f1d248f3 9b648ec load on device 'cuda:0' took 8.86 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_c19c9ca5 c19c9ca load on device 'cuda:0' took 3.42 ms  (cached)
+Module _euler_damp_qfrc__locals__kernel_30e174bf 30e174b load on device 'cuda:0' took 3.41 ms  (cached)
+Module _next_velocity__locals__kernel_33687fe2 33687fe load on device 'cuda:0' took 3.52 ms  (cached)
+Module _next_position__locals__kernel_2319b32a 2319b32 load on device 'cuda:0' took 5.03 ms  (cached)
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.9316212642006576, 'max_contacts': 17.0, 'max_constraints': 9.0, 'max_iters': 10.0}
+errors [[3.84411000e-09 3.32597605e-09 3.92587513e-05 6.22388284e-02
+  1.07666904e+00 1.88043359e+00]
+ [1.94755975e-09 9.80022113e-09 3.10723857e-02 6.91338060e-01
+  5.12847254e-01 1.05221683e+00]]
+6 tol
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.99999993922529e-09], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 2.1133011956699193, 'max_contacts': 17.0, 'max_constraints': 9.0, 'max_iters': 10.0}
+errors [[3.84411000e-09 3.32597605e-09 7.45916252e-06 1.24600853e-01
+  5.18620918e-01 8.14826520e-01]
+ [1.94755975e-09 9.80022113e-09 1.06495182e-02 1.54651520e-01
+  3.43675214e-01 5.39608625e-01]]
+6 contact
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 144, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.8874049386940897, 'max_contacts': 17.0, 'max_constraints': 9.0, 'max_iters': 10.0}
+errors [[3.84411000e-09 3.32597605e-09 3.92587513e-05 6.22388284e-02
+  1.07666904e+00 1.88043359e+00]
+ [1.94755975e-09 9.80022113e-09 3.10723857e-02 6.91338060e-01
+  5.12847254e-01 1.05221683e+00]]
+6 jac
+Module _solve_megakernel_onchip__locals__kernel_ddd0a96c ddd0a96 load on device 'cuda:0' took 3462.52 ms  (compiled)
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 96, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 2.0506972819566727, 'max_contacts': 17.0, 'max_constraints': 9.0, 'max_iters': 10.0}
+errors [[3.84411000e-09 3.32597605e-09 3.92587513e-05 6.22388284e-02
+  1.07666904e+00 1.88043359e+00]
+ [1.94755975e-09 9.80022113e-09 3.10723857e-02 6.91338060e-01
+  5.12847254e-01 1.05221683e+00]]
+8 orig
+Module _kinematics_lanes__locals__kernel_1840d6e8 88a4063 load on device 'cuda:0' took 649.08 ms  (compiled)
+Module _efc_contact_jac_dense__locals__kernel_027336e1 c1c9aa8 load on device 'cuda:0' took 509.34 ms  (compiled)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_806ff118 b43afc4 load on device 'cuda:0' took 1692.27 ms  (compiled)
+Module _solve_megakernel_onchip__locals__kernel_20080863 2008086 load on device 'cuda:0' took 3184.49 ms  (compiled)
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.714799468871206, 'max_contacts': 18.0, 'max_constraints': 14.0, 'max_iters': 10.0}
+errors [[3.15909116e-09 5.54435331e-10 5.55725025e-05 2.75035493e-01
+  2.86622908e-01 2.57312630e+00]
+ [1.97889069e-09 8.42108841e-09 1.09396409e-06 2.06246852e-06
+  6.92845277e-02 4.13253710e-01]]
+8 tol
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.99999993922529e-09], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.6315362732857466, 'max_contacts': 18.0, 'max_constraints': 14.0, 'max_iters': 10.0}
+errors [[3.15909116e-09 5.54435331e-10 5.20657768e-06 2.04223419e-01
+  7.66713057e-01 5.96549584e+00]
+ [1.97889069e-09 8.42108841e-09 2.62545246e-07 1.13092996e-06
+  1.04797443e-01 3.79633442e-01]]
+8 contact
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 144, 'njmax': 48, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.4820603029802442, 'max_contacts': 18.0, 'max_constraints': 14.0, 'max_iters': 10.0}
+errors [[3.15909116e-09 5.54435331e-10 5.55725025e-05 2.75035493e-01
+  2.86622908e-01 2.57312630e+00]
+ [1.97889069e-09 8.42108841e-09 1.09396409e-06 2.06246852e-06
+  6.92845277e-02 4.13253710e-01]]
+8 jac
+Module _solve_megakernel_onchip__locals__kernel_965c4fae 965c4fa load on device 'cuda:0' took 3329.73 ms  (compiled)
+{'CPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': 1.0, 'ccd_iterations': 35.0, 'tolerance': 1e-08, 'ls_tolerance': 0.01, 'ccd_tolerance': 1e-06, 'integrator': 0.0, 'timestep': 0.005, 'disableflags': 0.0, 'enableflags': 0.0}, 'GPU': {'solver': 2.0, 'cone': 1.0, 'iterations': 12.0, 'ls_iterations': 50.0, 'impratio': [1.0], 'ccd_iterations': 35.0, 'tolerance': [9.999999974752427e-07], 'ls_tolerance': [0.009999999776482582], 'ccd_tolerance': [9.999999974752427e-07], 'integrator': 0.0, 'timestep': [0.004999999888241291], 'disableflags': 0.0, 'enableflags': 0.0}, 'pool': 72, 'njmax': 96, 'CPU_capacity': [-1, -1], 'z_ulp': 1.4901161193847656e-08, 'gear': [[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0]], 'damp': [[0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475], [0.36000001430511475, 10.0, 0.36000001430511475, 10.0, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475, 0.36000001430511475]], 'warm_diff': 0.0, 'seconds': 1.6726785222999752, 'max_contacts': 18.0, 'max_constraints': 14.0, 'max_iters': 10.0}
+errors [[3.15909116e-09 5.54435331e-10 5.55725025e-05 2.75035493e-01
+  2.86622908e-01 2.57312630e+00]
+ [1.97889069e-09 8.42108841e-09 1.09396409e-06 2.06246852e-06
+  6.92845277e-02 4.13253710e-01]]

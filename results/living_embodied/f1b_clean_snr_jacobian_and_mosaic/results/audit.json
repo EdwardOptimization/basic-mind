@@ -1,0 +1,28 @@
+{
+  "audit": "PASS",
+  "science": "GATE_1_PASS_BLIND_COMPLETE_NO_SUPERIORITY_REPAIR_FAILURES",
+  "development": {
+    "lives": 1408,
+    "checks": 104042496,
+    "silent": 0,
+    "torque": 0,
+    "p99": 0.07092859596014023,
+    "normerr": 1.7881393432617188e-07,
+    "stream_blocks": 0
+  },
+  "blind": {
+    "lives": 1024,
+    "checks": 106924032,
+    "silent": 0,
+    "torque": 0,
+    "p99": 0.10710302740335464,
+    "normerr": 1.1920928955078125e-07,
+    "stream_blocks": 1408
+  },
+  "comparisons": 32,
+  "holm_significant": 8,
+  "native_replay_lives": 2432,
+  "native_replay": "all non-timing fields and active counts",
+  "rebuild_identical": true,
+  "return_code": 0
+}

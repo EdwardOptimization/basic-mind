@@ -1,0 +1,51 @@
+{
+  "pass": false,
+  "selected": null,
+  "windows": [
+    {
+      "H": "5",
+      "direction": false,
+      "safety_activity": false,
+      "health": 0,
+      "storm": 0,
+      "false_active": 0,
+      "false_write": 0,
+      "late_end": 4,
+      "max_end": 18900,
+      "min_gain": 17.525,
+      "p99_ms": 0.03649899736046791,
+      "silent": 0.0,
+      "torque": 0.0
+    },
+    {
+      "H": "8",
+      "direction": false,
+      "safety_activity": false,
+      "health": 0,
+      "storm": 0,
+      "false_active": 0,
+      "false_write": 0,
+      "late_end": 6,
+      "max_end": 25660,
+      "min_gain": 17.283333333333335,
+      "p99_ms": 0.035653822124004364,
+      "silent": 0.0,
+      "torque": 0.0
+    },
+    {
+      "H": "12",
+      "direction": false,
+      "safety_activity": false,
+      "health": 0,
+      "storm": 0,
+      "false_active": 0,
+      "false_write": 0,
+      "late_end": 5,
+      "max_end": 30000,
+      "min_gain": 32.88333333333333,
+      "p99_ms": 0.0299760140478611,
+      "silent": 0.0,
+      "torque": 0.0
+    }
+  ]
+}

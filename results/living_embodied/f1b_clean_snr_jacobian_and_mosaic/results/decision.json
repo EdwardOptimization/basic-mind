@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "selected": {
+    "profile": 14,
+    "H": 1,
+    "ctx": 1,
+    "a": 0.64,
+    "gate": 3,
+    "rear": 0.6061194897136073,
+    "crawler": 0.728987637480953,
+    "reopen": 0,
+    "restart": 0,
+    "health": 0,
+    "storm": 0,
+    "health_active": 0,
+    "storm_active": 0,
+    "health_write": 0,
+    "storm_write": 0,
+    "torque": 0.0,
+    "silent": 0.0,
+    "worst_ms": 120,
+    "gain_min": 66.08333333333333,
+    "p99": 0.04544714465737343,
+    "safety": true,
+    "direction": true,
+    "passed": true
+  },
+  "eligible": 3,
+  "total": 44
+}

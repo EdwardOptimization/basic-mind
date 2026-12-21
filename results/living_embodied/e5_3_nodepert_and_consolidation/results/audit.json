@@ -1,0 +1,76 @@
+{
+  "unit": {
+    "WP_r1": [
+      100000,
+      0.0,
+      0.0,
+      878
+    ],
+    "WP_r2": [
+      100000,
+      0.0,
+      0.0,
+      878
+    ],
+    "NP_r1": [
+      100000,
+      0.0,
+      0.0,
+      878
+    ],
+    "NP_r2": [
+      100000,
+      0.0,
+      0.0,
+      883
+    ],
+    "WP+Cons_r1": [
+      100000,
+      0.0,
+      0.0,
+      878
+    ],
+    "WP+Cons_r2": [
+      100000,
+      0.0,
+      0.0,
+      879
+    ],
+    "NP+Cons_r1": [
+      100000,
+      0.0,
+      0.0,
+      878
+    ],
+    "NP+Cons_r2": [
+      100000,
+      0.0,
+      0.0,
+      880
+    ]
+  },
+  "evolution": {
+    "training": 122880,
+    "selection": 2048,
+    "torque_checks": 8526336000,
+    "champion": "WP_r2"
+  },
+  "validation": {
+    "masks": 75,
+    "repair_timeouts": 16,
+    "hard_safety_passed": 0,
+    "posthoc_NP_r2": 0.29479217529296875,
+    "mothers": 1056,
+    "probes": 4224,
+    "torque_checks": 114840000,
+    "bad_torque": 0,
+    "effects": 42,
+    "comparisons": 5
+  },
+  "replay": {
+    "oracle_probes": 96,
+    "native_lives": 11,
+    "historical_rows": 4320
+  },
+  "status": "PASS"
+}

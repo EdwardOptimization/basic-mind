@@ -1,0 +1,684 @@
+{
+  "split": "dev",
+  "arms": {
+    "Full": {
+      "front": {
+        "n": 8,
+        "success": 5,
+        "rate": 0.625,
+        "with_capture": 3,
+        "upright": 7,
+        "mean": 50.26254414204615,
+        "ci95": [
+          0.3057423946026273,
+          0.8631557141764027
+        ]
+      },
+      "rear": {
+        "n": 8,
+        "success": 3,
+        "rate": 0.375,
+        "with_capture": 3,
+        "upright": 8,
+        "mean": -48.219227759839306,
+        "ci95": [
+          0.13684428582359737,
+          0.6942576053973727
+        ]
+      },
+      "gain": {
+        "n": 8,
+        "success": 4,
+        "rate": 0.5,
+        "with_capture": 4,
+        "upright": 8,
+        "mean": 23.39289065778706,
+        "ci95": [
+          0.2152160622138776,
+          0.7847839377861224
+        ]
+      },
+      "mask40": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 1,
+        "upright": 6,
+        "mean": -5.826784077183898,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "mask32": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 1,
+        "upright": 4,
+        "mean": 3.555580360935625,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "core": {
+        "n": 32,
+        "success": 13,
+        "rate": 0.40625,
+        "with_capture": 11,
+        "upright": 29,
+        "mean": 4.902355740702506,
+        "ci95": [
+          0.25,
+          0.5625
+        ]
+      }
+    },
+    "FrozenJ": {
+      "front": {
+        "n": 8,
+        "success": 2,
+        "rate": 0.25,
+        "with_capture": 2,
+        "upright": 8,
+        "mean": 14.761996031746177,
+        "ci95": [
+          0.07147921275210901,
+          0.5907245696898311
+        ]
+      },
+      "rear": {
+        "n": 8,
+        "success": 2,
+        "rate": 0.25,
+        "with_capture": 2,
+        "upright": 8,
+        "mean": 25.530896371638562,
+        "ci95": [
+          0.07147921275210901,
+          0.5907245696898311
+        ]
+      },
+      "gain": {
+        "n": 8,
+        "success": 6,
+        "rate": 0.75,
+        "with_capture": 6,
+        "upright": 8,
+        "mean": 54.3161803259972,
+        "ci95": [
+          0.40927543031016894,
+          0.928520787247891
+        ]
+      },
+      "mask40": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 6,
+        "mean": 2.214319573063723,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "mask32": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 6,
+        "mean": 2.5699501033114953,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "core": {
+        "n": 32,
+        "success": 10,
+        "rate": 0.3125,
+        "with_capture": 10,
+        "upright": 30,
+        "mean": 24.205848075611414,
+        "ci95": [
+          0.1875,
+          0.4375
+        ]
+      }
+    },
+    "FrozenMacro": {
+      "front": {
+        "n": 8,
+        "success": 2,
+        "rate": 0.25,
+        "with_capture": 1,
+        "upright": 8,
+        "mean": -38.06284889792715,
+        "ci95": [
+          0.07147921275210901,
+          0.5907245696898311
+        ]
+      },
+      "rear": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 0,
+        "upright": 7,
+        "mean": -4.887450062638542,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "gain": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 1,
+        "upright": 7,
+        "mean": -19.955390569545536,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "mask40": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 0,
+        "upright": 5,
+        "mean": 7.62540991388326,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "mask32": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 4,
+        "mean": -9.815525257720779,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "core": {
+        "n": 32,
+        "success": 5,
+        "rate": 0.15625,
+        "with_capture": 2,
+        "upright": 27,
+        "mean": -13.820069904056993,
+        "ci95": [
+          0.0625,
+          0.21875
+        ]
+      }
+    },
+    "FrozenBoth": {
+      "front": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 8,
+        "mean": -20.416210786685447,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "rear": {
+        "n": 8,
+        "success": 2,
+        "rate": 0.25,
+        "with_capture": 2,
+        "upright": 8,
+        "mean": 6.259742524060908,
+        "ci95": [
+          0.07147921275210901,
+          0.5907245696898311
+        ]
+      },
+      "gain": {
+        "n": 8,
+        "success": 2,
+        "rate": 0.25,
+        "with_capture": 2,
+        "upright": 8,
+        "mean": 17.266224532578583,
+        "ci95": [
+          0.07147921275210901,
+          0.5907245696898311
+        ]
+      },
+      "mask40": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 6,
+        "mean": -15.096881087686864,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "mask32": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 6,
+        "mean": -18.952756554361002,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "core": {
+        "n": 32,
+        "success": 4,
+        "rate": 0.125,
+        "with_capture": 4,
+        "upright": 30,
+        "mean": -2.996781204433205,
+        "ci95": [
+          0.03125,
+          0.25
+        ]
+      }
+    },
+    "ShuffledJ": {
+      "front": {
+        "n": 8,
+        "success": 1,
+        "rate": 0.125,
+        "with_capture": 1,
+        "upright": 1,
+        "mean": 5.300410515264094,
+        "ci95": [
+          0.022417491450056667,
+          0.47088818221285345
+        ]
+      },
+      "rear": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 3,
+        "mean": 5.208525573337387,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "gain": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 1,
+        "mean": 0.413123146153878,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "mask40": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 0,
+        "mean": 3.457867550209227,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "mask32": {
+        "n": 8,
+        "success": 0,
+        "rate": 0.0,
+        "with_capture": 0,
+        "upright": 2,
+        "mean": -2.701341751031537,
+        "ci95": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "core": {
+        "n": 32,
+        "success": 1,
+        "rate": 0.03125,
+        "with_capture": 1,
+        "upright": 5,
+        "mean": 3.5949816962411467,
+        "ci95": [
+          0.0,
+          0.09375
+        ]
+      }
+    }
+  },
+  "healthy": {
+    "Quad8": {
+      "upright": 8,
+      "health": 32.25012143995916,
+      "storm": 22.193779213945895
+    },
+    "Crawler6": {
+      "upright": 8,
+      "health": 25.909812801037326,
+      "storm": 8.304496762845089
+    }
+  },
+  "core_counts": [
+    13,
+    10,
+    5,
+    4,
+    1
+  ],
+  "paired": [
+    {
+      "scene": "front",
+      "control": "FrozenJ",
+      "wins": 4,
+      "losses": 1,
+      "test": "McNemar",
+      "p": 0.375,
+      "holm": 1.0
+    },
+    {
+      "scene": "front",
+      "control": "FrozenJ",
+      "wins": 4,
+      "losses": 1,
+      "test": "Wilcoxon",
+      "p": 0.078125,
+      "holm": 1.0
+    },
+    {
+      "scene": "front",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 0.25,
+      "holm": 1.0
+    },
+    {
+      "scene": "front",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.0078125,
+      "holm": 0.25
+    },
+    {
+      "scene": "front",
+      "control": "FrozenBoth",
+      "wins": 5,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 0.0625,
+      "holm": 1.0
+    },
+    {
+      "scene": "front",
+      "control": "FrozenBoth",
+      "wins": 5,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.015625,
+      "holm": 0.484375
+    },
+    {
+      "scene": "front",
+      "control": "ShuffledJ",
+      "wins": 5,
+      "losses": 1,
+      "test": "McNemar",
+      "p": 0.21875,
+      "holm": 1.0
+    },
+    {
+      "scene": "front",
+      "control": "ShuffledJ",
+      "wins": 5,
+      "losses": 1,
+      "test": "Wilcoxon",
+      "p": 0.0546875,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenJ",
+      "wins": 3,
+      "losses": 2,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenJ",
+      "wins": 3,
+      "losses": 2,
+      "test": "Wilcoxon",
+      "p": 0.640625,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 1,
+      "test": "McNemar",
+      "p": 0.625,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 1,
+      "test": "Wilcoxon",
+      "p": 0.640625,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenBoth",
+      "wins": 1,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "FrozenBoth",
+      "wins": 1,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.4609375,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "ShuffledJ",
+      "wins": 3,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 0.25,
+      "holm": 1.0
+    },
+    {
+      "scene": "rear",
+      "control": "ShuffledJ",
+      "wins": 3,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.546875,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenJ",
+      "wins": 1,
+      "losses": 3,
+      "test": "McNemar",
+      "p": 0.625,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenJ",
+      "wins": 1,
+      "losses": 3,
+      "test": "Wilcoxon",
+      "p": 0.1484375,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 0.25,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenMacro",
+      "wins": 3,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.0234375,
+      "holm": 0.703125
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenBoth",
+      "wins": 3,
+      "losses": 1,
+      "test": "McNemar",
+      "p": 0.625,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "FrozenBoth",
+      "wins": 3,
+      "losses": 1,
+      "test": "Wilcoxon",
+      "p": 0.640625,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "ShuffledJ",
+      "wins": 4,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 0.125,
+      "holm": 1.0
+    },
+    {
+      "scene": "gain",
+      "control": "ShuffledJ",
+      "wins": 4,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.1953125,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenJ",
+      "wins": 1,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenJ",
+      "wins": 1,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.3828125,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenMacro",
+      "wins": 1,
+      "losses": 1,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenMacro",
+      "wins": 1,
+      "losses": 1,
+      "test": "Wilcoxon",
+      "p": 0.546875,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenBoth",
+      "wins": 1,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "FrozenBoth",
+      "wins": 1,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.4609375,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "ShuffledJ",
+      "wins": 1,
+      "losses": 0,
+      "test": "McNemar",
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "scene": "mask40",
+      "control": "ShuffledJ",
+      "wins": 1,
+      "losses": 0,
+      "test": "Wilcoxon",
+      "p": 0.9453125,
+      "holm": 1.0
+    }
+  ]
+}

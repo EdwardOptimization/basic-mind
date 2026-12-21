@@ -1,0 +1,57 @@
+{
+  "name": "Multi",
+  "n": 6,
+  "S": 32,
+  "B": 1024,
+  "T": 16500,
+  "tol": 9.99999993922529e-09,
+  "seconds": 18.832429084461182,
+  "throughput": 54.37429210047642,
+  "inclusive": 50.18539098464683,
+  "audit_s": 1.531966115348041,
+  "resets": [],
+  "checks": [
+    {
+      "tick": 1,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3000,
+      "dead": 0,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 3001,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 13500,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15000,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 15001,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    },
+    {
+      "tick": 16500,
+      "dead": 1536,
+      "worlds": 1024,
+      "force_gear_damping_tau": true
+    }
+  ]
+}

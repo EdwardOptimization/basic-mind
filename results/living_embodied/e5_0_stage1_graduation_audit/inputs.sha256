@@ -1,0 +1,15 @@
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e1c_warp_aligned/raw/quad.xml
+7937f1dea91f52fbee91b34d3ef08c314ab1d839a94fbbd0f931ab77aa5a5ecb  ../e1c_warp_aligned/raw/net.bin
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e3_scale500k_multimorph/raw/quad.xml
+7937f1dea91f52fbee91b34d3ef08c314ab1d839a94fbbd0f931ab77aa5a5ecb  ../e3_scale500k_multimorph/raw/net.bin
+77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228  ../e3_scale500k_multimorph/raw/crawler.xml
+ae2f798b93ea5fec24dcbb717bba0899348d83cd257d7d0ff72320f79277a434  ../e3_scale500k_multimorph/raw/crawler.bin
+af63a664fe7979c2808523aa8af39e23cdeadb1eeab47c397fc4ce52e706fc8b  ../e1c_warp_aligned/raw/evo_dna_warp_aligned.npz
+31a01827059f475917824b1c30e84a568dd5bcd12b31a6b8d39e4e26e8dc97dc  ../e3_scale500k_multimorph/raw/evo_dna_500k.npz
+864d1f676eec6d845001b76d85d47d2423f9a26f33808355660a4b9ab84c7e5d  ../e1c_warp_aligned/core.hpp
+864d1f676eec6d845001b76d85d47d2423f9a26f33808355660a4b9ab84c7e5d  ../e3_scale500k_multimorph/core.hpp
+e49e400f028a5a9fa62a2f56f0de2f25ac46ded9ad5014e24dc437ab21247efe  ../e3_scale500k_multimorph/sim8.py
+8db9cb520a9fbadeab985a1bc92f26afe106ae508e2f9acb1f43698116fef7dc  ../e3_scale500k_multimorph/native.cpp
+5c9179ab52b71e35e3ad3278230d49164d0c7ec6df4de5bfa0a716a1fe7a2cd0  ../e4_0_causal_fork_and_rank_audit/world.hpp
+742a9f0ffa164c5ccc78fad9b6959f86d0faead699a9ed5a962f15f72b610b7e  ../e4_0_causal_fork_and_rank_audit/inputs.sha256
+d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8  /home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/bin/../lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0

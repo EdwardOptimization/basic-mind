@@ -1,0 +1,62 @@
+{
+  "lineage": {
+    "candidate_dna": 15360,
+    "finalists": 64
+  },
+  "raw_crosscheck": {
+    "time_rows": 960,
+    "probe_P": 2880,
+    "pre210": 576,
+    "safety_rows": 12
+  },
+  "calibration": {
+    "config": "cal_0.045_0.034_10",
+    "attempts": 63,
+    "gain_min": 1819,
+    "gain_mean": 2803.5625,
+    "up_repairs": 42,
+    "max_ms": 200,
+    "prefix_falls": [
+      [
+        "Bout-Full",
+        "crawler",
+        3001
+      ],
+      [
+        "Bout-NoRatchet",
+        "crawler",
+        3001
+      ]
+    ]
+  },
+  "unit": {
+    "cases": 100000,
+    "drift": 0.0,
+    "swap_residual": 0.0,
+    "norm_and_mask": true,
+    "hold": true,
+    "rollback": true,
+    "early_stop": true
+  },
+  "evolution": {
+    "training": 61440,
+    "selection": 1024,
+    "torque_checks": 4263168000,
+    "champion": "Bout-NoRatchet_r2"
+  },
+  "validation": {
+    "mothers": 960,
+    "probes": 3840,
+    "torque_checks": 104400000,
+    "bad_torque": 0,
+    "comparisons": 12,
+    "same_dna": 16,
+    "hard_safety_passed": 0,
+    "graduate": []
+  },
+  "replay": {
+    "native_lives": 10,
+    "historical_rows": 5760
+  },
+  "status": "PASS"
+}

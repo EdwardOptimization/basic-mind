@@ -1,0 +1,17 @@
+test,metric,control,S1,baseline,wins,losses,p,holm,significant
+aba,A2_P_ok,E3,15,5,13,3,0.021270751953125,0.2552490234375,False
+aba,A2_P_ok,Explore-Frozen,15,13,9,7,0.803619384765625,1.0,False
+front,P_ok,E3,19,21,2,4,0.6875,1.0,False
+front,P_ok,Explore-Frozen,19,3,17,1,0.00014495849609375,0.0023193359375,True
+rear,P_ok,E3,10,12,7,9,0.803619384765625,1.0,False
+rear,P_ok,Explore-Frozen,10,4,7,1,0.0703125,0.7734375,False
+gain,P_ok,E3,14,20,6,12,0.237884521484375,1.0,False
+gain,P_ok,Explore-Frozen,14,15,7,8,1.0,1.0,False
+crawler,P_ok,E3,19,15,7,3,0.34375,1.0,False
+crawler,P_ok,Explore-Frozen,19,15,6,2,0.2890625,1.0,False
+transfer,P_ok,E3,23,22,7,6,1.0,1.0,False
+transfer,P_ok,Explore-Frozen,23,12,14,3,0.012725830078125,0.17816162109375,False
+front,stable,E3,12,18,2,8,0.109375,1.0,False
+front,stable,Explore-Frozen,12,2,12,2,0.012939453125,0.17816162109375,False
+rear,stable,E3,11,12,5,6,1.0,1.0,False
+rear,stable,Explore-Frozen,11,1,11,1,0.00634765625,0.09521484375,False

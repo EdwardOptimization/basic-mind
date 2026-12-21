@@ -1,0 +1,44 @@
+{
+  "winners": [
+    {
+      "arm": "J18r1",
+      "choice": 5,
+      "origin": "elite13",
+      "fitness": 184.50437189152106,
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "ab1993b42d114c1a31f8d4619c1b1355a27362f08fbd5f03175cd3de22efecf1"
+    },
+    {
+      "arm": "J20r1",
+      "choice": 13,
+      "origin": "elite33",
+      "fitness": 209.1796534311933,
+      "loss": 0,
+      "bytes": 216,
+      "sha256": "fb05437a1ac2603d6ffb01889150b767f141fe099b461ac955e3dedfe022e5ad"
+    },
+    {
+      "arm": "J18r2",
+      "choice": 7,
+      "origin": "elite18",
+      "fitness": 181.90607431937286,
+      "loss": 0,
+      "bytes": 208,
+      "sha256": "b6392bf979d0edf67392547ce25330925784cf71edfd51d32fec64208db1b616"
+    },
+    {
+      "arm": "J20r2",
+      "choice": 0,
+      "origin": "center3",
+      "fitness": 174.37880793781028,
+      "loss": 0,
+      "bytes": 216,
+      "sha256": "3022439db079ac79f17c26cd208d54c631103cb65b3aabdab5ecfa57420f1039"
+    }
+  ],
+  "best": {
+    "18": "J18r1",
+    "20": "J20r1"
+  }
+}

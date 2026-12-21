@@ -1,0 +1,33 @@
+{
+  "status": "DEV_STOP",
+  "integrity": "PASS",
+  "gate1": {
+    "permutation": true,
+    "zero_torque": true,
+    "p99": true,
+    "healthy_speed": false,
+    "prefix_upright": true,
+    "core": false,
+    "vs_shuffled": true,
+    "vs_both": true
+  },
+  "gate2": "SEALED",
+  "exit_code": 2,
+  "permutations": 48,
+  "max_error": 0.0,
+  "lives": 200,
+  "steps": 3300000,
+  "zero_torque_checks": 13440000,
+  "max_abs_disconnected_torque": 0.0,
+  "p99_max_ms": 0.001419,
+  "bitwise_replay_except_latency": true,
+  "full_snapshots": 1560,
+  "core_counts": [
+    13,
+    10,
+    5,
+    4,
+    1
+  ],
+  "freeze_and_pure_checks": true
+}

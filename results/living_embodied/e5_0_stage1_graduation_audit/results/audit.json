@@ -1,0 +1,184 @@
+{
+  "integrity": "PASS",
+  "scientific": {
+    "E3": {
+      "memory": false,
+      "gain": true,
+      "efficiency": false,
+      "reliability": false,
+      "hard_safety": false
+    },
+    "E1c": {
+      "memory": false,
+      "gain": true,
+      "efficiency": false,
+      "reliability": false,
+      "hard_safety": false
+    }
+  },
+  "calibration": [
+    {
+      "candidate": 1,
+      "healthy": 493.2840011753252,
+      "damaged": 24.60005252964439,
+      "falls": 0,
+      "drop": 0.9501300417791151,
+      "eligible": false
+    },
+    {
+      "candidate": 2,
+      "healthy": 493.2840011753252,
+      "damaged": 34.73149677658217,
+      "falls": 0,
+      "drop": 0.9295912766401727,
+      "eligible": true
+    },
+    {
+      "candidate": 3,
+      "healthy": 493.2840011753252,
+      "damaged": 17.15087800582173,
+      "falls": 0,
+      "drop": 0.9652312299507847,
+      "eligible": false
+    }
+  ],
+  "mothers": 640,
+  "probes": 2816,
+  "blocks": 10624,
+  "broken_torque_checks": 84864000,
+  "max_broken_torque": 0,
+  "max_clock_error": 3.913100954378024e-10,
+  "prefix_writes": 0,
+  "prefix_active": 0,
+  "prefix_action_diff": 0,
+  "silent_diff": 0,
+  "unsafe_groups": [
+    [
+      "rear",
+      "E1c"
+    ],
+    [
+      "gain",
+      "E3"
+    ],
+    [
+      "gain",
+      "E1c"
+    ],
+    [
+      "gain",
+      "Explore-Frozen"
+    ]
+  ],
+  "repair_violations_test_arm_seed_repair_ms_active_ticks": [
+    [
+      "rear",
+      "E1c",
+      3105,
+      1,
+      16040,
+      5
+    ],
+    [
+      "gain",
+      "E3",
+      3107,
+      1,
+      900,
+      14
+    ],
+    [
+      "gain",
+      "E3",
+      3131,
+      1,
+      720,
+      12
+    ],
+    [
+      "gain",
+      "E1c",
+      3119,
+      1,
+      1900,
+      15
+    ],
+    [
+      "gain",
+      "E1c",
+      3121,
+      1,
+      5280,
+      75
+    ],
+    [
+      "gain",
+      "E1c",
+      3122,
+      1,
+      520,
+      6
+    ],
+    [
+      "gain",
+      "E1c",
+      3132,
+      1,
+      700,
+      15
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3102,
+      1,
+      12600,
+      150
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3103,
+      1,
+      4920,
+      52
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3116,
+      1,
+      14600,
+      203
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3117,
+      1,
+      460,
+      6
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3127,
+      1,
+      640,
+      16
+    ],
+    [
+      "gain",
+      "Explore-Frozen",
+      3132,
+      1,
+      2540,
+      41
+    ]
+  ],
+  "representative_seed": 3101,
+  "exact_native_replays": 20,
+  "exact_no_probe_replays": 20,
+  "independent_reduction": "all groups, per_seed, probes, paired, curves, gates",
+  "timing": "per-life measured p99 inputs; replay excludes wall clock"
+}
