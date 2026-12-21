@@ -1,0 +1,30 @@
+{
+  "engineering": "PASS",
+  "inner_max_u_all": 0.0,
+  "math": {
+    "A_Depth1_Flat": {
+      "net_bytes": 308,
+      "perm_err_48": 1.474514954580286e-17,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap128_ms": 0.014245,
+      "gpu_vs_fp64_diff": 6.939696364227643e-07
+    },
+    "B_Depth2_NoInner": {
+      "net_bytes": 328,
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap128_ms": 0.014723,
+      "gpu_vs_fp64_diff": 1.397044932183178e-06
+    },
+    "C_Depth2_Kindergarten": {
+      "net_bytes": 336,
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap128_ms": 0.014383,
+      "gpu_vs_fp64_diff": 2.1357909165686806e-06
+    }
+  }
+}

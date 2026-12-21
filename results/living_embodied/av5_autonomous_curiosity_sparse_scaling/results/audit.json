@@ -1,0 +1,30 @@
+{
+  "engineering": "PASS",
+  "study_max_u_all": 0.0,
+  "math": {
+    "A_Passive_Random": {
+      "net_bytes": 296,
+      "perm_err_48": 5.551115123125783e-17,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap4096_ms": 0.015233,
+      "gpu_vs_fp64_diff": 0.0001236002354598753
+    },
+    "B_Active_Curiosity": {
+      "net_bytes": 316,
+      "perm_err_48": 2.42861286636753e-17,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap4096_ms": 0.015261,
+      "gpu_vs_fp64_diff": 0.0
+    },
+    "C_Autonomous_SelfLearner": {
+      "net_bytes": 328,
+      "perm_err_48": 2.0816681711721685e-17,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap4096_ms": 0.016255,
+      "gpu_vs_fp64_diff": 0.00010840075689877438
+    }
+  }
+}
