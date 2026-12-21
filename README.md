@@ -4,7 +4,16 @@
 
 CI workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml) · North Star 2.0 Charter: [docs/NORTH_STAR_V2_DIGITAL_GENOME.md](docs/NORTH_STAR_V2_DIGITAL_GENOME.md) · Roadmap: [docs/LIFELONG_PLASTICITY_DIRECTION.md](docs/LIFELONG_PLASTICITY_DIRECTION.md) · License: [MIT](LICENSE)
 
-## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E5.6 → F1–F3 → S1.5-A/A2`)
+## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E5.6 → F1–F3 → S1.5-A/A2 → S1.5-B0..B2-Exam`)
+
+### Milestone #4 (`S1.5-B0 → B0b → B1 → B2 → B2-Exam`) ⭐ · `240 B` Zero-PPO Infant `Infant-StreamDNA` Shatters Stage 1.0 (**`125/128 = 97.66%`**, **`29/32` All-4-Core Same-Seed**)
+
+[中文突破里程碑总览 (LIVING_EMBODIED_INFANT_STREAMDNA_240B.zh-CN.md)](docs/LIVING_EMBODIED_INFANT_STREAMDNA_240B.zh-CN.md) · [`S1.5-B2-Exam` 5-Arm 7-Arena Formal Showdown](results/living_embodied/s15b2_exam_formal_showdown/REPORT.md) · [`S1.5-B0b` 48/48 Expressivity Proof](results/living_embodied/s15b0b_posture_fuzzy_sensorimotor/REPORT.md)
+
+Dropping the frozen adult PPO straitjacket and explicit matrix inversion altogether, a **240-byte (60 float32) purely evolved `Infant-StreamDNA`** (`SHA-256: 01646d79...`, born from **all-zero synapses `W = s1 = s2 = 0`**, zero PPO, zero matrix inversion, zero morphology/channel IDs, `3.61e-16` across 48 random channel permutations, `0.0` residual across 100k odd-symmetry/zero-drift checks, `0.0` broken-channel torque across 134.8M substeps, `p99 = 0.0491 ms`) crushed the Stage 1.0 50–61% ceiling on **32 brand-new blind seeds (`8101..8132`, 1,120 blind lives, 156 global Holm tests, bit-exact `E5.5` baseline alignment)**:
+- **Core 4-Arena Blind Victory (`125 / 128 = 97.66%`**, strict `+capture` **`125 / 128`**, **`191.96 mm/s`**): `Quad8` Front **`32/32 (214.7 mm/s)`**, Rear **`32/32 (207.7 mm/s)`**, Gain **`32/32 (212.2 mm/s)`**, `Crawler6 mask 40` **`29/32 (133.3 mm/s)`** (plus `mask 32` **`32/32 (178.2 mm/s)`**) — raising **same-seed all-4-core pass rate `29×` from `1/32 (3.1%)` to `29/32 (90.6%)`** and defeating `J18r1` (`61/128`, $p_{\text{Holm}}=1.1\times 10^{-7}$), `E3` (`58/128`, $p_{\text{Holm}}=2.1\times 10^{-7}$), `Infant-NoPlastic` (`44/128`, $p_{\text{Holm}}=1.1\times 10^{-7}$), and `Random` (`2/128`, $p_{\text{Holm}}=6.7\times 10^{-8}$);
+- **Multi-Fault `A→B→A` Without 4-Slot Code (`26/32` All-3-Passed, `32/32` Upright over 510 s, `26/30` Retained)**: `A1 188.5 → B 181.5 → A2 133.2 mm/s`, significantly beating 4-slot PPO `J18r1` (`11/32`, $p_{\text{Holm}}=0.0283$) and `E3` (`2/32`, $p_{\text{Holm}}=9.4\times 10^{-6}$);
+- **Zero-Shot Unseen 12-Joint `Hex12` (ZERO PPO!)**: `32/32` upright pre-60 s (`101.6 mm/s` self-learned healthy hexapod gait) and **`22/32` (`109.4 mm/s`)** after 4-channel injury (beating both infant controls $p_{\text{Holm}} \le 0.00146$ and matching PPO-backed `J18r1 21/32`), while honestly stopping at `verify.py` exit `2` on two pre-registered absolute bars (`Crawler6` 30–60 s storm `68.77 < 80 mm/s` and `Hex12` `22/32 < 24/32`).
 
 ### Milestone #3 (`E4.0 → E5.6 → F1–F3 → S1.5-A/A2`) · Stage-1 Graduation Audit, Four Mathematical Walls & Zero-PPO Infant Pivot
 

@@ -1,0 +1,6 @@
+3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:25:55) [GCC 14.3.0]
+numpy 2.4.3 scipy 1.17.1 matplotlib 3.10.8
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+CPU(s):                                  32
+Model name:                              AMD Ryzen 9 9950X3D 16-Core Processor
+Thread(s) per core:                      2

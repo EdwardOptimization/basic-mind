@@ -1,0 +1,33 @@
+{
+  "stage": "S1.5-B2",
+  "training": {
+    "repeats": [
+      {
+        "rep": 0,
+        "seed": 151011,
+        "candidates": 12,
+        "eligible": 0,
+        "winner": null
+      },
+      {
+        "rep": 1,
+        "seed": 151012,
+        "candidates": 12,
+        "eligible": 0,
+        "winner": null
+      }
+    ],
+    "discovered": 0,
+    "generations_per_rep": 200,
+    "lives": 51200,
+    "selection_lives": 768,
+    "wall_s": 917.0166319119744,
+    "winner": null
+  },
+  "payload_bytes": 240,
+  "gate1": null,
+  "dev": null,
+  "blind_opened": false,
+  "gate2": null,
+  "stop": "no_eligible_candidate"
+}

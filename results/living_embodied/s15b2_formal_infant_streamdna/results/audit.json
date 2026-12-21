@@ -1,0 +1,155 @@
+{
+  "engineering_pass": true,
+  "mujoco": "4.2.0",
+  "physics_bits": 64,
+  "gene_dtype": "float32",
+  "genes": 60,
+  "payload_bytes": 240,
+  "zero_birth_asserted": true,
+  "channel_symmetry_source_scan": true,
+  "max_abs_disconnected_torque": 0.0,
+  "training_generations_reconstructed": 400,
+  "training_lives_accounted": 51200,
+  "training_default_native_replays": 1024,
+  "selection_native_replays": 768,
+  "blind_opened": false,
+  "training_torque_checks": 2764800000,
+  "selection_torque_checks": 55296000,
+  "tests_on_last_centers": {
+    "rep0_mean_199": {
+      "permutations": 48,
+      "ticks_per_permutation": 1200,
+      "max_action_error": 3.3306690738754696e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.006771663145411916,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.125,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.04854601138131147,
+            "even_error": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.006771663145411944,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.125,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.04854601138131147,
+            "even_error": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.003869739166790509,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.025,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.009716534554523855,
+            "even_error": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.003869739166790509,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.025,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.009716534554523855,
+            "even_error": 0.0
+          }
+        }
+      },
+      "odd_trials": 100000,
+      "max_odd_error": 0.0,
+      "max_zero_drift": 0.0
+    },
+    "rep1_mean_199": {
+      "permutations": 48,
+      "ticks_per_permutation": 1200,
+      "max_action_error": 3.885780586188048e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.005389776795205914,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.125,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.11073224247979663,
+            "even_error": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.005389776795205886,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.125,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.11073224247979663,
+            "even_error": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.00307999511161261,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.025,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.02223397262792815,
+            "even_error": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.00307999511161261,
+            "even_error": 1.1102230246251565e-16
+          },
+          "balance_inputs": {
+            "odd": 0.025,
+            "even_error": 0.0
+          },
+          "balance_action": {
+            "odd": 0.02223397262792815,
+            "even_error": 0.0
+          }
+        }
+      },
+      "odd_trials": 100000,
+      "max_odd_error": 0.0,
+      "max_zero_drift": 0.0
+    }
+  },
+  "selection_replay_p99_max_ms": 0.03168778494000435,
+  "gate1_pass": false,
+  "dev_digest_matches": 0
+}

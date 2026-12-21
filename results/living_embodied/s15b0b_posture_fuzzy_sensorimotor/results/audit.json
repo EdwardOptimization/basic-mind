@@ -1,0 +1,56 @@
+{
+  "engineering_pass": true,
+  "scientific_pass": false,
+  "exit_code": 2,
+  "MuJoCo": "4.2.0 CPU FP64",
+  "zero_torque_checks": {
+    "oracle": 288000,
+    "life": 10752000
+  },
+  "max_disconnected_torque": 0.0,
+  "paired_lives": 160,
+  "oracle_lives": 48,
+  "screen_lives": 3456,
+  "finalist_lives": 288,
+  "calibration_lives": 384,
+  "replay_bytes_match": true,
+  "source_hashes": true,
+  "read_only_learning_writes": 0,
+  "read_only_probe_energy": 0,
+  "initial_W_nonzero": 0,
+  "initial_Wbal_nonzero": 0,
+  "checks": [
+    "no policy weights",
+    "no explicit inverse or solve",
+    "no morphology or channel ID rule",
+    "no binary control gate",
+    "identical pre-intervention prefixes",
+    "per-substep assertion",
+    "full search and calibration replay",
+    "per-tick SHA-256 and per-second records",
+    "independent endpoint and paired counts"
+  ],
+  "unit": {
+    "permutations": 48,
+    "max_action_error": 1.942890293094024e-16,
+    "synthetic_p99_ms": 0.0016139820218086243,
+    "mu_min_odd": {
+      "1": 0.0010757375331890556,
+      "2": 0.0010757375331890279,
+      "4": 0.0006147098455620281,
+      "5": 0.0006147098455620281
+    },
+    "mu_max_even_residual": 2.220446049250313e-16,
+    "balance_max_error": 6.938893903907228e-18
+  },
+  "max_case_p99_ms": {
+    "screen_record": 0.0029262155294418335,
+    "screen_replay": 0.0013760291039943695,
+    "oracle_record": 0.0010943040251731873,
+    "oracle_replay": 0.0010938383638858795,
+    "calibration_record": 0.0017122365534305573,
+    "calibration_replay": 0.0017867423593997955,
+    "life_record": 0.001744832843542099,
+    "life_replay": 0.001766253262758255
+  }
+}

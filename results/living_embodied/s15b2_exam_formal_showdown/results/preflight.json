@@ -1,0 +1,118 @@
+{
+  "math": {
+    "permutations": 48,
+    "ticks_per_permutation": 1200,
+    "max_action_error": 3.608224830031759e-16,
+    "posture": {
+      "1": {
+        "mu": {
+          "odd": 0.002183116925556644,
+          "even_error": 1.1102230246251565e-16
+        },
+        "balance_inputs": {
+          "odd": 0.125,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.08080218889603263,
+          "even_error": 0.0
+        }
+      },
+      "2": {
+        "mu": {
+          "odd": 0.002183116925556644,
+          "even_error": 1.1102230246251565e-16
+        },
+        "balance_inputs": {
+          "odd": 0.125,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.08080218889603263,
+          "even_error": 0.0
+        }
+      },
+      "4": {
+        "mu": {
+          "odd": 0.0012475094728568725,
+          "even_error": 1.1102230246251565e-16
+        },
+        "balance_inputs": {
+          "odd": 0.025,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.016194330755824365,
+          "even_error": 0.0
+        }
+      },
+      "5": {
+        "mu": {
+          "odd": 0.0012475094728568725,
+          "even_error": 1.1102230246251565e-16
+        },
+        "balance_inputs": {
+          "odd": 0.025,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.016194330755824365,
+          "even_error": 0.0
+        }
+      }
+    },
+    "odd_trials": 100000,
+    "max_odd_error": 0.0,
+    "max_zero_drift": 0.0
+  },
+  "validation": {
+    "sha_matches": 32,
+    "score": 561.0481081649768,
+    "read": 196.80794273657364,
+    "success": 32,
+    "upright": 32,
+    "early": [
+      90.05663389244853,
+      42.06200337427103
+    ],
+    "storm": [
+      141.31224090069693,
+      75.5335627036813
+    ],
+    "payload_sha256": "01646d794e7f273ba135af4f4a7e0c787f8c32c2cbaa7d96b602569bdb740801"
+  },
+  "original_E55": {
+    "seeds": [
+      4103,
+      4104
+    ],
+    "exact_blocks": 320,
+    "actions_and_states": 480000,
+    "sha256": {
+      "4103/J18r1/front": "d6ad086435c51c8f9017e6796cb672018fd8fd271704b8e161f8ed01b987e3d6",
+      "4103/J18r1/rear": "c8faeabfd3b7ea277365c3700a15be31c8b589d682ebaf474566b134e62be026",
+      "4103/J18r1/gain": "71c7ae1cb786c70ed6498317a86fed8f2dd13eb9eda35b0c5c82371a69bbaf97",
+      "4103/E3/front": "3d3fbc0a57e73d2e361632eebee6acb98012e2b2d14a61d000854c574a03075d",
+      "4103/E3/rear": "2d1031218437de4985734f247922a214e12d878125ae02f5a7c8369b6b468ea9",
+      "4103/E3/gain": "a57c9253b758dc88aa1a5123884cec9aa2eb129b3e94268058d43bf651d58da0",
+      "4104/J18r1/front": "38e24fcb9650eb67cbd68ca034144d682c8ed896d7a53aa9836ca8989f916095",
+      "4104/J18r1/rear": "e95ac0a44503348fbe7588e6f2d2b92f6fc84c62f0027ddd54f4d5baceac97e7",
+      "4104/J18r1/gain": "745b06a5b77f949a7ca7705ae2c65ee313845569dcf4f2b4fba3b5c2755ac2a8",
+      "4104/E3/front": "24bf43aaa7f74fbd867d4ce3eb04a732f874f90239f697d9b1053926279a54b9",
+      "4104/E3/rear": "770f2c39fc28cd28c9271c05b7db7a4161f923cf236c249f9e375e31a779d4c8",
+      "4104/E3/gain": "08a49a8e7ae6742bc245af09f37d1e5b02e29a2cc160586670cc53923d6391e8",
+      "4103/J18r1/crawler": "0657d1d6458c62a84c280f42cdc2258fbd0c1baf94b9a94657b83e574eec0c31",
+      "4103/E3/crawler": "a48f25697ed304698a5bcfa12ec26b2cf316ee4eac79a2f464c3f6e232c204e2",
+      "4104/J18r1/crawler": "90436363056bc95c0b710f8f5bb4441c13fcc91a9f98773d54b9ed7e85dde5e2",
+      "4104/E3/crawler": "5682ed2acd6280dc8dfe6ed61e17332b11bb5e8874346aeb8e360dcc61beed24",
+      "4103/J18r1/transfer": "f40e43c336567f625e8ee2a5633155da31b2fbb00556457e65f7e0a8c2cbee5f",
+      "4103/E3/transfer": "7b4f29efd6005f2bcfb8bc35143d85a59769ce6d72f5327954f1c4d95ddb22ac",
+      "4104/J18r1/transfer": "bc617a8519f16ac4dd0ea6351019d599ca979a819c10d8ab6d8d377de2c63439",
+      "4104/E3/transfer": "b4a1399cf56c7f8bb3bafcc015f5dd208c4c0ba54253061332d0137fe0072206",
+      "4103/J18r1/aba": "626bebb560aa56b2344302b3e955d769626d9b2c4ec8a71b90667d6e940ac961",
+      "4103/E3/aba": "ebd677b66b65af776f5792e8240d256e8f1a3fb0aa0f78c56bca7bf0ab8f7cd2",
+      "4104/J18r1/aba": "deb44228808d328295c025ed16e8863b6a308c2c0e341de79035933fa78c5105",
+      "4104/E3/aba": "5b5992ca33a40cd8f92c4940ddc2ee388726367479169a70b8f42efa3fd4e4a9"
+    }
+  }
+}

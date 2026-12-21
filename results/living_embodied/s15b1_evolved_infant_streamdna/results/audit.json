@@ -1,0 +1,96 @@
+{
+  "engineering_pass": true,
+  "mujoco": "4.2.0",
+  "physics_bits": 64,
+  "gene_dtype": "float32",
+  "genes": 60,
+  "payload_bytes": 240,
+  "npz_bytes": 496,
+  "zero_birth_asserted": true,
+  "readonly_snapshot_asserted": true,
+  "paired_preinjury_identical": true,
+  "channel_symmetry_source_scan": true,
+  "tests": {
+    "permutations": 48,
+    "ticks_per_permutation": 1200,
+    "max_action_error": 2.0122792321330962e-16,
+    "posture": {
+      "1": {
+        "mu": {
+          "odd": 0.0003109367440570776,
+          "even_error": 5.551115123125783e-17
+        },
+        "balance_inputs": {
+          "odd": 0.125,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.027449557203449867,
+          "even_error": 0.0
+        }
+      },
+      "2": {
+        "mu": {
+          "odd": 0.0003109367440570915,
+          "even_error": 1.1102230246251565e-16
+        },
+        "balance_inputs": {
+          "odd": 0.125,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.027449557203449867,
+          "even_error": 0.0
+        }
+      },
+      "4": {
+        "mu": {
+          "odd": 0.00017767826859478586,
+          "even_error": 5.551115123125783e-17
+        },
+        "balance_inputs": {
+          "odd": 0.025,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.005491235712594402,
+          "even_error": 0.0
+        }
+      },
+      "5": {
+        "mu": {
+          "odd": 0.00017767826859478586,
+          "even_error": 5.551115123125783e-17
+        },
+        "balance_inputs": {
+          "odd": 0.025,
+          "even_error": 0.0
+        },
+        "balance_action": {
+          "odd": 0.005491235712594402,
+          "even_error": 0.0
+        }
+      }
+    },
+    "odd_trials": 100000,
+    "max_odd_error": 0.0,
+    "max_zero_drift": 0.0
+  },
+  "torque_checks": {
+    "training": 1382400000,
+    "selection": 27648000,
+    "gate1": 6912000
+  },
+  "max_abs_disconnected_torque": 0.0,
+  "max_original_p99_ms": 0.006294809281826019,
+  "max_replay_p99_ms": 0.007398892194032669,
+  "life_replays": {
+    "training": 25600,
+    "selection": 384,
+    "gate1": 96
+  },
+  "dev_digest_matches": 96,
+  "gate1_pass": false,
+  "blind_opened": false,
+  "initial_protocol_training_frozen_dev_hashes": true
+}
