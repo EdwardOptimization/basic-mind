@@ -1,0 +1,256 @@
+{
+  "engineering": "PASS",
+  "mujoco": "4.2.0",
+  "math": {
+    "A": {
+      "birth_active_per_channel": 21,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 3.3306690738754696e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.006754057910517586,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.04631413714993445,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.006754057910517586,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.04631413714993445,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.003859677600840189,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.009269193409173699,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.003859677600840161,
+            "even": 8.326672684688674e-17
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.009269193409173699,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0,
+      "reference_B2_exact": true
+    },
+    "B": {
+      "birth_active_per_channel": 36,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 6.106226635438361e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.0006492775827599273,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.02192943814112937,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.0006492775827599273,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.02192943814112937,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.00037101656591659316,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.004386562753678831,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.00037101656591659316,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.004386562753678831,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0,
+      "reference_B2_exact": null
+    },
+    "C": {
+      "birth_active_per_channel": 0,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 1.734723475976807e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.005325283648807744,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.020942349341648004,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.005325283648807744,
+            "even": 5.551115123125783e-17
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.020942349341648004,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.003043138283964908,
+            "even": 8.326672684688674e-17
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.004189057854931306,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.003043138283964908,
+            "even": 8.326672684688674e-17
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.004189057854931306,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0,
+      "reference_B2_exact": null
+    }
+  },
+  "selection": {
+    "A": {
+      "net_bytes": 240,
+      "train_lives": 25600,
+      "selection_replayed": 384,
+      "candidate": "draw_196_5",
+      "score": 525.3374761039087,
+      "training_torque_checks": 1382400000,
+      "selection_torque_checks": 27648000
+    },
+    "B": {
+      "net_bytes": 240,
+      "train_lives": 25600,
+      "selection_replayed": 384,
+      "candidate": "mean_142",
+      "score": 207.38187000252157,
+      "training_torque_checks": 1382400000,
+      "selection_torque_checks": 27648000
+    },
+    "C": {
+      "net_bytes": 280,
+      "train_lives": 25600,
+      "selection_replayed": 384,
+      "candidate": "mean_142",
+      "score": 189.97787113567276,
+      "training_torque_checks": 1382400000,
+      "selection_torque_checks": 27648000
+    }
+  },
+  "dev_replayed": 192,
+  "blind_replayed": 896,
+  "exam_torque_checks": 118848000,
+  "max_abs_disconnected_torque": 0.0,
+  "max_p99_ms": 0.06790505722165108,
+  "max_active_p99_ms": 0.06060302257537842,
+  "p99_ms_by_arm": {
+    "A": 0.03674207255244255,
+    "B": 0.05168607458472252,
+    "C": 0.06790505722165108,
+    "C-NoPlastic": 0.0335020013153553
+  },
+  "holm_tests": 112,
+  "total_disconnected_checks": 4348992000
+}

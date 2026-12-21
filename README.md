@@ -4,7 +4,16 @@
 
 CI workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml) · North Star 2.0 Charter: [docs/NORTH_STAR_V2_DIGITAL_GENOME.md](docs/NORTH_STAR_V2_DIGITAL_GENOME.md) · Roadmap: [docs/LIFELONG_PLASTICITY_DIRECTION.md](docs/LIFELONG_PLASTICITY_DIRECTION.md) · License: [MIT](LICENSE)
 
-## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E5.6 → F1–F3 → S1.5-A/A2 → S1.5-B0..B2-Exam`)
+## Living Embodied Online Plasticity (`G4b → L1–L1j → E1–E5.6 → F1–F3 → S1.5-A..C3`)
+
+### Milestone #5 (`S1.5-C → C2 → C3`) · Matched A / B / C Synapse Topology, Sensory-AGC & Metabolic ATP Closure
+
+[中文闭环总览 (LIVING_EMBODIED_ABC_SYNAPTOGENESIS.zh-CN.md)](docs/LIVING_EMBODIED_ABC_SYNAPTOGENESIS.zh-CN.md) · [`S1.5-C` Hex12 25/32 & DC Audit](results/living_embodied/s15c_abc_synaptogenesis/REPORT.md) · [`S1.5-C2` AGC 2-Rep Showdown](results/living_embodied/s15c2_agc_abc_synaptogenesis/REPORT.md) · [`S1.5-C3` ATP Threshold Theorem](results/living_embodied/s15c3_atp_sparse_synaptogenesis/REPORT.md)
+
+Across **281,600 true C++ FP64 training lives & 3,136 independently replayed blind lives** (`verify.py` exit `0` across all 3 studies, `8.58B` zero-torque substep checks), we closed the A (`Fixed-21`) vs B (`FullPool-36`) vs C (`AutoSynapse-36`, born with `0` active synapses) topology comparison:
+- **Zero-PPO `Hex12` Barrier Broken (`S1.5-C`)**: Fresh independent 240 B `Fixed-21` evolution achieved **`25 / 32 (78.1%)` zero-shot on unseen 12-joint `Hex12`** (beating PPO-backed `E3 24/32` & `J18r1 21/32` with ZERO PPO!), while X-ray analysis diagnosed un-centered `-1g` gravity (`144×` squared affinity hijack) behind B/C's `0/128` collapse;
+- **Sensory Receptor Adaptation (AGC) Rescues Full-Pool & AutoSynapse (`S1.5-C2`)**: Universal first-tick zero-mean/unit-RMS AGC lifted B & C from `0/128 → 109/128` & `105/128` (`C` hitting `24/32` on unseen `Hex12` and spontaneously pruning `q/dq` specifically on broken joints `100% → 43.8%` with `100%` recovery after repair), while proving under global Holm correction that compact **`Fixed-21` (`125/128`, `29/32` all-4-core, `26/32` `A→B→A`)** still holds a genuine single-life SNR advantage over 36-feature pools ($p_{\text{Holm}}=0.0362 / 0.00272$);
+- **Exact Early-ATP Lockout Theorem (`S1.5-C3`)**: Proved analytically and empirically that unconditional synaptic maintenance cost ($\lambda_{\text{ATP}}=45$) from Gen 0 pushes both replicates past $\theta\cdot\text{decay} > 1$ (`2.251`) by Gen 9, permanently locking `0/36` active synapses (`190`-point stone equilibrium).
 
 ### Milestone #4 (`S1.5-B0 → B0b → B1 → B2 → B2-Exam`) ⭐ · `240 B` Zero-PPO Infant `Infant-StreamDNA` Shatters Stage 1.0 (**`125/128 = 97.66%`**, **`29/32` All-4-Core Same-Seed**)
 

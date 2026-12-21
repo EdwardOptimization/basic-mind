@@ -1,0 +1,2 @@
+seconds=1 active/channel=23.500 rhythm/channel=9.375 trunk/channel=10.250
+seconds=10 active/channel=10.625 rhythm/channel=6.250 trunk/channel=3.000

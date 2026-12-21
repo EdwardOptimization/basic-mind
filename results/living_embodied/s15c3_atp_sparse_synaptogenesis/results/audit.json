@@ -1,0 +1,423 @@
+{
+  "engineering": "PASS",
+  "c2_headers_byte_equal": true,
+  "c2_rng_and_pgpe_equal": true,
+  "physics": "double",
+  "threads": 32,
+  "lambda_atp": 45.0,
+  "family_alpha": 0.05,
+  "mujoco": "4.2.0",
+  "math": {
+    "A": {
+      "birth_active_per_channel": 21,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 3.885780586188048e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.002183116925556644,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.015353147315419839,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.002183116925556644,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.125,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.015353147315419839,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.0012475094728568725,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.003070861112929984,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.0012475094728568725,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.025,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.003070861112929984,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0
+    },
+    "B-AGC": {
+      "birth_active_per_channel": 36,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 3.3306690738754696e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.005098941823501485,
+            "even": 2.220446049250313e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.0749387262724259,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.005098941823501485,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.0749387262724259,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.002913787993251482,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.0749387262724259,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.002913787993251482,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.0749387262724259,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0
+    },
+    "C-NoATP": {
+      "birth_active_per_channel": 0,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 5.271390962624523e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.006430584643668857,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.10323150224198117,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.006430584643668802,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.10323150224198117,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.003674810510105875,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.10323150224198117,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.003674810510105847,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.10323150224198117,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0
+    },
+    "C-ATP": {
+      "birth_active_per_channel": 0,
+      "permutations": 48,
+      "ticks": 1200,
+      "max_action_error": 1.1102230246251565e-16,
+      "posture": {
+        "1": {
+          "mu": {
+            "odd": 0.0046615461999306995,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.6835317861983439,
+            "even": 0.0
+          }
+        },
+        "2": {
+          "mu": {
+            "odd": 0.0046615461999306995,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.6835317861983439,
+            "even": 0.0
+          }
+        },
+        "4": {
+          "mu": {
+            "odd": 0.002663826514766543,
+            "even": 1.1102230246251565e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.6835317861983439,
+            "even": 0.0
+          }
+        },
+        "5": {
+          "mu": {
+            "odd": 0.0026638265147665152,
+            "even": 1.3877787807814457e-16
+          },
+          "input": {
+            "odd": 0.600275671964924,
+            "even": 0.0
+          },
+          "isolated_action": {
+            "odd": 0.6835317861983439,
+            "even": 0.0
+          }
+        }
+      },
+      "cell_trials": 100000,
+      "odd_error": 0.0,
+      "structural_even_error": 0.0,
+      "zero_drift": 0.0
+    }
+  },
+  "startup": {
+    "dev_C-ATP_6": {
+      "raw_ratio": 18.146110726877243,
+      "ratio": 1.287876814589567,
+      "worst_seed_ratio": 2.735280583141804,
+      "median_seed_ratio": 2.733205648321709,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.1647107494123436,
+      "maximum": 0.21212715528182946,
+      "argmax": 8
+    },
+    "dev_C-ATP_8": {
+      "raw_ratio": 18.143955590136848,
+      "ratio": 1.2869007384868398,
+      "worst_seed_ratio": 2.735409605863636,
+      "median_seed_ratio": 2.7333608970394314,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.16473288814412695,
+      "maximum": 0.21199487540574696,
+      "argmax": 8
+    },
+    "blind_B-AGC_6": {
+      "raw_ratio": 7.0891749846007155,
+      "ratio": 1.4750504349595568,
+      "worst_seed_ratio": 2.518771060521709,
+      "median_seed_ratio": 2.4241321638677134,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.2099099261035634,
+      "maximum": 0.30962772780138964,
+      "argmax": 22
+    },
+    "blind_B-AGC_8": {
+      "raw_ratio": 7.035296024095531,
+      "ratio": 1.4119112521554882,
+      "worst_seed_ratio": 2.491249447074436,
+      "median_seed_ratio": 2.338364449203549,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.21559146120756423,
+      "maximum": 0.30439600994760335,
+      "argmax": 22
+    },
+    "blind_B-AGC_12": {
+      "raw_ratio": 7.039321516549777,
+      "ratio": 1.418334417546299,
+      "worst_seed_ratio": 2.5039566217916134,
+      "median_seed_ratio": 2.3257799124270386,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.21662069499774356,
+      "maximum": 0.3072405872680991,
+      "argmax": 32
+    },
+    "blind_C-NoATP_6": {
+      "raw_ratio": 12.791003985870105,
+      "ratio": 1.649340462948003,
+      "worst_seed_ratio": 3.2761814367713287,
+      "median_seed_ratio": 3.182601119028275,
+      "seeds_above_or_equal_3": 31,
+      "rhythm_mean": 0.1656328339497584,
+      "maximum": 0.2731849350260842,
+      "argmax": 22
+    },
+    "blind_C-NoATP_8": {
+      "raw_ratio": 12.803197948569215,
+      "ratio": 1.502659290481017,
+      "worst_seed_ratio": 3.2619806213034175,
+      "median_seed_ratio": 3.091984051356113,
+      "seeds_above_or_equal_3": 24,
+      "rhythm_mean": 0.16846121275671574,
+      "maximum": 0.2531398064345781,
+      "argmax": 22
+    },
+    "blind_C-NoATP_12": {
+      "raw_ratio": 12.807321904931852,
+      "ratio": 1.5053333366435537,
+      "worst_seed_ratio": 3.2746828553294347,
+      "median_seed_ratio": 3.1048454070119647,
+      "seeds_above_or_equal_3": 26,
+      "rhythm_mean": 0.16701063474566324,
+      "maximum": 0.25140667605664707,
+      "argmax": 22
+    },
+    "blind_C-ATP_6": {
+      "raw_ratio": 17.858708860886544,
+      "ratio": 1.2611840637416043,
+      "worst_seed_ratio": 2.735494857617968,
+      "median_seed_ratio": 2.721921925014968,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.1640350610489739,
+      "maximum": 0.20687840488984705,
+      "argmax": 10
+    },
+    "blind_C-ATP_8": {
+      "raw_ratio": 17.85559304845453,
+      "ratio": 1.2605131565084084,
+      "worst_seed_ratio": 2.735217481607966,
+      "median_seed_ratio": 2.722071767433885,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.16405248003980222,
+      "maximum": 0.20679030944800375,
+      "argmax": 10
+    },
+    "blind_C-ATP_12": {
+      "raw_ratio": 17.8564324041168,
+      "ratio": 1.260967555679701,
+      "worst_seed_ratio": 2.7351871216123413,
+      "median_seed_ratio": 2.721768580877489,
+      "seeds_above_or_equal_3": 0,
+      "rhythm_mean": 0.1640519662741151,
+      "maximum": 0.20686420691711968,
+      "argmax": 10
+    }
+  },
+  "selection": {
+    "C_atp": {
+      "net_bytes": 264,
+      "train_lives": 51200,
+      "selection_replayed": 768,
+      "candidate": "rep0_mean_157",
+      "score": 190.0078747233924,
+      "training_torque_checks": 2764800000,
+      "selection_torque_checks": 55296000
+    }
+  },
+  "dev_replayed": 96,
+  "historical_replayed_exact": 672,
+  "blind_replayed": 1120,
+  "exam_torque_checks": 134880000,
+  "max_abs_disconnected_torque": 0.0,
+  "max_p99_ms": 0.02668006345629692,
+  "max_active_p99_ms": 0.02711080014705658,
+  "p99_ms_by_arm": {
+    "A": 0.008630100637674332,
+    "B-AGC": 0.024380162358283997,
+    "C-NoATP": 0.02668006345629692,
+    "C-ATP": 0.026260968297719955,
+    "C-ATP-NoPlastic": 0.01585995778441429
+  },
+  "holm_tests": 112,
+  "total_disconnected_checks": 2954976000
+}
