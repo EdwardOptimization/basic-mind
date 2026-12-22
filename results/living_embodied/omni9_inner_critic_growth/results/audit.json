@@ -1,0 +1,23 @@
+{
+  "A_OpenLoop_Omni8": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00199,
+    "think_max_u": 0.0
+  },
+  "B_ClosedLoop_NoInnerVoice": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.003181,
+    "think_max_u": 0.0
+  },
+  "C_Omni9_InnerCritic_Growth": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00242,
+    "think_max_u": 0.0
+  }
+}
