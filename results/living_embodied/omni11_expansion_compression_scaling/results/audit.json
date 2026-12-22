@@ -1,0 +1,23 @@
+{
+  "A_ExpandOnly_NoCompress": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.01377,
+    "think_max_u": 0.0
+  },
+  "B_CompressOnly_StarvedCap": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.015981,
+    "think_max_u": 0.0
+  },
+  "C_Omni11_ExpandCompress": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00621,
+    "think_max_u": 0.0
+  }
+}
