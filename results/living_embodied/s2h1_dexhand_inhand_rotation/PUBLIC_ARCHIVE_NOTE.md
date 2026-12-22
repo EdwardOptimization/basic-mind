@@ -1,0 +1,7 @@
+# Public Archive Note (`s2h1_dexhand_inhand_rotation`)
+
+To keep this public GitHub repository compact, **71** regenerable per-tick raw trajectory dump arrays under `raw/` (`>= 2 MiB` each, totaling **817.5 MiB**) are omitted from the Git tree while keeping the original `checksums.sha256` manifest intact.
+
+All other **162 / 162** archived files — including 100% of C++17/Python/Warp source code, MuJoCo XML hand models, lock files, frozen 256 B champion DNAs, PGPE generation records, full `results/*.csv` / `*.json` tables (including 1,012 Holm tests & 133,568 trajectory SHA-256 hash ledgers), publication figure, `verify.py`, and `REPORT.md` — match `checksums.sha256` bit-for-bit.
+
+Every omitted native trajectory dump can be deterministically regenerated locally from the included C++17 source, XML bodies, and frozen champion DNAs.
