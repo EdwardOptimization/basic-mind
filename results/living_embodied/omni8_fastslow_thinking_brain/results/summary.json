@@ -1,0 +1,145 @@
+{
+  "backend": "Colab-G4-CUDA-Saturated (NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB)",
+  "evo_lives": 480000,
+  "evo_seconds": 574.5943559119996,
+  "local_eval_seconds": 9.224523191340268,
+  "champions": {
+    "A_FastOnly_NoSlowWM": {
+      "arm_id": 0,
+      "label": "mean_g125_r1",
+      "rep": 1,
+      "val_fit": 9.25660228729248,
+      "net_bytes": 472,
+      "w_listen": [
+        3.248533502678345,
+        -7.252444158569054,
+        4.319309154643603
+      ],
+      "w_loop": [
+        7.67318329074874,
+        -3.913788755860987,
+        -1.0681312277062882
+      ],
+      "slow_ts": {
+        "slow_alpha": 0.0,
+        "tau_wm_s": 0.0,
+        "slow_trace": 0.0,
+        "tau_stc_s": 0.0
+      }
+    },
+    "B_FastSlow_NoInnerVoice": {
+      "arm_id": 1,
+      "label": "best_r1",
+      "rep": 1,
+      "val_fit": 8.255724906921387,
+      "net_bytes": 520,
+      "w_listen": [
+        2.641102084787491,
+        -7.748194540852683,
+        6.102877072988685
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ],
+      "slow_ts": {
+        "slow_alpha": 0.013859227498572038,
+        "tau_wm_s": 1.4430818746615326,
+        "slow_trace": 0.9883708816540248,
+        "tau_stc_s": 1.7198208329285654,
+        "slow_mod_w": -3.2543946360552294,
+        "w_loop_slow": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "C_Omni8_FastSlow_Thinking": {
+      "arm_id": 2,
+      "label": "mean_g125_r0",
+      "rep": 0,
+      "val_fit": 14.090657234191895,
+      "net_bytes": 528,
+      "w_listen": [
+        3.9353991026868718,
+        -7.557981453268577,
+        4.289049668325523
+      ],
+      "w_loop": [
+        3.9116360558867154,
+        -2.762425317940883,
+        4.720702467154214
+      ],
+      "slow_ts": {
+        "slow_alpha": 0.013314386259306867,
+        "tau_wm_s": 1.502134579130137,
+        "slow_trace": 0.9865269433510426,
+        "tau_stc_s": 1.4844441407100983,
+        "slow_mod_w": 3.7318519819655425,
+        "w_loop_slow": [
+          8.078569890700381,
+          -3.7582330301384665
+        ]
+      }
+    }
+  },
+  "blind_summary": {
+    "A_FastOnly_NoSlowWM": {
+      "fitness": 8.170974540145188,
+      "vis_id_acc": 0.90625,
+      "unseen_echo_cos": 0.9482869158029623,
+      "ood_silence": 1.0,
+      "turn_listen_prob": 0.05681456028252521,
+      "turn_echo_prob": 0.9971460031950656,
+      "social_early_acc": 0.375,
+      "social_late_acc": 0.40625,
+      "cond_acc_2s": 0.359375,
+      "cond_acc_35s": 0.3671875,
+      "cond_dir_acc": 0.59375,
+      "cond_rea_acc": 0.1328125,
+      "hops_direct": 4.0,
+      "hops_reason": 4.0,
+      "think_max_u": 0.0,
+      "slow_cols": 0.0
+    },
+    "B_FastSlow_NoInnerVoice": {
+      "fitness": 7.27717910676831,
+      "vis_id_acc": 0.7578125,
+      "unseen_echo_cos": 0.9359582753215296,
+      "ood_silence": 1.0,
+      "turn_listen_prob": 0.017688060449217637,
+      "turn_echo_prob": 0.9986723534940811,
+      "social_early_acc": 0.328125,
+      "social_late_acc": 0.33203125,
+      "cond_acc_2s": 0.359375,
+      "cond_acc_35s": 0.3515625,
+      "cond_dir_acc": 0.46875,
+      "cond_rea_acc": 0.2421875,
+      "hops_direct": 0.0,
+      "hops_reason": 0.0,
+      "think_max_u": 0.0,
+      "slow_cols": 2.0
+    },
+    "C_Omni8_FastSlow_Thinking": {
+      "fitness": 13.908452794388264,
+      "vis_id_acc": 0.8515625,
+      "unseen_echo_cos": 0.9136832248237441,
+      "ood_silence": 1.0,
+      "turn_listen_prob": 0.10685742481582716,
+      "turn_echo_prob": 0.9990261515462273,
+      "social_early_acc": 0.4453125,
+      "social_late_acc": 0.67578125,
+      "cond_acc_2s": 0.671875,
+      "cond_acc_35s": 0.6953125,
+      "cond_dir_acc": 0.71875,
+      "cond_rea_acc": 0.6484375,
+      "hops_direct": 0.625,
+      "hops_reason": 3.75,
+      "think_max_u": 0.0,
+      "slow_cols": 2.0
+    }
+  },
+  "holm_total": 12,
+  "holm_significant": 12
+}

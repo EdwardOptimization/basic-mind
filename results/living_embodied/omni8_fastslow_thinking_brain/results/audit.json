@@ -1,0 +1,59 @@
+{
+  "engineering": "PASS",
+  "zero_macro_state_machines_11_tokens": true,
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_FastOnly_NoSlowWM": {
+      "net_bytes": 472,
+      "slow_ts": {
+        "slow_alpha": 0.0,
+        "tau_wm_s": 0.0,
+        "slow_trace": 0.0,
+        "tau_stc_s": 0.0
+      },
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.000834,
+      "p99_cap4096_ms": 0.000867
+    },
+    "B_FastSlow_NoInnerVoice": {
+      "net_bytes": 520,
+      "slow_ts": {
+        "slow_alpha": 0.013859227498572038,
+        "tau_wm_s": 1.4430818746615326,
+        "slow_trace": 0.9883708816540248,
+        "tau_stc_s": 1.7198208329285654,
+        "slow_mod_w": -3.2543946360552294,
+        "w_loop_slow": [
+          0.0,
+          0.0
+        ]
+      },
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.000683,
+      "p99_cap4096_ms": 0.000693
+    },
+    "C_Omni8_FastSlow_Thinking": {
+      "net_bytes": 528,
+      "slow_ts": {
+        "slow_alpha": 0.013314386259306867,
+        "tau_wm_s": 1.502134579130137,
+        "slow_trace": 0.9865269433510426,
+        "tau_stc_s": 1.4844441407100983,
+        "slow_mod_w": 3.7318519819655425,
+        "w_loop_slow": [
+          8.078569890700381,
+          -3.7582330301384665
+        ]
+      },
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.000823,
+      "p99_cap4096_ms": 0.00091
+    }
+  }
+}
