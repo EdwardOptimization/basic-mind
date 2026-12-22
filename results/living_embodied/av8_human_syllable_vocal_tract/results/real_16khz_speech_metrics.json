@@ -1,0 +1,242 @@
+{
+  "seed": 11101,
+  "sr": 16000,
+  "arms": {
+    "A_Static_NoDorsal": {
+      "vis_total_cos": 0.6382624132943565,
+      "vis_onset_cos": 0.6792818625466,
+      "vis_vowel_cos": 0.6846933931793001,
+      "vis_id_acc": 0.3333333333333333,
+      "onset_id_acc": 0.16666666666666666,
+      "unseen_echo_cos": 0.0,
+      "unseen_onset_cos": 0.0,
+      "ood_max_amp": 0.0,
+      "active_cols": 6,
+      "per_syllable": {
+        "ma": {
+          "total_cos": 0.7067329108603095,
+          "onset_cos": 0.666604427406574,
+          "vowel_cos": 0.7498838086197128
+        },
+        "pa": {
+          "total_cos": 0.5646241377563673,
+          "onset_cos": 0.5373387186785089,
+          "vowel_cos": 0.6157049447323378
+        },
+        "sa": {
+          "total_cos": 0.6330236016147679,
+          "onset_cos": 0.7297504490093691,
+          "vowel_cos": 0.5592034238089875
+        },
+        "shi": {
+          "total_cos": 0.7130939166028668,
+          "onset_cos": 0.9703652462921828,
+          "vowel_cos": 0.7065538513869941
+        },
+        "di": {
+          "total_cos": 0.594184796535182,
+          "onset_cos": 0.5994489102103507,
+          "vowel_cos": 0.6358374327534521
+        },
+        "gu": {
+          "total_cos": 0.617915116396645,
+          "onset_cos": 0.572183423682614,
+          "vowel_cos": 0.8409768977743162
+        },
+        "unseen_mi": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_ba": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_su": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_ta": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        }
+      }
+    },
+    "B_Osc4_NoDorsal": {
+      "vis_total_cos": 0.8262132227219795,
+      "vis_onset_cos": 0.8770734565011903,
+      "vis_vowel_cos": 0.6829945036615163,
+      "vis_id_acc": 0.5,
+      "onset_id_acc": 0.6666666666666666,
+      "unseen_echo_cos": 0.0,
+      "unseen_onset_cos": 0.0,
+      "ood_max_amp": 0.0,
+      "active_cols": 6,
+      "per_syllable": {
+        "ma": {
+          "total_cos": 0.8830472677750776,
+          "onset_cos": 0.9041053527694424,
+          "vowel_cos": 0.9474022105760155
+        },
+        "pa": {
+          "total_cos": 0.739789065500464,
+          "onset_cos": 0.81591048528102,
+          "vowel_cos": 0.6059495743053361
+        },
+        "sa": {
+          "total_cos": 0.9254335730393877,
+          "onset_cos": 0.9646790077481492,
+          "vowel_cos": 0.7534768913309443
+        },
+        "shi": {
+          "total_cos": 0.9031057966935295,
+          "onset_cos": 0.9421972891492443,
+          "vowel_cos": 0.8154622295747549
+        },
+        "di": {
+          "total_cos": 0.7514651970755307,
+          "onset_cos": 0.8459335225905609,
+          "vowel_cos": 0.4225810693239113
+        },
+        "gu": {
+          "total_cos": 0.7544384362478871,
+          "onset_cos": 0.7896150814687242,
+          "vowel_cos": 0.553095046858135
+        },
+        "unseen_mi": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_ba": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_su": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        },
+        "unseen_ta": {
+          "total_cos": 0.0,
+          "onset_cos": 0.0
+        }
+      }
+    },
+    "C_Static_Dorsal": {
+      "vis_total_cos": 0.7056233569855169,
+      "vis_onset_cos": 0.7644662087968563,
+      "vis_vowel_cos": 0.7456640968088505,
+      "vis_id_acc": 0.5,
+      "onset_id_acc": 0.3333333333333333,
+      "unseen_echo_cos": 0.9249293623623648,
+      "unseen_onset_cos": 0.9657161241573269,
+      "ood_max_amp": 0.0,
+      "active_cols": 6,
+      "per_syllable": {
+        "ma": {
+          "total_cos": 0.6793201894824832,
+          "onset_cos": 0.6751704439997104,
+          "vowel_cos": 0.6841651872060691
+        },
+        "pa": {
+          "total_cos": 0.6331026725292331,
+          "onset_cos": 0.6026774040678693,
+          "vowel_cos": 0.6793105600288907
+        },
+        "sa": {
+          "total_cos": 0.7908792134677511,
+          "onset_cos": 0.9478876103298521,
+          "vowel_cos": 0.7067372290708793
+        },
+        "shi": {
+          "total_cos": 0.7315036767734062,
+          "onset_cos": 0.9598939382197282,
+          "vowel_cos": 0.7512579578610122
+        },
+        "di": {
+          "total_cos": 0.756555501435009,
+          "onset_cos": 0.7561240133550658,
+          "vowel_cos": 0.8694424233159292
+        },
+        "gu": {
+          "total_cos": 0.6423788882252189,
+          "onset_cos": 0.6450438428089122,
+          "vowel_cos": 0.783071223370322
+        },
+        "unseen_mi": {
+          "total_cos": 0.9174211370641118,
+          "onset_cos": 0.9370586673170233
+        },
+        "unseen_ba": {
+          "total_cos": 0.9054041453513665,
+          "onset_cos": 0.9515564030185116
+        },
+        "unseen_su": {
+          "total_cos": 0.9535603107796081,
+          "onset_cos": 0.9871337567208772
+        },
+        "unseen_ta": {
+          "total_cos": 0.9233318562543729,
+          "onset_cos": 0.9871156695728954
+        }
+      }
+    },
+    "D_Full_AV8_HumanSyllable": {
+      "vis_total_cos": 0.9309447100029474,
+      "vis_onset_cos": 0.9590619441064225,
+      "vis_vowel_cos": 0.8226128419260422,
+      "vis_id_acc": 1.0,
+      "onset_id_acc": 1.0,
+      "unseen_echo_cos": 0.9421266324938873,
+      "unseen_onset_cos": 0.971971353162071,
+      "ood_max_amp": 0.0,
+      "active_cols": 6,
+      "per_syllable": {
+        "ma": {
+          "total_cos": 0.9044030257873309,
+          "onset_cos": 0.9427163366635123,
+          "vowel_cos": 0.862462960060942
+        },
+        "pa": {
+          "total_cos": 0.929996373623502,
+          "onset_cos": 0.9622961792384508,
+          "vowel_cos": 0.8525224190157272
+        },
+        "sa": {
+          "total_cos": 0.9370597379077736,
+          "onset_cos": 0.9904014726803679,
+          "vowel_cos": 0.7046466142493413
+        },
+        "shi": {
+          "total_cos": 0.9544789471636568,
+          "onset_cos": 0.9592822264931271,
+          "vowel_cos": 0.8295663499673648
+        },
+        "di": {
+          "total_cos": 0.9327228129103341,
+          "onset_cos": 0.9556635924689176,
+          "vowel_cos": 0.8435022396074824
+        },
+        "gu": {
+          "total_cos": 0.927007362625088,
+          "onset_cos": 0.9440118570941591,
+          "vowel_cos": 0.8429764686553954
+        },
+        "unseen_mi": {
+          "total_cos": 0.9439177896099803,
+          "onset_cos": 0.9530138148120263
+        },
+        "unseen_ba": {
+          "total_cos": 0.9236876646828655,
+          "onset_cos": 0.9656320553318704
+        },
+        "unseen_su": {
+          "total_cos": 0.9703936548361208,
+          "onset_cos": 0.987918596768151
+        },
+        "unseen_ta": {
+          "total_cos": 0.9305074208465823,
+          "onset_cos": 0.9813209457362362
+        }
+      }
+    }
+  }
+}

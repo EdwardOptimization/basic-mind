@@ -1,0 +1,103 @@
+{
+  "evo_lives": 1105920,
+  "evo_seconds": 313.5232056200002,
+  "total_seconds": 328.281371426001,
+  "champions": {
+    "A_Static_NoDorsal": {
+      "arm_id": 0,
+      "label": "mean_g120_r1",
+      "rep": 1,
+      "val_fit": 4.91016149520874,
+      "net_bytes": 268
+    },
+    "B_Osc4_NoDorsal": {
+      "arm_id": 1,
+      "label": "mean_g120_r0",
+      "rep": 0,
+      "val_fit": 8.781770706176758,
+      "net_bytes": 376
+    },
+    "C_Static_Dorsal": {
+      "arm_id": 2,
+      "label": "mean_g100_r0",
+      "rep": 0,
+      "val_fit": 11.057417869567871,
+      "net_bytes": 292
+    },
+    "D_Full_AV8_HumanSyllable": {
+      "arm_id": 3,
+      "label": "mean_g120_r0",
+      "rep": 0,
+      "val_fit": 18.506702423095703,
+      "net_bytes": 400
+    }
+  },
+  "blind_summary": {
+    "A_Static_NoDorsal": {
+      "fitness": 4.820478149333891,
+      "skill_raw": 8.497786710909434,
+      "vis_total_cos": 0.6206156216035625,
+      "vis_onset_cos": 0.6245755515176273,
+      "vis_vowel_cos": 0.6749192234187064,
+      "vis_id_acc": 0.36979166666666663,
+      "onset_id_acc": 0.21875,
+      "word2_cos": 0.5917515714935236,
+      "unseen_echo_cos": 0.0,
+      "unseen_onset_cos": 0.0,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "mean_atp": 0.0021213294507503927,
+      "active_cols": 6.0
+    },
+    "B_Osc4_NoDorsal": {
+      "fitness": 8.84887908659042,
+      "skill_raw": 12.70113208226049,
+      "vis_total_cos": 0.8072607445017667,
+      "vis_onset_cos": 0.8527774514013629,
+      "vis_vowel_cos": 0.6934939185386855,
+      "vis_id_acc": 0.7135416666666666,
+      "onset_id_acc": 0.640625,
+      "word2_cos": 0.7853876483358039,
+      "unseen_echo_cos": 0.0,
+      "unseen_onset_cos": 0.0,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "mean_atp": 0.005143929436777085,
+      "active_cols": 6.0
+    },
+    "C_Static_Dorsal": {
+      "fitness": 11.079962475365221,
+      "skill_raw": 16.270262067770954,
+      "vis_total_cos": 0.7289198543979823,
+      "vis_onset_cos": 0.6815286411101623,
+      "vis_vowel_cos": 0.843539067039198,
+      "vis_id_acc": 0.8177083333333334,
+      "onset_id_acc": 0.49479166666666663,
+      "word2_cos": 0.7405142668834243,
+      "unseen_echo_cos": 0.9500179269337272,
+      "unseen_onset_cos": 0.9592962710503283,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "mean_atp": 0.004725761199451936,
+      "active_cols": 6.0
+    },
+    "D_Full_AV8_HumanSyllable": {
+      "fitness": 18.717068672295778,
+      "skill_raw": 20.67051490845848,
+      "vis_total_cos": 0.940774663413988,
+      "vis_onset_cos": 0.9470534513314642,
+      "vis_vowel_cos": 0.9226133074379615,
+      "vis_id_acc": 1.0,
+      "onset_id_acc": 1.0,
+      "word2_cos": 0.9385340362911294,
+      "unseen_echo_cos": 0.9548963727312152,
+      "unseen_onset_cos": 0.9659642918483782,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "mean_atp": 0.0053178412670442845,
+      "active_cols": 6.0
+    }
+  },
+  "holm_total": 16,
+  "holm_significant": 16
+}
