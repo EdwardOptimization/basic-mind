@@ -1,0 +1,58 @@
+{
+  "pre_growth_cols": 23,
+  "post_growth_cols": 27,
+  "cols_grown": 4,
+  "step_ms": 0.00916,
+  "ring_35s_thoughts": [
+    {
+      "hop": 0,
+      "syl": 1,
+      "cos": 0.81,
+      "eval": -0.7077,
+      "p_loop": 1.0,
+      "accepted": 0,
+      "max_u": 0.0
+    },
+    {
+      "hop": 1,
+      "syl": 3,
+      "cos": 0.932,
+      "eval": -0.6885,
+      "p_loop": 1.0,
+      "accepted": 0,
+      "max_u": 0.0
+    },
+    {
+      "hop": 2,
+      "syl": 4,
+      "cos": 0.616,
+      "eval": 0.4839,
+      "p_loop": 0.0001,
+      "accepted": 1,
+      "max_u": 0.0
+    }
+  ],
+  "obj6_zeroshot_35s_thoughts": [
+    {
+      "hop": 0,
+      "syl": 6,
+      "cos": 0.747,
+      "eval": -0.9217,
+      "p_loop": 1.0,
+      "accepted": 0,
+      "max_u": 0.0
+    },
+    {
+      "hop": 1,
+      "syl": 1,
+      "cos": 0.812,
+      "eval": 0.99,
+      "p_loop": 0.0,
+      "accepted": 1,
+      "max_u": 0.0
+    }
+  ],
+  "obj6_direct_spoken": "mi",
+  "obj6_zeroshot_spoken": "pa",
+  "obj7_ood_amp": 0.0314
+}

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omni-Live · 536 B 活体皮层生长 & 无声闭环思考显微镜</title>
+<style>
+  :root{--bg:#0b1020;--card:#131b31;--bd:#243252;--txt:#e6edf8;--mut:#8fa3c7;--acc:#38bdf8;--ok:#34d399;--gold:#fbbf24;--bad:#f87171;--purp:#a78bfa;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.45}
+  header{padding:14px 22px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#0e1529}
+  header h1{margin:0;font-size:18px;letter-spacing:.2px}
+  .pills{display:flex;gap:8px;flex-wrap:wrap;font-size:12px}
+  .pill{padding:4px 10px;border-radius:999px;background:#1a2542;border:1px solid var(--bd);color:var(--mut)}
+  .pill b{color:var(--txt)}
+  .pill.ok b{color:var(--ok)}
+  .pill.gold b{color:var(--gold)}
+  main{display:grid;grid-template-columns:430px 1fr;gap:16px;padding:16px;max-width:1520px;margin:0 auto}
+  @media(max-width:1050px){main{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+  .card h2{margin:0 0 10px 0;font-size:14px;color:var(--acc);text-transform:uppercase;letter-spacing:.6px;display:flex;justify-content:space-between;align-items:center}
+  .btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+  button{cursor:pointer;border:1px solid var(--bd);background:#1b2847;color:var(--txt);padding:7px 11px;border-radius:8px;font-size:12.5px;font-weight:600;transition:.15s}
+  button:hover{background:#253761;border-color:var(--acc)}
+  button.primary{background:#0284c7;border-color:#38bdf8;color:#fff}
+  button.primary:hover{background:#0369a1}
+  button.good{background:#065f46;border-color:var(--ok);color:#ecfdf5}
+  button.good:hover{background:#047857}
+  button.warn{background:#78350f;border-color:var(--gold);color:#fef3c7}
+  button.bad{background:#7f1d1d;border-color:var(--bad);color:#fee2e2}
+  button.active{outline:2px solid var(--gold);background:#263b69}
+  .retina-wrap{display:flex;gap:14px;align-items:flex-start}
+  #retinaCanvas{width:216px;height:216px;image-rendering:pixelated;border:2px solid var(--bd);border-radius:8px;cursor:crosshair;background:#000}
+  .obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1}
+  .obj-btn{font-size:11.5px;padding:6px 7px;text-align:left}
+  .sub{font-size:12px;color:var(--mut);margin:4px 0 8px}
+  select,input[type=number]{background:#0d1426;color:var(--txt);border:1px solid var(--bd);border-radius:6px;padding:5px 8px;font-size:12.5px}
+  .thought-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+  .thought{border-radius:10px;padding:9px 12px;border:1px solid var(--bd);background:#0f172b;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
+  .thought.rej{border-left:4px solid var(--bad)}
+  .thought.acc{border-left:4px solid var(--ok);background:#0d2224}
+  .badge{font-size:11px;padding:2px 8px;border-radius:999px;font-weight:700}
+  .badge.rej{background:#451a1a;color:var(--bad)}
+  .badge.acc{background:#064e3b;color:var(--ok)}
+  .badge.new{background:#14532d;color:#86efac}
+  .badge.sil{background:#1e293b;color:#94a3b8}
+  .col-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;margin-top:8px}
+  .col-node{background:#0e1629;border:1px solid var(--bd);border-radius:9px;padding:7px;font-size:11px;position:relative;transition:.2s}
+  .col-node.midlife{border-color:var(--ok);box-shadow:0 0 10px rgba(52,211,153,.22)}
+  .col-node.hot{border-color:var(--gold);box-shadow:0 0 12px rgba(251,191,36,.4)}
+  .bar-bg{height:6px;background:#1e293b;border-radius:4px;overflow:hidden;margin-top:3px}
+  .bar-fill{height:100%;border-radius:4px}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:750px){.two-col{grid-template-columns:1fr}}
+  #specCanvas{width:100%;height:140px;image-rendering:pixelated;border:1px solid var(--bd);border-radius:8px;background:#050814}
+  .muscle-row{display:grid;grid-template-columns:55px 1fr 42px;gap:6px;align-items:center;font-size:11px;margin:3px 0}
+  .slow-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+  .speak-banner{padding:11px 14px;border-radius:10px;background:#0e1b33;border:1px solid #2b4573;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .big-syl{font-size:22px;font-weight:800;color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Omni-Live · 536 B 活体皮层生长 & 无声闭环思考显微镜</h1>
+    <div class="sub" style="margin:2px 0 0">真 C++17 FP64 <code>OmniField9</code> 冠军脑（零状态机 0/13、纯模拟视听输入、无摄像头/麦克风/音响也可全交互）</div>
+  </div>
+  <div class="pills">
+    <div class="pill">基因组 <b>536 B</b></div>
+    <div class="pill ok">单步延迟 <b id="hudMs">0.000 ms</b></div>
+    <div class="pill ok">静默思考喉部 <b id="hudU">0.000000</b></div>
+    <div class="pill gold">L3 活跃柱 <b id="hudCols">0</b></div>
+    <div class="pill">秘密规则 <b id="hudRule">?</b></div>
+  </div>
+</header>
+
+<main>
+  <!-- LEFT PANEL: SIMULATED WORLD & STORYBOARD -->
+  <div>
+    <div class="card">
+      <h2>1. 生命发育流程（一键或分步推进）</h2>
+      <div class="btn-row">
+        <label style="font-size:12px;color:var(--mut)">种子 <input id="seedIn" type="number" value="14904" style="width:78px"></label>
+        <button onclick="api('/api/birth',{seed:+el('seedIn').value})">① 出生 (0柱)</button>
+        <button onclick="api('/api/babble',{})">② 呀呀学语</button>
+        <button class="primary" onclick="api('/api/childhood',{epochs:10})">③ 童年学校</button>
+      </div>
+      <div class="btn-row">
+        <button class="primary" onclick="api('/api/social',{trials:30,t0:1,t1:4})">④ 稀疏微笑推理课 (2.0s)</button>
+        <button class="good" onclick="api('/api/midlife',{epochs:8})">⑤ 成年中途教新物体 Obj 6 ("mi"→"pa")</button>
+      </div>
+      <div class="btn-row">
+        <button class="warn" onclick="runFullStory()">⚡ 一键跑完 ①→④（保留 Obj 6 未学，准备现场生长！）</button>
+      </div>
+      <div class="sub" id="stageHint">提示：先点「一键跑完 ①→④」，此时 Obj 6 白环从未学过 → 点测试看它 100% OOD 沉默 → 再点「⑤ 成年中途教 Obj 6」看右侧皮层实时长出绿色新柱 → 直接做零样本思考！</div>
+    </div>
+
+    <div class="card">
+      <h2>2. 模拟 24×24 视网膜（点击画布任意移动位置测 2D 平移）</h2>
+      <div class="retina-wrap">
+        <canvas id="retinaCanvas" width="24" height="24"></canvas>
+        <div class="obj-grid" id="objGrid"></div>
+      </div>
+      <div class="sub">当前物体坐标：<b id="posTxt">(15.0, 15.0)</b>（训练仅在左上角 [6..11]，右下角 [13..18] 为未见 2D 平移盲区！）</div>
+    </div>
+
+    <div class="card">
+      <h2>3. 模拟照顾者口令、沉默延迟 & 稀疏社交反馈</h2>
+      <div class="btn-row">
+        <span style="font-size:12px;color:var(--mut)">口令：</span>
+        <button id="cueNone" class="active" onclick="setCue(-1)">无口令（直呼）</button>
+        <button id="cueMa" onclick="setCue(0)">听 "/ma/"</button>
+        <button id="cueSu" onclick="setCue(8)">听 "/su/"</button>
+      </div>
+      <div class="btn-row">
+        <span style="font-size:12px;color:var(--mut)">沉默延迟：</span>
+        <select id="silSel">
+          <option value="0">0.0 s</option>
+          <option value="62" selected>2.0 s 沉默 (~3.5 s 总跨度)</option>
+          <option value="137">3.5 s 未见长沉默 (~5.0 s 总跨度!)</option>
+        </select>
+        <label style="font-size:12px;color:var(--mut)"><input id="plasticChk" type="checkbox"> 在线学习模式</label>
+      </div>
+      <div class="btn-row">
+        <button class="primary" style="flex:1;padding:10px" onclick="runInteract()">▶ 给大脑看图并观察无声思考 & 说话</button>
+      </div>
+      <div class="btn-row">
+        <button class="good" style="flex:1" onclick="api('/api/feedback',{r:1.0})">😊 给微笑 (+1.0 稀疏反馈)</button>
+        <button class="bad" style="flex:1" onclick="api('/api/feedback',{r:-1.0})">😕 给摇头 (-1.0 稀疏反馈)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL: LIVE CORTEX MICROSCOPE -->
+  <div>
+    <div class="card">
+      <h2>实时输出 & 闭环内语思考轨迹（<code>u_throat ≡ 0.0</code> 全静音推演）</h2>
+      <div class="speak-banner">
+        <div>
+          <div style="font-size:11.5px;color:var(--mut)">大脑最终发声（10 肌肉 Klatt 声道）</div>
+          <div class="big-syl" id="spokenTxt">待命（等待刺激）</div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <audio id="wavPlayer" controls style="height:32px"></audio>
+          <a id="wavDl" download="omni_live_utterance.wav" style="color:var(--acc);font-size:12px">下载 16kHz WAV</a>
+        </div>
+      </div>
+      <div style="font-size:12px;color:var(--mut)">慢工作记忆（<code>SlowIsoSheet</code>，持留口令跨越 2.0–3.5s 沉默）：</div>
+      <div class="slow-grid" id="slowGrid" style="margin:6px 0 10px"></div>
+      <div style="font-size:12px;color:var(--mut)">脑内无声自评时间线（先在脑中模拟发声 → 内耳听自己 → SlowCritic 评审 → 否决继续跳 / 通过才张口）：</div>
+      <div class="thought-list" id="thoughtList"></div>
+    </div>
+
+    <div class="card">
+      <h2>活体皮层生长显微镜 · <code>L3 SparseCortex</code>（蓝色=童年柱 · 绿色发光=成年新长出 · 金条=髓鞘固化）<span id="l1Summary" style="font-size:11.5px;color:var(--mut)"></span></h2>
+      <div class="col-grid" id="colGrid"></div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h2>24 频带耳蜗声谱图（无音响也能直接看清音节！）</h2>
+        <canvas id="specCanvas" width="24" height="24"></canvas>
+      </div>
+      <div class="card">
+        <h2>10 通道 Klatt 声道肌肉状态</h2>
+        <div id="muscleBars"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+const SYLS = ["ma","pa","sa","shi","di","gu","mi","ba","su","ta"];
+const OBJS = [
+  {id:0, name:"Obj 0 红圆 (ma)", col:"#ef4444"},
+  {id:1, name:"Obj 1 蓝方 (pa·环)", col:"#3b82f6"},
+  {id:2, name:"Obj 2 绿三角 (sa)", col:"#22c55e"},
+  {id:3, name:"Obj 3 黄横条 (shi·环)", col:"#eab308"},
+  {id:4, name:"Obj 4 青竖条 (di·环)", col:"#06b6d4"},
+  {id:5, name:"Obj 5 紫叉 (gu)", col:"#d946ef"},
+  {id:6, name:"Obj 6 白环 (mi·成年新!)", col:"#f8fafc"},
+  {id:7, name:"Obj 7 紫十字 (未教OOD)", col:"#8b5cf6"},
+];
+const MUSCLES = ["Voicing","F0 Pitch","F1 Jaw","F2 Tong","F3 Lip","Closure","Nasal","Aspir","Fric","FricHz"];
+
+let selObj = 1, selCue = -1, posX = 15.0, posY = 15.0;
+const el = id => document.getElementById(id);
+
+function initUI() {
+  const g = el("objGrid");
+  OBJS.forEach(o => {
+    const b = document.createElement("button");
+    b.className = "obj-btn" + (o.id === selObj ? " active" : "");
+    b.id = "obj_" + o.id;
+    b.innerHTML = `<span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${o.col};margin-right:5px"></span>${o.name}`;
+    b.onclick = () => {
+      selObj = o.id;
+      OBJS.forEach(x => el("obj_" + x.id).classList.toggle("active", x.id === selObj));
+      runInteract();
+    };
+    g.appendChild(b);
+  });
+  const rc = el("retinaCanvas");
+  rc.addEventListener("click", ev => {
+    const r = rc.getBoundingClientRect();
+    posX = Math.max(4, Math.min(20, (ev.clientX - r.left) / r.width * 24));
+    posY = Math.max(4, Math.min(20, (ev.clientY - r.top) / r.height * 24));
+    el("posTxt").textContent = `(${posX.toFixed(1)}, ${posY.toFixed(1)})`;
+    runInteract();
+  });
+}
+
+function setCue(c) {
+  selCue = c;
+  el("cueNone").classList.toggle("active", c === -1);
+  el("cueMa").classList.toggle("active", c === 0);
+  el("cueSu").classList.toggle("active", c === 8);
+}
+
+async function api(url, body) {
+  const res = await fetch(url, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)});
+  const st = await res.json();
+  renderState(st, url === "/api/interact");
+  return st;
+}
+
+async function runInteract() {
+  await api("/api/interact", {
+    ctx_syl: selCue,
+    sil_ticks: +el("silSel").value,
+    obj_id: selObj,
+    cx: posX, cy: posY,
+    plastic_slow: el("plasticChk").checked ? 1 : 0,
+  });
+}
+
+async function runFullStory() {
+  await api("/api/birth", {seed: +el("seedIn").value});
+  await api("/api/babble", {});
+  await api("/api/childhood", {epochs: 10});
+  await api("/api/social", {trials: 30, t0: 1, t1: 4});
+}
+
+function renderState(st, refreshWav) {
+  el("hudMs").textContent = st.last.step_ms.toFixed(4) + " ms";
+  el("hudU").textContent = st.last.think_max_u.toFixed(6);
+  const grown = st.stages.midlife ? (st.counts.l3 - st.counts.l3_pre_midlife) : 0;
+  el("hudCols").textContent = st.counts.l3 + (grown > 0 ? ` (+${grown}新!)` : "");
+  el("hudRule").textContent = `/ma/→"${SYLS[st.secret_t[0]]}" , /su/→"${SYLS[st.secret_t[1]]}"`;
+  el("l1Summary").textContent = `V1=${st.counts.v1} · A1=${st.counts.a1} · Slow=${st.counts.slow}`;
+
+  // Spoken banner
+  if (st.last.obj < 0) el("spokenTxt").textContent = "待命（点击物体或 ▶ 开始）";
+  else if (st.last.spoken < 0) el("spokenTxt").innerHTML = `<span style="color:#94a3b8">🤫 诚实沉默 (OOD Silence, amp=${st.last.max_amp.toFixed(3)}, L3=${st.last.max_l3_act.toFixed(2)})</span>`;
+  else el("spokenTxt").textContent = `🗣️ "/${SYLS[st.last.spoken]}/"  (Mel cos = ${st.last.cos.toFixed(3)}, amp = ${st.last.max_amp.toFixed(2)})`;
+
+  if (refreshWav) {
+    const u = "/api/wav?t=" + Date.now();
+    el("wavPlayer").src = u;
+    el("wavDl").href = u;
+  }
+
+  // Retina 24x24 RGB
+  const ctx = el("retinaCanvas").getContext("2d");
+  const img = ctx.createImageData(24, 24);
+  for (let i = 0; i < 24 * 24; i++) {
+    img.data[i*4] = st.retina_rgb[i*3];
+    img.data[i*4+1] = st.retina_rgb[i*3+1];
+    img.data[i*4+2] = st.retina_rgb[i*3+2];
+    img.data[i*4+3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+
+  // Slow WM cols
+  const sg = el("slowGrid");
+  sg.innerHTML = st.slow_cols.length ? st.slow_cols.map(c => `
+    <div class="col-node">
+      <div style="display:flex;justify-content:space-between"><b>Slow #${c.id}</b><span>z=${c.z.toFixed(2)}</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100,c.z*100)}%;background:#a78bfa"></div></div>
+      <div style="color:var(--mut);margin-top:4px">myelin ${(c.myelin*100).toFixed(0)}% · V=${c.val.toFixed(2)}</div>
+    </div>`).join("") : `<div class="sub">尚未长出慢皮层柱（完成 ④ 推理课后自动长出 2 根）</div>`;
+
+  // Thought timeline
+  const tl = el("thoughtList");
+  if (!st.thoughts.length) {
+    tl.innerHTML = `<div class="sub">本次无内语跳步（未激活或 OOD 沉默）。选中物体并点 ▶ 即可看到每一步静默思考与 Critic 自评！</div>`;
+  } else {
+    tl.innerHTML = st.thoughts.map(t => `
+      <div class="thought ${t.accepted ? 'acc' : 'rej'}">
+        <div>
+          <b>Hop ${t.hop}</b> · 脑内默想 <b>"/${t.syl >= 0 ? SYLS[t.syl] : '?'}/"</b>
+          <span style="color:var(--mut);font-size:12px"> (内耳cos=${t.cos.toFixed(2)}, SlowCritic=${t.eval >= 0 ? '+' : ''}${t.eval.toFixed(3)}, p_loop=${t.p_loop.toFixed(2)}, 喉部|u|=${t.max_u.toFixed(6)})</span>
+        </div>
+        <span class="badge ${t.accepted ? 'acc' : 'rej'}">${t.accepted ? '✓ 通过 → 开口发声' : '✗ 否决 → 静音继续想'}</span>
+      </div>`).join("");
+  }
+
+  // L3 Cortex Grid
+  const cg = el("colGrid");
+  cg.innerHTML = st.l3_cols.length ? st.l3_cols.map(c => `
+    <div class="col-node ${c.stage===2?'midlife':''} ${c.act>0.4?'hot':''}">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b>Col #${c.id}</b>
+        ${c.stage===2 ? '<span class="badge new">NEW</span>' : ''}
+      </div>
+      <div style="color:var(--mut)">act ${(c.act*100).toFixed(0)}%</div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100,c.act*100)}%;background:#38bdf8"></div></div>
+      <div style="color:var(--gold);margin-top:3px">髓鞘 ${(c.myelin*100).toFixed(0)}%</div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100,c.myelin*100)}%;background:#fbbf24"></div></div>
+    </div>`).join("") : `<div class="sub">出生状态：0 根皮层柱！点 ②③ 看皮层柱从零动态生长。</div>`;
+
+  // 24-band Mel Spectrogram (24 time x 24 freq)
+  const sc = el("specCanvas").getContext("2d");
+  const simg = sc.createImageData(24, 24);
+  for (let t = 0; t < 24; t++) {
+    for (let b = 0; b < 24; b++) {
+      const v = Math.max(0, Math.min(1, st.spec24[t][23 - b] * 1.4));
+      const idx = (b * 24 + t) * 4;
+      simg.data[idx]   = Math.floor(v * 255);
+      simg.data[idx+1] = Math.floor(Math.pow(v, 1.5) * 200);
+      simg.data[idx+2] = Math.floor((1 - v) * 40 + v * 120);
+      simg.data[idx+3] = 255;
+    }
+  }
+  sc.putImageData(simg, 0, 0);
+
+  // 10-muscle bars
+  el("muscleBars").innerHTML = st.m_pos.map((m, i) => `
+    <div class="muscle-row">
+      <span style="color:var(--mut)">${MUSCLES[i]}</span>
+      <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100,Math.abs(m)*100)}%;background:${m>=0?'#38bdf8':'#f472b6'}"></div></div>
+      <span style="text-align:right">${m.toFixed(2)}</span>
+    </div>`).join("");
+}
+
+initUI();
+fetch("/api/state").then(r => r.json()).then(st => renderState(st, false));
+</script>
+</body>
+</html>
