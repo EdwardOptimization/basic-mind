@@ -1,0 +1,30 @@
+{
+  "engineering": "PASS",
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_Flat_NoEmergent": {
+      "net_bytes": 400,
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.006544,
+      "p99_cap4096_ms": 0.005666
+    },
+    "B_ContinuousGo_NoLoop": {
+      "net_bytes": 432,
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.005655,
+      "p99_cap4096_ms": 0.005591
+    },
+    "C_Omni3_SelfVoice_Emergent": {
+      "net_bytes": 456,
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.005763,
+      "p99_cap4096_ms": 0.00597
+    }
+  }
+}
