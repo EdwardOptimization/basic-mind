@@ -1,0 +1,16 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2s1_trunk_residual_scaling/cache/warp/1.20.1
+Module warp_brain 0eae115 load on device 'cuda:0' took 8.17 ms  (cached)
+tested width 6
+tested width 8
+[['A', 'imu_error', np.float64(9.63812363252714e-15)], ['C', 'imu_error', np.float64(1.0019979637676535e-14)]]
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2s1_trunk_residual_scaling/gates.py", line 155, in <module>
+    assert g["passed"]
+           ~^^^^^^^^^^
+AssertionError

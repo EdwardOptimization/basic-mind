@@ -1,0 +1,13 @@
+{
+  "pgpe": 75,
+  "training_lives": 1228800,
+  "selection": 1024,
+  "ordered_validation": 1024,
+  "blind": 2112,
+  "phase_hashes": 10432,
+  "torque_checks": 27648000,
+  "max_torque": 0.0,
+  "slowest_batch_p99_us": 62.48019027709961,
+  "holm": 1784,
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "S2-H0-Pre",
+  "verify_exit": 0,
+  "output": [
+    "CPU 16",
+    "CPU 20",
+    "CPU 24",
+    "Native traces, CPU symmetry, stored Warp actions and raw physical covariances verified.",
+    "Gate 0 evidence verified. Scientific decision remains STOP_BUDGET_GAP."
+  ],
+  "formal_training": false,
+  "blind_evaluation": false,
+  "static_seal_only": true
+}

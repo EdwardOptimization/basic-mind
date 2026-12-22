@@ -1,0 +1,7 @@
+{
+  "tests": 1184,
+  "worst_p99_us": 316.862016916275,
+  "cut_checks": 27648000,
+  "max_torque": 0.0,
+  "substeps": 373248000
+}

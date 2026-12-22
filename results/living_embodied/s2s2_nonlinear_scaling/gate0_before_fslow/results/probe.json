@@ -1,0 +1,64 @@
+{
+  "quad": {
+    "slope": 2.5,
+    "active_min": 64.0,
+    "active_max": 64.0,
+    "steady30": 15.0,
+    "steady_x": -6.305199550906321,
+    "steady_falls": 0.0,
+    "checks": 89600.0,
+    "torque": 0.0,
+    "stone_K": [
+      -8.972632987615133e-06,
+      0.00042800736571706703
+    ],
+    "stone_U": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "jitter_K": [
+      0.0002778497109150991,
+      0.008293251329523106
+    ],
+    "jitter_U": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "budget_remaining": 9.0,
+    "cooldown_saturated": true,
+    "passed": false
+  },
+  "crawler": {
+    "slope": 2.5,
+    "active_min": 64.0,
+    "active_max": 64.0,
+    "steady30": 15.0,
+    "steady_x": 0.70756095503287,
+    "steady_falls": 0.0,
+    "checks": 89600.0,
+    "torque": 0.0,
+    "stone_K": [
+      8.361265683129299e-06,
+      0.00025898485440448615
+    ],
+    "stone_U": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "jitter_K": [
+      0.001739230467901512,
+      0.002848075393511016
+    ],
+    "jitter_U": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "budget_remaining": 9.0,
+    "cooldown_saturated": true,
+    "passed": false
+  }
+}

@@ -1,0 +1,71 @@
+import runtime
+import numpy as np, json, time, csv, subprocess
+from pathlib import Path
+from datetime import datetime, timezone
+
+
+def utc():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def ranks(y):
+    _, j, n = np.unique(y, return_inverse=True, return_counts=True)
+    return (np.cumsum(n)[j] - (n[j] + 1) / 2) / 1023 - 0.5
+
+
+class PGPE:
+    def __init__(self):
+        self.rng = [np.random.Generator(np.random.PCG64(60000 + r)) for r in range(2)]
+        self.extra = [np.random.default_rng(61000+r) for r in range(2)]
+        self.mean = np.zeros((4, 2, 72))
+        for r, rng in enumerate(self.rng):
+            core = rng.normal(0, .35, 60)
+            self.mean[:,r,:56] = core[np.r_[0:52,56:60]]
+            q, upper = np.linalg.qr(np.eye(2)+rng.normal(0,.6,(2,2)))
+            q *= np.sign(np.diag(upper))
+            if np.linalg.det(q)<0: q[:,1] *= -1
+            win = np.clip(rng.normal(0,.30,(2,3)), -.85, .85)
+            self.mean[:,r,56:60] = 2*np.arctanh(1.25*q.ravel()/2)
+            self.mean[:,r,60:66] = 2*np.arctanh(win.ravel())
+            self.mean[:,r,66:68] = .50
+            rng.normal(0,.35)  # preserve R5b draw order
+            extra=self.extra[r].normal(0,.35,3)
+            self.mean[:,r,68:70]=extra[:2]
+            self.mean[2:,r,70]=extra[2]
+        self.m = self.mean * 0
+        self.v = self.mean * 0
+        self.best = np.full((4, 2), -np.inf)
+        self.origin = np.zeros((4, 2, 2), int)
+        self.panel = np.zeros((4, 2, 4, 72), "f")
+
+    def draw(self, g):
+        z = np.stack([r.normal(size=(512, 73)) for r in self.rng])
+        z = np.concatenate([z, -z], axis=1)
+        self.z = np.zeros((4, 2, 1024, 72))
+        self.z[..., :68] = z[:, :, np.r_[0:52,56:72]]
+        ex = np.stack([r.normal(size=(512,3)) for r in self.extra])
+        self.z[:,:,:,68:70] = np.concatenate([ex,-ex],axis=1)[...,:2]
+        self.z[2:,:,:,70] = np.concatenate([ex,-ex],axis=1)[...,2]
+        self.sigma = 0.35 - 0.25 * (g - 1) / 74
+        self.dna = (self.mean[:, :, None] + self.sigma * self.z).astype("f")
+        return self.dna
+
+    def update(self, g, scores):
+        grad = np.zeros_like(self.mean)
+        for a, r in np.ndindex(4, 2):
+            y = scores[a, r]
+            i = y.argmax()
+            grad[a, r] = ranks(y) @ self.z[a, r] / 1024
+            if g >= 46 and y[i] > self.best[a, r]:
+                self.panel[a, r, 3] = self.dna[a, r, i]
+                self.best[a, r] = y[i]
+                self.origin[a, r] = g, i
+        self.m = 0.9 * self.m + 0.1 * grad
+        self.v = 0.999 * self.v + 0.001 * grad**2
+        self.mean += (
+            0.08 * self.m / (1 - 0.9**g) / (np.sqrt(self.v / (1 - 0.999**g)) + 1e-8)
+        )
+        if g in [55, 65, 75]:
+            self.panel[:, :, g // 10 - 5] = self.mean
+
+

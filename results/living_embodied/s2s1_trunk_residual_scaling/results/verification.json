@@ -1,0 +1,22 @@
+{
+  "PASS": true,
+  "PGPE": 75,
+  "worlds": 1228800,
+  "max_constraints": 48,
+  "overflows": 0,
+  "iteration_limits": 0,
+  "native_lives": 3904,
+  "selection": 1024,
+  "blind": 2880,
+  "clones": 2880,
+  "hashes": 9664,
+  "broken_joint_substeps": 18432000,
+  "torque": 0,
+  "worst_life_p99_us": [
+    116.72917753458023,
+    "blind_hex_B64.npz",
+    8106
+  ],
+  "holm_tests": 888,
+  "rejected": 205
+}

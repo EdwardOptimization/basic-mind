@@ -1,0 +1,19 @@
+2026-12-22T05:25:22.926233+00:00 A quad health
+2026-12-22T05:25:26.080157+00:00 A crawler health
+2026-12-22T05:25:29.662613+00:00 B quad health
+2026-12-22T05:25:32.915074+00:00 B crawler health
+2026-12-22T05:25:36.657256+00:00 C quad health
+2026-12-22T05:25:39.679915+00:00 C crawler health
+2026-12-22T05:25:43.264911+00:00 D quad health
+2026-12-22T05:25:46.161611+00:00 D crawler health
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2s1_trunk_residual_scaling/cache/warp/1.20.1
+Module warp_brain 0eae115 load on device 'cuda:0' took 4.94 ms  (cached)
+tested width 6
+tested width 8
+[]

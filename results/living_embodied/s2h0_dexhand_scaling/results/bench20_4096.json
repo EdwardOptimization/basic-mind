@@ -1,0 +1,23 @@
+{
+  "n": 20,
+  "W": 4096,
+  "peak_global_contacts": 11706,
+  "naconmax": 65536,
+  "peak_constraints": 24,
+  "njmax": 80,
+  "overflow_bits": 0,
+  "nonfinite": 0,
+  "ticks": 455,
+  "memory_MiB": 548,
+  "total_MiB": 16303,
+  "seconds": [
+    0.23221801593899727,
+    0.22868413291871548,
+    0.24359444482252002
+  ],
+  "Msteps_s": 8.721120946666677,
+  "active_max": 8,
+  "U": 1.0,
+  "brain_finite": true,
+  "brain_flags": 0
+}
