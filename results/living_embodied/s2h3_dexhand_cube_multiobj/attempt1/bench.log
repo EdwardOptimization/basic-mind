@@ -1,0 +1,70 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2h3_dexhand_cube_multiobj/cache/warp/1.20.1
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.76 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.53 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 0.52 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.47 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.52 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.50 ms  (cached)
+Module _kinematics_lanes__locals__kernel_d508a7b2 f449b63 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.53 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.54 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.53 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 0.92 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.50 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.48 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d 4433a77 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d fb20b32 load on device 'cuda:0' took 0.61 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 1.54 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.67 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 0.77 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 0.86 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.71 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 0.86 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.77 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.55 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.57 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 7.39 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 0.93 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.63 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 0.77 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.55 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.55 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.56 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.63 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.51 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 0.52 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 1.27 ms  (cached)
+Module warp_brain ba70749 load on device 'cuda:0' took 0.81 ms  (cached)
+Module gpu_engine 1ef9a27 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 0.58 ms  (cached)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 0.55 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.69 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _kinematics_lanes__locals__kernel_ede801b0 14e3320 load on device 'cuda:0' took 0.89 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 1.07 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1.17 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_550fc792 550fc79 load on device 'cuda:0' took 1.01 ms  (cached)
+[1572, 16303]
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14390, 32, 0, 0, 9], 'ticks': 500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16440, 36, 0, 0, 10], 'ticks': 500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18197, 49, 0, 0, 13], 'ticks': 500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19753, 56, 0, 0, 12], 'ticks': 500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13487, 40, 0, 0, 11], 'ticks': 500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14770, 44, 0, 0, 11], 'ticks': 500, 'flags': 0}
+500ticks 3.493464909028262

@@ -1,0 +1,26 @@
+{
+  "generations": 120,
+  "formal_lives": 1966080,
+  "attempt1_lives": 114688,
+  "training_seconds": 6005.622789470013,
+  "max_constraints": 120,
+  "peak_contact_ratio": 0.4059244791666667,
+  "peak_newton": 20,
+  "overflows": 0,
+  "iteration_limit_hits": 0,
+  "gate0": "PASS",
+  "original_live_champion_test": "FAIL D20",
+  "fixed_champion_test": "PASS",
+  "fp64_references": "PASS",
+  "replay_interrupted": [
+    143,
+    143
+  ],
+  "verify_exit": 0,
+  "hashes": 219648,
+  "checks": 16896000,
+  "files": 234,
+  "tests": 1004,
+  "significant": 191,
+  "worst_p99_ms": 0.07182489000000004
+}

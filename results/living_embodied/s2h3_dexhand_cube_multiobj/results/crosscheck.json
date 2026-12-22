@@ -1,0 +1,131 @@
+{
+  "face_counts_strict_change_both": {
+    "A": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      50,
+      0,
+      0
+    ],
+    "C": [
+      0,
+      0,
+      0
+    ],
+    "D": [
+      0,
+      25,
+      0
+    ]
+  },
+  "recovery_did": "recalculated",
+  "axis_counts": [
+    6,
+    6,
+    5,
+    5,
+    5,
+    5
+  ],
+  "selected": {
+    "A16RoundedCube": {
+      "K": 0.02089884670864109,
+      "strict": 0.0
+    },
+    "A20RoundedCube": {
+      "K": 0.018506815777391078,
+      "strict": 0.0
+    },
+    "A24RoundedCube": {
+      "K": 0.018586792285689772,
+      "strict": 0.0
+    },
+    "A16UnseenBlock": {
+      "K": 0.012967160841161895,
+      "strict": 0.0
+    },
+    "A20UnseenBlock": {
+      "K": 0.009536368207740089,
+      "strict": 0.0
+    },
+    "A24UnseenBlock": {
+      "K": 0.007930582284738256,
+      "strict": 0.0
+    },
+    "B16RoundedCube": {
+      "K": 0.06558175254396062,
+      "strict": 0.040178571428571425
+    },
+    "B20RoundedCube": {
+      "K": 0.07106543018575798,
+      "strict": 0.04687499999999999
+    },
+    "B24RoundedCube": {
+      "K": 0.06769220193567882,
+      "strict": 0.024553571428571425
+    },
+    "B16UnseenBlock": {
+      "K": 0.00922795256888367,
+      "strict": 0.0
+    },
+    "B20UnseenBlock": {
+      "K": 0.010454297307767393,
+      "strict": 0.002232142857142857
+    },
+    "B24UnseenBlock": {
+      "K": 0.009613294814009654,
+      "strict": 0.0
+    },
+    "C16RoundedCube": {
+      "K": 0.027580065387631112,
+      "strict": 0.0
+    },
+    "C20RoundedCube": {
+      "K": 0.02729169208506581,
+      "strict": 0.0
+    },
+    "C24RoundedCube": {
+      "K": 0.02609017262214676,
+      "strict": 0.0
+    },
+    "C16UnseenBlock": {
+      "K": 0.010572595295012852,
+      "strict": 0.0
+    },
+    "C20UnseenBlock": {
+      "K": 0.007860005306942332,
+      "strict": 0.0
+    },
+    "C24UnseenBlock": {
+      "K": 0.007722001487573635,
+      "strict": 0.0
+    },
+    "D16RoundedCube": {
+      "K": -0.0069171526316583395,
+      "strict": 0.0
+    },
+    "D20RoundedCube": {
+      "K": 0.006697793573900698,
+      "strict": 0.0
+    },
+    "D24RoundedCube": {
+      "K": 0.00845118969242761,
+      "strict": 0.0
+    },
+    "D16UnseenBlock": {
+      "K": -0.003721949909161486,
+      "strict": 0.0
+    },
+    "D20UnseenBlock": {
+      "K": -0.0017555928186649492,
+      "strict": 0.0
+    },
+    "D24UnseenBlock": {
+      "K": 0.004278681828290587,
+      "strict": 0.0
+    }
+  }
+}

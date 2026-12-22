@@ -1,0 +1,107 @@
+<mujoco>
+<compiler angle="radian"/>
+<option timestep=".005" cone="elliptic" solver="Newton" iterations="24" integrator="implicitfast"/>
+<default>
+ <geom friction=".12 .001 .0001" solref=".016 1" solimp=".85 .95 .002" condim="3" contype="2" conaffinity="1"/>
+ <joint damping=".024" armature=".00032"/>
+</default>
+<worldbody>
+<body name="object" pos="0 0 0.044002" euler="0.785398 0 0"><freejoint/>
+<geom type="sphere" size="0.044" mass="0.0456" pos="0 0 0" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="-0.039 -0.008 0.0 -0.039 0.008 0.0" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="0.039 -0.008 0.0 0.039 0.008 0.0" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="0.0 -0.039 -0.008 0.0 -0.039 0.008" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="0.0 0.039 -0.008 0.0 0.039 0.008" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="-0.008 0.0 -0.039 0.008 0.0 -0.039" contype="1" conaffinity="6"/>
+<geom type="capsule" size="0.007" mass="0.0024" fromto="-0.008 0.0 0.039 0.008 0.0 0.039" contype="1" conaffinity="6"/>
+</body><geom type="box" size=".104 .104 .01" pos="0 0 -.01"/>
+<body pos="0.11 0.0 .024" euler="0 0 0.0"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="0.08899186938124422 0.06465637775217205 .024" euler="0 0 0.6283185307179586"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="0.03399186938124422 0.1046162167924669 .024" euler="0 0 1.2566370614359172"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.03399186938124421 0.1046162167924669 .024" euler="0 0 1.8849555921538759"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.0889918693812442 0.06465637775217206 .024" euler="0 0 2.5132741228718345"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.11 1.3471114790620885e-17 .024" euler="0 0 3.141592653589793"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.08899186938124423 -0.06465637775217203 .024" euler="0 0 3.7699111843077517"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.03399186938124423 -0.1046162167924669 .024" euler="0 0 4.39822971502571"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="0.0339918693812442 -0.1046162167924669 .024" euler="0 0 5.026548245743669"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="0.0889918693812442 -0.06465637775217208 .024" euler="0 0 5.654866776461628"><geom type="box" size=".037 .039 .004" euler="0 -.89 0"/></body>
+<body pos="-0.07892397524760404 0.018221035401853082 .012" quat="0.1131971891186311 -0.010250498988069704 0.0011678968376011246 0.9935189780085296">
+<joint name="j0" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j1" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j2" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j3" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+<body pos="-0.046459691344434756 -0.06635131558740832 .012" quat="-0.4617374582643687 -0.006165562651509037 -0.003209588764488062 0.8869894046789474">
+<joint name="j4" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j5" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j6" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j7" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+<body pos="0.023682108082541675 -0.07746068523300587 .012" quat="-0.803837440960196 -0.004134579895850857 -0.005587564042732492 0.5948084169610551">
+<joint name="j8" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j9" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j10" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j11" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+<body pos="0.07611510228365859 -0.027703631609379158 .012" quat="-0.9847839619248486 -0.0012070187631076136 -0.006845343567149666 0.1736439826563284">
+<joint name="j12" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j13" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j14" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j15" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+<body pos="0.06715204337695838 0.0452946251811305 .012" quat="0.9562816534540212 -0.002032259354192511 0.006647220830099462 0.29236464157691244">
+<joint name="j16" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j17" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j18" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j19" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+<body pos="-0.008466805524679938 0.08055627352483014 .012" quat="0.6691144414325952 -0.005165558084796252 0.00465108939060595 0.7431268725079853">
+<joint name="j20" axis="0 0 1" range="-.27 .27"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 0 0 .005" contype="4" conaffinity="1"/>
+<body pos="0 0 .005">
+<joint name="j21" axis="0 1 0" range="-.40 .23"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.007 0 .036" contype="4" conaffinity="1"/>
+<body pos="-.007 0 .036">
+<joint name="j22" axis="0 1 0" range="-.55 .35"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.013 0 .014" contype="4" conaffinity="1"/>
+<body pos="-.013 0 .014">
+<joint name="j23" axis="0 1 0" range="-.60 .38"/><geom type="capsule" size=".008" friction="1.15 .005 .0005" mass=".009" fromto="0 0 0 -.012 0 -.008" contype="4" conaffinity="1"/>
+</body></body></body></body>
+</worldbody><actuator>
+<position joint="j0" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j1" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j2" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j3" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+<position joint="j4" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j5" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j6" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j7" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+<position joint="j8" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j9" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j10" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j11" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+<position joint="j12" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j13" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j14" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j15" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+<position joint="j16" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j17" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j18" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j19" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+<position joint="j20" kp=".65" ctrlrange="-.27 .27" forcerange="-.22 .22"/>
+<position joint="j21" kp=".65" ctrlrange="-.40 .23" forcerange="-.22 .22"/>
+<position joint="j22" kp=".65" ctrlrange="-.55 .35" forcerange="-.22 .22"/>
+<position joint="j23" kp=".65" ctrlrange="-.60 .38" forcerange="-.22 .22"/>
+</actuator></mujoco>
