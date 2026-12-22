@@ -1,0 +1,37 @@
+{
+  "dna_bytes": 400,
+  "sparse_capacity": 4096,
+  "real_pixel_mean_wav_cos": 0.9743582020576492,
+  "real_pixel_per_obj_cos": {
+    "red_circle": 0.9207,
+    "green_triangle": 0.9897,
+    "blue_square": 0.9935,
+    "orange_glyph_A": 0.9936
+  },
+  "ood_white_cross_amp": 0.0,
+  "ood_honest_silence": true,
+  "real_wav_multihop": {
+    "hop1": {
+      "steps": 2,
+      "cos_goal": 0.9336398512911015,
+      "cos_start": 0.9469267560083267
+    },
+    "hop2": {
+      "steps": 2,
+      "cos_goal": 0.9422198463608215,
+      "cos_start": 0.7721158442728241
+    },
+    "hop3": {
+      "steps": 2,
+      "cos_goal": 0.9713674967679754,
+      "cos_start": 0.8021415905900913
+    }
+  },
+  "real_wav_relational_shuffled_acc": 1.0,
+  "real_wav_backtrack_triggered": true,
+  "real_wav_backtrack_cos_safe": 0.9319326442930003,
+  "real_wav_backtrack_cos_bad": 0.9476800185711658,
+  "silent_think_max_u": 0.0,
+  "full_stack_p99_ms": 0.26172153186053027,
+  "realtime_headroom_50hz": 76.41709819525997
+}

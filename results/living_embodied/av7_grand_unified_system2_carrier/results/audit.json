@@ -1,0 +1,42 @@
+{
+  "engineering": "PASS",
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_System1_Passive": {
+      "net_bytes": 304,
+      "perm_err_48": 2.220446049250313e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.009488,
+      "p99_cap4096_ms": 0.01883,
+      "gpu_vs_fp64_diff": 0.2083785618245022
+    },
+    "B_AdaptWM_Passive": {
+      "net_bytes": 368,
+      "perm_err_48": 2.220446049250313e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.008787,
+      "p99_cap4096_ms": 0.018954,
+      "gpu_vs_fp64_diff": 5.669426577981085e-06
+    },
+    "C_System2_Passive": {
+      "net_bytes": 388,
+      "perm_err_48": 1.6653345369377348e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.008061,
+      "p99_cap4096_ms": 0.018152,
+      "gpu_vs_fp64_diff": 1.2234383213183264e-06
+    },
+    "D_GrandUnified_AV7": {
+      "net_bytes": 400,
+      "perm_err_48": 2.220446049250313e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.008968,
+      "p99_cap4096_ms": 0.020973,
+      "gpu_vs_fp64_diff": 2.6982881635717604e-06
+    }
+  }
+}
