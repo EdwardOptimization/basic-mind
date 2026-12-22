@@ -1,0 +1,37 @@
+{
+  "engineering": "PASS",
+  "clock_free_brain": true,
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_Flat_ClockFree": {
+      "net_bytes": 404,
+      "fatigue_rate": 0.09851043967067911,
+      "evolved_cycle_ticks": 24.35450941143307,
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.00566,
+      "p99_cap4096_ms": 0.005712
+    },
+    "B_ClockFreeGo_NoLoop": {
+      "net_bytes": 436,
+      "fatigue_rate": 0.09257893683496066,
+      "evolved_cycle_ticks": 25.998584240734235,
+      "perm_err_48": 0.0,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.005567,
+      "p99_cap4096_ms": 0.007367
+    },
+    "C_Omni5_ClockFree_Full": {
+      "net_bytes": 460,
+      "fatigue_rate": 0.10640444104883633,
+      "evolved_cycle_ticks": 22.450521946967413,
+      "perm_err_48": 2.220446049250313e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.007181,
+      "p99_cap4096_ms": 0.005919
+    }
+  }
+}
