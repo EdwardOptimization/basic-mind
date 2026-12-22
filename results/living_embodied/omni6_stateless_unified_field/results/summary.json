@@ -1,0 +1,99 @@
+{
+  "backend": "Local-CPU-OpenMP16 (ZERO-GPU)",
+  "evo_lives": 441600,
+  "evo_seconds": 1733.7280493383296,
+  "total_seconds": 1739.0538710472174,
+  "champions": {
+    "A_Flat_Stateless": {
+      "arm_id": 0,
+      "label": "best_r0",
+      "rep": 0,
+      "val_fit": 1.549737572669983,
+      "net_bytes": 400
+    },
+    "B_Stateless_NoInnerLoop": {
+      "arm_id": 1,
+      "label": "best_r0",
+      "rep": 0,
+      "val_fit": 1.7476779222488403,
+      "net_bytes": 432
+    },
+    "C_Omni6_Stateless_Field": {
+      "arm_id": 2,
+      "label": "mean_g100_r1",
+      "rep": 1,
+      "val_fit": 1.3353593349456787,
+      "net_bytes": 456
+    }
+  },
+  "blind_summary": {
+    "A_Flat_Stateless": {
+      "fitness": 1.7890089392511621,
+      "skill_raw": 8.21440136239469,
+      "vis_shift_cos": 0.5722513429887494,
+      "vis_onset_cos": 0.648636718845846,
+      "vis_vowel_cos": 0.5085818726900012,
+      "vis_id_acc": 0.1953125,
+      "onset_id_acc": 0.1796875,
+      "unseen_shadow_cos": 0.6016295955669935,
+      "chain_acc": 0.0,
+      "chain_cos": 0.49410621905709273,
+      "silent_ticks_chain": 0.0,
+      "silent_ticks_dir": 0.0,
+      "ood_amp": 0.26416670369560313,
+      "ood_silence": 0.21875,
+      "think_max_u": 0.0,
+      "go_core_prob": 0.9996646498695335,
+      "go_ood_prob": 0.9996646498695335,
+      "voice_chain_prob": 0.9999938558253979,
+      "voice_dir_prob": 0.9999938558253979,
+      "active_cols": 5.0
+    },
+    "B_Stateless_NoInnerLoop": {
+      "fitness": 1.2412657814047054,
+      "skill_raw": 8.094051160526918,
+      "vis_shift_cos": 0.5691295190766098,
+      "vis_onset_cos": 0.6546506393710139,
+      "vis_vowel_cos": 0.503995596037184,
+      "vis_id_acc": 0.1875,
+      "onset_id_acc": 0.1640625,
+      "unseen_shadow_cos": 0.6142186850074508,
+      "chain_acc": 0.0,
+      "chain_cos": 0.4754635144820324,
+      "silent_ticks_chain": 9.546875,
+      "silent_ticks_dir": 5.6328125,
+      "ood_amp": 0.28722728701968137,
+      "ood_silence": 0.03125,
+      "think_max_u": 0.0,
+      "go_core_prob": 0.6273352221195201,
+      "go_ood_prob": 0.895122915973451,
+      "voice_chain_prob": 0.9999938558253979,
+      "voice_dir_prob": 0.9999938558253979,
+      "active_cols": 13.125
+    },
+    "C_Omni6_Stateless_Field": {
+      "fitness": 1.2918974996553692,
+      "skill_raw": 8.218059385059835,
+      "vis_shift_cos": 0.5971575066245617,
+      "vis_onset_cos": 0.659339298207057,
+      "vis_vowel_cos": 0.5515945612736903,
+      "vis_id_acc": 0.171875,
+      "onset_id_acc": 0.09375,
+      "unseen_shadow_cos": 0.6192816984813905,
+      "chain_acc": 0.0,
+      "chain_cos": 0.5362512385782661,
+      "silent_ticks_chain": 0.0,
+      "silent_ticks_dir": 0.0,
+      "ood_amp": 0.2871885564380583,
+      "ood_silence": 0.0,
+      "think_max_u": 0.0,
+      "go_core_prob": 0.9999763252234926,
+      "go_ood_prob": 0.999986052282424,
+      "voice_chain_prob": 0.9999999909393185,
+      "voice_dir_prob": 0.9999999911020941,
+      "active_cols": 31.875
+    }
+  },
+  "holm_total": 12,
+  "holm_significant": 1
+}

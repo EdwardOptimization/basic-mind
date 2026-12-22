@@ -1,0 +1,31 @@
+{
+  "engineering": "PASS",
+  "stateless_field_brain": true,
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_Flat_Stateless": {
+      "net_bytes": 400,
+      "perm_err_48": 2.220446049250313e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.006041,
+      "p99_cap4096_ms": 0.00588
+    },
+    "B_Stateless_NoInnerLoop": {
+      "net_bytes": 432,
+      "perm_err_48": 5.551115123125783e-17,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.006073,
+      "p99_cap4096_ms": 0.015027
+    },
+    "C_Omni6_Stateless_Field": {
+      "net_bytes": 456,
+      "perm_err_48": 2.7755575615628914e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.006105,
+      "p99_cap4096_ms": 0.008011
+    }
+  }
+}
