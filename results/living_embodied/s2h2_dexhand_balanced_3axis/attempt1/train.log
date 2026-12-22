@@ -1,0 +1,156 @@
+gates.py: OK
+gpu_engine.py: OK
+hands.py: OK
+jitter.py: OK
+neutral.py: OK
+pgpe.py: OK
+physics.py: OK
+pre.py: OK
+runtime.py: OK
+seal.py: OK
+streams.py: OK
+train.py: OK
+warp_brain.py: OK
+brain.hpp: OK
+tests.cpp: OK
+build.sh: OK
+env.sh: OK
+raw/hand16.xml: OK
+raw/hand20.xml: OK
+raw/fusedwarp16.npz: OK
+raw/fusedwarp20.npz: OK
+raw/math.npz: OK
+raw/native16.npz: OK
+raw/native20.npz: OK
+raw/shake16.npz: OK
+raw/shake20.npz: OK
+results/fusedwarp16.json: OK
+results/fusedwarp20.json: OK
+results/gate0.json: OK
+results/jitter.json: OK
+results/math.json: OK
+results/native16.json: OK
+results/native20.json: OK
+results/neutral.json: OK
+results/static.json: OK
+sealed_blind.sha256: OK
+LOCK.initial.md: OK
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/cache/warp/1.20.1
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.79 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.63 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 0.54 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.56 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.52 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.60 ms  (cached)
+Module _kinematics_lanes__locals__kernel_d508a7b2 f449b63 load on device 'cuda:0' took 0.77 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.51 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.58 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.62 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 0.76 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.55 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.78 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 52061b4 load on device 'cuda:0' took 0.74 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 57fd0d7 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 1.12 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.62 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 0.74 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 0.69 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.65 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 0.83 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.61 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.76 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.57 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.67 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 7.25 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 1.44 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.57 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 1.17 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.60 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.62 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.75 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.62 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.61 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.77 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 0.67 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 1.17 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 1.37 ms  (cached)
+Module warp_brain ba70749 load on device 'cuda:0' took 1.22 ms  (cached)
+Module gpu_engine 5cd7928 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 0.65 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 0.65 ms  (cached)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 0.71 ms  (cached)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.53 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.61 ms  (cached)
+Module _kinematics_lanes__locals__kernel_ede801b0 14e3320 load on device 'cuda:0' took 1.00 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 0.78 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1.05 ms  (cached)
+{'n': 16, 'seconds': 21.60508133005351, 'peaks': [28192, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.16384539194405, 'peaks': [32080, 62, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 1 45.81388225313276 45.815176683012396
+{'n': 16, 'seconds': 22.702261338941753, 'peaks': [27527, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.940706162713468, 'peaks': [30937, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 2 47.68953269440681 93.70356407109648
+{'n': 16, 'seconds': 22.206128689926118, 'peaks': [27710, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.298890681006014, 'peaks': [31017, 60, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 3 48.54162640403956 142.43081166641787
+{'n': 16, 'seconds': 21.58646649774164, 'peaks': [27626, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.170622653793544, 'peaks': [31265, 53, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 4 45.79808010486886 188.42971023218706
+{'n': 16, 'seconds': 22.854787146206945, 'peaks': [27731, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.052227487787604, 'peaks': [31145, 60, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 5 47.94568227091804 236.5759727251716
+{'n': 16, 'seconds': 20.81872820854187, 'peaks': [27480, 54, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 23.79493125109002, 'peaks': [30990, 54, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 6 44.64606557507068 281.4114705971442
+{'n': 16, 'seconds': 21.186478841118515, 'peaks': [27354, 51, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.390370758716017, 'peaks': [30760, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 7 45.61082165222615 327.2064364212565
+{'n': 16, 'seconds': 22.983653880190104, 'peaks': [27581, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.29033756814897, 'peaks': [30957, 57, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 8 47.3083042409271 374.71644470095634
+{'n': 16, 'seconds': 23.158134826924652, 'peaks': [26893, 54, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.7085758629255, 'peaks': [30518, 59, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 9 47.90515000605956 422.820986893028
+{'n': 16, 'seconds': 22.08244759682566, 'peaks': [27336, 58, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.77276493003592, 'peaks': [30478, 54, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 10 47.89656463963911 470.9106874531135
+{'n': 16, 'seconds': 22.44298655213788, 'peaks': [27624, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.63646521884948, 'peaks': [30824, 56, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 11 48.11640201089904 519.2204650151543
+{'n': 16, 'seconds': 23.11275062104687, 'peaks': [27540, 56, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.660909125115722, 'peaks': [30697, 61, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 12 48.81089733215049 568.2220909013413
+{'n': 16, 'seconds': 23.09670388326049, 'peaks': [27329, 60, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.707252852153033, 'peaks': [30679, 59, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 13 48.839317795820534 617.2596049574204
+{'n': 16, 'seconds': 23.221631865017116, 'peaks': [27056, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.0413261288777, 'peaks': [30528, 59, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 14 49.303243841044605 666.7640014053322
+{'n': 16, 'seconds': 23.019216172862798, 'peaks': [26732, 53, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.864937366452068, 'peaks': [30254, 54, 512, 0], 'ticks': 7500, 'flags': 0}
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/train.py", line 96, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/train.py", line 78, in main
+    data,meta=zip(*(b.run(dna,g) for b in batches))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/train.py", line 78, in <genexpr>
+    data,meta=zip(*(b.run(dna,g) for b in batches))
+                    ^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/train.py", line 57, in run
+    assert meta['ticks']==7500 and not err[2:].any() and not a[9].any() and np.isfinite(data).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

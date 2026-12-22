@@ -1,0 +1,417 @@
+gates.py: OK
+gpu_engine.py: OK
+hands.py: OK
+jitter.py: OK
+neutral.py: OK
+pgpe.py: OK
+physics.py: OK
+pre.py: OK
+runtime.py: OK
+seal.py: OK
+streams.py: OK
+train.py: OK
+warp_brain.py: OK
+brain.hpp: OK
+tests.cpp: OK
+build.sh: OK
+env.sh: OK
+raw/hand16.xml: OK
+raw/hand20.xml: OK
+raw/fusedwarp16.npz: OK
+raw/fusedwarp20.npz: OK
+raw/math.npz: OK
+raw/native16.npz: OK
+raw/native20.npz: OK
+raw/shake16.npz: OK
+raw/shake20.npz: OK
+results/fusedwarp16.json: OK
+results/fusedwarp20.json: OK
+results/gate0.json: OK
+results/jitter.json: OK
+results/math.json: OK
+results/native16.json: OK
+results/native20.json: OK
+results/neutral.json: OK
+results/static.json: OK
+sealed_blind.sha256: OK
+LOCK.initial.md: OK
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2h2_dexhand_balanced_3axis/cache/warp/1.20.1
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.82 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.61 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 2.68 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.65 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.59 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _kinematics_lanes__locals__kernel_d508a7b2 f449b63 load on device 'cuda:0' took 0.81 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.65 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.62 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.70 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 0.84 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.69 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 52061b4 load on device 'cuda:0' took 0.81 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 57fd0d7 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 1.54 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.69 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 0.83 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.89 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 0.88 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.82 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.75 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.61 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 12.69 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 1.77 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.77 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 1.03 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.80 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.66 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.78 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.78 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.70 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.77 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.66 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 1.07 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.84 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.88 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 0.88 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 0.95 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 1.63 ms  (cached)
+Module warp_brain ba70749 load on device 'cuda:0' took 0.95 ms  (cached)
+Module gpu_engine 5cd7928 load on device 'cuda:0' took 0.73 ms  (cached)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 1.02 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 0.77 ms  (cached)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 0.66 ms  (cached)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 0.64 ms  (cached)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.68 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.78 ms  (cached)
+Module _kinematics_lanes__locals__kernel_ede801b0 14e3320 load on device 'cuda:0' took 1.15 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 0.85 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1.27 ms  (cached)
+{'n': 16, 'seconds': 23.17507783602923, 'peaks': [26733, 55, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.007015037816018, 'peaks': [30254, 57, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 15 49.22791774896905 716.1200628411025
+{'n': 16, 'seconds': 23.117053979076445, 'peaks': [26895, 56, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.951123447157443, 'peaks': [30255, 55, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 16 49.11541652493179 765.437795852311
+{'n': 16, 'seconds': 22.881005035713315, 'peaks': [27215, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.914528940804303, 'peaks': [30243, 55, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 17 48.84250814281404 814.4783316701651
+{'n': 16, 'seconds': 23.045616650022566, 'peaks': [26374, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.844403176102787, 'peaks': [29787, 53, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 18 48.93746833875775 863.6171268960461
+{'n': 16, 'seconds': 22.75217339489609, 'peaks': [26641, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.011644691228867, 'peaks': [29914, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 19 48.7984925317578 912.6122848754749
+{'n': 16, 'seconds': 22.81748449197039, 'peaks': [26469, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.932209299411625, 'peaks': [29734, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 20 48.78498515719548 961.5829097093083
+{'n': 16, 'seconds': 23.044608613010496, 'peaks': [26367, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.853658750187606, 'peaks': [30064, 55, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 21 48.93475503008813 1010.714518984314
+{'n': 16, 'seconds': 22.90931981895119, 'peaks': [26419, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.811656987294555, 'peaks': [29829, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 22 48.76276282919571 1059.6582193882205
+{'n': 16, 'seconds': 21.96463557612151, 'peaks': [26337, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.422493997961283, 'peaks': [29423, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 23 46.427480414975435 1106.277292360086
+{'n': 16, 'seconds': 23.39327364601195, 'peaks': [27104, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 24.675750525202602, 'peaks': [30347, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 24 48.1159916841425 1154.600293522235
+{'n': 16, 'seconds': 23.21632864512503, 'peaks': [27418, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.277601147070527, 'peaks': [30687, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 25 49.53587108384818 1204.3261734894477
+{'n': 16, 'seconds': 22.847770927939564, 'peaks': [26527, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.168980405200273, 'peaks': [29447, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 26 49.05879012681544 1253.573688628152
+{'n': 16, 'seconds': 22.94450576324016, 'peaks': [26800, 50, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.32486410997808, 'peaks': [29694, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 27 49.31135910702869 1303.0779498643242
+{'n': 16, 'seconds': 23.101043516770005, 'peaks': [26958, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.337157503701746, 'peaks': [30287, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 28 49.47894431417808 1352.75573261315
+{'n': 16, 'seconds': 22.79608868295327, 'peaks': [26537, 47, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.47311353776604, 'peaks': [29768, 51, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 29 49.309727909974754 1402.2617585384287
+{'n': 16, 'seconds': 23.064081572927535, 'peaks': [27160, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.306323865894228, 'peaks': [30382, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 30 49.41384114790708 1451.8753869291395
+{'n': 16, 'seconds': 22.942766803782433, 'peaks': [26826, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.88805513828993, 'peaks': [29971, 47, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 31 48.870788090862334 1500.9392049470916
+{'n': 16, 'seconds': 22.904779312200844, 'peaks': [26762, 52, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.686115152202547, 'peaks': [30034, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 32 49.632263025734574 1550.7607322214171
+{'n': 16, 'seconds': 22.582936349790543, 'peaks': [26748, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 23.412474235985428, 'peaks': [30128, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 33 46.03224599501118 1596.988630704116
+{'n': 16, 'seconds': 21.693521967623383, 'peaks': [27161, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.920380232855678, 'peaks': [30549, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 34 47.65412990981713 1644.8236961173825
+{'n': 16, 'seconds': 22.864902194123715, 'peaks': [27654, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.931872236076742, 'peaks': [31079, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 35 49.83728137006983 1694.8531115511432
+{'n': 16, 'seconds': 23.412724612746388, 'peaks': [27844, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.39248140528798, 'peaks': [31464, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 36 49.845632538199425 1744.8907259283587
+{'n': 16, 'seconds': 22.87357748299837, 'peaks': [27709, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.53053486114368, 'peaks': [31284, 51, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 37 49.44069886300713 1794.5110335033387
+{'n': 16, 'seconds': 23.189472883939743, 'peaks': [28725, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.626994539052248, 'peaks': [32371, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 38 49.85961541207507 1844.556259028148
+{'n': 16, 'seconds': 23.03632479533553, 'peaks': [29121, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.594162544235587, 'peaks': [33095, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 39 49.676374620758 1894.4154468104243
+{'n': 16, 'seconds': 23.254898224957287, 'peaks': [29397, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.72023991588503, 'peaks': [33285, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 40 50.01632014196366 1944.6233984520659
+{'n': 16, 'seconds': 23.213998915161937, 'peaks': [29750, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.651460320688784, 'peaks': [33808, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 41 49.90161502407864 1994.7048712573014
+{'n': 16, 'seconds': 23.3823770461604, 'peaks': [30071, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.770663818344474, 'peaks': [34240, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 42 50.18844738090411 2045.0735127292573
+{'n': 16, 'seconds': 23.287153704091907, 'peaks': [30578, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.841846091207117, 'peaks': [34936, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 43 50.17089123884216 2095.4227946163155
+{'n': 16, 'seconds': 23.36833726707846, 'peaks': [30766, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.86436106171459, 'peaks': [34856, 45, 512, 0], 'ticks': 7500, 'flags': 0}
+overflow worlds [821] [512]
+generation 44 50.27880247682333 2145.8847671844997
+{'n': 16, 'seconds': 23.373078818898648, 'peaks': [31351, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.68777404818684, 'peaks': [35878, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 45 50.12208243319765 2196.250771653373
+{'n': 16, 'seconds': 21.556176668964326, 'peaks': [31017, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.734939025714993, 'peaks': [35386, 49, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 46 47.3751654359512 2243.9311925601214
+{'n': 16, 'seconds': 23.8717322810553, 'peaks': [31754, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.249240211676806, 'peaks': [36376, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 47 50.16651159571484 2294.3397580771707
+{'n': 16, 'seconds': 23.632392938248813, 'peaks': [31791, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.912377843167633, 'peaks': [36657, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 48 50.58620598167181 2345.106807196047
+{'n': 16, 'seconds': 23.292087033391, 'peaks': [32215, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.12245482672006, 'peaks': [36873, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 49 50.453406990040094 2395.731714513153
+{'n': 16, 'seconds': 23.2020472609438, 'peaks': [32560, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.09106979286298, 'peaks': [37616, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 50 50.33399943308905 2446.246259755455
+{'n': 16, 'seconds': 23.52740578725934, 'peaks': [33168, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.17079498199746, 'peaks': [38127, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 51 50.73860197374597 2497.1681945282035
+{'n': 16, 'seconds': 23.514874918852, 'peaks': [33458, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.33632565708831, 'peaks': [38701, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 52 50.89982394129038 2548.238446528092
+{'n': 16, 'seconds': 23.490529848262668, 'peaks': [33332, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.167821266222745, 'peaks': [38528, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 53 50.70026568090543 2599.1208451031707
+{'n': 16, 'seconds': 23.626260079909116, 'peaks': [33616, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.3695739666, 'peaks': [38970, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 54 51.04424777207896 2650.345966628287
+{'n': 16, 'seconds': 23.41734028700739, 'peaks': [33375, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.459673503879458, 'peaks': [38738, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 55 50.91913426388055 2701.4446338894777
+{'n': 16, 'seconds': 23.892441006843, 'peaks': [32936, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.29504101909697, 'peaks': [38009, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 56 51.22714029904455 2752.8410281152464
+{'n': 16, 'seconds': 23.40703687397763, 'peaks': [33059, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.274773370008916, 'peaks': [37981, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 57 50.73402715893462 2803.7560853222385
+{'n': 16, 'seconds': 23.633155746851116, 'peaks': [32753, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.305970035959035, 'peaks': [37785, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 58 50.99992883671075 2855.001871254295
+{'n': 16, 'seconds': 23.726490180939436, 'peaks': [32449, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.455975469667464, 'peaks': [37330, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 59 51.27712459303439 2906.5285639963113
+{'n': 16, 'seconds': 23.433542393147945, 'peaks': [32561, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.207666967064142, 'peaks': [37440, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 60 50.73179981391877 2957.6059021390975
+{'n': 16, 'seconds': 23.71550722885877, 'peaks': [32423, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.186809100676328, 'peaks': [37443, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 61 50.956796986050904 3008.8349975710735
+{'n': 16, 'seconds': 23.71820457978174, 'peaks': [32087, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.111559963785112, 'peaks': [36969, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 62 48.86807188997045 3057.8870212044567
+{'n': 16, 'seconds': 21.84905139543116, 'peaks': [32766, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.591559391934425, 'peaks': [37514, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 63 47.47175849089399 3105.5188173153438
+{'n': 16, 'seconds': 23.55147246317938, 'peaks': [32747, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.100960911717266, 'peaks': [37773, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 64 50.68882674816996 3156.372978011146
+{'n': 16, 'seconds': 22.4647829933092, 'peaks': [32530, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.107403899077326, 'peaks': [37566, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 65 49.61230217712 3206.144456381444
+{'n': 16, 'seconds': 21.642847201786935, 'peaks': [32652, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.600284226238728, 'peaks': [37864, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 66 47.27694561704993 3253.5906328344718
+{'n': 16, 'seconds': 22.2268409980461, 'peaks': [32993, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.716858816333115, 'peaks': [38224, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 67 48.97841238975525 3302.735501730349
+{'n': 16, 'seconds': 23.651221017818898, 'peaks': [32931, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.181789870839566, 'peaks': [37900, 48, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 68 49.868535405024886 3352.7849641214125
+{'n': 16, 'seconds': 23.725315906107426, 'peaks': [33049, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.648541518952698, 'peaks': [38220, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 69 50.41238285973668 3403.3773289513774
+{'n': 16, 'seconds': 23.423585765995085, 'peaks': [32977, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 26.428027105052024, 'peaks': [38046, 47, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 70 49.89882819587365 3453.4425568594597
+{'n': 16, 'seconds': 24.01239810883999, 'peaks': [32978, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.151604047976434, 'peaks': [38065, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 71 51.21426645293832 3504.827786773443
+{'n': 16, 'seconds': 23.535930912941694, 'peaks': [32869, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.33362163975835, 'peaks': [37936, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 72 50.911558838095516 3555.913679058198
+{'n': 16, 'seconds': 23.86679398594424, 'peaks': [32777, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.343255266081542, 'peaks': [37809, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 73 51.2654618578963 3607.3581402292475
+{'n': 16, 'seconds': 23.619478112086654, 'peaks': [32647, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.682639076840132, 'peaks': [37646, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 74 51.35092801693827 3658.8790651261806
+{'n': 16, 'seconds': 23.683895860332996, 'peaks': [32568, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.380287666339427, 'peaks': [37508, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 75 51.112392073031515 3710.167592843063
+{'n': 16, 'seconds': 23.915710238274187, 'peaks': [32809, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.401423483155668, 'peaks': [37731, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 76 51.366373976226896 3761.7088333801366
+{'n': 16, 'seconds': 23.665882799308747, 'peaks': [32706, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.58782087592408, 'peaks': [37621, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 77 51.30104640405625 3813.1896024602465
+{'n': 16, 'seconds': 23.90942356735468, 'peaks': [33143, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.534630049951375, 'peaks': [37990, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 78 51.49083281122148 3864.8562994292006
+{'n': 16, 'seconds': 23.59340592706576, 'peaks': [32738, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.437926220241934, 'peaks': [37874, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 79 51.070112336892635 3916.0920722833835
+{'n': 16, 'seconds': 23.80154733126983, 'peaks': [32801, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.452743008732796, 'peaks': [37836, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 80 51.30444670422003 3967.5763866561465
+{'n': 16, 'seconds': 23.921250621788204, 'peaks': [33086, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.452797102741897, 'peaks': [37947, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 81 51.409099760930985 4019.165078306105
+{'n': 16, 'seconds': 23.60700510488823, 'peaks': [32874, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.426467454992235, 'peaks': [37922, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 82 51.074902846012264 4070.4142514350824
+{'n': 16, 'seconds': 23.826882645953447, 'peaks': [32917, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.450051179155707, 'peaks': [37912, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 83 51.31640154635534 4121.910068185069
+{'n': 16, 'seconds': 23.906786050181836, 'peaks': [32832, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.477882253937423, 'peaks': [37846, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 84 51.423582543153316 4173.510752573144
+{'n': 16, 'seconds': 23.582809607032686, 'peaks': [32728, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.78035854222253, 'peaks': [37475, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 85 51.40654811402783 4225.093679238111
+{'n': 16, 'seconds': 23.80553987668827, 'peaks': [32539, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.30274422513321, 'peaks': [37460, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 86 51.14912240905687 4276.421031453181
+{'n': 16, 'seconds': 23.88267168495804, 'peaks': [33041, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.53110178699717, 'peaks': [37832, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 87 51.45112844929099 4328.04664053116
+{'n': 16, 'seconds': 23.749015487264842, 'peaks': [33028, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 27.32930390909314, 'peaks': [37775, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 88 51.113743097987026 4379.3396051381715
+{'n': 16, 'seconds': 23.49967222614214, 'peaks': [32975, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.730049274861813, 'peaks': [38157, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 89 49.26515104388818 4428.78210962005
+{'n': 16, 'seconds': 22.268492402043194, 'peaks': [33323, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.376047460362315, 'peaks': [38359, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 90 47.67593268631026 4476.62366687227
+{'n': 16, 'seconds': 22.22139093093574, 'peaks': [33298, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.63806317700073, 'peaks': [38207, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 91 47.89125125715509 4524.676802409347
+{'n': 16, 'seconds': 22.235642109066248, 'peaks': [33316, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.641526286955923, 'peaks': [38440, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 92 47.91141160111874 4572.752541088499
+{'n': 16, 'seconds': 22.270290952641517, 'peaks': [33027, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.65549699217081, 'peaks': [38212, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 93 47.959716835059226 4620.875378769357
+{'n': 16, 'seconds': 22.272207264322788, 'peaks': [33081, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.64595806086436, 'peaks': [38369, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 94 47.950004001148045 4668.986786110327
+{'n': 16, 'seconds': 22.274418543092906, 'peaks': [33371, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.646046746056527, 'peaks': [38455, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 95 47.953450249973685 4717.100401802454
+{'n': 16, 'seconds': 22.271943141240627, 'peaks': [33261, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.656942267902195, 'peaks': [38353, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 96 47.9608077253215 4765.22265225742
+{'n': 16, 'seconds': 22.290102034807205, 'peaks': [33266, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.647746627684683, 'peaks': [38505, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 97 47.98096601013094 4813.367730565369
+{'n': 16, 'seconds': 22.259749652352184, 'peaks': [33410, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.664669665973634, 'peaks': [38465, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 98 47.98231319570914 4861.512078372296
+{'n': 16, 'seconds': 22.254941712133586, 'peaks': [33297, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.633026376832277, 'peaks': [38554, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 99 47.93127727787942 4909.606851238292
+{'n': 16, 'seconds': 22.27702828682959, 'peaks': [33444, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.671963503118604, 'peaks': [38687, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 100 47.98340955376625 4957.754969847389
+{'n': 16, 'seconds': 22.26960335019976, 'peaks': [33346, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.6606068899855, 'peaks': [38516, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 101 47.963386044837534 5005.885434365366
+{'n': 16, 'seconds': 22.247106770053506, 'peaks': [33524, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.635195299983025, 'peaks': [38715, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 102 47.91617556102574 5053.961956650484
+{'n': 16, 'seconds': 22.2570236697793, 'peaks': [33166, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.63442625524476, 'peaks': [38355, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 103 47.92500511743128 5102.05205766717
+{'n': 16, 'seconds': 22.259890476241708, 'peaks': [33537, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.664830991066992, 'peaks': [38588, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 104 47.95748606417328 5150.173038294073
+{'n': 16, 'seconds': 22.269953083246946, 'peaks': [33272, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.651270476169884, 'peaks': [38434, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 105 47.95472089899704 5198.295793496072
+{'n': 16, 'seconds': 22.27510511642322, 'peaks': [33244, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.63987746881321, 'peaks': [38306, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 106 47.94893124001101 5246.412429448217
+{'n': 16, 'seconds': 22.249064368661493, 'peaks': [33364, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.61458267783746, 'peaks': [38521, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 107 47.897241791244596 5294.473645425402
+{'n': 16, 'seconds': 22.244457519613206, 'peaks': [33182, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.651167111936957, 'peaks': [38235, 47, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 108 47.927504948340356 5342.561285292264
+{'n': 16, 'seconds': 22.29812309006229, 'peaks': [33437, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.698454239871353, 'peaks': [38334, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 109 48.03414121968672 5390.756420409307
+{'n': 16, 'seconds': 22.236745400819927, 'peaks': [33398, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.632827444002032, 'peaks': [38498, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 110 47.90204228507355 5438.82207519142
+{'n': 16, 'seconds': 22.267710220068693, 'peaks': [33319, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.65136680426076, 'peaks': [38391, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 111 47.95150819700211 5486.934352886397
+{'n': 16, 'seconds': 22.260852491948754, 'peaks': [33338, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.6421877797693, 'peaks': [38424, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 112 47.93502857396379 5535.029051947407
+{'n': 16, 'seconds': 22.271892075892538, 'peaks': [33252, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.660596213769168, 'peaks': [38104, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 113 47.96490497002378 5583.155307782348
+{'n': 16, 'seconds': 22.2905659256503, 'peaks': [33119, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.659132895991206, 'peaks': [38082, 46, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 114 47.98293987894431 5631.302408739459
+{'n': 16, 'seconds': 22.27930921409279, 'peaks': [32851, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.648909220006317, 'peaks': [37931, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 115 47.960721164010465 5679.425196571276
+{'n': 16, 'seconds': 22.28508566087112, 'peaks': [33038, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.653235875070095, 'peaks': [38102, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 116 47.97243075631559 5727.560019078199
+{'n': 16, 'seconds': 22.255750574637204, 'peaks': [32566, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.628250589128584, 'peaks': [37587, 45, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 117 47.91668840497732 5775.637819491327
+{'n': 16, 'seconds': 22.251899380236864, 'peaks': [32523, 40, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.656578161288053, 'peaks': [37440, 44, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 118 47.94258301658556 5823.743446857203
+{'n': 16, 'seconds': 22.27559136180207, 'peaks': [32688, 41, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.641975454054773, 'peaks': [37427, 51, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 119 47.94974331790581 5871.8527738703415
+{'n': 16, 'seconds': 22.246527428738773, 'peaks': [32469, 42, 0, 0], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'seconds': 25.65464083617553, 'peaks': [37362, 43, 0, 0], 'ticks': 7500, 'flags': 0}
+generation 120 47.93418643437326 5919.9502888764255

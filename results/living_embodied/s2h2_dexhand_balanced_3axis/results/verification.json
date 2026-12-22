@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "seconds": 220.953905609902,
+  "finish": "2026-12-22T11:07:28.654016+00:00",
+  "pgpe": 120,
+  "cut_checks": 11827200,
+  "hashes": 183936,
+  "slowest_group": {
+    "panel": "blind",
+    "arm": "C32",
+    "n": 24,
+    "phase": 0,
+    "group_ms": 0.11374404000000003,
+    "max_life_ms": 0.3324095000000007
+  },
+  "max_life_p99_ms": 0.6240166500000011,
+  "train_iterations_limit_worlds": 1,
+  "train_no_iteration_warning": false
+}
