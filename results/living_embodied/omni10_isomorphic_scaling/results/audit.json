@@ -1,0 +1,23 @@
+{
+  "A_SmallCap_Cap8": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00136,
+    "think_max_u": 0.0
+  },
+  "B_Partitioned_L1": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00279,
+    "think_max_u": 0.0
+  },
+  "C_Omni10_Unified_Iso": {
+    "perm48_max": 0.0,
+    "odd100k_max": 0.0,
+    "zero100k_max": 0.0,
+    "p99_4096_ms": 0.00134,
+    "think_max_u": 0.0
+  }
+}
