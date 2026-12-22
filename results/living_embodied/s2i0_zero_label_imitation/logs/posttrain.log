@@ -1,0 +1,50 @@
+life.hpp: OK
+native.cpp: OK
+world.hpp: OK
+pipeline.py: OK
+analysis.py: OK
+dynamics.py: OK
+gates.py: OK
+PGPE PASS 75 generations / 1,228,800 stored outcomes / all candidate bytes
+exam False 1024 19.998683767858893 seconds 0 torque checks
+LOCK.md: OK
+initial.sha256: OK
+raw/pre.json: OK
+raw/gen0.npy: OK
+sources.sha256: OK
+training.sha256: OK
+native.sha256: OK
+raw/evolution.npz: OK
+raw/timing.json: OK
+results/evolution.csv: OK
+results/selection.csv: OK
+raw/selection.json: OK
+raw/selection.npz: OK
+raw/armA.npz: OK
+raw/armB.npz: OK
+raw/armC.npz: OK
+raw/armD.npz: OK
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2i0_zero_label_imitation/cache/warp/1.20.1
+Module warp_brain 259d64a load on device 'cuda:0' took 1.80 ms  (cached)
+tested width 6
+tested width 8
+tested width 12
+failures []
+frozen.sha256: OK
+raw/champion.json: OK
+results/unit_scaling.csv: OK
+training.sha256: OK
+raw/R8C.npz: OK
+exam True 1280 41.96268504811451 seconds 177152000 torque checks
+champion.sha256: OK
+raw/hex12.xml: OK
+findfont: Failed to find font weight bold for Droid Sans Fallback, now using 400.
+findfont: Failed to find font weight bold for Droid Sans Fallback, now using 400.
+findfont: Failed to find font weight bold for Droid Sans Fallback, now using 400.
+findfont: Failed to find font weight bold for Droid Sans Fallback, now using 400.

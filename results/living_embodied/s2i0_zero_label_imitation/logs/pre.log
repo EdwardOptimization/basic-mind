@@ -1,0 +1,12 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2i0_zero_label_imitation/cache/warp/1.20.1
+Module warp_brain 259d64a load on device 'cuda:0' took 1.50 ms  (cached)
+tested width 6
+tested width 8
+tested width 12
+failures []

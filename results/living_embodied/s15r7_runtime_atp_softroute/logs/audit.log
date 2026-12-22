@@ -1,0 +1,86 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r7_runtime_atp_softroute/cache/warp/1.20.1
+Module warp_brain 5b059ff load on device 'cuda:0' took 1.00 ms  (cached)
+Module gpu_engine 9c2700f load on device 'cuda:0' took 0.69 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.69 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.78 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 0.70 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.77 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.65 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.69 ms  (cached)
+Module _kinematics_lanes__locals__kernel_10bcd98f 3c5c015 load on device 'cuda:0' took 0.76 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.66 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.72 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.84 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 1.29 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.54 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.52 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 52061b4 load on device 'cuda:0' took 0.70 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 57fd0d7 load on device 'cuda:0' took 0.52 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_52df26d2 52df26d load on device 'cuda:0' took 1.26 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.55 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 0.62 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_85ac2057 7ebd926 load on device 'cuda:0' took 0.83 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.72 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.56 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.67 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.65 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 7.11 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 1.35 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.53 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 1.15 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.61 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.50 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.65 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.69 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.67 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.63 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.55 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.55 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.61 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_3e61e75c c8fcdb9 load on device 'cuda:0' took 1.72 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_a5dd7a0b a5dd7a0 load on device 'cuda:0' took 1.17 ms  (cached)
+Module _euler_damp_qfrc__locals__kernel_190ba300 190ba30 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.60 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.93 ms  (cached)
+Module _kinematics_lanes__locals__kernel_78f4087e b96939f load on device 'cuda:0' took 0.80 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_a95e1e4c b8babc2 load on device 'cuda:0' took 0.81 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_ce57de7c cc5f1c3 load on device 'cuda:0' took 1.30 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_50d87a0b 50d87a0 load on device 'cuda:0' took 1.10 ms  (cached)
+parity 6 0 5.2396305294521994e-08 6.988430500953768e-09
+parity 6 1 3.428687109230388e-08 1.3095320744449523e-08
+parity 6 2 4.746157919455207e-08 1.4718171278960135e-08
+parity 6 3 4.611257345410458e-08 1.1290811577358006e-08
+parity 8 0 4.638428158232344e-08 8.223218689318301e-09
+parity 8 1 3.7799537749849677e-08 9.396616394707902e-09
+parity 8 2 6.593257323439516e-08 1.1512360502397012e-08
+parity 8 3 3.316126240271444e-08 9.504259927684e-09
+parity 12 0 7.147340863600249e-08 8.221035928401843e-09
+parity 12 1 4.673736808680218e-08 1.5811359235784472e-08
+parity 12 2 7.940496882241632e-08 1.2326911380533545e-08
+parity 12 3 5.9049287903789605e-08 1.1749439435271292e-08
+parity 6 0 7.130453868742226e-07 1.7316232425734768e-06
+parity 6 1 3.908855944548262e-07 1.937536192597733e-07
+parity 6 2 1.2153773760320563e-07 7.146781507705313e-07
+parity 6 3 6.018368950977404e-07 4.6803514469617724e-07
+parity 8 0 4.3640531146958835e-07 1.3028834551231938e-06
+parity 8 1 2.2269880118469532e-07 1.5508003253783542e-07
+parity 8 2 1.443598560257192e-07 5.376169647242079e-07
+parity 8 3 3.510249219178252e-07 2.361316109311673e-07
+parity 12 0 6.152286113648986e-07 1.73796965763362e-06
+parity 12 1 1.62766497894401e-07 2.2787399758805726e-07
+parity 12 2 1.8003631085949934e-07 8.595728820393056e-07
+parity 12 3 4.391760696775826e-07 2.485510382788103e-07
+exam False 1024 21.55042351502925 seconds 0 torque checks
+replay selection p99 ms 0.008254311978816986
+exam True 960 30.46730003412813 seconds 117504000 torque checks
+replay blind p99 ms 0.022131106816232288
+R7 PASS | 75 generations | 1024 + 960 + 2880 native replay | 120 exact paired tests

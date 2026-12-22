@@ -1,0 +1,103 @@
+{
+  "start": "2026-12-21T12:36:09.820526+00:00",
+  "tests": [
+    {
+      "arm": "A",
+      "odd_n": 100000,
+      "odd_max": 0.0,
+      "zero_max": 0.0,
+      "mirror_axes": 4,
+      "mirror_max": 0.0,
+      "permutations": 48,
+      "perm_max": 1.1102230246251565e-16,
+      "parity": {
+        "6": {
+          "ticks": 600,
+          "max_abs": 1.075818868344347e-06
+        },
+        "8": {
+          "ticks": 600,
+          "max_abs": 1.9116705257671285e-06
+        }
+      }
+    },
+    {
+      "arm": "B",
+      "odd_n": 100000,
+      "odd_max": 0.0,
+      "zero_max": 0.0,
+      "mirror_axes": 4,
+      "mirror_max": 0.0,
+      "permutations": 48,
+      "perm_max": 3.3306690738754696e-16,
+      "parity": {
+        "6": {
+          "ticks": 600,
+          "max_abs": 1.7428529432983453e-06
+        },
+        "8": {
+          "ticks": 600,
+          "max_abs": 1.252124260567311e-06
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "odd_n": 100000,
+      "odd_max": 0.0,
+      "zero_max": 0.0,
+      "mirror_axes": 4,
+      "mirror_max": 0.0,
+      "permutations": 48,
+      "perm_max": 1.6653345369377348e-16,
+      "parity": {
+        "6": {
+          "ticks": 600,
+          "max_abs": 6.97622355892404e-07
+        },
+        "8": {
+          "ticks": 600,
+          "max_abs": 1.0262837713964634e-06
+        }
+      }
+    },
+    {
+      "arm": "D",
+      "odd_n": 100000,
+      "odd_max": 0.0,
+      "zero_max": 0.0,
+      "mirror_axes": 4,
+      "mirror_max": 0.0,
+      "permutations": 48,
+      "perm_max": 2.220446049250313e-16,
+      "parity": {
+        "6": {
+          "ticks": 600,
+          "max_abs": 1.1571613141303505e-06
+        },
+        "8": {
+          "ticks": 600,
+          "max_abs": 1.8698230181413145e-06
+        }
+      }
+    }
+  ],
+  "disconnect": {
+    "Quad10": {
+      "checks": 2048,
+      "max_abs": 0.0,
+      "live_max": 4.0
+    },
+    "Quad160": {
+      "checks": 2048,
+      "max_abs": 0.0,
+      "live_max": 4.0
+    },
+    "Crawler40": {
+      "checks": 2048,
+      "max_abs": 0.0,
+      "live_max": 4.0
+    }
+  },
+  "end": "2026-12-21T12:36:13.966565+00:00"
+}

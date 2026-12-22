@@ -1,0 +1,64 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/cache/warp/1.20.1
+Module warp_brain 22ed5d5 load on device 'cuda:0' took 24.18 ms  (error)
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/gates.py", line 183, in <module>
+    report = gates(name == "champion")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/gates.py", line 54, in gates
+    report = dict(utc=utc(), champions=champ, torque=torque(), arms={})
+                                                     ^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/gates.py", line 17, in torque
+    e.reset(
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/gpu_engine.py", line 189, in reset
+    self.brain.birth(dna, jobs[:,2])
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/warp_brain.py", line 344, in birth
+    wp.launch(
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 12205, in launch
+    module_exec = kernel.module.load(device, block_dim)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 5344, in load
+    raise e
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 5341, in load
+    compiled = self._compile(device, module_dir, output_name, output_arch, options=options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 5089, in _compile
+    source_str, source_code_ext, meta, ltoir_values, fatbin_values = self._run_codegen(options, is_cpu)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 1962, in locked_call
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 4950, in _run_codegen
+    builder = ModuleBuilder(
+              ^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 3501, in __init__
+    self._build()
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 3527, in _build
+    self.build_kernel(kernel)
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/context.py", line 3651, in build_kernel
+    kernel.adj.build(self)
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 1962, in locked_call
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 2560, in build
+    raise adj.with_location(original_exc).with_traceback(original_exc.__traceback__) from None
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 2547, in build
+    adj.eval(adj.tree.body[0])
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 7092, in eval
+    return emit_node(adj, node)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 3998, in emit_FunctionDef
+    adj.eval(f)
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 7092, in eval
+    return emit_node(adj, node)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/.venvs/gpu_physics/lib/python3.12/site-packages/warp/_src/codegen.py", line 6184, in emit_Assign
+    raise WarpCodegenTypeError(
+warp._src.codegen.WarpCodegenTypeError: Error while parsing function "context" at /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5b_top2_microcolumn/warp_brain.py:195:
+    first = int(-1)
+;Error, assigning to existing symbol first (<class 'warp._src.types.bool'>) with different type (<class 'warp._src.types.int32'>)

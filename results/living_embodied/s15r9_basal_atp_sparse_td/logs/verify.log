@@ -1,0 +1,18 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r9_basal_atp_sparse_td/cache/warp/1.20.1
+Module warp_brain 259d64a load on device 'cuda:0' took 1.86 ms  (cached)
+tested width 6
+tested width 8
+tested width 12
+pre reproduced []
+tested width 6
+tested width 8
+tested width 12
+champion reproduced [['D', 'perm_error', 1.5332179970073412e-13], ['D', 'imu_error', 2.045724700749929e-13], ['D', '6_50', 'action', 1.685887252478313e-05], ['D', '8_50', 'action', 3.2602771091599925e-05], ['D', '12_50', 'action', 5.801513437411754e-05], ['D', '12_50', 'ATP_total', 1.0053367575757477e-05], ['D', '12_5', 'action', 1.1870810785102881e-05]]
+exam False 1024 22.950734364334494 seconds 0 torque checks
+PGPE and all 1024 native healthy lives reproduced. FAIL champion parity. Hex12 sealed.

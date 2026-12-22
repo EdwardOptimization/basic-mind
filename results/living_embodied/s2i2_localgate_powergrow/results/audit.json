@@ -1,0 +1,112 @@
+{
+  "gates": {
+    "pre": {
+      "passed": true,
+      "max_action": 8.44296042776943e-07,
+      "max_ATP": 3.942922703892293e-07,
+      "min_ATP": 0.8065480589866638,
+      "max_perm": 3.885780586188048e-15,
+      "reference_max": 0,
+      "max_active_diff": 0,
+      "silent_drift": 0,
+      "teacher_only_error": 0.00026050227791530017,
+      "v_injection": 0,
+      "tick0": 2.105468422424276e-05,
+      "full": 0.004804410497467959,
+      "after_first": 0.004804410497467959
+    },
+    "champion": {
+      "passed": true,
+      "max_action": 2.8721247543606054e-06,
+      "max_ATP": 7.402777844056629e-07,
+      "min_ATP": 0.7500995367904277,
+      "max_perm": 2.8033131371785203e-15,
+      "reference_max": 0,
+      "max_active_diff": 0,
+      "silent_drift": 0,
+      "teacher_only_error": 0.00026050227791530017,
+      "v_injection": 0,
+      "tick0": 2.105468422424276e-05,
+      "full": 0.004804410497467959,
+      "after_first": 0.004804410497467959
+    }
+  },
+  "native": {
+    "selection": {
+      "n": 1024,
+      "checks": 0,
+      "max_torque": 0,
+      "seconds": 20.50611398788169,
+      "p99_max_ms": {
+        "life": 0.019760802388191223
+      },
+      "traces": [
+        "bcfe10e2a4d8cf2fbaadaa1fe799a280d25ae480cfc2b486014edf2badff7b2f"
+      ]
+    },
+    "blind": {
+      "n": 2080,
+      "checks": 287872000,
+      "max_torque": 0,
+      "seconds": 73.9857361302711,
+      "p99_max_ms": {
+        "life": 0.03787502646446228,
+        "imitation": 0.0029685907065868378,
+        "recall": 0.002991030924022216,
+        "waypoint": 0.0031311064958572388,
+        "transition": 0.002935994416475296
+      },
+      "traces": [
+        "7b2e478055b818b95e4fbaa875a6c3fdc9f0027736a0aba3ad28e960bb67a679",
+        "df5f64510cbc3b5318c3d981f8199f8c383d0da9d11a4565a8566b2f5769959d",
+        "ad92ab9ea6a9dd8c7947f0822f96e607535a99a546d965a4d453040014419fd8",
+        "6aa2a9867369ef5370169878add635f3c9c1b4ba85454e32a9f01558426652ce",
+        "d9785edb0175692c48a9ccdf29328d7f7fc80c8bc4a80df712906a8dd0ed2bbc"
+      ]
+    }
+  },
+  "clones": 8320,
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "C-M8",
+    "C-M32",
+    "D-M8",
+    "D-M32",
+    "A-NoPlastic",
+    "B-NoPlastic",
+    "D-NoPlastic",
+    "D-WrongDemo",
+    "D-DoubleScale"
+  ],
+  "fields": [
+    "Quad10",
+    "Quad160",
+    "QuadGain",
+    "Crawler40",
+    "Hex170"
+  ],
+  "device": "NVIDIA GeForce RTX 5080",
+  "training_lives": 1228800,
+  "seconds": 1891.9226113609038,
+  "torque_checks": [
+    [
+      65536,
+      32768
+    ],
+    [
+      65536,
+      32768
+    ]
+  ],
+  "sentinel_max_torque": 0,
+  "overflow_flags": {
+    "quad": 0,
+    "crawler": 0
+  },
+  "raw_bytes": 19083308,
+  "tests": 130,
+  "alpha": 0.05
+}

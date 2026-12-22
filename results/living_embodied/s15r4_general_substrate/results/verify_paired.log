@@ -1,0 +1,6 @@
+exam False 1024 24.38858802197501 seconds 0 torque checks
+replay selection p99 ms 0.00696210190653801
+exam True 960 30.15452440874651 seconds 117504000 torque checks
+replay blind p99 ms 0.01513082534074792
+Paired engineering PASS / original scale gate FAIL
+exit 0

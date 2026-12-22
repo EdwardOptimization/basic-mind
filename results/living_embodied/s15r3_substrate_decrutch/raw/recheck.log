@@ -1,0 +1,3 @@
+selection 1024 bit-identical; p99 max 0.006939754821360116
+blind 960 bit-identical; p99 max 0.01802307553589355
+ENGINEERING PASS {'family': 100, 'exact': True, 'significant': 40, 'paired_n': 32} slowest p99 ms 0.01802307553589355

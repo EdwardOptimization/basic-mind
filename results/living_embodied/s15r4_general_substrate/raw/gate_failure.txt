@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r4_general_substrate/gates.py", line 134, in <module>
+    dump("raw/" + name + ".json", gates(name == "champion"))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r4_general_substrate/gates.py", line 103, in gates
+    assert ratio < 0.02 if a % 2 else abs(ratio - abs(1 - factor)) < 1.0e-12
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

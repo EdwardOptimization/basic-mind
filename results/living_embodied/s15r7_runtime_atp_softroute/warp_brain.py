@@ -1,0 +1,417 @@
+"""Factorial StreamDNA. Inputs, actions and all resident state are float32."""
+
+import runtime  # noqa: F401  (isolate caches before importing Warp or NumPy)
+import numpy as np
+import warp as wp
+
+wp.set_module_options({"enable_backward": False, "max_unroll": 4})
+A = wp.array2d(dtype=float)
+I = wp.array2d(dtype=int)
+T = wp.array3d(dtype=float)
+S = wp.array4d(dtype=float)
+V12 = wp.types.vector(12, wp.float32)
+V8 = wp.types.vector(8, wp.float32)
+
+
+def decode(dna, arm):
+    """Decode once at birth, using the precision of infant::Gene."""
+    assert dna.shape == (len(arm),72)
+    assert not dna[:,70:].any()
+    raw = 2 * np.tanh(0.5 * dna.astype("d").T)
+    b = raw[:60].copy()
+    b[56:60]=raw[52:56]
+    b[52:56]=0
+    dyn=raw[56:68].copy()
+    dyn[4:10] *= .5
+    dyn[-2:]=.04+.94*(.5+.5*np.tanh(dyn[-2:]))
+    gate = lambda a: 0.5 + 0.5 * np.tanh(a)
+    rho = 0.96 * gate(0.72 + b[45])
+    extra = [
+        0.00001 + 0.00044 * gate(b[28] - 0.6),
+        0.01 + 0.28 * gate(b[29]),
+        0.0004 + 0.022 * gate(b[30]),
+        0.015 + 1.8 * gate(b[31] - 0.85),
+        0.48 + 0.51 * gate(0.64 + b[34]),
+        0.01 + 0.17 * gate(b[44] - 0.45),
+        rho,
+        np.sqrt(1 - rho * rho),
+        0.18 + 1.64 * gate(b[46] - 0.45),
+        0.006 * gate(b[47] - 0.55),
+        0.002 + 0.056 * gate(b[48]),
+        *[np.zeros(len(arm))]*4,
+        0.004 + 0.09 * gate(b[58] - 0.45),
+        np.zeros(len(arm)),
+        arm>=2,
+        np.zeros(len(arm)),
+    ]
+    extra = np.array(extra)
+    est = np.array([.002+.148*gate(raw[68]),.96*gate(raw[69])])
+    return np.ascontiguousarray(np.vstack([b, extra, dyn,est]), "f")
+
+
+def prototypes(mode):
+    c = np.zeros((8, 12), "f")
+    H = np.array([[1, 1, 1, 1], [1, -1, 1, -1], [1, 1, -1, -1], [1, -1, -1, 1]])
+    for k in range(8):
+        sign = 1 if k < 4 else -1
+        c[k, :3] = sign * H[[2, 1, 3], k % 4] / np.sqrt(3)
+
+    return c
+
+
+@wp.func
+def soft(x: float):
+    return x / wp.sqrt(1.0 + x * x)
+
+
+@wp.func
+def gate(x: float):
+    return 0.5 + 0.5 * wp.tanh(x)
+
+
+@wp.func
+def read(b: A, i: int, k: int, z: wp.vec4):
+    return soft(
+        b[k, i] * z[0] + b[k + 1, i] * z[1] + b[k + 2, i] * z[2] + b[k + 3, i] * z[3]
+    )
+
+
+@wp.func
+def change(b: A, i: int, w: float, s: float, r: float, u: float, c: float, tau: float):
+    z = wp.vec4()
+    for j in range(4):
+        k = 4 * j
+        z[j] = soft(
+            0.003 * b[k, i] * w
+            + 0.075 * b[k + 1, i] * s
+            + 0.16 * b[k + 2, i] * r
+            + 12.0 * b[k + 3, i] * u
+        )
+    return wp.vec3(
+        tau * (c * 0.038 * read(b, i, 16, z) - b[60, i] * w),
+        tau * b[61, i] * (read(b, i, 20, z) - s),
+        tau * b[62, i] * (read(b, i, 24, z) - r),
+    )
+
+
+@wp.func_native("return copysignf(log1pf(fabsf(x)),x);")
+def symlog(x: float) -> float: ...
+
+
+@wp.func
+def relative(agc:T, j:int, i:int, s:float, adapt:bool, first:bool):
+    mu = s if first else agc[0,j,i]
+    var = 0.0 if first else agc[1,j,i]
+    if adapt:
+        diff = s-mu
+        mu += 0.0005*diff
+        var += 0.005*(diff*diff-var)
+    agc[0,j,i]=mu
+    agc[1,j,i]=var
+    return 0.20*symlog((s-mu)/(wp.sqrt(var)+0.00001))
+
+
+@wp.kernel
+def context(
+    b: A,
+    x: A,
+    eps: A,
+    flags: I,
+    n: int,
+    mode: int,
+    cmd: A,
+    ch: T,
+    cen: T,
+    osc: T,
+    h: A,
+    f: A,
+    agc: T,
+):
+    i = wp.tid()
+    adapt = flags[0, i] != 0
+    smooth_route = b[77,i] != 0.0
+    first_tick = h[7,i]==0.0
+    dyn = int(16)
+    y = 3*n
+    a = V12()
+    offset = int(3)
+    urel = wp.vec3()
+    reward = float(0.0)
+    err2 = float(0.0)
+    for j in range(3):
+        val = x[y+7+j if j<2 else y+6,i]
+        idx = 8+n+j
+        urel[j] = relative(agc,idx,i,val,adapt,first_tick)
+        scale = wp.sqrt(agc[1,idx,i])+0.00001
+        a[j] = 0.45*symlog((cmd[j,i]-agc[0,idx,i])/scale)
+        d = symlog((cmd[j,i]-val)/scale)
+        err2 += d*d
+    reward = -wp.sqrt(err2/3.0)
+    avg = float(0.0)
+    rms = float(0.0)
+    for j in range(8):
+        raw = x[y+j+(1 if j<2 else 2),i]
+        a[3+j]=relative(agc,j,i,raw,adapt,first_tick)
+        f[dyn+j,i]=a[3+j]
+        avg += a[3+j]
+        rms += a[3+j]*a[3+j]
+    in1 = avg*0.125
+    in2 = wp.sqrt(rms*0.125)
+    diff_r = reward-h[0,i]
+    pool = float(0.0)
+    noise = float(0.0)
+    for j in range(n):
+        ch[6,j,i]=relative(agc,8+j,i,x[n+j,i],adapt,first_tick)
+        if adapt:
+            u = ch[1, j, i] - ch[0, j, i]
+            delta = x[j, i] - ch[0, j, i]
+            power = ch[2, j, i] + b[65, i] * (u * u - ch[2, j, i])
+            cross = ch[3, j, i] + b[65, i] * (u * delta - ch[3, j, i])
+            ch[2, j, i] = power
+            ch[3, j, i] = cross
+            ch[4, j, i] = soft(3.0 * cross / (power + 0.000025))
+            ch[0, j, i] = x[j, i]
+            ch[1, j, i] = x[2 * n + j, i]
+            ch[5, j, i] = b[66, i] * ch[5, j, i] + b[67, i] * eps[j, i]
+        pool += ch[4, j, i]
+        noise += ch[5, j, i]
+    h[3, i] = pool / float(n)
+    active = int(8)
+    for k in range(active):
+        dist = float(0.0)
+        for j in range(offset + 8):
+            e = a[j] - cen[k,j,i]
+            dist += e*e
+        val = -osc[k,2,i]*dist
+        osc[k,3,i] = val
+    h[7,i]=float(active)
+    first = int(0)
+    second = int(-1)
+    best = osc[0,3,i]
+    if smooth_route:
+        for k in range(1,active):
+            best=wp.max(best,osc[k,3,i])
+    else:
+        runner = float(0.0)
+        for k in range(1,active):
+            val=osc[k,3,i]
+            if val>best:
+                second=first
+                runner=best
+                first=k
+                best=val
+            elif second<0 or val>runner:
+                second=k
+                runner=val
+    denom=float(0.0)
+    for k in range(active):
+        weight=float(0.0)
+        if smooth_route or k==first or k==second:
+            weight=wp.exp(osc[k,3,i]-best)
+        osc[k,3,i]=weight
+        denom+=weight
+    vt=float(0.0)
+    ps=float(0.0)
+    for k in range(active):
+        prob=osc[k,3,i]/denom
+        osc[k,3,i]=prob
+        ps+=prob
+        vt+=prob*osc[k,4,i]
+        if not smooth_route and (k==first or k==second) and prob<=0.0:
+            h[9,i]=1.0
+    if wp.abs(ps-1.0)>=1.0e-6:
+        h[9,i]=1.0
+    td=diff_r+b[92,i]*(vt-h[10,i])
+    h[10,i]=vt
+    if adapt and flags[1,i]!=0:
+        for k in range(active):
+            lr=b[91,i]*osc[k,3,i]
+            osc[k,4,i]+=lr*soft(td)-0.001*lr*osc[k,4,i]
+    col=float(0.0)
+    h[2,i] = wp.tanh(b[56,i]*td)
+    if adapt:
+        h[0,i]+=b[75,i]*diff_r
+        h[1,i]+=b[65,i]*(reward-h[1,i])
+    speed=soft(h[1,i])
+    h[4,i]=2.0*gate(b[32,i]*speed)
+    target = 0.18 + 3.9 * gate(b[49, i] + b[50, i] * speed)
+    eta = 0.04 * gate(b[39, i]) * soft(noise / wp.sqrt(float(n))) if adapt else 0.0
+    for k in range(active):
+        p=osc[k,3,i]
+        re=osc[k,0,i]
+        im=osc[k,1,i]
+        r0=b[79,i]*re+b[80,i]*im+b[83,i]*p+b[84,i]*in1+b[85,i]*in2+eta
+        r1=b[81,i]*re+b[82,i]*im+b[86,i]*p+b[87,i]*in1+b[88,i]*in2-eta
+        osc[k,0,i]=(1.0-b[89,i])*re+b[89,i]*wp.tanh(r0)
+        osc[k,1,i]=(1.0-b[90,i])*im+b[90,i]*wp.tanh(r1)
+        col+=wp.sqrt(p*(osc[k,0,i]*osc[k,0,i]+osc[k,1,i]*osc[k,1,i])+1.0e-8)
+        if adapt:
+            osc[k,2,i]+=b[70,i]*p*(target-osc[k,2,i])
+            for j in range(offset+8):
+                cen[k,j,i]+=b[69,i]*p*(a[j]-cen[k,j,i])
+        f[2*k,i]=p*osc[k,0,i]
+        f[2*k+1,i]=p*osc[k,1,i]
+    h[11,i]=col*0.125
+
+
+@wp.func
+def mix(b: A, i: int, k: int, r: float, m: float):
+    return gate(b[k, i] + b[k + 1, i] * r + b[k + 2, i] * m)
+
+
+@wp.kernel
+def fused(b: A, x: A, flags: I, n: int, ch: T, h: A, f: A, osc: T, s: S, out: A, energy: A, work: A):
+    j, i = wp.tid()
+    r = ch[4, j, i]
+    mean = h[3, i]
+    m = 0.12 + 2.48 * mix(b, i, 35, r, mean)
+    w38 = gate(b[38,i]+b[39,i]*r+b[40,i]*mean)
+    sigma = 0.012 + 0.203 * w38
+    if flags[0, i] != 0:
+        energy[j, i] += sigma * sigma
+    p = 0.02 + 1.98 * mix(b, i, 41, r, mean)
+    xi = sigma * ch[5, j, i] if flags[0, i] != 0 else 0.0
+    u = float(0.0)
+    dyn = int(16)
+    limit = int(25)
+    remodel=float(0.0)
+    for k in range(limit):
+        pre = ch[6,j,i] if k==24 else f[k,i]
+        w = s[0, j, k, i]
+        u += w * pre
+        if flags[1, i] != 0:
+            trace = b[64, i] * s[3, j, k, i] + s[4, j, k, i]
+            s[3, j, k, i] = trace
+            s[4, j, k, i] = pre * xi
+            if k < dyn and b[77,i]==0.0:
+                if osc[k//2,3,i] == 0.0:
+                    continue
+            a = s[1, j, k, i]
+            c = s[2, j, k, i]
+            dz = change(
+                b,
+                i,
+                w,
+                a,
+                c,
+                h[2, i] * p * trace,
+                h[4, i],
+                1.0 if k < dyn else b[63, i],
+            )
+            s[0, j, k, i] = w + dz[0]
+            remodel+=wp.abs(s[0,j,k,i]-w)
+            s[1, j, k, i] = a + dz[1]
+            s[2, j, k, i] = c + dz[2]
+    act=wp.tanh(m*u+xi)
+    out[j,i]=act
+    work[j,i]=6.0*remodel+4.0*((sigma*sigma if flags[0,i]!=0 else 0.0)+0.05*act*act)
+
+
+@wp.kernel
+def account(n:int, h:A, work:A, cost:A):
+    i=wp.tid()
+    x=float(0.0)
+    for j in range(n):
+        x+=work[j,i]
+    total=h[11,i]+x/float(n)
+    cost[0,i]=total
+    cost[1,i]+=total
+
+
+@wp.kernel
+def initialize(b: A, n: int, proto: A, ch: T, cen: T, osc: T):
+    i = wp.tid()
+    for j in range(n):
+        ch[2, j, i] = 0.0004
+        ch[3, j, i] = 0.0004
+    for k in range(8):
+        osc[k, 2, i] = b[68, i]
+        for j in range(12):
+            cen[k, j, i] = proto[k,j]
+
+
+class Brain:
+    def __init__(self, W, n, mode):
+        self.W, self.n, self.mode = W, n, mode
+        self.proto = wp.array(prototypes(mode), dtype=float)
+
+        def alloc(*dims, dtype=float):
+            return wp.zeros((*dims, W), dtype=dtype)
+
+        self.b = alloc(93)
+        self.cost=alloc(2)
+        self.work=alloc(n)
+        self.energy = alloc(n)
+        self.x = alloc(3 * n + 14)
+        self.eps = alloc(n)
+        self.flags = alloc(2, dtype=int)
+        self.cmd = alloc(5)
+        self.ch = alloc(7, n)
+        self.cen = alloc(8, 12)
+        self.osc = alloc(8, 5)
+        self.h = alloc(13)
+        self.agc = alloc(2, 11 + n)
+        self.f = alloc(25)
+        self.syn = alloc(5, n, 25)
+        self.out = alloc(n)
+
+    def birth(self, dna, arm):
+        assert len(dna) == self.W and dna.dtype == np.float32 and np.isfinite(dna).all()
+        self.b.assign(decode(dna, arm))
+        for a in (
+            self.cost, self.work,
+            self.agc,
+            self.cen,
+            self.f,
+            self.ch,
+            self.osc,
+            self.h,
+            self.syn,
+            self.out,
+            self.energy,
+        ):
+            a.zero_()
+        wp.launch(
+            initialize,
+            self.W,
+            [self.b, self.n, self.proto, self.ch, self.cen, self.osc],
+        )
+
+    def tick(self):
+        wp.launch(
+            context,
+            self.W,
+            [
+                self.b,
+                self.x,
+                self.eps,
+                self.flags,
+                self.n,
+                int(self.mode == "B"),
+                self.cmd,
+                self.ch,
+                self.cen,
+                self.osc,
+                self.h,
+                self.f,
+                self.agc,
+            ],
+        )
+        wp.launch(
+            fused,
+            (self.n, self.W),
+            [
+                self.b,
+                self.x,
+                self.flags,
+                self.n,
+                self.ch,
+                self.h,
+                self.f,
+                self.osc,
+                self.syn,
+                self.out,
+                self.energy, self.work,
+            ],
+        )
+        wp.launch(account,self.W,[self.n,self.h,self.work,self.cost])

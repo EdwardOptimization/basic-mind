@@ -1,0 +1,175 @@
+../s15r4b_general_substrate_fix/world.hpp: OK
+../s15r4b_general_substrate_fix/brain.hpp: OK
+../s15r4b_general_substrate_fix/life.hpp: OK
+../s15r4b_general_substrate_fix/native.cpp: OK
+../s15r4b_general_substrate_fix/tests.cpp: OK
+../s15r4b_general_substrate_fix/gates.py: OK
+../s15r4b_general_substrate_fix/gpu_engine.py: OK
+../s15r4b_general_substrate_fix/warp_brain.py: OK
+../s15r4b_general_substrate_fix/warm.py: OK
+../s15r4b_general_substrate_fix/train.py: OK
+../s15r4b_general_substrate_fix/pipeline.py: OK
+../s15r4b_general_substrate_fix/analysis.py: OK
+../s15r4b_general_substrate_fix/plot.py: OK
+../s15r4b_general_substrate_fix/dynamics.py: OK
+../s15r4b_general_substrate_fix/atlas.py: OK
+../s15r4b_general_substrate_fix/streams.py: OK
+../s15r4b_general_substrate_fix/runtime.py: OK
+../s15r4b_general_substrate_fix/build.sh: OK
+../s15r4b_general_substrate_fix/verify.py: OK
+../e3_scale500k_multimorph/raw/quad.xml: OK
+../e3_scale500k_multimorph/raw/crawler.xml: OK
+LOCK.initial.md: OK
+raw/gen0.npy: OK
+raw/quad.xml: OK
+raw/crawler.xml: OK
+sources.sha256: OK
+initial.sha256: OK
+raw/pre.json: OK
+r4b_reference.hpp: OK
+tests.cpp: OK
+gates.py: OK
+brain.hpp: OK
+warp_brain.py: OK
+world.hpp: OK
+gpu_engine.py: OK
+train.py: OK
+warm.py: OK
+atlas.py: OK
+streams.py: OK
+runtime.py: OK
+build.sh: OK
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r5_microcolumn_cortex/cache/warp/1.20.1
+Module warp_brain ff91d52 load on device 'cuda:0' took 1.14 ms  (cached)
+Module gpu_engine 9c2700f load on device 'cuda:0' took 1.26 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 1.04 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.89 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 1.32 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.86 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.99 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.78 ms  (cached)
+Module _kinematics_lanes__locals__kernel_10bcd98f 3c5c015 load on device 'cuda:0' took 4.18 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 5.79 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 2.82 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 2.94 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 1.49 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.75 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.74 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 52061b4 load on device 'cuda:0' took 0.75 ms  (cached)
+Module _nxn_broadphase__locals__kernel_52061b42 57fd0d7 load on device 'cuda:0' took 0.77 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_52df26d2 52df26d load on device 'cuda:0' took 1.26 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.93 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 1.21 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 3.20 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_85ac2057 7ebd926 load on device 'cuda:0' took 1.73 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 1.01 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.84 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.75 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.82 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 14.89 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 2.81 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 1.83 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 1.91 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 1.21 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.75 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.79 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.69 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 1.44 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.85 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.76 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.81 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.75 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.76 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_3e61e75c c8fcdb9 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_a5dd7a0b a5dd7a0 load on device 'cuda:0' took 1.76 ms  (cached)
+Module atlas ea83454 load on device 'cuda:0' took 718.67 ms  (compiled)
+Module _euler_damp_qfrc__locals__kernel_190ba300 190ba30 load on device 'cuda:0' took 1.60 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.91 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.82 ms  (cached)
+Module _kinematics_lanes__locals__kernel_78f4087e b96939f load on device 'cuda:0' took 1.29 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_a95e1e4c b8babc2 load on device 'cuda:0' took 1.15 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_ce57de7c cc5f1c3 load on device 'cuda:0' took 1.89 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_50d87a0b 50d87a0 load on device 'cuda:0' took 1.63 ms  (cached)
+prepared {'start': '2026-12-21T15:03:41.189709+00:00', 'gens': [], 'device': 'NVIDIA GeForce RTX 5080', 'init_s': 2.9137372160330415, 'control_s_tick': 0.00013976254407316446}
+generation 1 26.06913940422237 22.756228675495493 26.070939666125923
+generation 2 25.902671790216118 22.860840236347155 51.975488926284015
+generation 3 25.49146944191307 23.227665075636573 77.46920371800661
+generation 4 24.71758570196107 23.95664349228033 102.39819222642109
+generation 5 25.274134517181665 23.43655492539181 127.67937625432387
+generation 6 25.10406961897388 23.605846047027413 152.78921038238332
+generation 7 24.70815428206697 23.993227392748576 177.5022704442963
+generation 8 24.730680665932596 23.98115245040627 202.23835295904428
+generation 9 24.479217209853232 24.214533012318082 226.72158298222348
+generation 10 24.462364121805876 24.230727715419384 251.1874940060079
+generation 11 24.30707395495847 24.388807965092123 275.4988643042743
+generation 12 24.17875505425036 24.51018912368462 299.68129024421796
+generation 13 24.271557387895882 24.411178087210683 323.9570973692462
+generation 14 24.227172097656876 24.46917540599208 348.18687413912266
+generation 15 24.22751949587837 24.441757658296204 372.4174436670728
+generation 16 24.334636598359793 24.372004837605466 396.7556609483436
+generation 17 24.20449420576915 24.502650287192377 420.9652728224173
+generation 18 24.29388617584482 24.400419487031204 445.26435483805835
+generation 19 24.186572812031955 24.53363177515871 469.45532183907926
+generation 20 24.14827854791656 24.558301106454024 493.6077099661343
+generation 21 24.14262546086684 24.556865993855183 517.7548680803739
+generation 22 23.83131745317951 24.88282170981265 541.590086015407
+generation 23 24.11465021967888 24.614593744641322 565.7081611524336
+generation 24 24.754542127251625 23.928543195179145 590.4661301360466
+generation 25 24.44123332714662 24.245679882272327 614.9119714410044
+generation 26 23.90140861319378 24.827810436202746 638.8177456040867
+generation 27 23.62561906222254 25.12557418403633 662.4494492080994
+generation 28 23.7527271900326 24.971070784237277 686.2065123054199
+generation 29 23.70034373179078 25.021552017566957 709.9114744351245
+generation 30 23.84543287102133 24.84602165636726 733.7615452213213
+generation 31 23.869026815984398 24.833850641084542 757.6360406810418
+generation 32 23.997017537243664 24.6963320981536 781.6370928101242
+generation 33 24.419054958038032 24.27342435110308 806.0613915002905
+generation 34 23.917816889006644 24.775544500398635 829.9838902824558
+generation 35 23.899579403921962 24.80510498950356 853.8886454021558
+generation 36 23.94497144082561 24.74987377657027 877.8374996623024
+generation 37 23.564349164720625 25.15441156127001 901.40745876031
+generation 38 24.446735163219273 24.263385429871086 925.8583253994584
+generation 39 24.063459876924753 24.633871670265737 949.9266189420596
+generation 40 24.14441175106913 24.58869300325168 974.075795583427
+generation 41 24.228692287113518 24.464377316154703 998.3103672764264
+generation 42 24.14921408193186 24.561364565346512 1022.4682201920077
+generation 43 24.054653139784932 24.64062723311157 1046.5281712641008
+generation 44 23.697820738889277 25.02295427782877 1070.232919844333
+generation 45 23.661277589853853 25.083157744167096 1093.9798741270788
+generation 46 23.73910738993436 24.99105965017324 1117.7259390261024
+generation 47 24.08479551412165 24.642014384181138 1141.8686595223844
+generation 48 24.215894029010087 24.720069156438754 1166.0908419163898
+generation 49 24.244409173261374 24.4399769853859 1190.3403733964078
+generation 50 24.343007914721966 24.33986356996727 1214.6889208313078
+generation 51 23.980825590901077 24.73303708933348 1238.675426159054
+generation 52 23.817015850916505 24.90793954428531 1262.498410987202
+generation 53 23.931069987360388 24.791171023761517 1286.4349073544145
+generation 54 23.829817469697446 24.90123089056924 1310.2745493394323
+generation 55 23.910009877290577 24.804501523589433 1334.1897461311892
+generation 56 23.982599013950676 24.746342266795928 1358.1798782851547
+generation 57 24.42312467098236 24.286992071487216 1382.6090728342533
+generation 58 24.09357067104429 24.647450925730734 1406.7086545634083
+generation 59 23.927933578379452 24.769624827109062 1430.6418100101873
+generation 60 24.349460558965802 24.36161546141833 1454.9991395650432
+generation 61 24.00739250704646 24.697646438019156 1479.0163822304457
+generation 62 23.819610338192433 24.895014709330134 1502.8411429612897
+generation 63 23.773774841800332 24.914401054264843 1526.6204845062457
+generation 64 24.31395642226562 24.38411103773942 1550.9374665892683
+generation 65 23.90738635417074 24.807285729940848 1574.849297608249
+generation 66 24.08714271429926 24.617958354752773 1598.9413191131316
+generation 67 24.46085948497057 24.256404105394036 1623.407141905278
+generation 68 24.52166515495628 24.19781542472312 1647.9340529711917
+generation 69 24.476502366829664 24.210604791309947 1672.4140143371187
+generation 70 24.395875374320894 24.29123995375629 1696.8630167921074
+generation 71 24.509840921964496 24.18483036773187 1721.3789190142415
+generation 72 24.566487580072135 24.140471930779086 1745.9529315051623
+generation 73 24.67381509486586 24.04772407567125 1770.6330893901177
+generation 74 24.484332428779453 24.238303569217017 1795.1234294120222
+generation 75 24.621320880018175 24.106059994163395 1819.7509252293967

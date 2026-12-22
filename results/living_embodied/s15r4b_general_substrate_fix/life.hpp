@@ -1,0 +1,275 @@
+#pragma once
+#include "brain.hpp"
+#include "world.hpp"
+using namespace infant;
+static_assert(mjVERSION_HEADER == 4002000 && sizeof(float) == 4);
+#ifdef NDEBUG
+#error assertions required
+#endif
+constexpr double rr = .1225;
+double sq(const Z &a, const Z &b = {}) {
+  double d = 0;
+  for (int k = 0; k < 3; k++)
+    d += (a[k] - b[k]) * (a[k] - b[k]);
+  return d;
+}
+Z instant(const F *y) { return {y[7] / .20, y[8] / .20, y[6] / .80}; }
+Z finish(Z z) {
+  for (auto &x : z)
+    x /= 50;
+  double r = sqrt(sq(z));
+  if (r > 3)
+    for (auto &x : z)
+      x *= 3 / r;
+  return z;
+}
+struct Atlas {
+  Z c[24]{};
+  double V = 0;
+  int size = 1;
+  double nearest(const Z &z) const {
+    double x = sq(z, c[0]);
+    for (int j = 1; j < size; j++)
+      x = min(x, sq(z, c[j]));
+    return x;
+  }
+  void volume() {
+    Z mean{};
+    for (int k = 0; k < size; k++)
+      for (int i = 0; i < 3; i++)
+        mean[i] += c[k][i];
+    for (auto &x : mean)
+      x /= size;
+    double L[3][3]{};
+    V = 0;
+    for (int i = 0; i < 3; i++)
+      for (int j = 0; j <= i; j++) {
+        double x = 0;
+        for (int k = 0; k < size; k++)
+          x += (c[k][i] - mean[i]) * (c[k][j] - mean[j]);
+        x = x / (size * rr) + (i == j);
+        for (int k = 0; k < j; k++)
+          x -= L[i][k] * L[j][k];
+        if (i == j) {
+          assert(x > 0);
+          L[i][j] = sqrt(x);
+          V += log2(L[i][j]);
+        } else
+          L[i][j] = x / L[j][j];
+      }
+  }
+  void update(const Z &z, bool up) {
+    if (up && size < 24 && nearest(z) > rr) {
+      c[size++] = z;
+      volume();
+    }
+  }
+};
+constexpr int masks[] = {10, 160, 0, 40, 170};
+mjModel *load(const char *path, int n) {
+  char e[2048]{};
+  mjModel *m = mj_loadXML(path, nullptr, e, sizeof e);
+  if (!m)
+    fprintf(stderr, "%s\n", e);
+  assert(m && m->nu == n && m->opt.timestep == .005 &&
+         m->opt.cone == mjCONE_ELLIPTIC && m->opt.iterations == 12 &&
+         m->opt.solver == mjSOL_NEWTON && mj_version() == mjVERSION_HEADER);
+  return m;
+}
+struct Life {
+  World w;
+  Brain b;
+  Atlas atlas;
+  int arm, field, mask = 0;
+  double torque = 0;
+  Life(mjModel *m, const float *g, int a, int f, const double *goals = nullptr)
+      : w(mj_copyModel(nullptr, m), goals), b(w.N, g, a), arm(a), field(f) {
+    for (auto &ch : b.a)
+      for (auto &s : ch.syn)
+        assert(!s.w && !s.s1 && !s.s2 && !s.lag && !s.e);
+  }
+  void injury(int sec, bool calm = false) {
+    bool injured = !calm && sec >= 60 && sec < 300;
+    mask = injured ? masks[field] : 0;
+    for (int i = 0; i < w.N; i++) {
+      double kp = injured && field == 2 && (i & 1) ? 16 * .30 : 16;
+      w.m->actuator_gainprm[mjNGAIN * i] = kp;
+      w.m->actuator_biasprm[mjNBIAS * i + 1] = -kp;
+    }
+  }
+};
+const char *paths[] = {"raw/quad.xml", "raw/crawler.xml", "raw/hex12.xml"};
+mjModel *model(int f) {
+  static mjModel *q = load(paths[0], 8), *c = load(paths[1], 6);
+  if (f < 4)
+    return f == 3 ? c : q;
+  static mjModel *h = load(paths[2], 12);
+  return h;
+}
+struct Record {
+  double z[3], up, rho, V, M, var, front, idx, drive, cmd[3], rho_cmd;
+};
+static_assert(sizeof(Record) == 15 * 8);
+void complete(const Life &l, int seconds, int injured) {
+  assert(l.w.steps == seconds * 200 && l.torque == 0);
+  assert(l.w.checks == injured * 200 * __builtin_popcount(masks[l.field]));
+  for (auto &warn : l.w.d->warning)
+    assert(!warn.number);
+}
+void same(const Brain &x, const Brain &y) {
+  for (int j = 0; j < x.n; j++)
+    assert(!memcmp(x.a[j].syn, y.a[j].syn, sizeof(x.a[j].syn)));
+}
+void probes(const Life &parent, const double *noise, const double *wind,
+            const double *goals, double *out, double *timing) {
+  for (int kind = 0; kind < 3; kind++) {
+    Life l = parent;
+    auto &w = l.w;
+    if (kind == 1) {
+      w.goals = goals;
+      w.spawn();
+    }
+    double progress = 0;
+    int count = kind == 1 ? 60 : (kind == 2 ? 12 : 24);
+    for (int sec = 0; sec < count; sec++) {
+      if (sec == 30)
+        l.injury(300);
+      int i = sec / 4;
+      Z target{}, sum{};
+      if (kind != 1) {
+        if (kind == 2)
+          target[0] = 1 - i;
+        else
+          target[i / 2] = i % 2 ? -1 : 1;
+        if (sec % 4 == 0)
+          w.sublow = 1;
+      }
+      for (int t = 0; t < 50; t++) {
+        F x[50], u[12];
+        double a[12];
+        auto eps = noise + 62 * (sec * 50 + t);
+        w.obs(x, eps);
+        if (kind == 2 && i == 1)
+          out[70] += 5 * hypot(w.d->qvel[0], w.d->qvel[1]);
+        double start = now();
+        auto y = x + 3 * w.N;
+        if (kind == 1) {
+          double theta = atan2(double(y[12]), double(y[11]));
+          target = {cos(theta), sin(theta), tanh(2 * theta)};
+        }
+        Z z = instant(y);
+        for (int j = 0; j < 3; j++)
+          sum[j] += z[j];
+        double var = l.b.tick(x, eps + 50, a, false, false, target,
+                              -sqrt(sq(z, target)));
+        assert(var == 0);
+        copy_n(a, w.N, u);
+        *timing++ = (now() - start) * 1000;
+        bool cap;
+        progress += w.step(u, l.mask, wind + 3 * sec, cap, l.torque) / 50;
+      }
+      if (kind != 1) {
+        auto p = out + (kind == 2 ? 49 : 0) + i * 7;
+        Z z = finish(sum);
+        for (int j = 0; j < 3; j++)
+          p[j] += z[j] / 4;
+        if (sec % 4 == 3) {
+          Z mean{p[0], p[1], p[2]};
+          double norm = sqrt(sq(mean));
+          p[3] = norm ? (kind == 2 ? mean[0] * target[0]
+                                   : mean[i / 2] * target[i / 2]) /
+                            norm
+                      : 0;
+          p[4] = sqrt(sq(mean, target));
+          p[5] = w.sublow > 0;
+          p[6] = p[5] && p[4] <= .45;
+        }
+      }
+    }
+    same(l.b, parent.b);
+    assert(!memcmp(l.b.center, parent.b.center, sizeof(l.b.center)));
+    assert(!memcmp(l.b.beta, parent.b.beta, sizeof(l.b.beta)));
+    assert(!memcmp(l.b.imu, parent.b.imu, sizeof(l.b.imu)));
+    for (int j = 0; j < w.N; j++)
+      assert(!memcmp(&l.b.a[j].dq, &parent.b.a[j].dq, sizeof(Sensor)));
+    complete(l, count, kind == 1 ? 30 : count);
+    if (kind == 1) {
+      out[42] = progress * 1000 / 60;
+      out[43] = w.spawned - 1;
+      out[44] = w.sublow > 0;
+      out[45] = out[44] && out[42] >= 40;
+    }
+    out[46 + kind] = w.checks;
+  }
+}
+void runlife(int arm, int field, const float *dna, bool exam, bool freeze,
+             const double *noise, const double *wind, const double *intents,
+             const double *goals, double *out, Record *log, double *probe,
+             double *timing) {
+  const bool calm = !exam;
+  Life l(model(field), dna, arm, field);
+  auto &w = l.w;
+  auto &a = l.atlas;
+  auto &b = l.b;
+  Brain snap = b;
+  double rho_cmd = 0, known = 0;
+  int upright = 0;
+  for (int sec = 0; sec < 330; sec++) {
+    if (sec == 0 || sec == 60 || sec == 300)
+      l.injury(sec, calm);
+    if (freeze && sec == 60)
+      snap = b;
+    w.sublow = 1;
+    Z sum{}, cmd{};
+    double var = 0;
+    copy_n(intents + 3 * (sec / 6), 3, cmd.begin());
+    assert(sq(cmd) <= 1.440000000001);
+    for (int t = 0; t < 50; t++, noise += 62) {
+      F x[50], u[12];
+      double act[12];
+      w.obs(x, noise);
+      double start = now();
+      Z z = instant(x + 3 * w.N);
+      for (int j = 0; j < 3; j++)
+        sum[j] += z[j];
+      double v = -sqrt(sq(z, cmd));
+      var += b.tick(x, noise + 50, act, true, !(freeze && sec >= 60), cmd, v);
+      copy_n(act, w.N, u);
+      timing[sec * 50 + t] = (now() - start) * 1000;
+      bool cap;
+      w.step(u, l.mask, wind + 3 * sec, cap, l.torque);
+    }
+    if (freeze && sec >= 60)
+      same(b, snap);
+    Z z = finish(sum);
+    bool up = w.sublow > 0;
+    upright += up;
+    a.update(z, up);
+    rho_cmd = .9 * rho_cmd + .1 * (up ? exp(-sq(z, cmd) / .245) : 0.);
+    assert(rho_cmd >= 0 && rho_cmd <= 1);
+    double rho = rho_cmd;
+    if (sec >= 165)
+      known += rho * a.V;
+    log[sec] = {{z[0], z[1], z[2]},
+                double(up),
+                rho,
+                a.V,
+                double(a.size),
+                var / 50,
+                0.,
+                -1.,
+                1.,
+                {cmd[0], cmd[1], cmd[2]},
+                rho_cmd};
+    if (exam && b.g.scale && (sec == 59 || sec == 269))
+      for (int i = 0; i < w.N; i++)
+        probe[(sec == 59 ? 71 : 83) + i] = b.a[i].syn[b.g.general ? 13 : 21].w;
+    if (exam && sec == 269)
+      probes(l, noise, wind + 3 * 270, goals, probe, timing + 16500);
+  }
+  complete(l, 330, calm ? 0 : 240);
+  out[0] = upright / 330. + (upright == 330);
+  out[1] = known / 165;
+  out[2] = l.torque;
+  out[3] = w.checks;
+}

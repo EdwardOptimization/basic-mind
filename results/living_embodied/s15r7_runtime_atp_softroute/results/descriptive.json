@@ -1,0 +1,32 @@
+{
+  "soft_panel": {
+    "C": {
+      "best_with_tax": 7,
+      "best_without_tax": 7,
+      "highest_taxed_score": 5.138637428100033,
+      "min_taxed_score": 4.466250646664117
+    },
+    "D": {
+      "best_with_tax": 6,
+      "best_without_tax": 6,
+      "highest_taxed_score": 4.2334778434919045,
+      "min_taxed_score": 3.40611964211278
+    }
+  },
+  "lower_D_seed_counts": {
+    "ATP_total": 32,
+    "sum_p2": 32,
+    "atp_remodel": 32,
+    "sigma2": 0
+  },
+  "remodel_windows": {
+    "C": [
+      0.0020714475329536557,
+      0.002040527593150928
+    ],
+    "D": [
+      0.000540086076263512,
+      0.0005515248506217276
+    ]
+  }
+}

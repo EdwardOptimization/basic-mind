@@ -1,0 +1,116 @@
+{
+  "experiment": "S2-I1",
+  "status": "BLOCKED_PRETRAINING",
+  "passed": false,
+  "training_generations": 0,
+  "selection_lives": 0,
+  "blind_lives": 0,
+  "clones": 0,
+  "holm_tests_run": 0,
+  "stage2_opened": false,
+  "champions": null,
+  "pretraining": {
+    "A": {
+      "reference_max": 0,
+      "joint_tick0": 0.2559824132634253,
+      "joint_full": 0.14909850529772756,
+      "joint_after_first": 0.007786491438825631,
+      "teacher_f": 2.4351017809388193,
+      "teacher_E": 1.4519203662200149,
+      "max_action": 6.841830818733741e-07,
+      "max_ATP": 9.38722384269397e-07,
+      "min_ATP": 0.8115531206130981,
+      "perm_error": 2.1163626406917047e-16,
+      "imu_error": 5.551115123125783e-16
+    },
+    "B": {
+      "reference_max": 0,
+      "joint_tick0": 0.2559824132634253,
+      "joint_full": 0.14909850529772756,
+      "joint_after_first": 0.007786491438825631,
+      "teacher_f": 2.4351017809388193,
+      "teacher_E": 1.4519203662200149,
+      "max_action": 1.8443073857010717e-07,
+      "max_ATP": 1.6634802735282506e-07,
+      "min_ATP": 0.9434942007064819,
+      "perm_error": 1.6653345369377348e-16,
+      "imu_error": 1.6653345369377348e-16
+    },
+    "C": {
+      "reference_max": null,
+      "joint_tick0": 0.002096899716143386,
+      "joint_full": 0.02008232846977226,
+      "joint_after_first": 0.020082328469772256,
+      "teacher_f": 0.020082328469772256,
+      "teacher_E": 0.009371913840475154,
+      "max_action": 5.69953439062687e-07,
+      "max_ATP": 3.1040445680474704e-07,
+      "min_ATP": 0.8065480589866638,
+      "perm_error": 2.8275992658421956e-16,
+      "imu_error": 3.0531133177191805e-16
+    },
+    "D": {
+      "reference_max": null,
+      "joint_tick0": 0.002096899716143386,
+      "joint_full": 0.02008232846977226,
+      "joint_after_first": 0.020082328469772256,
+      "teacher_f": 0.020082328469772256,
+      "teacher_E": 0.009371913840475154,
+      "max_action": 2.1580784651930446e-07,
+      "max_ATP": 1.9376223336919907e-07,
+      "min_ATP": 0.9192122220993042,
+      "perm_error": 2.7755575615628914e-16,
+      "imu_error": 3.3306690738754696e-16
+    }
+  },
+  "failures": [
+    [
+      "C",
+      "scaling",
+      {
+        "n": 6,
+        "group": "target",
+        "factor": 0.1,
+        "tick0": 0.0,
+        "full": 0.02008232846977226,
+        "after_first": 0.020082328469772256
+      }
+    ],
+    [
+      "C",
+      "scaling",
+      {
+        "n": 6,
+        "group": "teacher_f",
+        "factor": 0.1,
+        "tick0": 0.0,
+        "full": 0.02008232846977226,
+        "after_first": 0.020082328469772256
+      }
+    ],
+    [
+      "D",
+      "scaling",
+      {
+        "n": 6,
+        "group": "target",
+        "factor": 0.1,
+        "tick0": 0.0,
+        "full": 0.02008232846977226,
+        "after_first": 0.020082328469772256
+      }
+    ],
+    [
+      "D",
+      "scaling",
+      {
+        "n": 6,
+        "group": "teacher_f",
+        "factor": 0.1,
+        "tick0": 0.0,
+        "full": 0.02008232846977226,
+        "after_first": 0.020082328469772256
+      }
+    ]
+  ]
+}

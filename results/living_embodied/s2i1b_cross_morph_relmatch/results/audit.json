@@ -1,0 +1,105 @@
+{
+  "gates": {
+    "pre": {
+      "passed": true,
+      "max_action": 8.46158687926174e-07,
+      "max_ATP": 9.38722384269397e-07,
+      "min_ATP": 0.8065480589866638,
+      "max_perm": 9.367506770274758e-16,
+      "reference_max": 0,
+      "v_injection": 0,
+      "tick0": 0.2559824132634253,
+      "full": 0.14909850529772756,
+      "after_first": 0.007786491438825631
+    },
+    "champion": {
+      "passed": true,
+      "max_action": 4.152723087291754e-06,
+      "max_ATP": 1.9338033039328906e-06,
+      "min_ATP": 0.8355397582054138,
+      "max_perm": 1.5404344466674047e-15,
+      "reference_max": 0,
+      "v_injection": 0,
+      "tick0": 0.2559824132634253,
+      "full": 0.14909850529772756,
+      "after_first": 0.007786491438825631
+    }
+  },
+  "native": {
+    "selection": {
+      "n": 1024,
+      "checks": 0,
+      "max_torque": 0,
+      "seconds": 19.360844186041504,
+      "p99_max_ms": {
+        "life": 0.008464790880680084
+      },
+      "traces": [
+        "e28bacacbc5d17261eab1f626fda6a5a436cf26e8d2fd5ee52262c44c7097c9e"
+      ]
+    },
+    "blind": {
+      "n": 1920,
+      "checks": 265728000,
+      "max_torque": 0,
+      "seconds": 63.95770654315129,
+      "p99_max_ms": {
+        "life": 0.020262855105102128,
+        "imitation": 0.0024922192096710205,
+        "recall": 0.002469867467880249,
+        "waypoint": 0.0026319175958633423,
+        "transition": 0.0024586962535977355
+      },
+      "traces": [
+        "f8be6703456dd49d97e3e84fa14747c36af2af34ac911684f74ae9d938e84014",
+        "228b6dcd9e7aa58746a9945bdd768d6470cbdda42d5b010f946dc657198dd2e1",
+        "f5048552ebbc925820844ee19c0f1d403949ebda742b93146dc4ef47587a7d38",
+        "4468ae2cdbe85cc874f60b069464def76a71ad7cbc34c1323cc688d6dd6faefb",
+        "fe7ee40e2c7809a1494702837889c56f179fc3c2336ab7e2bdb96e90c2b26196"
+      ]
+    }
+  },
+  "clones": 7680,
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "A-NoPlastic",
+    "D-NoPlastic",
+    "A-WrongDemo",
+    "D-WrongDemo",
+    "A-HalfScale",
+    "D-HalfScale",
+    "A-DoubleScale",
+    "D-DoubleScale"
+  ],
+  "fields": [
+    "Quad10",
+    "Quad160",
+    "QuadGain",
+    "Crawler40",
+    "Hex170"
+  ],
+  "device": "NVIDIA GeForce RTX 5080",
+  "training_lives": 1228800,
+  "seconds": 1809.2093264777213,
+  "torque_checks": [
+    [
+      65536,
+      32768
+    ],
+    [
+      65536,
+      32768
+    ]
+  ],
+  "sentinel_max_torque": 0,
+  "overflow_flags": {
+    "quad": 0,
+    "crawler": 0
+  },
+  "raw_bytes": 18858170,
+  "tests": 120,
+  "alpha": 0.05
+}

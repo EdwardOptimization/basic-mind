@@ -1,0 +1,15 @@
+e9a70743cc5c606f346912c7840a987ebb3eb18fd349763ae6d4c941d0765990  ../e3_scale500k_multimorph/raw/quad.xml
+77f730435d93daf96cbf0ab9fa89e36c377d1c3165ebff8ecfe8ee581dc9a228  ../e3_scale500k_multimorph/raw/crawler.xml
+b657ab1f1211f74e39c03ab0b76e037e11c0189614e7ceea0befecf9e10c9677  ../s15r2_decrutch_2x2/brain.hpp
+97549e1c045ce7dd1836dc2c22a9ff00d208f587b1a14e665adeb7f5aafdc5bf  ../s15r2_decrutch_2x2/world.hpp
+cd81df9734b1a2e81b19254a62327c5ab2bbfffdc12fe1fc4b84f5e977eaca43  ../s15r2_decrutch_2x2/life.hpp
+f33141b89124ed002c7502f777d576e2bee2026fc517f67056377a1472e17d5b  ../s15r2_decrutch_2x2/warp_brain.py
+580b36a31d9eccc48c4cb6096e62b62607838c9bb76bb37914df55201e6490c6  ../s15r2_decrutch_2x2/gpu_engine.py
+31da7aab8462affbfa13e4967054e0ba64ca49f37443bfcc49b15c1784dda4f5  ../s15r2_decrutch_2x2/atlas.py
+a8153f3e773a66144e83a5eda345f8f1aeb7ae33626c95261f02ed38f536874d  ../s15r2_decrutch_2x2/runtime.py
+e62b26aac3b56e329684421487dfc60e95a035fa2f83efe4c782c67d00cc0b32  ../s15r2_decrutch_2x2/build.sh
+a03f53371fe29e64718d1f8c533bd17b735c38c7fe2e33dee91081282cb6d850  ../s15r2_decrutch_2x2/LOCK.initial.md
+01b1e727e48ec292622947f99f9f2c5a80f4f61eea0603c15826ef9a21244c5e  ../s15r2_decrutch_2x2/streams.py
+9ead23e3bc3e369a8fec96cd99bbe6948179d44c14c012ae52fe6cee86920698  ../s15r2_decrutch_2x2/train.py
+3c78d847e7f46f3fdc98c0ed9bc9e3bf16249e315e3256ac3fa3e3939a2508fa  ../s15r2_decrutch_2x2/pipeline.py
+d55214a5b76432cae05afad400989abff5f0e1bf4d95d3aa4ba156b71ceca9a8  ../../../.venvs/gpu_physics/lib/python3.12/site-packages/mujoco/libmujoco.so.4.2.0

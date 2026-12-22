@@ -1,0 +1,18 @@
+exam False 1024 20.837507302872837 seconds 0 torque checks
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s15r9_basal_atp_sparse_td/cache/warp/1.20.1
+Module warp_brain 259d64a load on device 'cuda:0' took 2.04 ms  (cached)
+tested width 6
+tested width 8
+tested width 12
+failures [['D', 'perm_error', np.float64(1.5332179970073412e-13)], ['D', 'imu_error', np.float64(2.045724700749929e-13)], ['D', '6_50', 'action', np.float64(1.685887252478313e-05)], ['D', '8_50', 'action', np.float64(3.2602771091599925e-05)], ['D', '12_50', 'action', np.float64(5.801513437411754e-05)], ['D', '12_50', 'ATP_total', np.float64(1.0053367575757477e-05)], ['D', '12_5', 'action', np.float64(1.1870810785102881e-05)]]
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s15r9_basal_atp_sparse_td/gates.py", line 138, in <module>
+    assert g['passed']
+           ~^^^^^^^^^^
+AssertionError

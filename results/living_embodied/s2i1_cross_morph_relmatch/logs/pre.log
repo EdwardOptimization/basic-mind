@@ -1,0 +1,17 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2i1_cross_morph_relmatch/cache/warp/1.20.1
+Module warp_brain 669b0e5 load on device 'cuda:0' took 1340.50 ms  (compiled)
+tested width 6
+tested width 8
+tested width 12
+failures [['C', 'scaling', {'n': 6, 'group': 'target', 'factor': 0.1, 'tick0': 0.0, 'full': 0.02008232846977226, 'after_first': 0.020082328469772256}], ['C', 'scaling', {'n': 6, 'group': 'teacher_f', 'factor': 0.1, 'tick0': 0.0, 'full': 0.02008232846977226, 'after_first': 0.020082328469772256}], ['D', 'scaling', {'n': 6, 'group': 'target', 'factor': 0.1, 'tick0': 0.0, 'full': 0.02008232846977226, 'after_first': 0.020082328469772256}], ['D', 'scaling', {'n': 6, 'group': 'teacher_f', 'factor': 0.1, 'tick0': 0.0, 'full': 0.02008232846977226, 'after_first': 0.020082328469772256}]]
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s2i1_cross_morph_relmatch/gates.py", line 144, in <module>
+    assert g['passed']
+           ~^^^^^^^^^^
+AssertionError
