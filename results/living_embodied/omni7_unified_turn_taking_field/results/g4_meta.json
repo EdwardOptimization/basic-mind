@@ -1,0 +1,64 @@
+{
+  "backend": "Colab-G4-CUDA-Saturated (NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB)",
+  "evo_lives": 480000,
+  "evo_seconds": 411.0776531720003,
+  "champions": {
+    "A_Flat_EmergentTurn": {
+      "arm_id": 0,
+      "label": "mean_g125_r1",
+      "rep": 1,
+      "val_fit": 0.9678836464881897,
+      "net_bytes": 416,
+      "fatigue_rate": 0.137190952430725,
+      "evolved_cycle_ticks": 17.11640346770863,
+      "w_listen": [
+        -3.758675006024744,
+        -2.862199384329553,
+        7.36843981471177
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B_EmergentTurn_NoLoop": {
+      "arm_id": 1,
+      "label": "best_r0",
+      "rep": 0,
+      "val_fit": 4.814962387084961,
+      "net_bytes": 448,
+      "fatigue_rate": 0.05891796839784981,
+      "evolved_cycle_ticks": 41.59291830215192,
+      "w_listen": [
+        6.006690422006847,
+        -1.5740722186637912,
+        4.833795192992857
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ]
+    },
+    "C_Omni7_Full_Emergent": {
+      "arm_id": 2,
+      "label": "best_r1",
+      "rep": 1,
+      "val_fit": 12.815113067626953,
+      "net_bytes": 472,
+      "fatigue_rate": 0.034462997140691516,
+      "evolved_cycle_ticks": 72.0178850686783,
+      "w_listen": [
+        2.8496095630905276,
+        -7.0614863262554035,
+        4.977643273816693
+      ],
+      "w_loop": [
+        -6.707593361771036,
+        -1.4694870364880226,
+        -4.117824286967916
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "backend": "Colab-G4-CUDA-Saturated (NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB)",
+  "evo_lives": 480000,
+  "evo_seconds": 411.0776531720003,
+  "local_eval_seconds": 4.2334683779627085,
+  "champions": {
+    "A_Flat_EmergentTurn": {
+      "arm_id": 0,
+      "label": "mean_g125_r1",
+      "rep": 1,
+      "val_fit": 0.9678836464881897,
+      "net_bytes": 416,
+      "fatigue_rate": 0.137190952430725,
+      "evolved_cycle_ticks": 17.11640346770863,
+      "w_listen": [
+        -3.758675006024744,
+        -2.862199384329553,
+        7.36843981471177
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B_EmergentTurn_NoLoop": {
+      "arm_id": 1,
+      "label": "best_r0",
+      "rep": 0,
+      "val_fit": 4.814962387084961,
+      "net_bytes": 448,
+      "fatigue_rate": 0.05891796839784981,
+      "evolved_cycle_ticks": 41.59291830215192,
+      "w_listen": [
+        6.006690422006847,
+        -1.5740722186637912,
+        4.833795192992857
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ]
+    },
+    "C_Omni7_Full_Emergent": {
+      "arm_id": 2,
+      "label": "best_r1",
+      "rep": 1,
+      "val_fit": 12.815113067626953,
+      "net_bytes": 472,
+      "fatigue_rate": 0.034462997140691516,
+      "evolved_cycle_ticks": 72.0178850686783,
+      "w_listen": [
+        2.8496095630905276,
+        -7.0614863262554035,
+        4.977643273816693
+      ],
+      "w_loop": [
+        -6.707593361771036,
+        -1.4694870364880226,
+        -4.117824286967916
+      ]
+    }
+  },
+  "blind_summary": {
+    "A_Flat_EmergentTurn": {
+      "fitness": 0.9705697659853915,
+      "skill_raw": 3.882279063941566,
+      "vis_shift_cos": 0.0,
+      "vis_onset_cos": 0.0,
+      "vis_vowel_cos": 0.0,
+      "vis_id_acc": 0.25,
+      "onset_id_acc": 0.25,
+      "unseen_echo_cos": 0.9529116255766261,
+      "chain_acc": 0.0,
+      "chain_cos": 0.0,
+      "chain_hops": 0.0,
+      "direct_hops": 0.0,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "think_max_u": 0.0,
+      "turn_listen_prob": 6.683147895796926e-06,
+      "turn_echo_prob": 0.9551977802187555,
+      "loop_chain_prob": 0.0,
+      "loop_dir_prob": 0.0,
+      "active_cols": 13.03125
+    },
+    "B_EmergentTurn_NoLoop": {
+      "fitness": 4.179308486820013,
+      "skill_raw": 10.18842253659989,
+      "vis_shift_cos": 0.5398065567256862,
+      "vis_onset_cos": 0.6393234697198156,
+      "vis_vowel_cos": 0.44920490870643687,
+      "vis_id_acc": 0.390625,
+      "onset_id_acc": 0.3984375,
+      "unseen_echo_cos": 0.8060331494833817,
+      "chain_acc": 0.078125,
+      "chain_cos": 0.4000026852344291,
+      "chain_hops": 0.0,
+      "direct_hops": 0.0,
+      "ood_amp": 0.018328430295446486,
+      "ood_silence": 0.90625,
+      "think_max_u": 0.0,
+      "turn_listen_prob": 0.9998875703048872,
+      "turn_echo_prob": 0.9999999932865117,
+      "loop_chain_prob": 0.0,
+      "loop_dir_prob": 0.0,
+      "active_cols": 24.59375
+    },
+    "C_Omni7_Full_Emergent": {
+      "fitness": 11.931507152424295,
+      "skill_raw": 15.805123626108397,
+      "vis_shift_cos": 0.8042005583630889,
+      "vis_onset_cos": 0.7480490192679385,
+      "vis_vowel_cos": 0.8971219684572802,
+      "vis_id_acc": 0.859375,
+      "onset_id_acc": 0.625,
+      "unseen_echo_cos": 0.9451168806750334,
+      "chain_acc": 0.25,
+      "chain_cos": 0.6294350425617177,
+      "chain_hops": 0.0,
+      "direct_hops": 0.0,
+      "ood_amp": 0.0,
+      "ood_silence": 1.0,
+      "think_max_u": 0.0,
+      "turn_listen_prob": 0.04812866459291479,
+      "turn_echo_prob": 0.9975134962565928,
+      "loop_chain_prob": 8.783808240764301e-07,
+      "loop_dir_prob": 1.1911363363924753e-06,
+      "active_cols": 19.3125
+    }
+  },
+  "holm_total": 12,
+  "holm_significant": 8
+}

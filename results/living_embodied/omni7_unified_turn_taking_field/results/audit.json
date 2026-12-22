@@ -1,0 +1,68 @@
+{
+  "engineering": "PASS",
+  "physical_echo_line_only": true,
+  "zero_macro_state_machines_10_tokens": true,
+  "think_max_u_all": 0.0,
+  "math": {
+    "A_Flat_EmergentTurn": {
+      "net_bytes": 416,
+      "fatigue_rate": 0.137190952430725,
+      "evolved_cycle_ticks": 17.11640346770863,
+      "w_listen": [
+        -3.758675006024744,
+        -2.862199384329553,
+        7.36843981471177
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ],
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.00026,
+      "p99_cap4096_ms": 0.00027
+    },
+    "B_EmergentTurn_NoLoop": {
+      "net_bytes": 448,
+      "fatigue_rate": 0.05891796839784981,
+      "evolved_cycle_ticks": 41.59291830215192,
+      "w_listen": [
+        6.006690422006847,
+        -1.5740722186637912,
+        4.833795192992857
+      ],
+      "w_loop": [
+        -6.0,
+        0.0,
+        0.0
+      ],
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.000311,
+      "p99_cap4096_ms": 0.00031
+    },
+    "C_Omni7_Full_Emergent": {
+      "net_bytes": 472,
+      "fatigue_rate": 0.034462997140691516,
+      "evolved_cycle_ticks": 72.0178850686783,
+      "w_listen": [
+        2.8496095630905276,
+        -7.0614863262554035,
+        4.977643273816693
+      ],
+      "w_loop": [
+        -6.707593361771036,
+        -1.4694870364880226,
+        -4.117824286967916
+      ],
+      "perm_err_48": 1.1102230246251565e-16,
+      "odd_err_100k": 0.0,
+      "zero_drift_100k": 0.0,
+      "p99_cap32_ms": 0.00042,
+      "p99_cap4096_ms": 0.00042
+    }
+  }
+}
