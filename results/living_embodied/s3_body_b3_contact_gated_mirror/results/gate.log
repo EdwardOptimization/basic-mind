@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b3_contact_gated_mirror/gate.py", line 68, in <module>
+    r=gate()
+      ^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b3_contact_gated_mirror/gate.py", line 58, in gate
+    assert med(a[...,16])>.05 and np.isfinite(b).all() and not b[...,[28,29,30]].any()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

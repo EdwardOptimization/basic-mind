@@ -1,0 +1,8 @@
+quad PASS 1344
+crawler PASS 1344
+hex PASS 1344
+Sphere16 PASS 576
+RoundedCube20 PASS 576
+Sphere24 PASS 576
+RoundedCube24 PASS 576
+UnseenBlock24 PASS 576

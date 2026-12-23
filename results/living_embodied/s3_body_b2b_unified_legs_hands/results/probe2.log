@@ -1,0 +1,1602 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/.cache/warp/1.20.1
+resume 7 elapsed 256.5483570098877
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.64 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.60 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 0.48 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.55 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.48 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.51 ms  (cached)
+Module _kinematics_lanes__locals__kernel_10bcd98f 3c5c015 load on device 'cuda:0' took 0.70 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.50 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.52 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.59 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 1.10 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.53 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.72 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d 4433a77 load on device 'cuda:0' took 0.69 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d fb20b32 load on device 'cuda:0' took 0.67 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_52df26d2 52df26d load on device 'cuda:0' took 1.39 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.60 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 2.67 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.62 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_85ac2057 7ebd926 load on device 'cuda:0' took 0.80 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.82 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.59 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.61 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 6.50 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 0.69 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.77 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 0.84 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.52 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.57 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.55 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.59 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.50 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.51 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.53 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_3e61e75c c8fcdb9 load on device 'cuda:0' took 1.43 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_0b28d5e2 0b28d5e load on device 'cuda:0' took 1.27 ms  (cached)
+Module _euler_damp_qfrc__locals__kernel_190ba300 190ba30 load on device 'cuda:0' took 0.67 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.68 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.98 ms  (cached)
+Module _kinematics_lanes__locals__kernel_78f4087e b96939f load on device 'cuda:0' took 0.89 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_a95e1e4c b8babc2 load on device 'cuda:0' took 0.87 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_ce57de7c cc5f1c3 load on device 'cuda:0' took 1.34 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_b7cd6914 b7cd691 load on device 'cuda:0' took 1.00 ms  (cached)
+Module _kinematics_lanes__locals__kernel_b48453b7 14dbc6a load on device 'cuda:0' took 1.05 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 0.98 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 0.93 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 0.60 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 0.99 ms  (cached)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 0.63 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 0.60 ms  (cached)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 0.58 ms  (cached)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 0.58 ms  (cached)
+Module _kinematics_lanes__locals__kernel_03c89215 a06d356 load on device 'cuda:0' took 1.03 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_550fc792 550fc79 load on device 'cuda:0' took 1.09 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 1.01 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1.12 ms  (cached)
+meter 2326 t 1 v 1.6681e-12 q 1.00191 surp nan act nan
+meter 2464 t 1 v 1.67914e-12 q 1.00191 surp nan act nan
+meter 2562 t 1 v 1.66872e-12 q 1.00191 surp nan act nan
+meter 2588 t 1 v 1.67637e-12 q 1.00191 surp nan act nan
+meter 2454 t 1 v 1.67833e-12 q 1.00191 surp nan act nan
+meter 2506 t 1 v 1.66651e-12 q 1.00191 surp nan act nan
+meter 2888 t 1 v 1.6682e-12 q 1.00191 surp nan act nan
+channel 2326 t 1 k 0 dq -1.41421 load 0 dq2 3.5578 load2 0 raw -1.88621 0 spin nan nan
+meter 2926 t 1 v 1.66621e-12 q 1.00191 surp nan act nan
+channel 2326 t 1 k 1 dq 1.41421 load 0 dq2 0.964069 load2 0 raw 0.98187 0 spin nan nan
+channel 2464 t 1 k 0 dq -1.41421 load 0 dq2 2.07036 load2 0 raw -1.43888 0 spin nan nan
+channel 2588 t 1 k 0 dq -1.41421 load 0 dq2 3.18495 load2 0 raw -1.78464 0 spin nan nan
+meter 3244 t 1 v 1.66871e-12 q 1.00191 surp nan act nan
+meter 3084 t 1 v 1.6785e-12 q 1.00191 surp nan act nan
+meter 3226 t 1 v 1.67589e-12 q 1.00191 surp nan act nan
+meter 3068 t 1 v 1.67052e-12 q 1.00191 surp nan act nan
+channel 2454 t 1 k 0 dq -1.41421 load 0 dq2 4.84929 load2 0 raw -2.20211 0 spin nan nan
+channel 2562 t 1 k 0 dq -1.41421 load 0 dq2 2.89156 load2 0 raw -1.70046 0 spin nan nan
+channel 2888 t 1 k 0 dq -1.41421 load 0 dq2 3.63374 load2 0 raw -1.90624 0 spin nan nan
+meter 3326 t 1 v 1.66947e-12 q 1.00191 surp nan act nan
+meter 3476 t 1 v 1.67166e-12 q 1.00191 surp nan act nan
+channel 2506 t 1 k 0 dq -1.41421 load 0 dq2 2.14441 load2 0 raw -1.46438 0 spin nan nan
+channel 2926 t 1 k 0 dq -1.41421 load 0 dq2 1.90963 load2 0 raw -1.38189 0 spin nan nan
+meter 3500 t 1 v 1.67068e-12 q 1.00191 surp nan act nan
+meter 3508 t 1 v 1.67888e-12 q 1.00191 surp nan act nan
+meter 3796 t 1 v 1.67811e-12 q 1.00191 surp nan act nan
+meter 3602 t 1 v 1.46554e-12 q 1.00191 surp nan act nan
+meter 3676 t 1 v 1.67441e-12 q 1.00191 surp nan act nan
+meter 3914 t 1 v 1.67015e-12 q 1.00191 surp nan act nan
+meter 3664 t 1 v 1.67082e-12 q 1.00191 surp nan act nan
+meter 4036 t 1 v 1.67985e-12 q 1.00191 surp nan act nan
+meter 4130 t 1 v 1.67517e-12 q 1.00191 surp nan act nan
+meter 4172 t 1 v 1.67891e-12 q 1.00191 surp nan act nan
+meter 4472 t 1 v 1.4861e-12 q 1.00191 surp nan act nan
+meter 4398 t 1 v 1.67439e-12 q 1.00191 surp nan act nan
+meter 4280 t 1 v 1.67566e-12 q 1.00191 surp nan act nan
+meter 4470 t 1 v 1.67038e-12 q 1.00191 surp nan act nan
+meter 4520 t 1 v 1.67825e-12 q 1.00191 surp nan act nan
+meter 4476 t 1 v 1.67286e-12 q 1.00191 surp nan act nan
+meter 4254 t 1 v 1.68439e-12 q 1.00191 surp nan act nan
+meter 4406 t 1 v 1.68017e-12 q 1.00191 surp nan act nan
+channel 2454 t 1 k 1 dq 1.41421 load 0 dq2 1.37953 load2 0 raw 1.17453 0 spin nan nan
+channel 2588 t 1 k 1 dq 1.41421 load 0 dq2 0.848472 load2 0 raw 0.921125 0 spin nan nan
+channel 2562 t 1 k 1 dq 1.41421 load 0 dq2 0.758932 load2 0 raw 0.871167 0 spin nan nan
+channel 2464 t 1 k 1 dq 1.41421 load 0 dq2 0.515439 load2 0 raw 0.717941 0 spin nan nan
+channel 2326 t 1 k 2 dq -1.41421 load 0 dq2 0.0167994 load2 0 raw -0.129612 0 spin nan nan
+channel 3244 t 1 k 0 dq -1.41421 load 0 dq2 0.675032 load2 0 raw -0.821603 0 spin nan nan
+channel 3326 t 1 k 0 dq -1.41421 load 0 dq2 0.67531 load2 0 raw -0.821773 0 spin nan nan
+channel 2926 t 1 k 1 dq 1.41421 load -1.41421 dq2 0.469119 load2 2.1684e-19 raw 0.684922 -4.65661e-10 spin nan nan
+channel 3226 t 1 k 0 dq -1.41421 load 0 dq2 2.7995 load2 0 raw -1.67317 0 spin nan nan
+channel 3084 t 1 k 0 dq -1.41421 load 0 dq2 1.58564 load2 0 raw -1.25922 0 spin nan nan
+channel 2888 t 1 k 1 dq 1.41421 load 1.41421 dq2 0.987857 load2 8.67362e-19 raw 0.99391 9.31323e-10 spin nan nan
+channel 2506 t 1 k 1 dq 1.41421 load 0 dq2 0.536934 load2 0 raw 0.732758 0 spin nan nan
+channel 3068 t 1 k 0 dq -1.41421 load 1.41421 dq2 2.39429 load2 8.67362e-19 raw -1.54735 9.31323e-10 spin nan nan
+channel 3508 t 1 k 0 dq -1.41421 load 0 dq2 1.8716 load2 0 raw -1.36806 0 spin nan nan
+channel 3476 t 1 k 0 dq -1.41421 load 0 dq2 2.37324 load2 0 raw -1.54053 0 spin nan nan
+channel 3796 t 1 k 0 dq -1.41421 load 0 dq2 1.29598 load2 0 raw -1.13841 0 spin nan nan
+channel 2454 t 1 k 2 dq -1.41421 load 0 dq2 0.0204528 load2 0 raw -0.143013 0 spin nan nan
+channel 4280 t 1 k 0 dq -1.41421 load 0 dq2 2.16021 load2 0 raw -1.46977 0 spin nan nan
+channel 2926 t 1 k 2 dq -1.41421 load 0 dq2 0.011975 load2 0 raw -0.10943 0 spin nan nan
+channel 3676 t 1 k 0 dq -1.41421 load 0 dq2 2.7602 load2 0 raw -1.66139 0 spin nan nan
+channel 3508 t 1 k 1 dq 1.41421 load 0 dq2 0.458231 load2 0 raw 0.676927 0 spin nan nan
+channel 4130 t 1 k 0 dq -1.41421 load 0 dq2 1.78809 load2 0 raw -1.33719 0 spin nan nan
+channel 4172 t 1 k 0 dq -1.41421 load 0 dq2 1.32238 load2 0 raw -1.14995 0 spin nan nan
+channel 3500 t 1 k 0 dq -1.41421 load 0 dq2 1.55564 load2 0 raw -1.24725 0 spin nan nan
+channel 3602 t 1 k 0 dq -1.41421 load 0 dq2 0.861358 load2 0 raw -0.928094 0 spin nan nan
+channel 2326 t 1 k 3 dq -1.41421 load 1.41421 dq2 10.7163 load2 3.46945e-18 raw -3.27357 1.86265e-09 spin nan nan
+channel 3914 t 1 k 0 dq -1.41421 load 0 dq2 1.73179 load2 0 raw -1.31598 0 spin nan nan
+channel 3664 t 1 k 0 dq -1.41421 load 0 dq2 1.66327 load2 0 raw -1.28968 0 spin nan nan
+channel 2464 t 1 k 2 dq -1.41421 load 0 dq2 0.0124655 load2 0 raw -0.111649 0 spin nan nan
+channel 4398 t 1 k 0 dq -1.41421 load 0 dq2 2.22404 load2 0 raw -1.49132 0 spin nan nan
+channel 4476 t 1 k 0 dq -1.41421 load 0 dq2 1.01086 load2 0 raw -1.00542 0 spin nan nan
+channel 4520 t 1 k 0 dq -1.41421 load 0 dq2 0.843334 load2 0 raw -0.918332 0 spin nan nan
+channel 4470 t 1 k 0 dq -1.41421 load 0 dq2 1.903 load2 0 raw -1.37949 0 spin nan nan
+channel 3326 t 1 k 1 dq 1.41421 load 0 dq2 0.133683 load2 0 raw 0.365626 0 spin nan nan
+channel 4472 t 1 k 0 dq -1.41421 load 0 dq2 4.67204 load2 0 raw -2.16149 0 spin nan nan
+channel 2926 t 1 k 3 dq -1.41421 load 0 dq2 6.27985 load2 0 raw -2.50596 0 spin nan nan
+channel 2454 t 1 k 3 dq -1.41421 load 0 dq2 13.6817 load2 0 raw -3.69888 0 spin nan nan
+channel 4280 t 1 k 1 dq 1.41421 load 0 dq2 0.541535 load2 0 raw 0.735891 0 spin nan nan
+channel 4036 t 1 k 0 dq -1.41421 load 0 dq2 2.54187 load2 0 raw -1.59433 0 spin nan nan
+channel 4254 t 1 k 0 dq -1.41421 load 0 dq2 2.80787 load2 0 raw -1.67567 0 spin nan nan
+channel 4406 t 1 k 0 dq -1.41421 load -1.41421 dq2 2.27134 load2 8.67362e-19 raw -1.5071 -9.31323e-10 spin nan nan
+channel 3084 t 1 k 1 dq 1.41421 load 1.41421 dq2 0.377271 load2 2.1684e-19 raw 0.614224 4.65661e-10 spin nan nan
+channel 2888 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0170152 load2 1.35525e-20 raw -0.130442 -1.16415e-10 spin nan nan
+channel 2562 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0148904 load2 3.38813e-21 raw -0.122026 5.82077e-11 spin nan nan
+channel 3476 t 1 k 1 dq 1.41421 load 0 dq2 0.603963 load2 0 raw 0.77715 0 spin nan nan
+channel 2506 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0126893 load2 3.38813e-21 raw -0.112647 5.82077e-11 spin nan nan
+channel 3508 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0118578 load2 3.38813e-21 raw -0.108894 5.82077e-11 spin nan nan
+channel 3226 t 1 k 1 dq 1.41421 load 0 dq2 0.731104 load2 0 raw 0.855046 0 spin nan nan
+channel 2588 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0157352 load2 3.38813e-21 raw -0.12544 -5.82077e-11 spin nan nan
+channel 3244 t 1 k 1 dq 1.41421 load 0 dq2 0.133613 load2 0 raw 0.365531 0 spin nan nan
+channel 3068 t 1 k 1 dq 1.41421 load 0 dq2 0.610175 load2 0 raw 0.781137 0 spin nan nan
+channel 3796 t 1 k 1 dq 1.41421 load 0 dq2 0.297098 load2 0 raw 0.545067 0 spin nan nan
+channel 4172 t 1 k 1 dq 1.41421 load 0 dq2 0.304322 load2 0 raw 0.551654 0 spin nan nan
+channel 3676 t 1 k 1 dq 1.41421 load 0 dq2 0.719263 load2 0 raw 0.848094 0 spin nan nan
+channel 4130 t 1 k 1 dq 1.41421 load -1.41421 dq2 0.434416 load2 2.1684e-19 raw 0.659103 -4.65661e-10 spin nan nan
+channel 2326 t 1 k 4 dq -1.41421 load 0 dq2 3.02439 load2 0 raw -1.73908 0 spin nan nan
+channel 2464 t 1 k 3 dq -1.41421 load 0 dq2 6.74835 load2 0 raw -2.59776 0 spin nan nan
+channel 3500 t 1 k 1 dq 1.41421 load 0 dq2 0.368879 load2 0 raw 0.607354 0 spin nan nan
+channel 3602 t 1 k 1 dq 1.41421 load 0 dq2 0.181152 load2 0 raw 0.42562 0 spin nan nan
+channel 3664 t 1 k 1 dq 1.41421 load -1.41421 dq2 0.399084 load2 2.1684e-19 raw 0.631731 -4.65661e-10 spin nan nan
+channel 2926 t 1 k 4 dq -1.41421 load 0 dq2 1.61421 load2 0 raw -1.27052 0 spin nan nan
+channel 4470 t 1 k 1 dq 1.41421 load -1.41421 dq2 0.46722 load2 2.1684e-19 raw 0.683535 -4.65661e-10 spin nan nan
+channel 4398 t 1 k 1 dq 1.41421 load 0 dq2 0.560158 load2 0 raw 0.748437 0 spin nan nan
+channel 3914 t 1 k 1 dq 1.41421 load 0 dq2 0.418441 load2 0 raw 0.64687 0 spin nan nan
+channel 2454 t 1 k 4 dq -1.41421 load 0 dq2 4.14117 load2 0 raw -2.03499 0 spin nan nan
+channel 4472 t 1 k 1 dq 1.41421 load 0 dq2 1.32115 load2 0 raw 1.14941 0 spin nan nan
+channel 2506 t 1 k 3 dq -1.41421 load 0 dq2 6.96141 load2 0 raw -2.63845 0 spin nan nan
+channel 4280 t 1 k 2 dq -1.41421 load 0 dq2 0.0127369 load2 0 raw -0.112858 0 spin nan nan
+channel 4036 t 1 k 1 dq 1.41421 load 0 dq2 0.653917 load2 0 raw 0.808651 0 spin nan nan
+channel 3508 t 1 k 3 dq -1.41421 load 0 dq2 6.16779 load2 0 raw -2.4835 0 spin nan nan
+channel 4520 t 1 k 1 dq 1.41421 load 0 dq2 0.176485 load2 0 raw 0.420102 0 spin nan nan
+channel 4476 t 1 k 1 dq 1.41421 load 0 dq2 0.220343 load2 0 raw 0.469407 0 spin nan nan
+channel 4172 t 1 k 2 dq -1.41421 load 0 dq2 0.0101062 load2 0 raw -0.10053 0 spin nan nan
+channel 3068 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0134358 load2 3.38813e-21 raw -0.115913 5.82077e-11 spin nan nan
+channel 2588 t 1 k 3 dq -1.41421 load -1.41421 dq2 9.78083 load2 3.46945e-18 raw -3.12743 -1.86265e-09 spin nan nan
+channel 3244 t 1 k 2 dq -1.41421 load 0 dq2 0.00778439 load2 0 raw -0.0882292 0 spin nan nan
+channel 3326 t 1 k 2 dq -1.41421 load 0 dq2 0.0077855 load2 0 raw -0.0882355 0 spin nan nan
+channel 3676 t 1 k 2 dq -1.41421 load 0 dq2 0.0145094 load2 0 raw -0.120455 0 spin nan nan
+channel 2326 t 1 k 5 dq 1.41421 load 0 dq2 0.0121703 load2 0 raw 0.110319 0 spin nan nan
+channel 4130 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0115991 load2 3.38813e-21 raw -0.107699 -5.82077e-11 spin nan nan
+channel 2464 t 1 k 4 dq -1.41421 load 0 dq2 1.75102 load2 0 raw -1.32326 0 spin nan nan
+channel 4254 t 1 k 1 dq 1.41421 load 0 dq2 0.733626 load2 0 raw 0.85652 0 spin nan nan
+channel 3084 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0109616 load2 3.38813e-21 raw -0.104698 5.82077e-11 spin nan nan
+channel 4406 t 1 k 1 dq 1.41421 load 0 dq2 0.574006 load2 0 raw 0.757632 0 spin nan nan
+channel 2888 t 1 k 3 dq -1.41421 load 0 dq2 10.9022 load2 0 raw -3.30185 0 spin nan nan
+channel 3476 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0133733 load2 3.38813e-21 raw -0.115643 -5.82077e-11 spin nan nan
+channel 3226 t 1 k 2 dq -1.41421 load 0 dq2 0.0146236 load2 0 raw -0.120928 0 spin nan nan
+channel 2562 t 1 k 3 dq -1.41421 load 0 dq2 9.0178 load2 0 raw -3.00297 0 spin nan nan
+channel 3796 t 1 k 2 dq -1.41421 load 0 dq2 0.0100184 load2 0 raw -0.100092 0 spin nan nan
+channel 2926 t 1 k 5 dq 1.41421 load 0 dq2 0.00284152 load2 0 raw 0.0533059 0 spin nan nan
+channel 2454 t 1 k 5 dq 1.41421 load 0 dq2 0.0218883 load2 0 raw 0.147947 0 spin nan nan
+channel 4280 t 1 k 3 dq -1.41421 load 1.41421 dq2 7.00667 load2 3.46945e-18 raw -2.64701 1.86265e-09 spin nan nan
+channel 3500 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0108658 load2 3.38813e-21 raw -0.104239 5.82077e-11 spin nan nan
+channel 3602 t 1 k 2 dq -1.41421 load 0 dq2 0.00849818 load2 0 raw -0.0921856 0 spin nan nan
+channel 3664 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0112079 load2 3.38813e-21 raw -0.105867 -5.82077e-11 spin nan nan
+channel 3508 t 1 k 4 dq -1.41421 load 0 dq2 1.58187 load2 0 raw -1.25772 0 spin nan nan
+channel 4470 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0119546 load2 3.38813e-21 raw -0.109337 -5.82077e-11 spin nan nan
+channel 2506 t 1 k 4 dq -1.41421 load 0 dq2 1.81409 load2 0 raw -1.34688 0 spin nan nan
+channel 4172 t 1 k 3 dq -1.41421 load 0 dq2 4.49589 load2 0 raw -2.12035 0 spin nan nan
+channel 4472 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0199518 load2 1.35525e-20 raw -0.141251 -1.16415e-10 spin nan nan
+channel 4520 t 1 k 2 dq -1.41421 load 0 dq2 0.00843123 load2 0 raw -0.0918217 0 spin nan nan
+channel 3914 t 1 k 2 dq -1.41421 load 0 dq2 0.0114233 load2 0 raw -0.10688 0 spin nan nan
+channel 2464 t 1 k 5 dq 1.41421 load 0 dq2 0.00355179 load2 0 raw 0.0595969 0 spin nan nan
+channel 3676 t 1 k 3 dq -1.41421 load 0 dq2 8.66826 load2 0 raw -2.94419 0 spin nan nan
+channel 4398 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0129286 load2 3.38813e-21 raw -0.113704 -5.82077e-11 spin nan nan
+channel 4036 t 1 k 2 dq -1.41421 load -1.41421 dq2 0.0138712 load2 3.38813e-21 raw -0.117776 -5.82077e-11 spin nan nan
+channel 4476 t 1 k 2 dq -1.41421 load 0 dq2 0.00903966 load2 0 raw -0.0950771 0 spin nan nan
+channel 2326 t 1 k 6 dq 1.41421 load 0 dq2 0.302338 load2 0 raw 0.549853 0 spin nan nan
+channel 4130 t 1 k 3 dq -1.41421 load -1.41421 dq2 5.92005 load2 3.46945e-18 raw -2.43312 -1.86265e-09 spin nan nan
+channel 3068 t 1 k 3 dq -1.41421 load 0 dq2 7.66787 load2 0 raw -2.76909 0 spin nan nan
+channel 3244 t 1 k 3 dq -1.41421 load 0 dq2 2.38876 load2 0 raw -1.54556 0 spin nan nan
+channel 3326 t 1 k 3 dq -1.41421 load 1.41421 dq2 2.3897 load2 8.67362e-19 raw -1.54587 9.31323e-10 spin nan nan
+channel 3226 t 1 k 3 dq -1.41421 load 0 dq2 8.77336 load2 0 raw -2.96199 0 spin nan nan
+channel 2888 t 1 k 4 dq -1.41421 load 0 dq2 3.08977 load2 0 raw -1.75777 0 spin nan nan
+channel 3084 t 1 k 3 dq -1.41421 load 0 dq2 5.30994 load2 0 raw -2.30433 0 spin nan nan
+channel 4254 t 1 k 2 dq -1.41421 load 1.41421 dq2 0.0146479 load2 3.38813e-21 raw -0.121028 5.82077e-11 spin nan nan
+channel 3796 t 1 k 3 dq -1.41421 load 0 dq2 4.41293 load2 0 raw -2.1007 0 spin nan nan
+channel 4406 t 1 k 2 dq -1.41421 load 0 dq2 0.0130701 load2 0 raw -0.114324 0 spin nan nan
+channel 3476 t 1 k 3 dq -1.41421 load -1.41421 dq2 7.60908 load2 3.46945e-18 raw -2.75846 -1.86265e-09 spin nan nan
+channel 2562 t 1 k 4 dq -1.41421 load 0 dq2 2.45237 load2 0 raw -1.566 0 spin nan nan
+channel 2454 t 1 k 6 dq 1.41421 load 0 dq2 0.437895 load2 0 raw 0.661737 0 spin nan nan
+channel 2926 t 1 k 6 dq 1.41421 load 0 dq2 0.144169 load2 0 raw 0.379696 0 spin nan nan
+channel 3508 t 1 k 5 dq 1.41421 load 0 dq2 0.00268159 load2 0 raw 0.0517841 0 spin nan nan
+channel 4280 t 1 k 4 dq -1.41421 load 0 dq2 1.82756 load2 0 raw -1.35187 0 spin nan nan
+channel 2588 t 1 k 4 dq -1.41421 load -1.41421 dq2 2.70394 load2 8.67362e-19 raw -1.64437 -9.31323e-10 spin nan nan
+channel 3602 t 1 k 3 dq -1.41421 load 0 dq2 3.01122 load2 0 raw -1.73529 0 spin nan nan
+channel 4172 t 1 k 4 dq -1.41421 load 0 dq2 1.11565 load2 0 raw -1.05624 0 spin nan nan
+channel 3500 t 1 k 3 dq -1.41421 load 0 dq2 5.21839 load2 0 raw -2.28438 0 spin nan nan
+channel 4470 t 1 k 3 dq -1.41421 load 0 dq2 6.26036 load2 0 raw -2.50207 0 spin nan nan
+channel 3664 t 1 k 3 dq -1.41421 load 0 dq2 5.54552 load2 0 raw -2.35489 0 spin nan nan
+channel 4130 t 1 k 4 dq -1.41421 load 0 dq2 1.51086 load2 0 raw -1.22917 0 spin nan nan
+channel 2506 t 1 k 5 dq 1.41421 load 0 dq2 0.00389669 load2 0 raw 0.0624235 0 spin nan nan
+channel 4520 t 1 k 3 dq -1.41421 load 1.41421 dq2 2.95159 load2 8.67362e-19 raw -1.71802 9.31323e-10 spin nan nan
+channel 2464 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.158802 load2 5.42101e-20 raw 0.3985 -2.32831e-10 spin nan nan
+channel 3676 t 1 k 4 dq -1.41421 load 1.41421 dq2 2.33992 load2 8.67362e-19 raw -1.52968 9.31323e-10 spin nan nan
+channel 3914 t 1 k 3 dq -1.41421 load -1.41421 dq2 5.75176 load2 1.38778e-17 raw -2.39828 -3.72529e-09 spin nan nan
+channel 4398 t 1 k 3 dq -1.41421 load 0 dq2 7.18863 load2 0 raw -2.68116 0 spin nan nan
+channel 4476 t 1 k 3 dq -1.41421 load 0 dq2 3.50117 load2 0 raw -1.87114 0 spin nan nan
+channel 2326 t 1 k 7 dq 1.41421 load 0 dq2 0.210711 load2 0 raw 0.459032 0 spin nan nan
+channel 4472 t 1 k 3 dq -1.41421 load 0 dq2 13.2986 load2 0 raw -3.64672 0 spin nan nan
+channel 2454 t 1 k 7 dq 1.41421 load 0 dq2 0.298672 load2 0 raw 0.546509 0 spin nan nan
+channel 3068 t 1 k 4 dq -1.41421 load 0 dq2 2.0272 load2 0 raw -1.4238 0 spin nan nan
+channel 3326 t 1 k 4 dq -1.41421 load 0 dq2 0.568563 load2 0 raw -0.754031 0 spin nan nan
+channel 3244 t 1 k 4 dq -1.41421 load 0 dq2 0.568328 load2 0 raw -0.753875 0 spin nan nan
+channel 4036 t 1 k 3 dq -1.41421 load -1.41421 dq2 8.07614 load2 3.46945e-18 raw -2.84186 -1.86265e-09 spin nan nan
+channel 2926 t 1 k 7 dq 1.41421 load 0 dq2 0.10648 load2 0 raw 0.326312 0 spin nan nan
+channel 4254 t 1 k 3 dq -1.41421 load 0 dq2 8.79566 load2 0 raw -2.96575 0 spin nan nan
+channel 2888 t 1 k 5 dq 1.41421 load 0 dq2 0.0126909 load2 0 raw 0.112654 0 spin nan nan
+channel 3226 t 1 k 4 dq -1.41421 load 0 dq2 2.37355 load2 0 raw -1.54063 0 spin nan nan
+channel 3508 t 1 k 6 dq 1.41421 load 1.41421 dq2 0.140735 load2 5.42101e-20 raw 0.375146 2.32831e-10 spin nan nan
+channel 4280 t 1 k 5 dq 1.41421 load 0 dq2 0.0039717 load2 0 raw 0.0630214 0 spin nan nan
+channel 3476 t 1 k 4 dq -1.41421 load 0 dq2 2.00923 load2 0 raw -1.41747 0 spin nan nan
+channel 2588 t 1 k 5 dq 1.41421 load -1.41421 dq2 0.00971582 load2 1.35525e-20 raw 0.0985688 -1.16415e-10 spin nan nan
+channel 4406 t 1 k 3 dq -1.41421 load 1.41421 dq2 7.32268 load2 3.46945e-18 raw -2.70604 1.86265e-09 spin nan nan
+channel 2562 t 1 k 5 dq 1.41421 load 0 dq2 0.0079106 load2 0 raw 0.0889416 0 spin nan nan
+channel 3796 t 1 k 4 dq -1.41421 load 0 dq2 1.09328 load2 0 raw -1.0456 0 spin nan nan
+channel 3084 t 1 k 4 dq -1.41421 load 0 dq2 1.3389 load2 0 raw -1.15711 0 spin nan nan
+channel 4172 t 1 k 5 dq 1.41421 load 0 dq2 0.000784755 load2 0 raw 0.0280135 0 spin nan nan
+channel 4130 t 1 k 5 dq 1.41421 load 0 dq2 0.00234194 load2 0 raw 0.0483936 0 spin nan nan
+channel 2326 t 1 k 8 dq -1.41421 load 0 dq2 2.06784 load2 0 raw -1.438 0 spin nan nan
+channel 3676 t 1 k 5 dq 1.41421 load 0 dq2 0.00714122 load2 0 raw 0.0845057 0 spin nan nan
+channel 2464 t 1 k 7 dq 1.41421 load 0 dq2 0.116256 load2 0 raw 0.340963 0 spin nan nan
+channel 2454 t 1 k 8 dq -1.41421 load 0 dq2 2.85676 load2 0 raw -1.6902 0 spin nan nan
+channel 2926 t 1 k 8 dq -1.41421 load 0 dq2 1.09143 load2 0 raw -1.04471 0 spin nan nan
+channel 3326 t 1 k 5 dq -1.41421 load 1.41421 dq2 5.00533e-05 load2 5.29396e-23 raw -0.00707483 7.27596e-12 spin nan nan
+channel 3508 t 1 k 7 dq 1.41421 load 0 dq2 0.104179 load2 0 raw 0.322768 0 spin nan nan
+channel 4280 t 1 k 6 dq 1.41421 load 0 dq2 0.167063 load2 0 raw 0.408734 0 spin nan nan
+channel 3500 t 1 k 4 dq -1.41421 load 0 dq2 1.31345 load2 0 raw -1.14606 0 spin nan nan
+channel 3602 t 1 k 4 dq -1.41421 load 0 dq2 0.725625 load2 0 raw -0.851836 0 spin nan nan
+channel 3476 t 1 k 5 dq 1.41421 load 0 dq2 0.00502761 load2 0 raw 0.0709056 0 spin nan nan
+channel 2888 t 1 k 6 dq 1.41421 load 0 dq2 0.310033 load2 0 raw 0.556806 0 spin nan nan
+channel 3664 t 1 k 4 dq -1.41421 load 0 dq2 1.40482 load2 0 raw -1.18525 0 spin nan nan
+channel 2506 t 1 k 6 dq 1.41421 load 0 dq2 0.165606 load2 0 raw 0.406947 0 spin nan nan
+channel 3226 t 1 k 5 dq 1.41421 load 0 dq2 0.00736879 load2 0 raw 0.0858416 0 spin nan nan
+channel 4254 t 1 k 4 dq -1.41421 load -1.41421 dq2 2.38071 load2 8.67362e-19 raw -1.54295 -9.31323e-10 spin nan nan
+channel 4470 t 1 k 4 dq -1.41421 load 0 dq2 1.60857 load2 0 raw -1.2683 0 spin nan nan
+channel 4398 t 1 k 4 dq -1.41421 load 0 dq2 1.88196 load2 0 raw -1.37185 0 spin nan nan
+channel 4406 t 1 k 4 dq -1.41421 load 0 dq2 1.9223 load2 0 raw -1.38647 0 spin nan nan
+channel 4472 t 1 k 4 dq -1.41421 load 0 dq2 3.98726 load2 0 raw -1.99681 0 spin nan nan
+channel 4520 t 1 k 4 dq -1.41421 load 0 dq2 0.7104 load2 0 raw -0.842852 0 spin nan nan
+channel 3796 t 1 k 5 dq 1.41421 load 0 dq2 0.000716484 load2 0 raw 0.0267672 0 spin nan nan
+channel 2562 t 1 k 6 dq 1.41421 load 0 dq2 0.236319 load2 0 raw 0.486127 0 spin nan nan
+channel 3084 t 1 k 5 dq 1.41421 load 0 dq2 0.00158959 load2 0 raw 0.0398697 0 spin nan nan
+channel 4172 t 1 k 6 dq 1.41421 load 0 dq2 0.0924419 load2 0 raw 0.304043 0 spin nan nan
+channel 4130 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.133231 load2 5.42101e-20 raw 0.365008 -2.32831e-10 spin nan nan
+channel 3676 t 1 k 6 dq 1.41421 load 0 dq2 0.223626 load2 0 raw 0.472891 0 spin nan nan
+channel 2464 t 1 k 8 dq -1.41421 load 0 dq2 1.18521 load2 0 raw -1.08867 0 spin nan nan
+channel 2326 t 1 k 9 dq 1.41421 load 0 dq2 7.74499 load2 0 raw 2.78298 0 spin nan nan
+channel 3068 t 1 k 5 dq 1.41421 load 0 dq2 0.00513635 load2 0 raw 0.0716683 0 spin nan nan
+channel 3914 t 1 k 4 dq -1.41421 load 0 dq2 1.46302 load2 0 raw -1.20955 0 spin nan nan
+channel 3326 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.0395989 load2 1.35525e-20 raw 0.198995 -1.16415e-10 spin nan nan
+channel 4476 t 1 k 4 dq -1.41421 load 0 dq2 0.851977 load2 0 raw -0.923026 0 spin nan nan
+channel 2454 t 1 k 9 dq 1.41421 load 0 dq2 10.1449 load2 0 raw 3.18511 0 spin nan nan
+channel 3244 t 1 k 5 dq -1.41421 load 1.41421 dq2 5.03075e-05 load2 5.29396e-23 raw -0.00709278 7.27596e-12 spin nan nan
+channel 2926 t 1 k 9 dq 1.41421 load 0 dq2 4.32996 load2 0 raw 2.08086 0 spin nan nan
+channel 3508 t 1 k 8 dq -1.41421 load 0 dq2 1.06928 load2 0 raw -1.03406 0 spin nan nan
+channel 4280 t 1 k 7 dq 1.41421 load 0 dq2 0.121758 load2 0 raw 0.348938 0 spin nan nan
+channel 3476 t 1 k 6 dq 1.41421 load 0 dq2 0.186872 load2 0 raw 0.432287 0 spin nan nan
+channel 3500 t 1 k 5 dq 1.41421 load 0 dq2 0.00148736 load2 0 raw 0.0385664 0 spin nan nan
+channel 2888 t 1 k 7 dq 1.41421 load 0 dq2 0.215727 load2 0 raw 0.464464 0 spin nan nan
+channel 4036 t 1 k 4 dq -1.41421 load 0 dq2 2.15323 load2 0 raw -1.46739 0 spin nan nan
+channel 4172 t 1 k 7 dq 1.41421 load 0 dq2 0.0715046 load2 0 raw 0.267404 0 spin nan nan
+channel 3676 t 1 k 7 dq 1.41421 load 0 dq2 0.15917 load2 0 raw 0.398961 0 spin nan nan
+channel 4254 t 1 k 5 dq 1.41421 load 0 dq2 0.0074175 load2 0 raw 0.0861249 0 spin nan nan
+channel 2454 t 1 k 10 dq -1.41421 load 0 dq2 13.2746 load2 0 raw -3.64343 0 spin nan nan
+channel 3226 t 1 k 6 dq 1.41421 load 0 dq2 0.227412 load2 0 raw 0.476878 0 spin nan nan
+channel 3602 t 1 k 5 dq 1.41421 load 0 dq2 1.77921e-05 load2 0 raw 0.00421806 0 spin nan nan
+channel 3664 t 1 k 5 dq 1.41421 load 0 dq2 0.00186561 load2 0 raw 0.0431927 0 spin nan nan
+channel 4406 t 1 k 5 dq 1.41421 load 0 dq2 0.0045123 load2 0 raw 0.0671737 0 spin nan nan
+channel 3084 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.115271 load2 5.42101e-20 raw 0.339515 -2.32831e-10 spin nan nan
+channel 3796 t 1 k 6 dq 1.41421 load 0 dq2 0.090188 load2 0 raw 0.300313 0 spin nan nan
+channel 4398 t 1 k 5 dq 1.41421 load 0 dq2 0.00427938 load2 0 raw 0.065417 0 spin nan nan
+channel 4130 t 1 k 7 dq 1.41421 load 1.41421 dq2 0.0991441 load2 5.42101e-20 raw 0.314872 2.32831e-10 spin nan nan
+channel 2588 t 1 k 6 dq 1.41421 load 0 dq2 0.265059 load2 0 raw 0.514839 0 spin nan nan
+channel 4470 t 1 k 5 dq 1.41421 load 0 dq2 0.00281342 load2 0 raw 0.0530417 0 spin nan nan
+channel 2464 t 1 k 9 dq 1.41421 load 0 dq2 4.6809 load2 0 raw 2.16354 0 spin nan nan
+channel 2506 t 1 k 7 dq 1.41421 load 0 dq2 0.120788 load2 0 raw 0.347546 0 spin nan nan
+channel 2326 t 1 k 10 dq -1.41421 load -1.41421 dq2 10.3551 load2 3.46945e-18 raw -3.21794 -1.86265e-09 spin nan nan
+channel 4472 t 1 k 5 dq 1.41421 load 0 dq2 0.020451 load2 0 raw 0.143007 0 spin nan nan
+channel 2926 t 1 k 10 dq -1.41421 load 0 dq2 6.059 load2 0 raw -2.4615 0 spin nan nan
+channel 4520 t 1 k 5 dq 1.41421 load 0 dq2 1.0103e-05 load2 0 raw 0.00317852 0 spin nan nan
+channel 3508 t 1 k 9 dq 1.41421 load 0 dq2 4.24638 load2 0 raw 2.06067 0 spin nan nan
+channel 4280 t 1 k 8 dq -1.41421 load 0 dq2 1.23777 load2 0 raw -1.11255 0 spin nan nan
+channel 3914 t 1 k 5 dq 1.41421 load 0 dq2 0.00212231 load2 0 raw 0.0460685 0 spin nan nan
+channel 3068 t 1 k 6 dq 1.41421 load 0 dq2 0.188847 load2 0 raw 0.434565 0 spin nan nan
+channel 4476 t 1 k 5 dq 1.41421 load 0 dq2 0.000155585 load2 0 raw 0.0124734 0 spin nan nan
+channel 2562 t 1 k 7 dq 1.41421 load 0 dq2 0.167515 load2 0 raw 0.409286 0 spin nan nan
+channel 3326 t 1 k 7 dq 1.41421 load 1.41421 dq2 0.0344787 load2 1.35525e-20 raw 0.185684 1.16415e-10 spin nan nan
+channel 4172 t 1 k 8 dq -1.41421 load 0 dq2 0.751352 load2 0 raw -0.866805 0 spin nan nan
+channel 3476 t 1 k 7 dq 1.41421 load 0 dq2 0.134907 load2 0 raw 0.367297 0 spin nan nan
+channel 3244 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.0395775 load2 1.35525e-20 raw 0.198941 -1.16415e-10 spin nan nan
+channel 4254 t 1 k 6 dq 1.41421 load 0 dq2 0.228219 load2 0 raw 0.477723 0 spin nan nan
+channel 3676 t 1 k 8 dq -1.41421 load 0 dq2 1.5912 load2 0 raw -1.26143 0 spin nan nan
+channel 2464 t 1 k 10 dq -1.41421 load 1.41421 dq2 6.50929 load2 3.46945e-18 raw -2.55133 1.86265e-09 spin nan nan
+channel 3226 t 1 k 7 dq 1.41421 load 0 dq2 0.161661 load2 0 raw 0.402071 0 spin nan nan
+channel 2888 t 1 k 8 dq -1.41421 load 0 dq2 2.11364 load2 0 raw -1.45384 0 spin nan nan
+channel 4406 t 1 k 6 dq 1.41421 load 0 dq2 0.177359 load2 0 raw 0.42114 0 spin nan nan
+channel 2326 t 1 k 11 dq -1.41421 load 0 dq2 0.287494 load2 0 raw -0.536185 0 spin nan nan
+channel 3084 t 1 k 7 dq 1.41421 load 0 dq2 0.0870359 load2 0 raw 0.295018 0 spin nan nan
+channel 4130 t 1 k 8 dq -1.41421 load 0 dq2 1.02071 load2 0 raw -1.0103 0 spin nan nan
+channel 3796 t 1 k 7 dq 1.41421 load 0 dq2 0.0699607 load2 0 raw 0.264501 0 spin nan nan
+channel 2454 t 1 k 11 dq -1.41421 load 1.41421 dq2 0.400204 load2 2.1684e-19 raw -0.632617 4.65661e-10 spin nan nan
+channel 2926 t 1 k 11 dq -1.41421 load 0 dq2 0.151992 load2 0 raw -0.389862 0 spin nan nan
+channel 3500 t 1 k 6 dq 1.41421 load 1.41421 dq2 0.112639 load2 5.42101e-20 raw 0.335617 2.32831e-10 spin nan nan
+channel 4280 t 1 k 9 dq 1.41421 load 0 dq2 4.87539 load2 0 raw 2.20803 0 spin nan nan
+channel 3508 t 1 k 10 dq -1.41421 load 0 dq2 5.9514 load2 0 raw -2.43955 0 spin nan nan
+channel 3676 t 1 k 9 dq 1.41421 load -1.41421 dq2 6.14301 load2 3.46945e-18 raw 2.47851 -1.86265e-09 spin nan nan
+channel 4172 t 1 k 9 dq 1.41421 load 0 dq2 3.01567 load2 0 raw 1.73657 0 spin nan nan
+channel 2464 t 1 k 11 dq -1.41421 load 0 dq2 0.164848 load2 0 raw -0.406015 0 spin nan nan
+channel 4470 t 1 k 6 dq 1.41421 load 1.41421 dq2 0.14357 load2 2.1684e-19 raw 0.378906 4.65661e-10 spin nan nan
+channel 4036 t 1 k 5 dq 1.41421 load 0 dq2 0.00591936 load2 0 raw 0.0769374 0 spin nan nan
+channel 2326 t 1 k 12 dq -1.41421 load 0 dq2 3.78748 load2 0 raw -1.94614 0 spin nan nan
+channel 2926 t 1 k 12 dq -1.41421 load 0 dq2 2.03898 load2 0 raw -1.42793 0 spin nan nan
+channel 4130 t 1 k 9 dq 1.41421 load 0 dq2 4.06205 load2 0 raw 2.01545 0 spin nan nan
+channel 2454 t 1 k 12 dq -1.41421 load 0 dq2 5.15036 load2 0 raw -2.26944 0 spin nan nan
+channel 4254 t 1 k 7 dq 1.41421 load 0 dq2 0.162191 load2 0 raw 0.40273 0 spin nan nan
+channel 3068 t 1 k 7 dq 1.41421 load 0 dq2 0.136215 load2 0 raw 0.369073 0 spin nan nan
+channel 2562 t 1 k 8 dq -1.41421 load 0 dq2 1.66916 load2 0 raw -1.29196 0 spin nan nan
+channel 3476 t 1 k 8 dq -1.41421 load 0 dq2 1.36276 load2 0 raw -1.16737 0 spin nan nan
+channel 3326 t 1 k 8 dq -1.41421 load 0 dq2 0.381219 load2 0 raw -0.61743 0 spin nan nan
+channel 2588 t 1 k 7 dq 1.41421 load 0 dq2 0.186359 load2 0 raw 0.431693 0 spin nan nan
+channel 3602 t 1 k 6 dq 1.41421 load 0 dq2 0.0542013 load2 0 raw 0.232812 0 spin nan nan
+channel 4398 t 1 k 6 dq 1.41421 load 0 dq2 0.172966 load2 0 raw 0.415892 0 spin nan nan
+channel 2506 t 1 k 8 dq -1.41421 load 0 dq2 1.22851 load2 0 raw -1.10838 0 spin nan nan
+channel 4472 t 1 k 6 dq 1.41421 load 0 dq2 0.4187 load2 0 raw 0.647071 0 spin nan nan
+channel 3226 t 1 k 8 dq -1.41421 load 0 dq2 1.61451 load2 0 raw -1.27063 0 spin nan nan
+channel 3508 t 1 k 11 dq -1.41421 load -1.41421 dq2 0.148961 load2 5.42101e-20 raw -0.385954 -2.32831e-10 spin nan nan
+channel 3796 t 1 k 8 dq -1.41421 load 0 dq2 0.736155 load2 0 raw -0.857995 0 spin nan nan
+channel 4280 t 1 k 10 dq -1.41421 load 1.41421 dq2 6.75787 load2 3.46945e-18 raw -2.59959 1.86265e-09 spin nan nan
+channel 2888 t 1 k 9 dq 1.41421 load 0 dq2 7.89265 load2 0 raw 2.80939 0 spin nan nan
+channel 3084 t 1 k 8 dq -1.41421 load 0 dq2 0.903305 load2 0 raw -0.950424 0 spin nan nan
+channel 3664 t 1 k 6 dq 1.41421 load 1.41421 dq2 0.122119 load2 5.42101e-20 raw 0.349455 2.32831e-10 spin nan nan
+channel 4520 t 1 k 6 dq 1.41421 load 0 dq2 0.0527616 load2 0 raw 0.229699 0 spin nan nan
+channel 3244 t 1 k 7 dq 1.41421 load 1.41421 dq2 0.0344632 load2 1.35525e-20 raw 0.185643 1.16415e-10 spin nan nan
+channel 3914 t 1 k 6 dq 1.41421 load -1.41421 dq2 0.128204 load2 5.42101e-20 raw 0.358056 -2.32831e-10 spin nan nan
+channel 3676 t 1 k 10 dq -1.41421 load 0 dq2 8.36242 load2 0 raw -2.89179 0 spin nan nan
+channel 2464 t 1 k 12 dq -1.41421 load 0 dq2 2.20995 load2 0 raw -1.48659 0 spin nan nan
+channel 2326 t 1 k 13 dq -1.41421 load 0 dq2 0.017876 load2 0 raw -0.133701 0 spin nan nan
+channel 3500 t 1 k 7 dq 1.41421 load 0 dq2 0.0852541 load2 0 raw 0.291983 0 spin nan nan
+channel 4130 t 1 k 10 dq -1.41421 load 0 dq2 5.71365 load2 0 raw -2.39032 0 spin nan nan
+channel 4172 t 1 k 10 dq -1.41421 load 0 dq2 4.35003 load2 0 raw -2.08567 0 spin nan nan
+channel 4406 t 1 k 7 dq 1.41421 load 0 dq2 0.128599 load2 0 raw 0.358607 0 spin nan nan
+channel 4476 t 1 k 6 dq 1.41421 load 0 dq2 0.0663208 load2 0 raw 0.257528 0 spin nan nan
+channel 4470 t 1 k 7 dq 1.41421 load 1.41421 dq2 0.106078 load2 5.42101e-20 raw 0.325697 2.32831e-10 spin nan nan
+channel 2926 t 1 k 13 dq -1.41421 load 0 dq2 0.0149168 load2 0 raw -0.122134 0 spin nan nan
+channel 4254 t 1 k 8 dq -1.41421 load 0 dq2 1.61947 load2 0 raw -1.27258 0 spin nan nan
+channel 2454 t 1 k 13 dq -1.41421 load 0 dq2 0.019987 load2 0 raw -0.141375 0 spin nan nan
+channel 3476 t 1 k 9 dq 1.41421 load 1.41421 dq2 5.33165 load2 3.46945e-18 raw 2.30904 1.86265e-09 spin nan nan
+channel 3068 t 1 k 8 dq -1.41421 load 0 dq2 1.37514 load2 0 raw -1.17267 0 spin nan nan
+channel 2562 t 1 k 9 dq 1.41421 load 0 dq2 6.41332 load2 0 raw 2.53245 0 spin nan nan
+channel 3602 t 1 k 7 dq 1.41421 load -1.41421 dq2 0.0449366 load2 1.35525e-20 raw 0.211983 -1.16415e-10 spin nan nan
+channel 4036 t 1 k 6 dq 1.41421 load 0 dq2 0.20277 load2 0 raw 0.4503 0 spin nan nan
+channel 4398 t 1 k 7 dq 1.41421 load 0 dq2 0.125682 load2 0 raw 0.354517 0 spin nan nan
+channel 2888 t 1 k 10 dq -1.41421 load 1.41421 dq2 10.537 load2 1.38778e-17 raw -3.24607 3.72529e-09 spin nan nan
+channel 3226 t 1 k 9 dq 1.41421 load 0 dq2 6.22416 load2 0 raw 2.49483 0 spin nan nan
+channel 3796 t 1 k 9 dq 1.41421 load 0 dq2 2.95543 load2 0 raw 1.71914 0 spin nan nan
+channel 4280 t 1 k 11 dq -1.41421 load 1.41421 dq2 0.172066 load2 5.42101e-20 raw -0.414808 2.32831e-10 spin nan nan
+channel 3508 t 1 k 12 dq -1.41421 load -1.41421 dq2 1.99851 load2 8.67362e-19 raw -1.41369 -9.31323e-10 spin nan nan
+channel 3084 t 1 k 9 dq 1.41421 load 0 dq2 3.61097 load2 0 raw 1.90026 0 spin nan nan
+channel 2506 t 1 k 9 dq 1.41421 load 0 dq2 4.84126 load2 0 raw 2.20029 0 spin nan nan
+channel 4520 t 1 k 7 dq 1.41421 load -1.41421 dq2 0.0439161 load2 1.35525e-20 raw 0.209562 -1.16415e-10 spin nan nan
+channel 3326 t 1 k 9 dq 1.41421 load -1.41421 dq2 1.51538 load2 8.67362e-19 raw 1.23101 -9.31323e-10 spin nan nan
+channel 2588 t 1 k 8 dq -1.41421 load 0 dq2 1.84405 load2 0 raw -1.35796 0 spin nan nan
+channel 3914 t 1 k 7 dq 1.41421 load 0 dq2 0.0957632 load2 0 raw 0.309456 0 spin nan nan
+channel 4172 t 1 k 11 dq -1.41421 load 0 dq2 0.105567 load2 0 raw -0.324911 0 spin nan nan
+channel 3676 t 1 k 11 dq -1.41421 load 0 dq2 0.22086 load2 0 raw -0.469958 0 spin nan nan
+channel 2464 t 1 k 13 dq -1.41421 load 0 dq2 0.015229 load2 0 raw -0.123406 0 spin nan nan
+channel 2326 t 1 k 14 dq 1.41421 load 0 dq2 0.69806 load2 0 raw 0.8355 0 spin nan nan
+channel 4472 t 1 k 7 dq 1.41421 load 0 dq2 0.286259 load2 0 raw 0.535032 0 spin nan nan
+channel 2926 t 1 k 14 dq 1.41421 load 0 dq2 0.344379 load2 0 raw 0.586839 0 spin nan nan
+channel 4130 t 1 k 11 dq -1.41421 load 0 dq2 0.142316 load2 0 raw -0.377248 0 spin nan nan
+channel 4476 t 1 k 7 dq 1.41421 load 0 dq2 0.0534575 load2 0 raw 0.231209 0 spin nan nan
+channel 3664 t 1 k 7 dq 1.41421 load 0 dq2 0.0916626 load2 0 raw 0.302758 0 spin nan nan
+channel 3500 t 1 k 8 dq -1.41421 load 0 dq2 0.885953 load2 0 raw -0.941251 0 spin nan nan
+channel 3244 t 1 k 8 dq -1.41421 load 0 dq2 0.381061 load2 0 raw -0.617301 0 spin nan nan
+channel 2454 t 1 k 14 dq 1.41421 load 0 dq2 0.995992 load2 0 raw 0.997994 0 spin nan nan
+channel 4280 t 1 k 12 dq -1.41421 load 0 dq2 2.30548 load2 0 raw -1.51838 0 spin nan nan
+channel 3508 t 1 k 13 dq -1.41421 load 0 dq2 0.0148418 load2 0 raw -0.121827 0 spin nan nan
+channel 4406 t 1 k 8 dq -1.41421 load 0 dq2 1.3029 load2 0 raw -1.14145 0 spin nan nan
+channel 4254 t 1 k 9 dq 1.41421 load 0 dq2 6.24139 load2 0 raw 2.49828 0 spin nan nan
+channel 3476 t 1 k 10 dq -1.41421 load 0 dq2 7.33845 load2 0 raw -2.70896 0 spin nan nan
+channel 2562 t 1 k 10 dq -1.41421 load 0 dq2 8.70128 load2 0 raw -2.94979 0 spin nan nan
+channel 4470 t 1 k 8 dq -1.41421 load 0 dq2 1.08757 load2 0 raw -1.04286 0 spin nan nan
+channel 3226 t 1 k 10 dq -1.41421 load 1.41421 dq2 8.46426 load2 3.46945e-18 raw -2.90934 1.86265e-09 spin nan nan
+channel 2926 t 1 k 15 dq -1.41421 load 0 dq2 1.13928 load2 0 raw -1.06737 0 spin nan nan
+channel 2888 t 1 k 11 dq -1.41421 load 0 dq2 0.293951 load2 0 raw -0.542172 0 spin nan nan
+channel 4172 t 1 k 12 dq -1.41421 load 0 dq2 1.41349 load2 0 raw -1.1889 0 spin nan nan
+channel 2464 t 1 k 14 dq 1.41421 load 0 dq2 0.377483 load2 0 raw 0.614396 0 spin nan nan
+channel 3676 t 1 k 12 dq -1.41421 load 0 dq2 2.94262 load2 0 raw -1.71541 0 spin nan nan
+channel 2326 t 1 k 15 dq -1.41421 load 0 dq2 2.14141 load2 0 raw -1.46336 0 spin nan nan
+channel 3796 t 1 k 10 dq -1.41421 load 0 dq2 4.27073 load2 0 raw -2.06657 0 spin nan nan
+channel 3084 t 1 k 10 dq -1.41421 load 0 dq2 5.12886 load2 0 raw -2.2647 0 spin nan nan
+channel 3068 t 1 k 9 dq 1.41421 load 0 dq2 5.37638 load2 0 raw 2.3187 0 spin nan nan
+channel 4520 t 1 k 8 dq -1.41421 load 0 dq2 0.476873 load2 0 raw -0.69056 0 spin nan nan
+channel 3326 t 1 k 10 dq -1.41421 load 0 dq2 2.33917 load2 0 raw -1.52943 0 spin nan nan
+channel 4130 t 1 k 12 dq -1.41421 load 0 dq2 1.90963 load2 0 raw -1.38189 0 spin nan nan
+channel 2506 t 1 k 10 dq -1.41421 load 1.41421 dq2 6.7143 load2 3.46945e-18 raw -2.5912 1.86265e-09 spin nan nan
+channel 2454 t 1 k 15 dq -1.41421 load 0 dq2 2.94876 load2 0 raw -1.7172 0 spin nan nan
+channel 4036 t 1 k 7 dq 1.41421 load 0 dq2 0.145421 load2 0 raw 0.381341 0 spin nan nan
+channel 3602 t 1 k 8 dq -1.41421 load 1.41421 dq2 0.487152 load2 2.1684e-19 raw -0.697963 4.65661e-10 spin nan nan
+channel 3914 t 1 k 8 dq -1.41421 load 0 dq2 0.988016 load2 0 raw -0.99399 0 spin nan nan
+channel 4398 t 1 k 8 dq -1.41421 load 0 dq2 1.27516 load2 0 raw -1.12923 0 spin nan nan
+channel 4280 t 1 k 13 dq -1.41421 load 0 dq2 0.0154005 load2 0 raw -0.124099 0 spin nan nan
+channel 2588 t 1 k 9 dq 1.41421 load -1.41421 dq2 7.00781 load2 3.46945e-18 raw 2.64723 -1.86265e-09 spin nan nan
+channel 4254 t 1 k 10 dq -1.41421 load 0 dq2 8.48588 load2 0 raw -2.91305 0 spin nan nan
+channel 3508 t 1 k 14 dq 1.41421 load 0 dq2 0.336596 load2 0 raw 0.580169 0 spin nan nan
+channel 3664 t 1 k 8 dq -1.41421 load 0 dq2 0.948271 load2 0 raw -0.973792 0 spin nan nan
+channel 4472 t 1 k 8 dq -1.41421 load 0 dq2 2.7472 load2 0 raw -1.65747 0 spin nan nan
+channel 4476 t 1 k 8 dq -1.41421 load 0 dq2 0.572564 load2 0 raw -0.75668 0 spin nan nan
+channel 3476 t 1 k 11 dq -1.41421 load 1.41421 dq2 0.189268 load2 2.1684e-19 raw -0.435049 4.65661e-10 spin nan nan
+channel 3226 t 1 k 11 dq -1.41421 load -1.41421 dq2 0.224095 load2 2.1684e-19 raw -0.473386 -4.65661e-10 spin nan nan
+channel 2562 t 1 k 11 dq -1.41421 load 0 dq2 0.23169 load2 0 raw -0.481342 0 spin nan nan
+channel 3244 t 1 k 9 dq 1.41421 load 0 dq2 1.51472 load2 0 raw 1.23074 0 spin nan nan
+channel 3084 t 1 k 11 dq -1.41421 load 0 dq2 0.12628 load2 0 raw -0.355359 0 spin nan nan
+channel 2888 t 1 k 12 dq -1.41421 load 0 dq2 3.86779 load2 0 raw -1.96667 0 spin nan nan
+channel 3796 t 1 k 11 dq -1.41421 load 1.41421 dq2 0.103498 load2 5.42101e-20 raw -0.32171 2.32831e-10 spin nan nan
+channel 4406 t 1 k 9 dq 1.41421 load 0 dq2 5.11426 load2 0 raw 2.26147 0 spin nan nan
+channel 3500 t 1 k 9 dq 1.41421 load 0 dq2 3.54364 load2 0 raw 1.88246 0 spin nan nan
+channel 3326 t 1 k 11 dq -1.41421 load 0 dq2 0.0551322 load2 0 raw -0.234803 0 spin nan nan
+channel 2464 t 1 k 15 dq -1.41421 load 0 dq2 1.23575 load2 0 raw -1.11164 0 spin nan nan
+channel 3676 t 1 k 13 dq -1.41421 load 0 dq2 0.0165002 load2 0 raw -0.128453 0 spin nan nan
+channel 4172 t 1 k 13 dq -1.41421 load 0 dq2 0.0136974 load2 0 raw -0.117036 0 spin nan nan
+channel 3508 t 1 k 15 dq -1.41421 load 0 dq2 1.11649 load2 0 raw -1.05664 0 spin nan nan
+channel 4280 t 1 k 14 dq 1.41421 load 1.41421 dq2 0.396127 load2 2.1684e-19 raw 0.629386 4.65661e-10 spin nan nan
+channel 4130 t 1 k 13 dq -1.41421 load 0 dq2 0.0146755 load2 0 raw -0.121142 0 spin nan nan
+channel 4470 t 1 k 9 dq 1.41421 load 0 dq2 4.31542 load2 0 raw 2.07736 0 spin nan nan
+channel 3476 t 1 k 12 dq -1.41421 load 1.41421 dq2 2.53185 load2 8.67362e-19 raw -1.59118 9.31323e-10 spin nan nan
+channel 3068 t 1 k 10 dq -1.41421 load 0 dq2 7.39517 load2 0 raw -2.71941 0 spin nan nan
+channel 4254 t 1 k 11 dq -1.41421 load 0 dq2 0.224784 load2 0 raw -0.474113 0 spin nan nan
+channel 4398 t 1 k 9 dq 1.41421 load 0 dq2 5.01281 load2 0 raw 2.23893 0 spin nan nan
+channel 4520 t 1 k 9 dq 1.41421 load -1.41421 dq2 1.90917 load2 8.67362e-19 raw 1.38173 -9.31323e-10 spin nan nan
+channel 3602 t 1 k 9 dq 1.41421 load 0 dq2 1.95128 load2 0 raw 1.39688 0 spin nan nan
+channel 2506 t 1 k 11 dq -1.41421 load 0 dq2 0.170794 load2 0 raw -0.413272 0 spin nan nan
+channel 3914 t 1 k 9 dq 1.41421 load 0 dq2 3.93722 load2 0 raw 1.98424 0 spin nan nan
+channel 3226 t 1 k 12 dq -1.41421 load 0 dq2 2.9843 load2 0 raw -1.72751 0 spin nan nan
+channel 4472 t 1 k 9 dq 1.41421 load 0 dq2 9.82925 load2 0 raw 3.13516 0 spin nan nan
+channel 2888 t 1 k 13 dq -1.41421 load 0 dq2 0.0180033 load2 0 raw -0.134177 0 spin nan nan
+channel 3796 t 1 k 12 dq -1.41421 load 0 dq2 1.38533 load2 0 raw -1.177 0 spin nan nan
+channel 3084 t 1 k 12 dq -1.41421 load -1.41421 dq2 1.69405 load2 8.67362e-19 raw -1.30156 -9.31323e-10 spin nan nan
+channel 2562 t 1 k 12 dq -1.41421 load 0 dq2 3.08192 load2 0 raw -1.75554 0 spin nan nan
+channel 4036 t 1 k 8 dq -1.41421 load 0 dq2 1.46209 load2 0 raw -1.20917 0 spin nan nan
+channel 3664 t 1 k 9 dq 1.41421 load 0 dq2 3.78465 load2 0 raw 1.94542 0 spin nan nan
+channel 4476 t 1 k 9 dq 1.41421 load 0 dq2 2.29921 load2 0 raw 1.51632 0 spin nan nan
+channel 3326 t 1 k 12 dq -1.41421 load 0 dq2 0.722728 load2 0 raw -0.850134 0 spin nan nan
+channel 4406 t 1 k 10 dq -1.41421 load -1.41421 dq2 7.06227 load2 3.46945e-18 raw -2.65749 -1.86265e-09 spin nan nan
+channel 3244 t 1 k 10 dq -1.41421 load -1.41421 dq2 2.33827 load2 8.67362e-19 raw -1.52914 -9.31323e-10 spin nan nan
+channel 2588 t 1 k 10 dq -1.41421 load 0 dq2 9.44274 load2 0 raw -3.0729 0 spin nan nan
+channel 4280 t 1 k 15 dq -1.41421 load 0 dq2 1.28978 load2 0 raw -1.13569 0 spin nan nan
+channel 3676 t 1 k 14 dq 1.41421 load 0 dq2 0.52307 load2 0 raw 0.723236 0 spin nan nan
+channel 4172 t 1 k 14 dq 1.41421 load 0 dq2 0.226393 load2 0 raw 0.475807 0 spin nan nan
+channel 4254 t 1 k 12 dq -1.41421 load 0 dq2 2.99317 load2 0 raw -1.73008 0 spin nan nan
+channel 3476 t 1 k 13 dq -1.41421 load 0 dq2 0.0157993 load2 0 raw -0.125695 0 spin nan nan
+channel 4130 t 1 k 14 dq 1.41421 load 0 dq2 0.319567 load2 0 raw 0.565303 0 spin nan nan
+channel 3500 t 1 k 10 dq -1.41421 load 0 dq2 5.0412 load2 0 raw -2.24526 0 spin nan nan
+channel 4470 t 1 k 10 dq -1.41421 load 0 dq2 6.04029 load2 0 raw -2.4577 0 spin nan nan
+channel 4520 t 1 k 10 dq -1.41421 load 1.41421 dq2 2.8755 load2 8.67362e-19 raw -1.69573 9.31323e-10 spin nan nan
+channel 3068 t 1 k 11 dq -1.41421 load 0 dq2 0.190975 load2 0 raw -0.437007 0 spin nan nan
+channel 2506 t 1 k 12 dq -1.41421 load 0 dq2 2.28868 load2 0 raw -1.51284 0 spin nan nan
+channel 4398 t 1 k 10 dq -1.41421 load 1.41421 dq2 6.93311 load2 3.46945e-18 raw -2.63308 1.86265e-09 spin nan nan
+channel 3226 t 1 k 13 dq -1.41421 load 0 dq2 0.0165699 load2 0 raw -0.128724 0 spin nan nan
+channel 4472 t 1 k 10 dq -1.41421 load 0 dq2 12.8949 load2 0 raw -3.59095 0 spin nan nan
+channel 2888 t 1 k 14 dq 1.41421 load 0 dq2 0.715081 load2 0 raw 0.845625 0 spin nan nan
+channel 3914 t 1 k 10 dq -1.41421 load 0 dq2 5.55224 load2 0 raw -2.35632 0 spin nan nan
+channel 3676 t 1 k 15 dq -1.41421 load 1.41421 dq2 1.65276 load2 8.67362e-19 raw -1.2856 9.31323e-10 spin nan nan
+channel 3602 t 1 k 10 dq -1.41421 load -1.41421 dq2 2.93241 load2 3.46945e-18 raw -1.71243 -1.86265e-09 spin nan nan
+channel 4172 t 1 k 15 dq -1.41421 load 0 dq2 0.788847 load2 0 raw -0.888171 0 spin nan nan
+channel 3326 t 1 k 13 dq -1.41421 load -1.41421 dq2 0.012101 load2 1.35525e-20 raw -0.110005 -1.16415e-10 spin nan nan
+channel 4130 t 1 k 15 dq -1.41421 load 0 dq2 1.06649 load2 0 raw -1.03271 0 spin nan nan
+channel 3664 t 1 k 10 dq -1.41421 load 0 dq2 5.35454 load2 0 raw -2.31399 0 spin nan nan
+channel 3084 t 1 k 13 dq -1.41421 load 0 dq2 0.0142618 load2 0 raw -0.119423 0 spin nan nan
+channel 3796 t 1 k 13 dq -1.41421 load 0 dq2 0.0136388 load2 0 raw -0.116785 0 spin nan nan
+channel 2562 t 1 k 13 dq -1.41421 load 0 dq2 0.0167324 load2 0 raw -0.129354 0 spin nan nan
+channel 4476 t 1 k 10 dq -1.41421 load 0 dq2 3.39999 load2 0 raw -1.84391 0 spin nan nan
+channel 4036 t 1 k 9 dq 1.41421 load 0 dq2 5.688 load2 0 raw 2.38495 0 spin nan nan
+channel 3244 t 1 k 11 dq -1.41421 load 0 dq2 0.0551106 load2 0 raw -0.234756 0 spin nan nan
+channel 4254 t 1 k 13 dq -1.41421 load 0 dq2 0.0165848 load2 0 raw -0.128782 0 spin nan nan
+channel 3500 t 1 k 11 dq -1.41421 load 1.41421 dq2 0.123912 load2 5.42101e-20 raw -0.352012 2.32831e-10 spin nan nan
+channel 4406 t 1 k 11 dq -1.41421 load 0 dq2 0.181023 load2 0 raw -0.425468 0 spin nan nan
+channel 3476 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.440719 load2 2.1684e-19 raw 0.663867 -4.65661e-10 spin nan nan
+channel 2588 t 1 k 11 dq -1.41421 load 0 dq2 0.256081 load2 0 raw -0.506044 0 spin nan nan
+channel 4520 t 1 k 11 dq -1.41421 load 0 dq2 0.06819 load2 0 raw -0.261132 0 spin nan nan
+channel 4470 t 1 k 11 dq -1.41421 load 0 dq2 0.151464 load2 0 raw -0.389184 0 spin nan nan
+channel 3068 t 1 k 12 dq -1.41421 load 0 dq2 2.55422 load2 0 raw -1.59819 0 spin nan nan
+channel 2506 t 1 k 13 dq -1.41421 load 0 dq2 0.0153705 load2 0 raw -0.123978 0 spin nan nan
+channel 3914 t 1 k 11 dq -1.41421 load 0 dq2 0.137847 load2 0 raw -0.371278 0 spin nan nan
+channel 3664 t 1 k 11 dq -1.41421 load -1.41421 dq2 0.132418 load2 5.42101e-20 raw -0.363893 -2.32831e-10 spin nan nan
+channel 3602 t 1 k 11 dq -1.41421 load 0 dq2 0.0695914 load2 0 raw -0.263802 0 spin nan nan
+channel 4398 t 1 k 11 dq -1.41421 load 0 dq2 0.177206 load2 0 raw -0.420958 0 spin nan nan
+channel 4472 t 1 k 11 dq -1.41421 load 0 dq2 0.384357 load2 0 raw -0.619965 0 spin nan nan
+channel 4476 t 1 k 11 dq -1.41421 load 0 dq2 0.081226 load2 0 raw -0.285002 0 spin nan nan
+channel 3326 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.103215 load2 5.42101e-20 raw 0.321271 -2.32831e-10 spin nan nan
+channel 3226 t 1 k 14 dq 1.41421 load 0 dq2 0.531528 load2 0 raw 0.72906 0 spin nan nan
+channel 3500 t 1 k 12 dq -1.41421 load 0 dq2 1.6621 load2 0 raw -1.28922 0 spin nan nan
+channel 3244 t 1 k 12 dq -1.41421 load 0 dq2 0.72243 load2 0 raw -0.849959 0 spin nan nan
+channel 2888 t 1 k 15 dq -1.41421 load -1.41421 dq2 2.18832 load2 3.46945e-18 raw -1.4793 -1.86265e-09 spin nan nan
+channel 4254 t 1 k 14 dq 1.41421 load 1.41421 dq2 0.53333 load2 2.1684e-19 raw 0.730295 4.65661e-10 spin nan nan
+channel 4036 t 1 k 10 dq -1.41421 load 1.41421 dq2 7.78947 load2 3.46945e-18 raw -2.79096 1.86265e-09 spin nan nan
+channel 3084 t 1 k 14 dq 1.41421 load 0 dq2 0.278678 load2 0 raw 0.5279 0 spin nan nan
+channel 3796 t 1 k 14 dq 1.41421 load 0 dq2 0.221208 load2 0 raw 0.470327 0 spin nan nan
+channel 2588 t 1 k 12 dq -1.41421 load 0 dq2 3.39284 load2 0 raw -1.84197 0 spin nan nan
+channel 2562 t 1 k 14 dq 1.41421 load 1.41421 dq2 0.551408 load2 2.1684e-19 raw 0.742569 4.65661e-10 spin nan nan
+channel 3476 t 1 k 15 dq -1.41421 load 0 dq2 1.41822 load2 0 raw -1.19089 0 spin nan nan
+channel 4406 t 1 k 12 dq -1.41421 load 0 dq2 2.42359 load2 0 raw -1.55679 0 spin nan nan
+channel 4470 t 1 k 12 dq -1.41421 load 0 dq2 2.03193 load2 0 raw -1.42546 0 spin nan nan
+channel 4520 t 1 k 12 dq -1.41421 load 0 dq2 0.902253 load2 0 raw -0.94987 0 spin nan nan
+channel 2506 t 1 k 14 dq 1.41421 load 0 dq2 0.39284 load2 0 raw 0.626769 0 spin nan nan
+channel 3500 t 1 k 13 dq -1.41421 load 1.41421 dq2 0.0141992 load2 1.35525e-20 raw -0.11916 1.16415e-10 spin nan nan
+channel 3664 t 1 k 12 dq -1.41421 load 0 dq2 1.77674 load2 0 raw -1.33294 0 spin nan nan
+channel 3068 t 1 k 13 dq -1.41421 load 0 dq2 0.0158381 load2 0 raw -0.12585 0 spin nan nan
+channel 4398 t 1 k 12 dq -1.41421 load 0 dq2 2.37332 load2 0 raw -1.54056 0 spin nan nan
+channel 4472 t 1 k 12 dq -1.41421 load 0 dq2 4.96369 load2 0 raw -2.22793 0 spin nan nan
+channel 3326 t 1 k 15 dq -1.41421 load 1.41421 dq2 0.40564 load2 2.1684e-19 raw -0.636899 4.65661e-10 spin nan nan
+channel 4476 t 1 k 12 dq -1.41421 load 0 dq2 1.08114 load2 0 raw -1.03978 0 spin nan nan
+channel 3914 t 1 k 12 dq -1.41421 load 0 dq2 1.8497 load2 0 raw -1.36004 0 spin nan nan
+channel 3226 t 1 k 15 dq -1.41421 load 1.41421 dq2 1.67667 load2 8.67362e-19 raw -1.29486 9.31323e-10 spin nan nan
+channel 4254 t 1 k 15 dq -1.41421 load 0 dq2 1.68176 load2 0 raw -1.29683 0 spin nan nan
+channel 3796 t 1 k 15 dq -1.41421 load 0 dq2 0.77316 load2 0 raw -0.879295 0 spin nan nan
+channel 3084 t 1 k 15 dq -1.41421 load 1.41421 dq2 0.945565 load2 8.67362e-19 raw -0.972402 9.31323e-10 spin nan nan
+channel 3244 t 1 k 13 dq -1.41421 load 0 dq2 0.0121002 load2 0 raw -0.110001 0 spin nan nan
+channel 3602 t 1 k 12 dq -1.41421 load 0 dq2 0.921504 load2 0 raw -0.95995 0 spin nan nan
+channel 4036 t 1 k 11 dq -1.41421 load 0 dq2 0.20298 load2 0 raw -0.450532 0 spin nan nan
+channel 2562 t 1 k 15 dq -1.41421 load -1.41421 dq2 1.73274 load2 8.67362e-19 raw -1.31634 -9.31323e-10 spin nan nan
+channel 2588 t 1 k 13 dq -1.41421 load 0 dq2 0.0172424 load2 0 raw -0.13131 0 spin nan nan
+channel 4406 t 1 k 13 dq -1.41421 load -1.41421 dq2 0.0156098 load2 1.35525e-20 raw -0.124939 -1.16415e-10 spin nan nan
+channel 2506 t 1 k 15 dq -1.41421 load 0 dq2 1.28027 load2 0 raw -1.13149 0 spin nan nan
+channel 4470 t 1 k 13 dq -1.41421 load 1.41421 dq2 0.0149038 load2 1.35525e-20 raw -0.122081 1.16415e-10 spin nan nan
+channel 3068 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.445155 load2 2.1684e-19 raw 0.6672 -4.65661e-10 spin nan nan
+channel 4476 t 1 k 13 dq -1.41421 load 0 dq2 0.0129767 load2 0 raw -0.113915 0 spin nan nan
+channel 4520 t 1 k 13 dq -1.41421 load 0 dq2 0.0125561 load2 0 raw -0.112054 0 spin nan nan
+channel 3500 t 1 k 14 dq 1.41421 load 0 dq2 0.272669 load2 0 raw 0.522177 0 spin nan nan
+channel 3664 t 1 k 13 dq -1.41421 load 1.41421 dq2 0.0144223 load2 1.35525e-20 raw -0.120093 1.16415e-10 spin nan nan
+channel 4472 t 1 k 13 dq -1.41421 load 0 dq2 0.0197028 load2 0 raw -0.140366 0 spin nan nan
+channel 4398 t 1 k 13 dq -1.41421 load 0 dq2 0.0155211 load2 0 raw -0.124584 0 spin nan nan
+channel 3914 t 1 k 13 dq -1.41421 load 0 dq2 0.014562 load2 0 raw -0.120673 0 spin nan nan
+channel 3602 t 1 k 13 dq -1.41421 load 0 dq2 0.0126027 load2 0 raw -0.112262 0 spin nan nan
+channel 3244 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.103164 load2 5.42101e-20 raw 0.321191 -2.32831e-10 spin nan nan
+channel 4036 t 1 k 12 dq -1.41421 load 0 dq2 2.71093 load2 0 raw -1.64649 0 spin nan nan
+channel 2588 t 1 k 14 dq 1.41421 load 0 dq2 0.615394 load2 0 raw 0.78447 0 spin nan nan
+channel 4406 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.419322 load2 2.1684e-19 raw 0.647551 -4.65661e-10 spin nan nan
+channel 4470 t 1 k 14 dq 1.41421 load 0 dq2 0.343022 load2 0 raw 0.585681 0 spin nan nan
+channel 3500 t 1 k 15 dq -1.41421 load 0 dq2 0.92768 load2 0 raw -0.963162 0 spin nan nan
+channel 3914 t 1 k 14 dq 1.41421 load 0 dq2 0.308141 load2 0 raw 0.555105 0 spin nan nan
+channel 3068 t 1 k 15 dq -1.41421 load 0 dq2 1.43094 load2 0 raw -1.19622 0 spin nan nan
+channel 3602 t 1 k 14 dq 1.41421 load 0 dq2 0.137684 load2 0 raw 0.371059 0 spin nan nan
+channel 4398 t 1 k 14 dq 1.41421 load -1.41421 dq2 0.40943 load2 2.1684e-19 raw 0.639868 -4.65661e-10 spin nan nan
+channel 4472 t 1 k 14 dq 1.41421 load 0 dq2 0.954034 load2 0 raw 0.976747 0 spin nan nan
+channel 4476 t 1 k 14 dq 1.41421 load 1.41421 dq2 0.165996 load2 5.42101e-20 raw 0.407426 2.32831e-10 spin nan nan
+channel 4520 t 1 k 14 dq 1.41421 load 0 dq2 0.134306 load2 0 raw 0.366477 0 spin nan nan
+channel 3664 t 1 k 14 dq 1.41421 load 0 dq2 0.294291 load2 0 raw 0.542486 0 spin nan nan
+channel 4036 t 1 k 13 dq -1.41421 load 0 dq2 0.0161081 load2 0 raw -0.126918 0 spin nan nan
+channel 3244 t 1 k 15 dq -1.41421 load 1.41421 dq2 0.405475 load2 2.1684e-19 raw -0.63677 4.65661e-10 spin nan nan
+channel 2588 t 1 k 15 dq -1.41421 load -1.41421 dq2 1.91208 load2 8.67362e-19 raw -1.38278 -9.31323e-10 spin nan nan
+channel 4406 t 1 k 15 dq -1.41421 load 1.41421 dq2 1.35673 load2 8.67362e-19 raw -1.16479 9.31323e-10 spin nan nan
+channel 4520 t 1 k 15 dq -1.41421 load 0 dq2 0.504947 load2 0 raw -0.710596 0 spin nan nan
+channel 3914 t 1 k 15 dq -1.41421 load 0 dq2 1.03283 load2 0 raw -1.01628 0 spin nan nan
+channel 4470 t 1 k 15 dq -1.41421 load 0 dq2 1.13531 load2 0 raw -1.06551 0 spin nan nan
+channel 3664 t 1 k 15 dq -1.41421 load 0 dq2 0.991895 load2 0 raw -0.995939 0 spin nan nan
+channel 3602 t 1 k 15 dq -1.41421 load 0 dq2 0.515605 load2 0 raw -0.718057 0 spin nan nan
+channel 4472 t 1 k 15 dq -1.41421 load 0 dq2 2.83672 load2 0 raw -1.68426 0 spin nan nan
+channel 4398 t 1 k 15 dq -1.41421 load 0 dq2 1.32822 load2 0 raw -1.15248 0 spin nan nan
+channel 4476 t 1 k 15 dq -1.41421 load 0 dq2 0.604073 load2 0 raw -0.777221 0 spin nan nan
+channel 4036 t 1 k 14 dq 1.41421 load 1.41421 dq2 0.476396 load2 2.1684e-19 raw 0.690215 4.65661e-10 spin nan nan
+channel 4036 t 1 k 15 dq -1.41421 load 1.41421 dq2 1.52024 load2 8.67362e-19 raw -1.23298 9.31323e-10 spin nan nan
+meter 454 t 2 v 1.30789e-12 q 1.00192 surp 0 act nan
+meter 140 t 2 v 1.34792e-12 q 1.00192 surp 0 act nan
+meter 580 t 2 v 1.21355e-12 q 1.00192 surp 0 act nan
+meter 690 t 2 v 1.29282e-12 q 1.00192 surp 0 act nan
+meter 810 t 2 v 1.36048e-12 q 1.00192 surp 0 act nan
+meter 656 t 2 v 1.32297e-12 q 1.00192 surp 0 act nan
+meter 912 t 2 v 1.33439e-12 q 1.00192 surp 0 act nan
+meter 858 t 2 v 1.1965e-12 q 1.00192 surp 0 act nan
+meter 1140 t 2 v 1.28709e-12 q 1.00192 surp 0 act nan
+meter 766 t 2 v 1.24005e-12 q 1.00192 surp 0 act nan
+channel 454 t 2 k 0 dq -0.404938 load 0 dq2 3.93443 load2 0 raw -0.463734 0 spin nan nan
+channel 140 t 2 k 0 dq -0.401711 load 0 dq2 3.28863 load2 0 raw -0.420592 0 spin nan nan
+channel 580 t 2 k 0 dq -0.404472 load 0 dq2 3.84221 load2 0 raw -0.45774 0 spin nan nan
+meter 1376 t 2 v 1.30539e-12 q 1.00192 surp 0 act nan
+meter 1700 t 2 v 1.35148e-12 q 1.00192 surp 0 act nan
+meter 1356 t 2 v 1.22229e-12 q 1.00192 surp 0 act nan
+meter 1666 t 2 v 1.34214e-12 q 1.00192 surp 0 act nan
+meter 1386 t 2 v 1.14448e-12 q 1.00192 surp 0 act nan
+channel 454 t 2 k 1 dq -1.15467 load 1.73205 dq2 1.82652 load2 3.46945e-18 raw -0.900969 1.86265e-09 spin nan nan
+channel 140 t 2 k 1 dq -1.16738 load 0 dq2 1.51354 load2 0 raw -0.829178 0 spin nan nan
+channel 656 t 2 k 0 dq -0.396125 load 0 dq2 2.13224 load2 0 raw -0.333956 0 spin nan nan
+channel 810 t 2 k 0 dq -0.393826 load 0 dq2 1.64048 load2 0 raw -0.291225 0 spin nan nan
+channel 690 t 2 k 0 dq -0.396532 load 0 dq2 2.21834 load2 0 raw -0.340983 0 spin nan nan
+channel 580 t 2 k 1 dq -1.1563 load 0 dq2 1.78149 load2 0 raw -0.891046 0 spin nan nan
+channel 1140 t 2 k 0 dq -0.393659 load 0 dq2 1.60439 load2 0 raw -0.287882 0 spin nan nan
+channel 766 t 2 k 0 dq -0.398691 load 0 dq2 2.66976 load2 0 raw -0.376107 0 spin nan nan
+channel 858 t 2 k 0 dq -0.39188 load 0 dq2 1.21579 load2 0 raw -0.249472 0 spin nan nan
+channel 912 t 2 k 0 dq -0.391512 load 0 dq2 1.13441 load2 0 raw -0.240751 0 spin nan nan
+meter 1940 t 2 v 1.21262e-12 q 1.00192 surp 0 act nan
+meter 1860 t 2 v 1.39226e-12 q 1.00192 surp 0 act nan
+meter 1882 t 2 v 1.20991e-12 q 1.00192 surp 0 act nan
+meter 1846 t 2 v 1.32287e-12 q 1.00192 surp 0 act nan
+meter 1892 t 2 v 1.22904e-12 q 1.00192 surp 0 act nan
+meter 2240 t 2 v 1.31957e-12 q 1.00192 surp 0 act nan
+meter 2026 t 2 v 1.22611e-12 q 1.00192 surp 0 act nan
+meter 2230 t 2 v 1.1459e-12 q 1.00192 surp 0 act nan
+meter 2058 t 2 v 1.31846e-12 q 1.00192 surp 0 act nan
+channel 2326 t 2 k 0 dq -1.60187 load -1.73205 dq2 24.5933 load2 1.18892e-05 raw -4.58644 -0.00344807 spin nan nan
+channel 2454 t 2 k 0 dq -1.56327 load -1.73205 dq2 26.1562 load2 6.40261e-05 raw -4.61594 -0.00800163 spin nan nan
+channel 2464 t 2 k 0 dq -1.65202 load 1.73205 dq2 22.9338 load2 1.85112e-07 raw -4.56765 0.000430247 spin nan nan
+channel 2562 t 2 k 0 dq -1.62356 load -1.73205 dq2 23.8287 load2 2.38926e-06 raw -4.57571 -0.00154572 spin nan nan
+channel 2506 t 2 k 0 dq -1.64937 load 1.73205 dq2 23.0098 load2 8.59744e-08 raw -4.56787 0.000293214 spin nan nan
+channel 2588 t 2 k 0 dq -1.61387 load -1.73205 dq2 24.1643 load2 5.66743e-06 raw -4.58032 -0.00238064 spin nan nan
+channel 1666 t 2 k 0 dq -0.404503 load 0 dq2 3.84832 load2 0 raw -0.458139 0 spin nan nan
+channel 1140 t 2 k 1 dq -1.22845 load -1.73205 dq2 0.723085 load2 8.67362e-19 raw -0.603101 -9.31323e-10 spin nan nan
+channel 1356 t 2 k 0 dq -0.395707 load 0 dq2 2.04361 load2 0 raw -0.326597 0 spin nan nan
+channel 454 t 2 k 2 dq 1.7311 load 0 dq2 15.737 load2 3.38813e-21 raw 3.96482 0 spin nan nan
+channel 580 t 2 k 2 dq 1.7311 load 0 dq2 15.4854 load2 3.38813e-21 raw 3.93298 0 spin nan nan
+channel 810 t 2 k 1 dq -1.22628 load 0 dq2 0.739631 load2 0 raw -0.608889 0 spin nan nan
+channel 1376 t 2 k 0 dq -0.398059 load 0 dq2 2.53836 load2 0 raw -0.366154 0 spin nan nan
+channel 1700 t 2 k 0 dq -0.398354 load 0 dq2 2.59979 load2 0 raw -0.370832 0 spin nan nan
+channel 858 t 2 k 1 dq -1.25701 load 0 dq2 0.546062 load2 0 raw -0.536288 0 spin nan nan
+channel 2888 t 2 k 0 dq -1.59947 load -1.73205 dq2 24.6806 load2 1.34131e-05 raw -4.58768 -0.00366238 spin nan nan
+channel 2926 t 2 k 0 dq -1.66025 load -1.73205 dq2 23.5199 load2 1.32885e-05 raw -4.64869 -0.00364533 spin nan nan
+channel 3084 t 2 k 0 dq -1.67141 load -1.73205 dq2 23.05 load2 8.22606e-06 raw -4.63297 -0.00286811 spin nan nan
+channel 3068 t 2 k 0 dq -1.64055 load -1.73205 dq2 23.2748 load2 5.99699e-08 raw -4.56952 -0.000244888 spin nan nan
+channel 3326 t 2 k 0 dq -1.7051 load 1.73205 dq2 21.8669 load2 1.56826e-06 raw -4.60343 0.0012523 spin nan nan
+channel 140 t 2 k 2 dq 1.73108 load 0 dq2 13.8813 load2 0 raw 3.72368 0 spin nan nan
+channel 1892 t 2 k 0 dq -0.391422 load 0 dq2 1.11448 load2 0 raw -0.238573 0 spin nan nan
+channel 2230 t 2 k 0 dq -0.39199 load 0 dq2 1.24006 load2 0 raw -0.25202 0 spin nan nan
+channel 2240 t 2 k 0 dq -0.401259 load 0 dq2 3.19695 load2 0 raw -0.414221 0 spin nan nan
+channel 1940 t 2 k 0 dq -0.39228 load 0 dq2 1.30392 load2 0 raw -0.258619 0 spin nan nan
+channel 3226 t 2 k 0 dq -1.62665 load -1.73205 dq2 23.7244 load2 1.66472e-06 raw -4.57437 -0.00129024 spin nan nan
+channel 1386 t 2 k 0 dq -0.402454 load 0 dq2 3.43872 load2 0 raw -0.430878 0 spin nan nan
+channel 1846 t 2 k 0 dq -0.398641 load 0 dq2 2.65952 load2 0 raw -0.375339 0 spin nan nan
+channel 3244 t 2 k 0 dq -1.70511 load 1.73205 dq2 21.8666 load2 1.57054e-06 raw -4.60343 0.00125321 spin nan nan
+channel 690 t 2 k 1 dq -1.19873 load 0 dq2 1.00694 load2 0 raw -0.694483 0 spin nan nan
+channel 3602 t 2 k 0 dq -1.69793 load 1.73205 dq2 22.0792 load2 4.16384e-07 raw -4.60628 0.000645278 spin nan nan
+channel 3500 t 2 k 0 dq -1.6725 load -1.73205 dq2 23.0172 load2 7.85123e-06 raw -4.63267 -0.00280201 spin nan nan
+channel 3676 t 2 k 0 dq -1.62798 load -1.73205 dq2 23.68 load2 1.39839e-06 raw -4.57382 -0.00118253 spin nan nan
+channel 3796 t 2 k 0 dq -1.68191 load -1.73205 dq2 22.7114 load2 1.15636e-06 raw -4.62768 -0.00107534 spin nan nan
+channel 656 t 2 k 1 dq -1.20216 load 0 dq2 0.966833 load2 0 raw -0.68246 0 spin nan nan
+channel 912 t 2 k 1 dq -1.26462 load 0 dq2 0.509263 load2 0 raw -0.52104 0 spin nan nan
+channel 766 t 2 k 1 dq -1.18336 load 0 dq2 1.21879 load2 0 raw -0.754263 0 spin nan nan
+channel 454 t 2 k 3 dq -0.893406 load 0 dq2 15.1376 load2 3.46945e-18 raw -2.00686 0 spin nan nan
+channel 2464 t 2 k 1 dq -1.47349 load 1.73205 dq2 1.86566 load2 0.111097 raw -1.16199 0.333313 spin nan nan
+channel 2058 t 2 k 0 dq -0.398482 load 0 dq2 2.62639 load2 0 raw -0.372844 0 spin nan nan
+channel 2326 t 2 k 1 dq -1.40289 load 1.73205 dq2 2.8028 load2 0.0980368 raw -1.356 0.313108 spin nan nan
+channel 1860 t 2 k 0 dq -0.391374 load 0 dq2 1.10385 load2 0 raw -0.237403 0 spin nan nan
+channel 2562 t 2 k 1 dq -1.42985 load 1.73205 dq2 2.38277 load2 0.103612 raw -1.2743 0.321887 spin nan nan
+channel 3914 t 2 k 0 dq -1.66653 load -1.73205 dq2 23.3308 load2 1.04569e-05 raw -4.64747 -0.00323371 spin nan nan
+channel 1882 t 2 k 0 dq -0.398554 load 0 dq2 2.64131 load2 0 raw -0.37397 0 spin nan nan
+channel 3664 t 2 k 0 dq -1.66896 load -1.73205 dq2 23.2556 load2 9.31341e-06 raw -4.64676 -0.00305179 spin nan nan
+channel 3476 t 2 k 0 dq -1.64128 load -1.73205 dq2 23.252 load2 3.82929e-08 raw -4.56933 -0.000195686 spin nan nan
+channel 4172 t 2 k 0 dq -1.68094 load -1.73205 dq2 22.7432 load2 1.37969e-06 raw -4.62826 -0.0011746 spin nan nan
+channel 4130 t 2 k 0 dq -1.66453 load -1.73205 dq2 23.3915 load2 1.13764e-05 raw -4.64795 -0.00337289 spin nan nan
+channel 3508 t 2 k 0 dq -1.66159 load -1.73205 dq2 23.4801 load2 1.27022e-05 raw -4.6485 -0.00356402 spin nan nan
+channel 4254 t 2 k 0 dq -1.62637 load -1.73205 dq2 23.7338 load2 1.72448e-06 raw -4.57449 -0.00131319 spin nan nan
+channel 4280 t 2 k 0 dq -1.6488 load 1.73205 dq2 23.0262 load2 6.88138e-08 raw -4.56793 0.000262324 spin nan nan
+channel 1356 t 2 k 1 dq -1.2059 load 0 dq2 0.925648 load2 0 raw -0.669845 0 spin nan nan
+channel 4398 t 2 k 0 dq -1.64653 load 1.73205 dq2 23.0929 load2 1.78112e-08 raw -4.56825 0.000133459 spin nan nan
+channel 4406 t 2 k 0 dq -1.64486 load 1.73205 dq2 23.1429 load2 1.09309e-09 raw -4.56854 3.3062e-05 spin nan nan
+channel 4470 t 2 k 0 dq -1.66048 load -1.73205 dq2 23.513 load2 1.31868e-05 raw -4.64866 -0.00363136 spin nan nan
+channel 2454 t 2 k 1 dq -1.39234 load 1.73205 dq2 3.89919 load2 0.0959055 raw -1.58734 0.309686 spin nan nan
+channel 4476 t 2 k 0 dq -1.69245 load 1.73205 dq2 22.3649 load2 3.05872e-09 raw -4.62104 5.53057e-05 spin nan nan
+channel 4520 t 2 k 0 dq -1.69862 load 1.73205 dq2 22.0586 load2 4.94449e-07 raw -4.60601 0.000703171 spin nan nan
+channel 858 t 2 k 2 dq 1.7307 load 0 dq2 6.13376 load2 1.35525e-20 raw 2.47472 0 spin nan nan
+channel 580 t 2 k 3 dq -0.892106 load 0 dq2 14.8352 load2 3.46945e-18 raw -1.98382 0 spin nan nan
+channel 4036 t 2 k 0 dq -1.63543 load -1.73205 dq2 23.4363 load2 3.6769e-07 raw -4.57104 -0.000606375 spin nan nan
+channel 2588 t 2 k 1 dq -1.41728 load 1.73205 dq2 2.56767 load2 0.101104 raw -1.31118 0.317969 spin nan nan
+channel 2026 t 2 k 0 dq -0.3915 load 0 dq2 1.13189 load2 0 raw -0.240477 0 spin nan nan
+channel 1666 t 2 k 1 dq -1.15619 load 0 dq2 1.78447 load2 0 raw -0.891707 0 spin nan nan
+channel 4472 t 2 k 0 dq -1.5686 load -1.73205 dq2 25.98 load2 6.05191e-05 raw -4.61605 -0.0077794 spin nan nan
+channel 1376 t 2 k 1 dq -1.18744 load 0 dq2 1.15685 load2 0 raw -0.737378 0 spin nan nan
+channel 2926 t 2 k 1 dq -0.987339 load 1.73205 dq2 0.694935 load2 0.0987349 raw -0.475201 0.314221 spin nan nan
+channel 1940 t 2 k 1 dq -1.24952 load 0 dq2 0.586018 load2 0 raw -0.552251 0 spin nan nan
+channel 1892 t 2 k 1 dq -1.2666 load 0 dq2 0.50027 load2 0 raw -0.517227 0 spin nan nan
+channel 3084 t 2 k 1 dq -0.938671 load 1.73205 dq2 0.534152 load2 0.0978399 raw -0.396082 0.312794 spin nan nan
+channel 2230 t 2 k 1 dq -1.25487 load 0 dq2 0.557054 load2 0 raw -0.540738 0 spin nan nan
+channel 2506 t 2 k 1 dq -1.46891 load 1.73205 dq2 1.91237 load2 0.110391 raw -1.17279 0.332252 spin nan nan
+channel 2240 t 2 k 1 dq -1.16947 load 1.73205 dq2 1.46956 load2 3.46945e-18 raw -0.818504 1.86265e-09 spin nan nan
+channel 3676 t 2 k 1 dq -1.43591 load 1.73205 dq2 2.30003 load2 0.104762 raw -1.25728 0.323669 spin nan nan
+channel 1700 t 2 k 1 dq -1.1855 load 0 dq2 1.18578 load2 0 raw -0.74532 0 spin nan nan
+channel 810 t 2 k 2 dq 1.73087 load 1.73205 dq2 7.98238 load2 3.46945e-18 raw 2.82339 1.86265e-09 spin nan nan
+channel 1140 t 2 k 2 dq 1.73086 load 1.73205 dq2 7.83116 load2 3.46945e-18 raw 2.7965 1.86265e-09 spin nan nan
+channel 454 t 2 k 4 dq -0.894211 load 0 dq2 4.31315 load2 0 raw -1.0722 0 spin nan nan
+channel 2888 t 2 k 1 dq -1.40014 load 1.73205 dq2 2.85069 load2 0.0974284 raw -1.36486 0.312135 spin nan nan
+channel 3796 t 2 k 1 dq -1.25079 load 1.73205 dq2 0.62088 load2 0.0703105 raw -0.569018 0.265161 spin nan nan
+channel 4254 t 2 k 1 dq -1.43368 load 1.73205 dq2 2.33006 load2 0.104342 raw -1.2635 0.32302 spin nan nan
+channel 3244 t 2 k 1 dq -1.33626 load 1.73205 dq2 0.330072 load2 0.067853 raw -0.443237 0.260486 spin nan nan
+channel 4470 t 2 k 1 dq -0.987205 load 1.73205 dq2 0.692032 load2 0.098786 raw -0.474144 0.314302 spin nan nan
+channel 4476 t 2 k 1 dq -1.27679 load 1.73205 dq2 0.482569 load2 0.072708 raw -0.51208 0.269644 spin nan nan
+channel 1846 t 2 k 1 dq -1.18367 load 0 dq2 1.21395 load2 0 raw -0.75296 0 spin nan nan
+channel 3226 t 2 k 1 dq -1.43407 load 1.73205 dq2 2.32479 load2 0.104416 raw -1.26241 0.323134 spin nan nan
+channel 140 t 2 k 3 dq -0.884243 load 0 dq2 12.9741 load2 3.46945e-18 raw -1.83886 0 spin nan nan
+channel 3664 t 2 k 1 dq -0.980786 load 1.73205 dq2 0.587447 load2 0.100687 raw -0.434009 0.317313 spin nan nan
+channel 3602 t 2 k 1 dq -1.297 load 1.73205 dq2 0.4124 load2 0.0666054 raw -0.480882 0.25808 spin nan nan
+channel 4172 t 2 k 1 dq -1.24854 load 1.73205 dq2 0.633502 load2 0.0701064 raw -0.573743 0.264776 spin nan nan
+channel 3476 t 2 k 1 dq -1.45565 load 1.73205 dq2 2.05643 load2 0.108252 raw -1.20518 0.329017 spin nan nan
+channel 766 t 2 k 2 dq 1.73104 load 0 dq2 11.8803 load2 0 raw 3.44477 0 spin nan nan
+channel 1860 t 2 k 1 dq -1.26768 load 1.73205 dq2 0.495474 load2 8.67362e-19 raw -0.515179 9.31323e-10 spin nan nan
+channel 2058 t 2 k 1 dq -1.18468 load 0 dq2 1.19832 load2 0 raw -0.748732 0 spin nan nan
+channel 3500 t 2 k 1 dq -0.937465 load 1.73205 dq2 0.521714 load2 0.0980636 raw -0.39094 0.313151 spin nan nan
+channel 4280 t 2 k 1 dq -1.46795 load 1.73205 dq2 1.92235 load2 0.110241 raw -1.17508 0.332026 spin nan nan
+channel 656 t 2 k 2 dq 1.73098 load 1.73121 dq2 9.94102 load2 3.47284e-18 raw 3.15099 1.86265e-09 spin nan nan
+channel 3068 t 2 k 1 dq -1.45449 load 1.73205 dq2 2.06968 load2 0.108058 raw -1.2081 0.328722 spin nan nan
+channel 1356 t 2 k 2 dq 1.73096 load 0 dq2 9.60162 load2 3.38813e-21 raw 3.0967 0 spin nan nan
+channel 4398 t 2 k 1 dq -1.46415 load 1.73205 dq2 1.96255 load2 0.109639 raw -1.18422 0.331118 spin nan nan
+channel 580 t 2 k 4 dq -0.893858 load 0 dq2 4.21012 load2 0 raw -1.0589 0 spin nan nan
+channel 858 t 2 k 3 dq -0.854304 load 0 dq2 5.23458 load2 0 raw -1.12848 0 spin nan nan
+channel 1666 t 2 k 2 dq 1.7311 load 0 dq2 15.5022 load2 1.35525e-20 raw 3.93512 0 spin nan nan
+channel 690 t 2 k 2 dq 1.73099 load -1.73205 dq2 10.2652 load2 3.46945e-18 raw 3.20198 -1.86265e-09 spin nan nan
+channel 2454 t 2 k 2 dq -1.73087 load 1.73205 dq2 14.9528 load2 0.0342486 raw -3.86424 0.185064 spin nan nan
+channel 1386 t 2 k 1 dq -1.16413 load 0 dq2 1.58579 load2 0 raw -0.846373 0 spin nan nan
+channel 2326 t 2 k 2 dq -1.73099 load 1.73205 dq2 13.7518 load2 0.0358361 raw -3.70608 0.189304 spin nan nan
+channel 3326 t 2 k 1 dq -1.3362 load 1.73205 dq2 0.330196 load2 0.0678511 raw -0.443299 0.260482 spin nan nan
+channel 2464 t 2 k 2 dq -1.73118 load 1.73205 dq2 12.3964 load2 0.0413182 raw -3.51908 0.203269 spin nan nan
+channel 4130 t 2 k 1 dq -0.984556 load 1.73205 dq2 0.641789 load2 0.0996833 raw -0.455382 0.315727 spin nan nan
+channel 810 t 2 k 3 dq -0.860412 load 0 dq2 6.92811 load2 0 raw -1.30753 0 spin nan nan
+channel 4472 t 2 k 1 dq -1.39782 load 1.73205 dq2 3.78876 load2 0.097075 raw -1.57087 0.311569 spin nan nan
+channel 3508 t 2 k 1 dq -0.986553 load 1.73205 dq2 0.678286 load2 0.0990286 raw -0.469101 0.314688 spin nan nan
+channel 4406 t 2 k 1 dq -1.4614 load 1.73205 dq2 1.99233 load2 0.109197 raw -1.19094 0.330449 spin nan nan
+channel 2888 t 2 k 2 dq -1.73098 load 1.73205 dq2 13.8174 load2 0.0355775 raw -3.71489 0.18862 spin nan nan
+channel 1846 t 2 k 2 dq 1.73104 load 0 dq2 11.8451 load2 3.38813e-21 raw 3.43967 0 spin nan nan
+channel 1140 t 2 k 3 dq -0.85989 load 0 dq2 6.78651 load2 0 raw -1.29332 0 spin nan nan
+channel 1940 t 2 k 2 dq 1.73075 load -1.73205 dq2 6.53002 load2 1.38778e-17 raw 2.55347 -3.72529e-09 spin nan nan
+channel 912 t 2 k 2 dq 1.73066 load 0 dq2 5.76172 load2 3.38813e-21 raw 2.39843 0 spin nan nan
+channel 1882 t 2 k 1 dq -1.18422 load 0 dq2 1.20536 load2 0 raw -0.75064 0 spin nan nan
+channel 3226 t 2 k 2 dq -1.73108 load 1.73205 dq2 13.0737 load2 0.03855 raw -3.61374 0.196342 spin nan nan
+channel 3664 t 2 k 2 dq -1.73097 load 1.73205 dq2 8.99515 load2 0.0367907 raw -2.99732 0.191809 spin nan nan
+channel 4172 t 2 k 2 dq -1.73107 load 1.73205 dq2 8.92936 load2 0.0268104 raw -2.98651 0.163739 spin nan nan
+channel 1700 t 2 k 2 dq 1.73104 load 0 dq2 11.639 load2 1.35525e-20 raw 3.40959 0 spin nan nan
+channel 3676 t 2 k 2 dq -1.73109 load 1.73205 dq2 13.0376 load2 0.0386965 raw -3.60875 0.196714 spin nan nan
+channel 2026 t 2 k 1 dq -1.26487 load 0 dq2 0.508126 load2 0 raw -0.52056 0 spin nan nan
+channel 4520 t 2 k 1 dq -1.30041 load 1.73205 dq2 0.404497 load2 0.066721 raw -0.477505 0.258304 spin nan nan
+channel 1376 t 2 k 2 dq 1.73103 load 0 dq2 11.4244 load2 0 raw 3.37801 0 spin nan nan
+channel 2506 t 2 k 2 dq -1.73117 load 1.73205 dq2 12.4658 load2 0.0410337 raw -3.52889 0.202568 spin nan nan
+channel 2926 t 2 k 2 dq -1.73093 load 1.73205 dq2 9.24658 load2 0.0359269 raw -3.03885 0.189544 spin nan nan
+channel 3914 t 2 k 1 dq -0.982982 load 1.73205 dq2 0.617247 load2 0.100132 raw -0.445876 0.316437 spin nan nan
+channel 3084 t 2 k 2 dq -1.73093 load 1.73205 dq2 8.45188 load2 0.0355579 raw -2.90533 0.188568 spin nan nan
+channel 2562 t 2 k 2 dq -1.73107 load 1.73205 dq2 13.158 load2 0.0382091 raw -3.62534 0.195471 spin nan nan
+channel 3244 t 2 k 2 dq -1.73125 load 1.73205 dq2 8.40614 load2 0.0263341 raw -2.89799 0.162278 spin nan nan
+channel 4476 t 2 k 2 dq -1.73114 load 1.73205 dq2 8.55174 load2 0.027959 raw -2.92279 0.167209 spin nan nan
+channel 1892 t 2 k 2 dq 1.73064 load 0 dq2 5.66975 load2 3.38813e-21 raw 2.37919 0 spin nan nan
+channel 4036 t 2 k 1 dq -1.44667 load 1.73205 dq2 2.16254 load2 0.106713 raw -1.22826 0.32667 spin nan nan
+channel 2230 t 2 k 2 dq 1.73072 load 0 dq2 6.24356 load2 0 raw 2.49679 0 spin nan nan
+channel 2240 t 2 k 2 dq 1.73108 load 0 dq2 13.5993 load2 3.38813e-21 raw 3.68566 0 spin nan nan
+channel 3476 t 2 k 2 dq -1.73114 load 1.73205 dq2 12.6793 load2 0.0401581 raw -3.55893 0.200395 spin nan nan
+channel 2588 t 2 k 2 dq -1.73104 load 1.73205 dq2 13.4233 load2 0.0371423 raw -3.66163 0.192723 spin nan nan
+channel 454 t 2 k 5 dq -1.28479 load 0 dq2 0.0295395 load2 0 raw -0.127489 0 spin nan nan
+channel 1666 t 2 k 3 dq -0.892192 load 0 dq2 14.8553 load2 0 raw -1.98536 0 spin nan nan
+channel 4254 t 2 k 2 dq -1.73108 load 1.73205 dq2 13.0814 load2 0.0385189 raw -3.61479 0.196262 spin nan nan
+channel 140 t 2 k 4 dq -0.891751 load 0 dq2 3.5937 load2 0 raw -0.97601 0 spin nan nan
+channel 766 t 2 k 3 dq -0.875347 load 0 dq2 10.7964 load2 0 raw -1.66058 0 spin nan nan
+channel 3602 t 2 k 2 dq -1.7312 load 1.73205 dq2 8.63675 load2 0.0257969 raw -2.93739 0.160614 spin nan nan
+channel 3796 t 2 k 2 dq -1.73108 load 1.73205 dq2 8.89994 load2 0.0269009 raw -2.9816 0.164015 spin nan nan
+channel 4470 t 2 k 2 dq -1.73093 load 1.73205 dq2 9.24014 load2 0.035949 raw -3.03779 0.189602 spin nan nan
+channel 4472 t 2 k 2 dq -1.73088 load 1.73205 dq2 14.8248 load2 0.0347051 raw -3.84771 0.186293 spin nan nan
+channel 810 t 2 k 4 dq -0.885643 load 0 dq2 1.77845 load2 0 raw -0.681897 0 spin nan nan
+channel 2888 t 2 k 3 dq -1.53914 load 1.73205 dq2 51.8288 load2 0.00549891 raw -6.39738 0.0741546 spin nan nan
+channel 2454 t 2 k 3 dq -1.50914 load 1.73205 dq2 56.8093 load2 0.00507832 raw -6.56716 0.0712623 spin nan nan
+channel 1846 t 2 k 3 dq -0.875199 load 0 dq2 10.7594 load2 0 raw -1.65745 0 spin nan nan
+channel 580 t 2 k 5 dq -1.29603 load 0 dq2 0.0288197 load2 0 raw -0.127028 0 spin nan nan
+channel 1356 t 2 k 3 dq -0.866266 load 0 dq2 8.48163 load2 0 raw -1.45657 0 spin nan nan
+channel 4280 t 2 k 2 dq -1.73117 load 1.73205 dq2 12.4806 load2 0.0409729 raw -3.53099 0.202418 spin nan nan
+channel 1860 t 2 k 2 dq 1.73064 load 0 dq2 5.62053 load2 0 raw 2.36883 0 spin nan nan
+channel 1140 t 2 k 4 dq -0.885512 load 0 dq2 1.73903 load2 0 raw -0.674197 0 spin nan nan
+channel 858 t 2 k 4 dq -0.884109 load 0 dq2 1.31542 load2 0 raw -0.585432 0 spin nan nan
+channel 3664 t 2 k 3 dq -1.60462 load 1.73205 dq2 39.1281 load2 0.0057977 raw -5.79505 0.0761426 spin nan nan
+channel 1940 t 2 k 3 dq -0.855561 load 0 dq2 5.59097 load2 0 raw -1.16798 0 spin nan nan
+channel 4172 t 2 k 3 dq -1.62165 load 1.73205 dq2 36.4272 load2 0.00465746 raw -5.65078 0.0682456 spin nan nan
+channel 690 t 2 k 3 dq -0.868805 load 0 dq2 9.13932 load2 3.46945e-18 raw -1.51642 0 spin nan nan
+channel 3226 t 2 k 3 dq -1.56545 load 1.73205 dq2 47.9103 load2 0.00607547 raw -6.25596 0.0779453 spin nan nan
+channel 2058 t 2 k 2 dq 1.73104 load 0 dq2 11.7311 load2 0 raw 3.42306 0 spin nan nan
+channel 656 t 2 k 3 dq -0.867554 load 0 dq2 8.8164 load2 0 raw -1.48724 0 spin nan nan
+channel 2926 t 2 k 3 dq -1.59249 load 1.73205 dq2 40.6033 load2 0.00560631 raw -5.85862 0.0748753 spin nan nan
+channel 3676 t 2 k 3 dq -1.56684 load 1.73205 dq2 47.7144 load2 0.00610421 raw -6.24869 0.0781294 spin nan nan
+channel 3084 t 2 k 3 dq -1.60592 load 1.73205 dq2 37.8362 load2 0.0055784 raw -5.70318 0.0746887 spin nan nan
+channel 1892 t 2 k 3 dq -0.852869 load 0 dq2 4.82157 load2 0 raw -1.08122 0 spin nan nan
+channel 3068 t 2 k 2 dq -1.73113 load 1.73205 dq2 12.6989 load2 0.0400778 raw -3.56167 0.200194 spin nan nan
+channel 4476 t 2 k 3 dq -1.64123 load 1.73205 dq2 34.2846 load2 0.00491177 raw -5.54828 0.070084 spin nan nan
+channel 4130 t 2 k 2 dq -1.73095 load 1.73205 dq2 9.12569 load2 0.0363421 raw -3.01896 0.190636 spin nan nan
+channel 4254 t 2 k 3 dq -1.56516 load 1.73205 dq2 47.9519 load2 0.00606937 raw -6.25749 0.0779061 spin nan nan
+channel 2230 t 2 k 3 dq -0.854649 load 0 dq2 5.33299 load2 0 raw -1.1395 0 spin nan nan
+channel 1386 t 2 k 2 dq 1.73109 load 1.73205 dq2 14.3326 load2 1.38778e-17 raw 3.78374 3.72529e-09 spin nan nan
+channel 3326 t 2 k 2 dq -1.73125 load 1.73205 dq2 8.40651 load2 0.0263332 raw -2.89806 0.162275 spin nan nan
+channel 454 t 2 k 6 dq -1.48947 load 0 dq2 1.22365 load2 0 raw -0.951261 0 spin nan nan
+channel 4470 t 2 k 3 dq -1.5928 load 1.73205 dq2 40.5648 load2 0.00561111 raw -5.857 0.0749074 spin nan nan
+channel 2240 t 2 k 3 dq -0.882932 load 0 dq2 12.6581 load2 3.46945e-18 raw -1.81364 0 spin nan nan
+channel 4520 t 2 k 2 dq -1.7312 load 1.73205 dq2 8.61587 load2 0.025847 raw -2.93384 0.16077 spin nan nan
+channel 3796 t 2 k 3 dq -1.62322 load 1.73205 dq2 36.2539 load2 0.00467738 raw -5.64278 0.0683914 spin nan nan
+channel 4398 t 2 k 2 dq -1.73116 load 1.73205 dq2 12.5403 load2 0.0407281 raw -3.5394 0.201812 spin nan nan
+channel 3508 t 2 k 2 dq -1.73094 load 1.73205 dq2 9.20938 load2 0.0360546 raw -3.03274 0.189881 spin nan nan
+channel 580 t 2 k 6 dq -1.4903 load 0 dq2 1.19355 load2 0 raw -0.940011 0 spin nan nan
+channel 858 t 2 k 5 dq -1.70509 load 0 dq2 0.0127344 load2 0 raw -0.11109 0 spin nan nan
+channel 1666 t 2 k 4 dq -0.893881 load 0 dq2 4.21695 load2 0 raw -1.05979 0 spin nan nan
+channel 1940 t 2 k 4 dq -0.884426 load 0 dq2 1.41134 load2 0 raw -0.60662 0 spin nan nan
+channel 2506 t 2 k 3 dq -1.59082 load 1.73205 dq2 44.5031 load2 0.00656322 raw -6.12713 0.0810137 spin nan nan
+channel 2464 t 2 k 3 dq -1.59402 load 1.73205 dq2 44.0978 load2 0.00661885 raw -6.11142 0.0813563 spin nan nan
+channel 1700 t 2 k 3 dq -0.874336 load 0 dq2 10.5434 load2 3.46945e-18 raw -1.63911 0 spin nan nan
+channel 4406 t 2 k 2 dq -1.73115 load 1.73205 dq2 12.5844 load2 0.040547 raw -3.54561 0.201363 spin nan nan
+channel 2326 t 2 k 3 dq -1.54131 load 1.73205 dq2 51.4903 load2 0.00554836 raw -6.38546 0.0744873 spin nan nan
+channel 2026 t 2 k 2 dq 1.73066 load 0 dq2 5.75012 load2 3.38813e-21 raw 2.39601 0 spin nan nan
+channel 766 t 2 k 4 dq -0.889429 load 0 dq2 2.90862 load2 0 raw -0.875778 0 spin nan nan
+channel 2588 t 2 k 3 dq -1.55258 load 1.73205 dq2 49.7768 load2 0.00580044 raw -6.32423 0.0761606 spin nan nan
+channel 1376 t 2 k 3 dq -0.873447 load 0 dq2 10.3202 load2 0 raw -1.62002 0 spin nan nan
+channel 810 t 2 k 5 dq -1.6411 load 0 dq2 0.0145454 load2 0 raw -0.114271 0 spin nan nan
+channel 3914 t 2 k 2 dq -1.73096 load 1.73205 dq2 9.06765 load2 0.0365416 raw -3.00936 0.191158 spin nan nan
+channel 3476 t 2 k 3 dq -1.58139 load 1.73205 dq2 45.7285 load2 0.00639148 raw -6.1741 0.0799467 spin nan nan
+channel 912 t 2 k 3 dq -0.85315 load 0 dq2 4.90307 load2 0 raw -1.09068 0 spin nan nan
+channel 3500 t 2 k 2 dq -1.73093 load 1.73205 dq2 8.41959 load2 0.0356583 raw -2.89978 0.188834 spin nan nan
+channel 140 t 2 k 5 dq -1.36922 load 0 dq2 0.0246738 load2 0 raw -0.124174 0 spin nan nan
+channel 1356 t 2 k 4 dq -0.887114 load 0 dq2 2.21974 load2 8.67362e-19 raw -0.76308 0 spin nan nan
+channel 2562 t 2 k 3 dq -1.56226 load 1.73205 dq2 48.3651 load2 0.00600862 raw -6.27275 0.0775153 spin nan nan
+channel 3602 t 2 k 3 dq -1.65244 load 1.73205 dq2 33.5288 load2 0.00461605 raw -5.52427 0.0679415 spin nan nan
+channel 1860 t 2 k 3 dq -0.852719 load 0 dq2 4.77803 load2 0 raw -1.07614 0 spin nan nan
+channel 2888 t 2 k 4 dq -1.60906 load 1.73205 dq2 22.557 load2 3.60588e-05 raw -4.41216 0.00600489 spin nan nan
+channel 4280 t 2 k 3 dq -1.59015 load 1.73205 dq2 44.589 load2 0.00655135 raw -6.13045 0.0809404 spin nan nan
+channel 4172 t 2 k 4 dq -1.68332 load 1.73205 dq2 20.1113 load2 2.77491e-05 raw -4.35841 0.00526774 spin nan nan
+channel 1846 t 2 k 4 dq -0.889391 load 0 dq2 2.89732 load2 0 raw -0.874037 0 spin nan nan
+channel 1882 t 2 k 2 dq 1.73104 load 0 dq2 11.7826 load2 1.35525e-20 raw 3.43057 0 spin nan nan
+channel 3244 t 2 k 3 dq -1.66637 load 1.73205 dq2 32.1045 load2 0.00473842 raw -5.45122 0.0688362 spin nan nan
+channel 4036 t 2 k 2 dq -1.73111 load 1.73205 dq2 12.8359 load2 0.0395175 raw -3.58079 0.19879 spin nan nan
+channel 2058 t 2 k 3 dq -0.87472 load 0 dq2 10.6398 load2 3.46945e-18 raw -1.64731 0 spin nan nan
+channel 1140 t 2 k 5 dq -1.64718 load 0 dq2 0.0143739 load2 0 raw -0.114016 0 spin nan nan
+channel 4472 t 2 k 3 dq -1.51307 load 1.73205 dq2 56.1423 load2 0.00515566 raw -6.54551 0.0718029 spin nan nan
+channel 3664 t 2 k 4 dq -1.6699 load 1.73205 dq2 19.9315 load2 7.79851e-05 raw -4.30427 0.00883092 spin nan nan
+channel 4398 t 2 k 3 dq -1.58747 load 1.73205 dq2 44.9341 load2 0.00650339 raw -6.14373 0.0806436 spin nan nan
+channel 2454 t 2 k 4 dq -1.56857 load 1.73205 dq2 23.0239 load2 5.77199e-05 raw -4.34543 0.00759736 spin nan nan
+channel 3226 t 2 k 4 dq -1.63587 load 1.73205 dq2 21.9817 load2 3.41349e-05 raw -4.42811 0.00584251 spin nan nan
+channel 656 t 2 k 4 dq -0.88744 load 0 dq2 2.31699 load2 0 raw -0.779903 0 spin nan nan
+channel 1666 t 2 k 5 dq -1.29528 load 0 dq2 0.0288672 load2 0 raw -0.127059 0 spin nan nan
+channel 4254 t 2 k 4 dq -1.63559 load 1.73205 dq2 21.9872 load2 3.41756e-05 raw -4.42792 0.00584599 spin nan nan
+channel 4470 t 2 k 4 dq -1.6614 load 1.73205 dq2 20.1293 load2 7.7889e-05 raw -4.30357 0.00882547 spin nan nan
+channel 2464 t 2 k 4 dq -1.66011 load 1.73205 dq2 21.5252 load2 3.05112e-05 raw -4.44681 0.0055237 spin nan nan
+channel 3676 t 2 k 4 dq -1.63716 load 1.73205 dq2 21.9562 load2 3.39344e-05 raw -4.42903 0.00582532 spin nan nan
+channel 4476 t 2 k 4 dq -1.69474 load 1.73205 dq2 19.9895 load2 2.36216e-05 raw -4.37464 0.0048602 spin nan nan
+channel 1892 t 2 k 4 dq -0.883746 load 0 dq2 1.20524 load2 0 raw -0.560148 0 spin nan nan
+channel 454 t 2 k 7 dq -0.702072 load 0 dq2 0.264936 load2 0 raw -0.208637 0 spin nan nan
+channel 2326 t 2 k 4 dq -1.61146 load 1.73205 dq2 22.5025 load2 3.60285e-05 raw -4.4134 0.00600237 spin nan nan
+channel 690 t 2 k 4 dq -0.887757 load 0 dq2 2.41155 load2 0 raw -0.795942 0 spin nan nan
+channel 1940 t 2 k 5 dq -1.69364 load 0 dq2 0.0130694 load2 0 raw -0.111787 0 spin nan nan
+channel 3796 t 2 k 4 dq -1.68429 load 1.73205 dq2 20.0998 load2 2.74495e-05 raw -4.35965 0.00523923 spin nan nan
+channel 580 t 2 k 7 dq -0.702753 load 0 dq2 0.258154 load2 2.1684e-19 raw -0.206149 0 spin nan nan
+channel 810 t 2 k 6 dq -1.5249 load 0 dq2 0.500855 load2 5.42101e-20 raw -0.623069 0 spin nan nan
+channel 2230 t 2 k 4 dq -0.884196 load 0 dq2 1.34182 load2 0 raw -0.591338 0 spin nan nan
+channel 858 t 2 k 6 dq -1.53962 load -1.73205 dq2 0.3724 load2 8.67362e-19 raw -0.542446 -9.31323e-10 spin nan nan
+channel 2240 t 2 k 4 dq -0.891405 load 0 dq2 3.49194 load2 0 raw -0.961718 0 spin nan nan
+channel 3084 t 2 k 4 dq -1.67476 load 1.73205 dq2 20.5795 load2 3.86055e-05 raw -4.38642 0.00621333 spin nan nan
+channel 2926 t 2 k 4 dq -1.66117 load 1.73205 dq2 20.135 load2 7.78567e-05 raw -4.30358 0.00882364 spin nan nan
+channel 912 t 2 k 4 dq -0.883817 load 0 dq2 1.22689 load2 0 raw -0.565204 0 spin nan nan
+channel 2888 t 2 k 5 dq -1.6815 load 1.73205 dq2 0.220647 load2 0.0617412 raw -0.456023 0.248478 spin nan nan
+channel 1376 t 2 k 4 dq -0.88894 load 0 dq2 2.76371 load2 0 raw -0.853214 0 spin nan nan
+channel 766 t 2 k 5 dq -1.4634 load 1.73205 dq2 0.0204293 load2 5.42101e-20 raw -0.120762 2.32831e-10 spin nan nan
+channel 4520 t 2 k 3 dq -1.65374 load 1.73205 dq2 33.3962 load2 0.00462745 raw -5.51766 0.0680254 spin nan nan
+channel 1700 t 2 k 4 dq -0.889169 load 0 dq2 2.83143 load2 0 raw -0.863826 0 spin nan nan
+channel 2506 t 2 k 4 dq -1.65762 load 1.73205 dq2 21.5705 load2 3.07742e-05 raw -4.44482 0.00554745 spin nan nan
+channel 3476 t 2 k 4 dq -1.64996 load 1.73205 dq2 21.7115 load2 3.18316e-05 raw -4.43873 0.00564195 spin nan nan
+channel 4130 t 2 k 3 dq -1.59836 load 1.73205 dq2 39.8871 load2 0.00569727 raw -5.82813 0.0754802 spin nan nan
+channel 3914 t 2 k 3 dq -1.60115 load 1.73205 dq2 39.5478 load2 0.00574164 raw -5.81344 0.0757736 spin nan nan
+channel 3068 t 2 k 3 dq -1.58056 load 1.73205 dq2 45.8393 load2 0.0063757 raw -6.17831 0.079848 spin nan nan
+channel 4172 t 2 k 5 dq -1.71998 load 1.73205 dq2 0.0564954 load2 0.0689444 raw -0.236031 0.262573 spin nan nan
+channel 656 t 2 k 5 dq -1.55492 load 0 dq2 0.0171412 load2 0 raw -0.117535 0 spin nan nan
+channel 3244 t 2 k 4 dq -1.70805 load 1.73205 dq2 20.6522 load2 1.88543e-06 raw -4.4815 0.00137311 spin nan nan
+channel 3664 t 2 k 5 dq -1.71804 load 1.73205 dq2 0.115786 load2 0.0676275 raw -0.337521 0.260053 spin nan nan
+channel 1846 t 2 k 5 dq -1.46507 load -1.73205 dq2 0.020363 load2 5.42101e-20 raw -0.120703 -2.32831e-10 spin nan nan
+channel 2026 t 2 k 3 dq -0.853114 load 0 dq2 4.89278 load2 0 raw -1.08949 0 spin nan nan
+channel 2588 t 2 k 4 dq -1.62335 load 1.73205 dq2 22.2407 load2 3.55026e-05 raw -4.42004 0.00595841 spin nan nan
+channel 1140 t 2 k 6 dq -1.52594 load 0 dq2 0.489883 load2 0 raw -0.616628 0 spin nan nan
+channel 3326 t 2 k 3 dq -1.66635 load 1.73205 dq2 32.1067 load2 0.00473823 raw -5.45133 0.0688348 spin nan nan
+channel 4472 t 2 k 4 dq -1.57391 load 1.73205 dq2 22.8798 load2 5.88962e-05 raw -4.34656 0.00767439 spin nan nan
+channel 4406 t 2 k 3 dq -1.58551 load 1.73205 dq2 45.1878 load2 0.00646786 raw -6.15347 0.080423 spin nan nan
+channel 3602 t 2 k 4 dq -1.70134 load 1.73205 dq2 20.6443 load2 3.48978e-06 raw -4.46304 0.0018681 spin nan nan
+channel 1386 t 2 k 3 dq -0.886385 load 0 dq2 13.4866 load2 3.46945e-18 raw -1.87937 0 spin nan nan
+channel 1356 t 2 k 5 dq -1.57056 load 0 dq2 0.0166409 load2 0 raw -0.116973 0 spin nan nan
+channel 2058 t 2 k 4 dq -0.889267 load 0 dq2 2.86077 load2 8.67362e-19 raw -0.868386 0 spin nan nan
+channel 140 t 2 k 6 dq -1.49591 load 0 dq2 1.01478 load2 0 raw -0.870027 0 spin nan nan
+channel 2562 t 2 k 4 dq -1.63286 load 1.73205 dq2 22.0423 load2 3.45537e-05 raw -4.42605 0.00587824 spin nan nan
+channel 4280 t 2 k 4 dq -1.65709 load 1.73205 dq2 21.5802 load2 3.08371e-05 raw -4.44439 0.00555312 spin nan nan
+channel 3500 t 2 k 3 dq -1.60753 load 1.73205 dq2 37.6466 load2 0.00560131 raw -5.69458 0.0748419 spin nan nan
+channel 3508 t 2 k 3 dq -1.5943 load 1.73205 dq2 40.3815 load2 0.0056341 raw -5.84925 0.0750606 spin nan nan
+channel 4398 t 2 k 4 dq -1.65495 load 1.73205 dq2 21.6194 load2 3.11084e-05 raw -4.44268 0.00557749 spin nan nan
+channel 1860 t 2 k 4 dq -0.883707 load 0 dq2 1.19368 load2 0 raw -0.557432 0 spin nan nan
+channel 1666 t 2 k 6 dq -1.49024 load 0 dq2 1.19554 load2 0 raw -0.940761 0 spin nan nan
+channel 2326 t 2 k 5 dq -1.68205 load 1.73205 dq2 0.213859 load2 0.0619375 raw -0.449097 0.248872 spin nan nan
+channel 4470 t 2 k 5 dq -1.71375 load 1.73205 dq2 0.133846 load2 0.0670287 raw -0.361984 0.258899 spin nan nan
+channel 2464 t 2 k 5 dq -1.70075 load 1.73205 dq2 0.0991652 load2 0.0655135 raw -0.309214 0.255956 spin nan nan
+channel 2230 t 2 k 5 dq -1.70207 load 0 dq2 0.0128242 load2 0 raw -0.111284 0 spin nan nan
+channel 1940 t 2 k 6 dq -1.53605 load 0 dq2 0.398939 load2 0 raw -0.560141 0 spin nan nan
+channel 3676 t 2 k 5 dq -1.68961 load 1.73205 dq2 0.147531 load2 0.0639548 raw -0.374686 0.252893 spin nan nan
+channel 2240 t 2 k 5 dq -1.38234 load 0 dq2 0.0240175 load2 0 raw -0.123685 0 spin nan nan
+channel 580 t 2 k 8 dq 1.30172 load 0 dq2 4.85552 load2 0 raw 1.65605 0 spin nan nan
+channel 4476 t 2 k 5 dq -1.72857 load 1.73205 dq2 0.0387286 load2 0.0698834 raw -0.1964 0.264355 spin nan nan
+channel 1892 t 2 k 5 dq -1.71638 load 0 dq2 0.0123806 load2 0 raw -0.110262 0 spin nan nan
+channel 4254 t 2 k 5 dq -1.68903 load 1.73205 dq2 0.151199 load2 0.0638388 raw -0.379186 0.252663 spin nan nan
+channel 690 t 2 k 5 dq -1.53982 load 0 dq2 0.0176393 load2 0 raw -0.118073 0 spin nan nan
+channel 3084 t 2 k 5 dq -1.71578 load 1.73205 dq2 0.0850009 load2 0.0692839 raw -0.28881 0.263218 spin nan nan
+channel 454 t 2 k 8 dq 1.3017 load 0 dq2 4.97562 load2 0 raw 1.67638 0 spin nan nan
+channel 3796 t 2 k 5 dq -1.72071 load 1.73205 dq2 0.0549146 load2 0.0690235 raw -0.232805 0.262723 spin nan nan
+channel 810 t 2 k 7 dq -0.733589 load 0 dq2 0.103892 load2 0 raw -0.136516 0 spin nan nan
+channel 858 t 2 k 7 dq -0.748031 load 0 dq2 0.0758185 load2 0 raw -0.118918 0 spin nan nan
+channel 2926 t 2 k 5 dq -1.71364 load 1.73205 dq2 0.134345 load2 0.0670128 raw -0.362634 0.258868 spin nan nan
+channel 3226 t 2 k 5 dq -1.68913 load 1.73205 dq2 0.150553 load2 0.0638592 raw -0.378397 0.252704 spin nan nan
+channel 4520 t 2 k 4 dq -1.70199 load 1.73205 dq2 20.644 load2 3.32007e-06 raw -4.4647 0.00182211 spin nan nan
+channel 1882 t 2 k 3 dq -0.874936 load 0 dq2 10.6937 load2 0 raw -1.65189 0 spin nan nan
+channel 1376 t 2 k 5 dq -1.48506 load 0 dq2 0.0195882 load2 0 raw -0.12 0 spin nan nan
+channel 4130 t 2 k 4 dq -1.66545 load 1.73205 dq2 20.0323 load2 7.82202e-05 raw -4.30365 0.00884422 spin nan nan
+channel 2454 t 2 k 5 dq -1.67445 load 1.73205 dq2 0.334648 load2 0.0593382 raw -0.559249 0.243594 spin nan nan
+channel 766 t 2 k 6 dq -1.5039 load 0 dq2 0.81872 load2 0 raw -0.785644 0 spin nan nan
+channel 2888 t 2 k 6 dq -1.70695 load 1.73205 dq2 10.7749 load2 0.0159247 raw -3.23495 0.126193 spin nan nan
+channel 2588 t 2 k 5 dq -1.68509 load 1.73205 dq2 0.181632 load2 0.0628958 raw -0.414627 0.25079 spin nan nan
+channel 3068 t 2 k 4 dq -1.64926 load 1.73205 dq2 21.7246 load2 3.19406e-05 raw -4.43818 0.0056516 spin nan nan
+channel 1700 t 2 k 5 dq -1.47487 load 0 dq2 0.0199786 load2 0 raw -0.120358 0 spin nan nan
+channel 656 t 2 k 6 dq -1.51316 load 0 dq2 0.651502 load2 5.42101e-20 raw -0.705152 0 spin nan nan
+channel 2506 t 2 k 5 dq -1.69927 load 1.73205 dq2 0.103917 load2 0.0653592 raw -0.31626 0.255654 spin nan nan
+channel 2026 t 2 k 4 dq -0.883808 load 0 dq2 1.22416 load2 0 raw -0.564568 0 spin nan nan
+channel 3326 t 2 k 4 dq -1.70804 load 1.73205 dq2 20.6521 load2 1.8873e-06 raw -4.48147 0.00137379 spin nan nan
+channel 3914 t 2 k 4 dq -1.66745 load 1.73205 dq2 19.9862 load2 7.82012e-05 raw -4.30385 0.00884314 spin nan nan
+channel 912 t 2 k 5 dq -1.71434 load 0 dq2 0.0124473 load2 0 raw -0.110427 0 spin nan nan
+channel 3664 t 2 k 6 dq -1.722 load 1.73205 dq2 10.5521 load2 0.0176816 raw -3.22955 0.132972 spin nan nan
+channel 1386 t 2 k 4 dq -0.892319 load 0 dq2 3.76049 load2 0 raw -0.999038 0 spin nan nan
+channel 4036 t 2 k 3 dq -1.57485 load 1.73205 dq2 46.6069 load2 0.00626554 raw -6.20731 0.0791552 spin nan nan
+channel 1356 t 2 k 6 dq -1.51499 load 0 dq2 0.624191 load2 2.1684e-19 raw -0.691049 0 spin nan nan
+channel 140 t 2 k 7 dq -0.707434 load 0 dq2 0.217997 load2 5.42101e-20 raw -0.1907 0 spin nan nan
+channel 3602 t 2 k 5 dq -1.73155 load 1.73205 dq2 0.0308711 load2 0.0698228 raw -0.175651 0.26424 spin nan nan
+channel 690 t 2 k 6 dq -1.51148 load 0 dq2 0.678102 load2 0 raw -0.718604 0 spin nan nan
+channel 4406 t 2 k 4 dq -1.65336 load 1.73205 dq2 21.6485 load2 3.13256e-05 raw -4.44142 0.00559693 spin nan nan
+channel 4172 t 2 k 6 dq -1.72426 load 1.73205 dq2 10.3036 load2 0.0183842 raw -3.19548 0.135588 spin nan nan
+channel 3508 t 2 k 4 dq -1.66251 load 1.73205 dq2 20.1024 load2 7.8025e-05 raw -4.30355 0.00883318 spin nan nan
+channel 1846 t 2 k 6 dq -1.50405 load -1.73205 dq2 0.815508 load2 8.67362e-19 raw -0.784181 -9.31323e-10 spin nan nan
+channel 4280 t 2 k 5 dq -1.69896 load 1.73205 dq2 0.104945 load2 0.0653259 raw -0.317763 0.255589 spin nan nan
+channel 3244 t 2 k 5 dq -1.7301 load 1.73205 dq2 0.022354 load2 0.0703262 raw -0.149344 0.265191 spin nan nan
+channel 1666 t 2 k 7 dq -0.702707 load 0 dq2 0.258603 load2 0 raw -0.206315 0 spin nan nan
+channel 4470 t 2 k 6 dq -1.72029 load 1.73205 dq2 10.6078 load2 0.0175501 raw -3.23485 0.132477 spin nan nan
+channel 1940 t 2 k 7 dq -0.744459 load 0 dq2 0.081597 load2 0 raw -0.122777 0 spin nan nan
+channel 3476 t 2 k 5 dq -1.69516 load 1.73205 dq2 0.119281 load2 0.0648606 raw -0.338013 0.254677 spin nan nan
+channel 1140 t 2 k 7 dq -0.734588 load 1.73205 dq2 0.101485 load2 2.1684e-19 raw -0.135109 4.65661e-10 spin nan nan
+channel 810 t 2 k 8 dq 1.30217 load 1.73205 dq2 2.03771 load2 3.46945e-18 raw 1.07319 1.86265e-09 spin nan nan
+channel 4472 t 2 k 5 dq -1.67548 load 1.73205 dq2 0.318253 load2 0.0597135 raw -0.545712 0.244363 spin nan nan
+channel 3676 t 2 k 6 dq -1.71369 load 1.73205 dq2 10.6064 load2 0.0162368 raw -3.22223 0.127424 spin nan nan
+channel 580 t 2 k 9 dq 0.945754 load 0 dq2 11.2426 load2 0 raw 1.83084 0 spin nan nan
+channel 1892 t 2 k 6 dq -1.54416 load 0 dq2 0.341961 load2 0 raw -0.521339 0 spin nan nan
+channel 2230 t 2 k 6 dq -1.5386 load 0 dq2 0.379703 load2 5.42101e-20 raw -0.547377 0 spin nan nan
+channel 4254 t 2 k 6 dq -1.71333 load 1.73205 dq2 10.6165 load2 0.0162174 raw -3.22308 0.127347 spin nan nan
+channel 454 t 2 k 9 dq 0.946865 load 0 dq2 11.4928 load2 0 raw 1.85328 0 spin nan nan
+channel 3796 t 2 k 6 dq -1.72445 load 1.73205 dq2 10.2983 load2 0.0183961 raw -3.19501 0.135632 spin nan nan
+channel 2240 t 2 k 6 dq -1.49696 load -1.73205 dq2 0.985489 load2 8.67362e-19 raw -0.857979 -9.31323e-10 spin nan nan
+channel 4476 t 2 k 6 dq -1.72643 load 1.73205 dq2 10.2369 load2 0.0185406 raw -3.18913 0.136164 spin nan nan
+channel 858 t 2 k 8 dq 1.30221 load 0 dq2 1.50504 load2 0 raw 0.922346 0 spin nan nan
+channel 2058 t 2 k 5 dq -1.47049 load 0 dq2 0.0201492 load2 0 raw -0.120512 0 spin nan nan
+channel 3226 t 2 k 6 dq -1.7134 load 1.73205 dq2 10.6147 load2 0.0162208 raw -3.22293 0.127361 spin nan nan
+channel 3084 t 2 k 6 dq -1.72254 load 1.73205 dq2 10.526 load2 0.0181955 raw -3.22656 0.134891 spin nan nan
+channel 2926 t 2 k 6 dq -1.72024 load 1.73205 dq2 10.6093 load2 0.0175465 raw -3.23499 0.132463 spin nan nan
+channel 4520 t 2 k 5 dq -1.73176 load 1.73205 dq2 0.0300115 load2 0.0698714 raw -0.173209 0.264332 spin nan nan
+channel 4130 t 2 k 5 dq -1.71577 load 1.73205 dq2 0.12514 load2 0.0673119 raw -0.350426 0.259445 spin nan nan
+channel 2888 t 2 k 7 dq -1.72558 load 1.73205 dq2 28.9181 load2 0.0016007 raw -5.35746 0.0400088 spin nan nan
+channel 3664 t 2 k 7 dq -1.72933 load 1.73205 dq2 29.191 load2 0.00180704 raw -5.39438 0.0425093 spin nan nan
+channel 4398 t 2 k 5 dq -1.69776 load 1.73205 dq2 0.109149 load2 0.0651895 raw -0.323836 0.255322 spin nan nan
+channel 2454 t 2 k 6 dq -1.69741 load 1.73205 dq2 11.0582 load2 0.0155812 raw -3.25889 0.124825 spin nan nan
+channel 766 t 2 k 7 dq -0.714327 load 0 dq2 0.174201 load2 0 raw -0.172132 0 spin nan nan
+channel 1376 t 2 k 6 dq -1.50592 load 0 dq2 0.777587 load2 0 raw -0.766682 0 spin nan nan
+channel 1860 t 2 k 5 dq -1.71743 load 0 dq2 0.0123455 load2 0 raw -0.110173 0 spin nan nan
+channel 1356 t 2 k 7 dq -0.724307 load 0 dq2 0.131053 load2 0 raw -0.151386 0 spin nan nan
+channel 2562 t 2 k 5 dq -1.68806 load 1.73205 dq2 0.157744 load2 0.0636332 raw -0.387083 0.252256 spin nan nan
+channel 3500 t 2 k 4 dq -1.67581 load 1.73205 dq2 20.5579 load2 3.86254e-05 raw -4.38685 0.00621493 spin nan nan
+channel 1700 t 2 k 6 dq -1.50496 load 0 dq2 0.796796 load2 0 raw -0.775599 0 spin nan nan
+channel 2326 t 2 k 6 dq -1.70755 load 1.73205 dq2 10.7612 load2 0.0159496 raw -3.23402 0.126292 spin nan nan
+channel 2464 t 2 k 6 dq -1.71883 load 1.73205 dq2 10.442 load2 0.0165698 raw -3.20674 0.128724 spin nan nan
+channel 912 t 2 k 6 dq -1.54323 load 0 dq2 0.347941 load2 0 raw -0.525559 0 spin nan nan
+channel 3602 t 2 k 6 dq -1.72742 load 1.73205 dq2 10.1466 load2 0.0186036 raw -3.17685 0.136395 spin nan nan
+channel 1882 t 2 k 4 dq -0.889323 load 0 dq2 2.87723 load2 0 raw -0.870936 0 spin nan nan
+channel 4406 t 2 k 5 dq -1.6969 load 1.73205 dq2 0.112318 load2 0.0650862 raw -0.328338 0.25512 spin nan nan
+channel 140 t 2 k 8 dq 1.30186 load 0 dq2 4.13812 load2 0 raw 1.52899 0 spin nan nan
+channel 2026 t 2 k 5 dq -1.71461 load 0 dq2 0.0124388 load2 0 raw -0.110406 0 spin nan nan
+channel 4036 t 2 k 4 dq -1.64436 load 1.73205 dq2 21.817 load2 3.27363e-05 raw -4.43438 0.00572157 spin nan nan
+channel 656 t 2 k 7 dq -0.72263 load 0 dq2 0.13709 load2 0 raw -0.154475 0 spin nan nan
+channel 4280 t 2 k 6 dq -1.71817 load 1.73205 dq2 10.4657 load2 0.0165196 raw -3.20915 0.128528 spin nan nan
+channel 2058 t 2 k 6 dq -1.50455 load 0 dq2 0.805124 load2 0 raw -0.779431 0 spin nan nan
+channel 4172 t 2 k 7 dq -1.72993 load 1.73205 dq2 29.1873 load2 0.00195286 raw -5.3959 0.0441912 spin nan nan
+channel 2588 t 2 k 6 dq -1.71045 load 1.73205 dq2 10.692 load2 0.0160761 raw -3.22907 0.126791 spin nan nan
+channel 2506 t 2 k 6 dq -1.71829 load 1.73205 dq2 10.4616 load2 0.0165282 raw -3.20874 0.128562 spin nan nan
+channel 4470 t 2 k 7 dq -1.7289 load 1.73205 dq2 29.1706 load2 0.0018018 raw -5.39115 0.0424476 spin nan nan
+channel 1940 t 2 k 8 dq 1.3022 load 0 dq2 1.61528 load2 0 raw 0.955525 0 spin nan nan
+channel 810 t 2 k 9 dq 0.915326 load 0 dq2 4.91683 load2 0 raw 1.17181 0 spin nan nan
+channel 3068 t 2 k 5 dq -1.69481 load 1.73205 dq2 0.120749 load2 0.064813 raw -0.340019 0.254584 spin nan nan
+channel 1846 t 2 k 7 dq -0.714461 load -1.73205 dq2 0.173486 load2 2.1684e-19 raw -0.171811 -4.65661e-10 spin nan nan
+channel 3914 t 2 k 5 dq -1.71678 load 1.73205 dq2 0.120911 load2 0.0674532 raw -0.344658 0.259718 spin nan nan
+channel 1666 t 2 k 8 dq 1.30172 load 0 dq2 4.86348 load2 0 raw 1.65741 0 spin nan nan
+channel 4472 t 2 k 6 dq -1.69885 load 1.73205 dq2 11.0258 load2 0.0156415 raw -3.25686 0.125066 spin nan nan
+channel 1140 t 2 k 8 dq 1.30217 load 0 dq2 1.99231 load2 0 raw 1.06117 0 spin nan nan
+channel 3476 t 2 k 6 dq -1.7166 load 1.73205 dq2 10.5189 load2 0.0164099 raw -3.21435 0.128101 spin nan nan
+channel 4398 t 2 k 6 dq -1.7177 load 1.73205 dq2 10.4821 load2 0.0164854 raw -3.21079 0.128396 spin nan nan
+channel 1356 t 2 k 8 dq 1.30211 load 0 dq2 2.54658 load2 0 raw 1.19968 0 spin nan nan
+channel 2888 t 2 k 8 dq -1.65945 load -1.73205 dq2 25.7534 load2 0.000729307 raw -4.86208 -0.0270057 spin nan nan
+channel 3226 t 2 k 7 dq -1.72722 load 1.73205 dq2 29.0273 load2 0.00156965 raw -5.37268 0.0396188 spin nan nan
+channel 4254 t 2 k 7 dq -1.7272 load 1.73205 dq2 29.0265 load2 0.00156978 raw -5.37255 0.0396205 spin nan nan
+channel 454 t 2 k 10 dq 0.485954 load 0 dq2 11.6581 load2 3.46945e-18 raw 0.957964 0 spin nan nan
+channel 3664 t 2 k 8 dq -1.69879 load -1.73205 dq2 24.927 load2 0.000636531 raw -4.89681 -0.0252296 spin nan nan
+channel 2454 t 2 k 7 dq -1.72307 load 1.73205 dq2 28.8725 load2 0.00163587 raw -5.34545 0.0404459 spin nan nan
+channel 3796 t 2 k 7 dq -1.72997 load 1.73205 dq2 29.1928 load2 0.00195172 raw -5.39656 0.0441783 spin nan nan
+channel 1386 t 2 k 5 dq -1.34838 load 0 dq2 0.0257673 load2 0 raw -0.124964 0 spin nan nan
+channel 3676 t 2 k 7 dq -1.7273 load 1.73205 dq2 29.0312 load2 0.00156909 raw -5.37327 0.0396118 spin nan nan
+channel 580 t 2 k 10 dq 0.484669 load 0 dq2 11.4294 load2 0 raw 0.94601 0 spin nan nan
+channel 4476 t 2 k 7 dq -1.73047 load 1.73205 dq2 29.2504 load2 0.00194412 raw -5.40342 0.0440922 spin nan nan
+channel 3326 t 2 k 5 dq -1.73011 load 1.73205 dq2 0.0223659 load2 0.0703252 raw -0.149385 0.265189 spin nan nan
+channel 1860 t 2 k 6 dq -1.54467 load 0 dq2 0.338771 load2 0 raw -0.519072 0 spin nan nan
+channel 690 t 2 k 7 dq -0.721098 load 0 dq2 0.142976 load2 5.42101e-20 raw -0.157422 0 spin nan nan
+channel 4520 t 2 k 6 dq -1.72754 load 1.73205 dq2 10.1414 load2 0.0186176 raw -3.17627 0.136446 spin nan nan
+channel 3244 t 2 k 6 dq -1.72865 load 1.73205 dq2 10.0905 load2 0.018761 raw -3.17031 0.136971 spin nan nan
+channel 2326 t 2 k 7 dq -1.72573 load 1.73205 dq2 28.9292 load2 0.00159698 raw -5.35897 0.0399622 spin nan nan
+channel 2464 t 2 k 7 dq -1.72858 load 1.73205 dq2 29.0673 load2 0.00158157 raw -5.38062 0.039769 spin nan nan
+channel 766 t 2 k 8 dq 1.302 load -1.73205 dq2 3.34323 load2 3.46945e-18 raw 1.37446 -1.86265e-09 spin nan nan
+channel 2562 t 2 k 6 dq -1.7127 load 1.73205 dq2 10.6339 load2 0.0161843 raw -3.22452 0.127217 spin nan nan
+channel 4280 t 2 k 7 dq -1.72842 load 1.73205 dq2 29.0668 load2 0.00157702 raw -5.38006 0.0397118 spin nan nan
+channel 3602 t 2 k 7 dq -1.73072 load 1.73205 dq2 29.1827 load2 0.00196662 raw -5.39794 0.0443466 spin nan nan
+channel 4130 t 2 k 6 dq -1.72111 load 1.73205 dq2 10.5811 load2 0.0176133 raw -3.23231 0.132715 spin nan nan
+channel 3500 t 2 k 5 dq -1.7165 load 1.73205 dq2 0.0831941 load2 0.0693511 raw -0.285844 0.263346 spin nan nan
+channel 2230 t 2 k 7 dq -0.747009 load 0 dq2 0.0774073 load2 0 raw -0.119993 0 spin nan nan
+channel 3508 t 2 k 5 dq -1.71429 load 1.73205 dq2 0.131459 load2 0.0671055 raw -0.358856 0.259047 spin nan nan
+channel 140 t 2 k 9 dq 0.93891 load 0 dq2 9.71557 load2 0 raw 1.68965 0 spin nan nan
+channel 2240 t 2 k 7 dq -0.708327 load 0 dq2 0.211436 load2 2.1684e-19 raw -0.188045 0 spin nan nan
+channel 912 t 2 k 7 dq -0.751695 load 1.73205 dq2 0.0705043 load2 2.1684e-19 raw -0.115236 4.65661e-10 spin nan nan
+channel 3084 t 2 k 7 dq -1.72948 load 1.73205 dq2 29.3485 load2 0.00187354 raw -5.40938 0.0432844 spin nan nan
+channel 1892 t 2 k 7 dq -0.752652 load 0 dq2 0.0692068 load2 0 raw -0.114316 0 spin nan nan
+channel 1882 t 2 k 5 dq -1.46804 load 0 dq2 0.0202453 load2 0 raw -0.120598 0 spin nan nan
+channel 4406 t 2 k 6 dq -1.71735 load 1.73205 dq2 10.494 load2 0.0164607 raw -3.21196 0.128299 spin nan nan
+channel 2058 t 2 k 7 dq -0.7149 load 0 dq2 0.171175 load2 0 raw -0.170767 0 spin nan nan
+channel 4036 t 2 k 5 dq -1.69254 load 1.73205 dq2 0.131255 load2 0.0644737 raw -0.354027 0.253917 spin nan nan
+channel 1376 t 2 k 7 dq -0.716109 load 0 dq2 0.16505 load2 0 raw -0.167968 0 spin nan nan
+channel 858 t 2 k 9 dq 0.907341 load 0 dq2 3.62319 load2 0 raw 0.997139 0 spin nan nan
+channel 1700 t 2 k 7 dq -0.715259 load 0 dq2 0.169322 load2 5.42101e-20 raw -0.169926 0 spin nan nan
+channel 4172 t 2 k 8 dq -1.70559 load -1.73205 dq2 24.7787 load2 0.000393718 raw -4.90177 -0.0198423 spin nan nan
+channel 2926 t 2 k 7 dq -1.72889 load 1.73205 dq2 29.1701 load2 0.00180163 raw -5.39107 0.0424456 spin nan nan
+channel 1356 t 2 k 9 dq 0.92182 load 0 dq2 6.1247 load2 0 raw 1.31713 0 spin nan nan
+channel 4470 t 2 k 8 dq -1.69389 load -1.73205 dq2 24.9569 load2 0.000601467 raw -4.88563 -0.0245248 spin nan nan
+channel 1940 t 2 k 9 dq 0.909139 load 0 dq2 3.89323 load2 0 raw 1.03568 0 spin nan nan
+channel 4398 t 2 k 7 dq -1.7283 load 1.73205 dq2 29.0656 load2 0.00157442 raw -5.37958 0.039679 spin nan nan
+channel 810 t 2 k 10 dq 0.446879 load 0 dq2 5.40078 load2 0 raw 0.599594 0 spin nan nan
+channel 2026 t 2 k 6 dq -1.54334 load 0 dq2 0.347185 load2 0 raw -0.525028 0 spin nan nan
+channel 656 t 2 k 8 dq 1.3021 load 0 dq2 2.65889 load2 0 raw 1.22584 0 spin nan nan
+channel 1666 t 2 k 9 dq 0.945828 load 0 dq2 11.2592 load2 0 raw 1.83234 0 spin nan nan
+channel 1860 t 2 k 7 dq -0.753174 load 0 dq2 0.0685151 load2 0 raw -0.113822 0 spin nan nan
+channel 454 t 2 k 11 dq 0.0653713 load 0 dq2 0.301687 load2 0 raw 0.0207303 0 spin nan nan
+channel 4254 t 2 k 8 dq -1.67621 load -1.73205 dq2 25.5292 load2 0.000803118 raw -4.88976 -0.0283393 spin nan nan
+channel 1846 t 2 k 8 dq 1.302 load 0 dq2 3.33014 load2 0 raw 1.37177 0 spin nan nan
+channel 2464 t 2 k 8 dq -1.69098 load -1.73205 dq2 25.2886 load2 0.000838521 raw -4.90952 -0.0289572 spin nan nan
+channel 2326 t 2 k 8 dq -1.661 load -1.73205 dq2 25.733 load2 0.00073649 raw -4.86468 -0.0271384 spin nan nan
+channel 4280 t 2 k 8 dq -1.68919 load -1.73205 dq2 25.3222 load2 0.000837171 raw -4.90759 -0.0289339 spin nan nan
+channel 3602 t 2 k 8 dq -1.71475 load -1.73205 dq2 24.5104 load2 0.000347179 raw -4.90135 -0.0186327 spin nan nan
+channel 3796 t 2 k 8 dq -1.70612 load -1.73205 dq2 24.7709 load2 0.00039459 raw -4.90253 -0.0198643 spin nan nan
+channel 2888 t 2 k 9 dq -0.896759 load 1.73205 dq2 10.7832 load2 0.130559 raw -1.70015 0.36133 spin nan nan
+channel 3664 t 2 k 9 dq -0.62661 load 1.73205 dq2 4.35458 load2 0.0891875 raw -0.754936 0.298643 spin nan nan
+channel 2562 t 2 k 7 dq -1.72704 load 1.73205 dq2 29.0176 load2 0.00157142 raw -5.37123 0.0396412 spin nan nan
+channel 1140 t 2 k 9 dq 0.914703 load 0 dq2 4.80771 load2 0 raw 1.15795 0 spin nan nan
+channel 4472 t 2 k 7 dq -1.72345 load 1.73205 dq2 28.8892 load2 0.00163245 raw -5.34817 0.0404036 spin nan nan
+channel 3500 t 2 k 6 dq -1.72275 load 1.73205 dq2 10.5188 load2 0.0182129 raw -3.22586 0.134955 spin nan nan
+channel 140 t 2 k 10 dq 0.47668 load 0 dq2 10.0185 load2 3.46945e-18 raw 0.871099 0 spin nan nan
+channel 912 t 2 k 8 dq 1.30221 load 0 dq2 1.40336 load2 0 raw 0.890647 0 spin nan nan
+channel 2058 t 2 k 8 dq 1.30201 load -1.73205 dq2 3.2878 load2 3.46945e-18 raw 1.36303 -1.86265e-09 spin nan nan
+channel 2588 t 2 k 7 dq -1.72647 load 1.73205 dq2 28.9816 load2 0.00158055 raw -5.36612 0.0397562 spin nan nan
+channel 3226 t 2 k 8 dq -1.67638 load -1.73205 dq2 25.5268 load2 0.000803771 raw -4.89002 -0.0283509 spin nan nan
+channel 1882 t 2 k 6 dq -1.50432 load 1.73205 dq2 0.809802 load2 8.67362e-19 raw -0.781574 9.31323e-10 spin nan nan
+channel 3476 t 2 k 7 dq -1.72803 load 1.73205 dq2 29.0599 load2 0.00157021 raw -5.3782 0.0396258 spin nan nan
+channel 2506 t 2 k 7 dq -1.72845 load 1.73205 dq2 29.067 load2 0.00157774 raw -5.38017 0.0397207 spin nan nan
+channel 4172 t 2 k 9 dq -0.246449 load 1.73205 dq2 3.07798 load2 0.0934604 raw -0.249631 0.305713 spin nan nan
+channel 2454 t 2 k 8 dq -1.63459 load -1.73205 dq2 26.1203 load2 0.000626966 raw -4.82323 -0.0250393 spin nan nan
+channel 580 t 2 k 11 dq 0.0647621 load 0 dq2 0.294272 load2 0 raw 0.0202831 0 spin nan nan
+channel 3676 t 2 k 8 dq -1.67717 load -1.73205 dq2 25.5157 load2 0.000806825 raw -4.89127 -0.0284047 spin nan nan
+channel 4476 t 2 k 8 dq -1.71185 load -1.73205 dq2 24.6925 load2 0.000400462 raw -4.91121 -0.0200116 spin nan nan
+channel 3914 t 2 k 6 dq -1.72151 load 1.73205 dq2 10.568 load2 0.0176442 raw -3.23107 0.132831 spin nan nan
+channel 1376 t 2 k 8 dq 1.30202 load 0 dq2 3.17543 load2 0 raw 1.33955 0 spin nan nan
+channel 3244 t 2 k 7 dq -1.73103 load 1.73205 dq2 29.2009 load2 0.00198493 raw -5.40059 0.0445525 spin nan nan
+channel 766 t 2 k 9 dq 0.930801 load 0 dq2 7.95761 load2 0 raw 1.51596 0 spin nan nan
+channel 4036 t 2 k 6 dq -1.71534 load 1.73205 dq2 10.5583 load2 0.0163307 raw -3.218 0.127792 spin nan nan
+channel 810 t 2 k 11 dq 0.0391478 load 0 dq2 0.123978 load2 5.42101e-20 raw 0.00795826 0 spin nan nan
+channel 1666 t 2 k 10 dq 0.484755 load 0 dq2 11.4446 load2 3.46945e-18 raw 0.946807 0 spin nan nan
+channel 1846 t 2 k 9 dq 0.930661 load 0 dq2 7.92807 load2 0 raw 1.51292 0 spin nan nan
+channel 4520 t 2 k 7 dq -1.73075 load 1.73205 dq2 29.1847 load2 0.00196801 raw -5.39822 0.0443622 spin nan nan
+channel 1700 t 2 k 8 dq 1.30201 load 0 dq2 3.25383 load2 0 raw 1.35598 0 spin nan nan
+channel 4406 t 2 k 7 dq -1.72821 load 1.73205 dq2 29.0642 load2 0.00157281 raw -5.37918 0.0396586 spin nan nan
+channel 1892 t 2 k 8 dq 1.30221 load 0 dq2 1.37849 load2 0 raw 0.882721 0 spin nan nan
+channel 2230 t 2 k 8 dq 1.30221 load 0 dq2 1.53538 load2 0 raw 0.931596 0 spin nan nan
+channel 2888 t 2 k 10 dq -1.46181 load 1.73205 dq2 36.6242 load2 0.0455611 raw -5.10757 0.21345 spin nan nan
+channel 3664 t 2 k 10 dq -1.51173 load 1.73205 dq2 22.4773 load2 0.0324495 raw -4.13797 0.180137 spin nan nan
+channel 4470 t 2 k 9 dq -0.618042 load 1.73205 dq2 4.94505 load2 0.0857354 raw -0.793491 0.292806 spin nan nan
+channel 1940 t 2 k 10 dq 0.437981 load 0 dq2 4.37246 load2 0 raw 0.528759 0 spin nan nan
+channel 656 t 2 k 9 dq 0.923158 load 0 dq2 6.3874 load2 0 raw 1.34703 0 spin nan nan
+channel 1140 t 2 k 10 dq 0.446011 load 0 dq2 5.29201 load2 0 raw 0.592373 0 spin nan nan
+channel 2240 t 2 k 8 dq 1.30188 load 0 dq2 4.01989 load2 0 raw 1.50702 0 spin nan nan
+channel 858 t 2 k 10 dq 0.435279 load 0 dq2 4.09791 load2 0 raw 0.508731 0 spin nan nan
+channel 4472 t 2 k 8 dq -1.63829 load -1.73205 dq2 26.0802 load2 0.00064892 raw -4.83043 -0.0254739 spin nan nan
+channel 2926 t 2 k 8 dq -1.69376 load -1.73205 dq2 24.9581 load2 0.000600653 raw -4.88535 -0.0245082 spin nan nan
+channel 3084 t 2 k 8 dq -1.70042 load -1.73205 dq2 24.9571 load2 0.000438708 raw -4.90446 -0.0209454 spin nan nan
+channel 4172 t 2 k 10 dq -1.5065 load 1.73205 dq2 17.8653 load2 0.032898 raw -3.67631 0.181378 spin nan nan
+channel 454 t 2 k 12 dq 0.561968 load 0 dq2 4.42406 load2 0 raw 0.682435 0 spin nan nan
+channel 1356 t 2 k 10 dq 0.455624 load 0 dq2 6.5922 load2 3.46945e-18 raw 0.6754 0 spin nan nan
+channel 4254 t 2 k 9 dq -0.925179 load 1.73205 dq2 8.73312 load2 0.146717 raw -1.57852 0.383037 spin nan nan
+channel 3226 t 2 k 9 dq -0.92561 load 1.73205 dq2 8.71223 load2 0.146887 raw -1.57736 0.383258 spin nan nan
+channel 3602 t 2 k 9 dq -0.041265 load 1.73205 dq2 1.95238 load2 0.103987 raw -0.0332893 0.322471 spin nan nan
+channel 2326 t 2 k 9 dq -0.898505 load 1.73205 dq2 10.5966 load2 0.131978 raw -1.68866 0.363287 spin nan nan
+channel 2464 t 2 k 9 dq -0.987226 load 1.73205 dq2 6.93335 load2 0.160915 raw -1.50082 0.401142 spin nan nan
+channel 580 t 2 k 12 dq 0.561555 load 0 dq2 4.32086 load2 0 raw 0.673933 0 spin nan nan
+channel 4398 t 2 k 8 dq -1.68792 load -1.73205 dq2 25.3454 load2 0.000835677 raw -4.90614 -0.0289081 spin nan nan
+channel 4280 t 2 k 9 dq -0.976352 load 1.73205 dq2 7.14609 load2 0.159326 raw -1.50688 0.399157 spin nan nan
+channel 1860 t 2 k 8 dq 1.30221 load 0 dq2 1.36523 load2 0 raw 0.878463 0 spin nan nan
+channel 3796 t 2 k 9 dq -0.241208 load 1.73205 dq2 3.01388 load2 0.0939535 raw -0.241766 0.306518 spin nan nan
+channel 3476 t 2 k 8 dq -1.68494 load -1.73205 dq2 25.3969 load2 0.000830452 raw -4.90247 -0.0288176 spin nan nan
+channel 1386 t 2 k 6 dq -1.49427 load 1.73205 dq2 1.06293 load2 3.46945e-18 raw -0.88945 1.86265e-09 spin nan nan
+channel 4130 t 2 k 7 dq -1.72911 load 1.73205 dq2 29.1798 load2 0.0018046 raw -5.39264 0.0424806 spin nan nan
+channel 690 t 2 k 8 dq 1.30208 load 0 dq2 2.76813 load2 0 raw 1.25075 0 spin nan nan
+channel 2058 t 2 k 9 dq 0.930209 load 0 dq2 7.8324 load2 0 raw 1.50303 0 spin nan nan
+channel 3068 t 2 k 6 dq -1.71644 load 1.73205 dq2 10.524 load2 0.0163996 raw -3.21483 0.128061 spin nan nan
+channel 4476 t 2 k 9 dq -0.170185 load 1.73205 dq2 2.32163 load2 0.099387 raw -0.149712 0.315257 spin nan nan
+channel 3676 t 2 k 9 dq -0.927671 load 1.73205 dq2 8.61401 load2 0.147689 raw -1.57194 0.384303 spin nan nan
+channel 140 t 2 k 11 dq 0.0606472 load 0 dq2 0.250274 load2 0 raw 0.0175169 0 spin nan nan
+channel 3326 t 2 k 6 dq -1.72865 load 1.73205 dq2 10.0905 load2 0.0187607 raw -3.17032 0.13697 spin nan nan
+channel 1666 t 2 k 11 dq 0.0648032 load 0 dq2 0.294763 load2 0 raw 0.0203129 0 spin nan nan
+channel 2026 t 2 k 7 dq -0.751814 load 0 dq2 0.0703404 load2 0 raw -0.11512 0 spin nan nan
+channel 810 t 2 k 12 dq 0.552002 load 0 dq2 1.85002 load2 0 raw 0.43348 0 spin nan nan
+channel 2454 t 2 k 9 dq -0.885461 load 1.73205 dq2 13.7343 load2 0.10919 raw -1.89458 0.330439 spin nan nan
+channel 1940 t 2 k 11 dq 0.0306705 load 0 dq2 0.0989127 load2 0 raw 0.00556911 0 spin nan nan
+channel 1846 t 2 k 10 dq 0.466785 load 0 dq2 8.33298 load2 0 raw 0.777958 0 spin nan nan
+channel 1892 t 2 k 9 dq 0.905149 load 0 dq2 3.31185 load2 0 raw 0.95103 0 spin nan nan
+channel 2562 t 2 k 8 dq -1.67452 load -1.73205 dq2 25.5526 load2 0.000796397 raw -4.88707 -0.0282205 spin nan nan
+channel 2888 t 2 k 11 dq -1.72474 load 1.73205 dq2 34.8936 load2 0.00590641 raw -5.88214 0.0768531 spin nan nan
+channel 454 t 2 k 13 dq 1.72737 load 0 dq2 3.3609 load2 0 raw 1.82832 0 spin nan nan
+channel 3664 t 2 k 11 dq -1.72829 load 1.73205 dq2 30.4968 load2 0.00479594 raw -5.51039 0.0692528 spin nan nan
+channel 4470 t 2 k 10 dq -1.49716 load 1.73205 dq2 23.8898 load2 0.031139 raw -4.22487 0.176462 spin nan nan
+channel 1140 t 2 k 11 dq 0.0383604 load 0 dq2 0.12128 load2 5.42101e-20 raw 0.0077129 0 spin nan nan
+channel 2230 t 2 k 9 dq 0.907846 load 0 dq2 3.69763 load2 0 raw 1.00789 0 spin nan nan
+channel 4172 t 2 k 11 dq -1.72884 load 1.73205 dq2 28.5118 load2 0.00462898 raw -5.32975 0.0680366 spin nan nan
+channel 858 t 2 k 11 dq 0.0279256 load 0 dq2 0.0923798 load2 0 raw 0.00490038 0 spin nan nan
+channel 4254 t 2 k 10 dq -1.48723 load 1.73205 dq2 32.3003 load2 0.0511266 raw -4.88001 0.226112 spin nan nan
+channel 2588 t 2 k 8 dq -1.66859 load -1.73205 dq2 25.6328 load2 0.000771083 raw -4.87737 -0.0277684 spin nan nan
+channel 3500 t 2 k 7 dq -1.72953 load 1.73205 dq2 29.3503 load2 0.00187491 raw -5.40972 0.0433003 spin nan nan
+channel 4520 t 2 k 8 dq -1.71511 load -1.73205 dq2 24.5037 load2 0.00034589 raw -4.90171 -0.0185981 spin nan nan
+channel 2240 t 2 k 9 dq 0.937743 load 0 dq2 9.45852 load2 3.46945e-18 raw 1.66508 0 spin nan nan
+channel 3796 t 2 k 10 dq -1.50853 load 1.73205 dq2 17.6879 load2 0.0330682 raw -3.66295 0.181847 spin nan nan
+channel 2506 t 2 k 8 dq -1.6895 load -1.73205 dq2 25.3164 load2 0.000837484 raw -4.90794 -0.0289393 spin nan nan
+channel 3084 t 2 k 9 dq -0.459692 load 1.73205 dq2 3.8846 load2 0.0791122 raw -0.523094 0.281269 spin nan nan
+channel 2926 t 2 k 9 dq -0.61773 load 1.73205 dq2 4.96099 load2 0.0856492 raw -0.794369 0.292659 spin nan nan
+channel 4472 t 2 k 9 dq -0.88984 load 1.73205 dq2 13.3538 load2 0.11135 raw -1.87739 0.333691 spin nan nan
+channel 1376 t 2 k 9 dq 0.928996 load 0 dq2 7.57747 load2 0 raw 1.47644 0 spin nan nan
+channel 580 t 2 k 13 dq 1.72729 load 0 dq2 3.27925 load2 1.35525e-20 raw 1.80589 0 spin nan nan
+channel 912 t 2 k 9 dq 0.905592 load 0 dq2 3.37314 load2 0 raw 0.960261 0 spin nan nan
+channel 766 t 2 k 10 dq 0.466956 load 0 dq2 8.36115 load2 0 raw 0.779557 0 spin nan nan
+channel 1882 t 2 k 7 dq -0.714701 load 0 dq2 0.172216 load2 0 raw -0.171238 0 spin nan nan
+channel 3226 t 2 k 10 dq -1.48753 load 1.73205 dq2 32.2551 load2 0.0511854 raw -4.87759 0.226242 spin nan nan
+channel 3476 t 2 k 9 dq -0.954728 load 1.73205 dq2 7.6586 load2 0.155377 raw -1.52544 0.394178 spin nan nan
+channel 3914 t 2 k 7 dq -1.72921 load 1.73205 dq2 29.1847 load2 0.00180578 raw -5.39341 0.0424945 spin nan nan
+channel 1700 t 2 k 9 dq 0.929844 load 0 dq2 7.75549 load2 1.38778e-17 raw 1.49504 0 spin nan nan
+channel 3508 t 2 k 6 dq -1.72051 load 1.73205 dq2 10.6005 load2 0.0175674 raw -3.23416 0.132542 spin nan nan
+channel 656 t 2 k 10 dq 0.457361 load 0 dq2 6.8485 load2 0 raw 0.691029 0 spin nan nan
+channel 3244 t 2 k 8 dq -1.7185 load -1.73205 dq2 24.4409 load2 0.000330435 raw -4.90508 -0.0181779 spin nan nan
+channel 4130 t 2 k 8 dq -1.69624 load -1.73205 dq2 24.9394 load2 0.00061684 raw -4.89067 -0.0248363 spin nan nan
+channel 1356 t 2 k 11 dq 0.0465632 load 0 dq2 0.154284 load2 0 raw 0.0105595 0 spin nan nan
+channel 4406 t 2 k 8 dq -1.68697 load -1.73205 dq2 25.3621 load2 0.000834273 raw -4.90502 -0.0288838 spin nan nan
+channel 2326 t 2 k 10 dq -1.46382 load 1.73205 dq2 36.2388 load2 0.0460484 raw -5.08761 0.214589 spin nan nan
+channel 4036 t 2 k 7 dq -1.72771 load 1.73205 dq2 29.0497 load2 0.00156815 raw -5.37627 0.0395999 spin nan nan
+channel 690 t 2 k 9 dq 0.924433 load 0 dq2 6.64158 load2 0 raw 1.37547 0 spin nan nan
+channel 3602 t 2 k 10 dq -1.54522 load 1.73205 dq2 14.3676 load2 0.0363883 raw -3.3816 0.190757 spin nan nan
+channel 1846 t 2 k 11 dq 0.0546636 load 0 dq2 0.201285 load2 0 raw 0.0141594 0 spin nan nan
+channel 4280 t 2 k 10 dq -1.51514 load 1.73205 dq2 28.7828 load2 0.0554565 raw -4.69307 0.235492 spin nan nan
+channel 2026 t 2 k 8 dq 1.30221 load 0 dq2 1.40022 load2 0 raw 0.88965 0 spin nan nan
+channel 810 t 2 k 13 dq 1.72285 load 0 dq2 1.33987 load2 0 raw 1.15138 0 spin nan nan
+channel 2888 t 2 k 12 dq -1.5972 load -1.73205 dq2 25.8457 load2 8.69028e-05 raw -4.68806 -0.00932217 spin nan nan
+channel 1666 t 2 k 12 dq 0.561582 load 0 dq2 4.3277 load2 0 raw 0.674499 0 spin nan nan
+channel 4476 t 2 k 10 dq -1.53295 load 1.73205 dq2 15.6904 load2 0.0349581 raw -3.50577 0.186971 spin nan nan
+channel 2588 t 2 k 9 dq -0.909246 load 1.73205 dq2 9.67364 load2 0.139159 raw -1.63273 0.37304 spin nan nan
+channel 2464 t 2 k 10 dq -1.51983 load 1.73205 dq2 28.2971 load2 0.0559873 raw -4.66774 0.236616 spin nan nan
+channel 3664 t 2 k 12 dq -1.6702 load -1.73205 dq2 25.3302 load2 8.24717e-05 raw -4.85319 -0.00908139 spin nan nan
+channel 3068 t 2 k 7 dq -1.72799 load 1.73205 dq2 29.0589 load2 0.0015698 raw -5.37798 0.0396207 spin nan nan
+channel 2454 t 2 k 10 dq -1.43644 load 1.73205 dq2 42.5174 load2 0.0382891 raw -5.40767 0.195676 spin nan nan
+channel 2058 t 2 k 10 dq 0.46623 load 0 dq2 8.24169 load2 3.46945e-18 raw 0.772765 0 spin nan nan
+channel 4398 t 2 k 9 dq -0.969286 load 1.73205 dq2 7.29849 load2 0.158169 raw -1.51185 0.397704 spin nan nan
+channel 4520 t 2 k 9 dq -0.0338508 load 1.73205 dq2 1.9099 load2 0.104264 raw -0.0270094 0.322899 spin nan nan
+channel 1386 t 2 k 7 dq -0.706053 load 0 dq2 0.228792 load2 0 raw -0.194983 0 spin nan nan
+channel 2506 t 2 k 9 dq -0.978184 load 1.73205 dq2 7.1085 load2 0.159609 raw -1.50574 0.399512 spin nan nan
+channel 4172 t 2 k 12 dq -1.68012 load -1.73205 dq2 23.93 load2 6.04967e-05 raw -4.74515 -0.00777796 spin nan nan
+channel 3326 t 2 k 7 dq -1.73103 load 1.73205 dq2 29.2008 load2 0.00198489 raw -5.40059 0.0445521 spin nan nan
+channel 1140 t 2 k 12 dq 0.55185 load 1.73205 dq2 1.80941 load2 3.46945e-18 raw 0.428577 1.86265e-09 spin nan nan
+channel 766 t 2 k 11 dq 0.0547761 load 0 dq2 0.202075 load2 0 raw 0.0142163 0 spin nan nan
+channel 3226 t 2 k 11 dq -1.72633 load 1.73205 dq2 33.9564 load2 0.00667263 raw -5.80795 0.0816862 spin nan nan
+channel 1376 t 2 k 10 dq 0.464734 load 0 dq2 7.99786 load2 3.46945e-18 raw 0.758806 0 spin nan nan
+channel 3676 t 2 k 10 dq -1.48898 load 1.73205 dq2 32.0421 load2 0.0514631 raw -4.86618 0.226855 spin nan nan
+channel 1940 t 2 k 12 dq 0.550586 load 0 dq2 1.47112 load2 0 raw 0.385557 0 spin nan nan
+channel 858 t 2 k 12 dq 0.550216 load 0 dq2 1.37186 load2 0 raw 0.372072 0 spin nan nan
+channel 1892 t 2 k 10 dq 0.431908 load 0 dq2 3.77948 load2 0 raw 0.484782 0 spin nan nan
+channel 4472 t 2 k 10 dq -1.43995 load 1.73205 dq2 41.7521 load2 0.0390689 raw -5.37189 0.197658 spin nan nan
+channel 1860 t 2 k 9 dq 0.904909 load 0 dq2 3.27912 load2 0 raw 0.94607 0 spin nan nan
+channel 3914 t 2 k 8 dq -1.69739 load -1.73205 dq2 24.9329 load2 0.000625305 raw -4.89335 -0.0250061 spin nan nan
+channel 1700 t 2 k 10 dq 0.465781 load 0 dq2 8.16821 load2 3.46945e-18 raw 0.768572 0 spin nan nan
+channel 3796 t 2 k 11 dq -1.7289 load 1.73205 dq2 28.464 load2 0.00465436 raw -5.32545 0.0682229 spin nan nan
+channel 454 t 2 k 14 dq -1.66675 load -1.73205 dq2 9.92672 load2 1.38778e-17 raw -3.03189 -3.72529e-09 spin nan nan
+channel 3476 t 2 k 10 dq -1.50487 load 1.73205 dq2 29.938 load2 0.0541158 raw -4.7539 0.232628 spin nan nan
+channel 4470 t 2 k 11 dq -1.72779 load 1.73205 dq2 30.8036 load2 0.00457935 raw -5.53643 0.0676709 spin nan nan
+channel 2230 t 2 k 10 dq 0.436043 load 0 dq2 4.17374 load2 0 raw 0.514317 0 spin nan nan
+channel 2562 t 2 k 9 dq -0.921092 load 1.73205 dq2 8.94221 load2 0.145019 raw -1.59025 0.380813 spin nan nan
+channel 4130 t 2 k 9 dq -0.622848 load 1.73205 dq2 4.66534 load2 0.0873071 raw -0.776717 0.295478 spin nan nan
+channel 656 t 2 k 11 dq 0.0479239 load 0 dq2 0.160993 load2 0 raw 0.0111018 0 spin nan nan
+channel 140 t 2 k 12 dq 0.559099 load 0 dq2 3.7009 load2 0 raw 0.620986 0 spin nan nan
+channel 2240 t 2 k 10 dq 0.475302 load 1.73205 dq2 9.77841 load2 1.38778e-17 raw 0.85811 3.72529e-09 spin nan nan
+channel 3244 t 2 k 9 dq 0.0474857 load 1.73205 dq2 1.51586 load2 0.106666 raw 0.0337546 0.326598 spin nan nan
+channel 912 t 2 k 10 dq 0.432596 load 0 dq2 3.84233 load2 0 raw 0.489576 0 spin nan nan
+channel 810 t 2 k 14 dq -1.67816 load 0 dq2 4.45099 load2 0 raw -2.04409 0 spin nan nan
+channel 4254 t 2 k 11 dq -1.72631 load 1.73205 dq2 33.9663 load2 0.00666417 raw -5.80875 0.0816344 spin nan nan
+channel 1356 t 2 k 12 dq 0.553711 load 0 dq2 2.30345 load2 0 raw 0.48519 0 spin nan nan
+channel 4280 t 2 k 11 dq -1.72756 load 1.73205 dq2 33.2144 load2 0.00730878 raw -5.74825 0.0854914 spin nan nan
+channel 3500 t 2 k 8 dq -1.70102 load -1.73205 dq2 24.948 load2 0.000441093 raw -4.90531 -0.0210022 spin nan nan
+channel 3602 t 2 k 11 dq -1.72986 load 1.73205 dq2 27.4788 load2 0.00512713 raw -5.23538 0.071604 spin nan nan
+channel 2326 t 2 k 11 dq -1.72488 load 1.73205 dq2 34.812 load2 0.00597036 raw -5.87575 0.0772681 spin nan nan
+channel 1846 t 2 k 12 dq 0.556354 load 0 dq2 2.9953 load2 0 raw 0.555919 0 spin nan nan
+channel 1882 t 2 k 8 dq 1.302 load 0 dq2 3.30688 load2 0 raw 1.36697 0 spin nan nan
+channel 2464 t 2 k 11 dq -1.72773 load 1.73205 dq2 33.1162 load2 0.00739084 raw -5.74033 0.08597 spin nan nan
+channel 4036 t 2 k 8 dq -1.68156 load -1.73205 dq2 25.4512 load2 0.000821812 raw -4.89786 -0.0286673 spin nan nan
+channel 4406 t 2 k 9 dq -0.964384 load 1.73205 dq2 7.4121 load2 0.157296 raw -1.51586 0.396606 spin nan nan
+channel 2058 t 2 k 11 dq 0.054296 load 0 dq2 0.198734 load2 0 raw 0.0139747 0 spin nan nan
+channel 1666 t 2 k 13 dq 1.7273 load 0 dq2 3.28466 load2 0 raw 1.80739 0 spin nan nan
+channel 4172 t 2 k 13 dq -1.70313 load 1.73205 dq2 0.413603 load2 0.056507 raw -0.632381 0.237712 spin nan nan
+channel 4398 t 2 k 10 dq -1.51193 load 1.73205 dq2 29.1285 load2 0.055066 raw -4.7112 0.234662 spin nan nan
+channel 690 t 2 k 10 dq 0.458999 load 0 dq2 7.09557 load2 3.46945e-18 raw 0.705903 0 spin nan nan
+channel 2506 t 2 k 10 dq -1.51595 load 1.73205 dq2 28.6973 load2 0.0555515 raw -4.6886 0.235694 spin nan nan
+channel 2926 t 2 k 10 dq -1.49677 load 1.73205 dq2 23.927 load2 0.0311068 raw -4.22705 0.176371 spin nan nan
+channel 3084 t 2 k 10 dq -1.49423 load 1.73205 dq2 20.0535 load2 0.0288392 raw -3.86324 0.169821 spin nan nan
+channel 3508 t 2 k 7 dq -1.72896 load 1.73205 dq2 29.173 load2 0.00180262 raw -5.39155 0.0424573 spin nan nan
+channel 2888 t 2 k 13 dq -1.7049 load 1.73205 dq2 0.578684 load2 0.052183 raw -0.748786 0.228436 spin nan nan
+channel 3664 t 2 k 13 dq -1.699 load 1.73205 dq2 0.381588 load2 0.0595714 raw -0.605942 0.244072 spin nan nan
+channel 1140 t 2 k 13 dq 1.72267 load 0 dq2 1.30844 load2 0 raw 1.13768 0 spin nan nan
+channel 580 t 2 k 14 dq -1.66714 load -1.73205 dq2 9.71958 load2 1.38778e-17 raw -3.00079 -3.72529e-09 spin nan nan
+channel 2454 t 2 k 11 dq -1.72243 load 1.73205 dq2 36.1196 load2 0.00500854 raw -5.97657 0.070771 spin nan nan
+channel 3226 t 2 k 12 dq -1.62555 load -1.73205 dq2 25.038 load2 8.12007e-05 raw -4.69613 -0.00901114 spin nan nan
+channel 4476 t 2 k 11 dq -1.72953 load 1.73205 dq2 27.892 load2 0.00494835 raw -5.27359 0.0703445 spin nan nan
+channel 810 t 2 k 15 dq -1.07536 load 0 dq2 1.50959 load2 0 raw -0.762819 0 spin nan nan
+channel 2026 t 2 k 9 dq 0.905536 load 0 dq2 3.3654 load2 0 raw 0.959099 0 spin nan nan
+channel 2588 t 2 k 10 dq -1.47457 load 1.73205 dq2 34.3103 load2 0.0485179 raw -4.98673 0.220268 spin nan nan
+channel 4520 t 2 k 10 dq -1.54722 load 1.73205 dq2 14.2327 load2 0.0364834 raw -3.37004 0.191006 spin nan nan
+channel 766 t 2 k 12 dq 0.556399 load 0 dq2 3.0068 load2 8.67362e-19 raw 0.557029 0 spin nan nan
+channel 3676 t 2 k 11 dq -1.7264 load 1.73205 dq2 33.9097 load2 0.00671272 raw -5.80421 0.0819312 spin nan nan
+channel 3068 t 2 k 8 dq -1.68452 load -1.73205 dq2 25.4039 load2 0.000829526 raw -4.90192 -0.0288015 spin nan nan
+channel 4472 t 2 k 11 dq -1.72277 load 1.73205 dq2 35.9589 load2 0.00511594 raw -5.96444 0.0715258 spin nan nan
+channel 1376 t 2 k 11 dq 0.0532875 load 0 dq2 0.191968 load2 0 raw 0.0134797 0 spin nan nan
+channel 1700 t 2 k 11 dq 0.0539962 load 0 dq2 0.196688 load2 2.1684e-19 raw 0.0138258 0 spin nan nan
+channel 1892 t 2 k 11 dq 0.0244007 load 0 dq2 0.0848823 load2 0 raw 0.0041044 0 spin nan nan
+channel 1940 t 2 k 13 dq 1.72085 load -1.73205 dq2 1.0477 load2 8.67362e-19 raw 1.01695 -9.31323e-10 spin nan nan
+channel 1666 t 2 k 14 dq -1.66712 load 1.71868 dq2 9.73335 load2 1.40946e-17 raw -3.00287 3.72529e-09 spin nan nan
+channel 3796 t 2 k 12 dq -1.68111 load -1.73205 dq2 23.9018 load2 6.00787e-05 raw -4.74515 -0.00775105 spin nan nan
+channel 4172 t 2 k 14 dq -1.71232 load 1.73205 dq2 9.99249 load2 0.0181941 raw -3.12508 0.134885 spin nan nan
+channel 1386 t 2 k 8 dq 1.30182 load 0 dq2 4.33203 load2 0 raw 1.56436 0 spin nan nan
+channel 656 t 2 k 12 dq 0.554089 load 0 dq2 2.40308 load2 0 raw 0.49591 0 spin nan nan
+channel 3476 t 2 k 11 dq -1.72714 load 1.73205 dq2 33.4546 load2 0.00710471 raw -5.76761 0.0842894 spin nan nan
+channel 1846 t 2 k 13 dq 1.72581 load 0 dq2 2.2339 load2 0 raw 1.48924 0 spin nan nan
+channel 858 t 2 k 13 dq 1.72014 load 0 dq2 0.971625 load2 0 raw 0.978933 0 spin nan nan
+channel 4470 t 2 k 12 dq -1.66192 load -1.73205 dq2 25.6119 load2 0.00010419 raw -4.85592 -0.0102074 spin nan nan
+channel 1860 t 2 k 10 dq 0.431536 load 0 dq2 3.74589 load2 0 raw 0.482207 0 spin nan nan
+channel 454 t 2 k 15 dq -1.07716 load 0 dq2 3.65483 load2 0 raw -1.18892 0 spin nan nan
+channel 3664 t 2 k 14 dq -1.70645 load 1.73205 dq2 10.0296 load2 0.019126 raw -3.12015 0.138297 spin nan nan
+channel 2230 t 2 k 11 dq 0.0287088 load 0 dq2 0.0941778 load2 0 raw 0.00508661 0 spin nan nan
+channel 3326 t 2 k 8 dq -1.71849 load -1.73205 dq2 24.441 load2 0.000330462 raw -4.90507 -0.0181786 spin nan nan
+channel 2888 t 2 k 14 dq -1.67174 load 1.73205 dq2 10.4493 load2 0.0167361 raw -3.11998 0.129368 spin nan nan
+channel 2240 t 2 k 11 dq 0.0598759 load 0 dq2 0.243069 load2 0 raw 0.0170434 0 spin nan nan
+channel 4254 t 2 k 12 dq -1.62526 load -1.73205 dq2 25.0461 load2 8.12642e-05 raw -4.69605 -0.00901467 spin nan nan
+channel 2562 t 2 k 10 dq -1.48424 load 1.73205 dq2 32.7515 load2 0.050539 raw -4.90411 0.224809 spin nan nan
+channel 4130 t 2 k 10 dq -1.50403 load 1.73205 dq2 23.2295 load2 0.0317304 raw -4.1852 0.17813 spin nan nan
+channel 3914 t 2 k 9 dq -0.624752 load 1.73205 dq2 4.52609 load2 0.0881316 raw -0.767377 0.29687 spin nan nan
+channel 1356 t 2 k 13 dq 1.72437 load 1.73205 dq2 1.69229 load2 8.67362e-19 raw 1.29511 9.31323e-10 spin nan nan
+channel 1140 t 2 k 14 dq -1.6784 load 1.73205 dq2 4.35905 load2 3.46945e-18 raw -2.02317 1.86265e-09 spin nan nan
+channel 2454 t 2 k 12 dq -1.56247 load -1.73205 dq2 27.6557 load2 0.000134776 raw -4.74398 -0.0116093 spin nan nan
+channel 140 t 2 k 13 dq 1.72673 load 0 dq2 2.78942 load2 0 raw 1.66502 0 spin nan nan
+channel 4280 t 2 k 12 dq -1.64823 load -1.73205 dq2 24.4103 load2 7.58032e-05 raw -4.70158 -0.0087065 spin nan nan
+channel 580 t 2 k 15 dq -1.07707 load 0 dq2 3.56701 load2 8.67362e-19 raw -1.17445 0 spin nan nan
+channel 912 t 2 k 11 dq 0.0251287 load 0 dq2 0.0863557 load2 0 raw 0.00426339 0 spin nan nan
+channel 2926 t 2 k 11 dq -1.72777 load 1.73205 dq2 30.811 load2 0.00457414 raw -5.53706 0.0676324 spin nan nan
+channel 3084 t 2 k 11 dq -1.72825 load 1.73205 dq2 28.7804 load2 0.00431522 raw -5.35295 0.0656903 spin nan nan
+channel 3226 t 2 k 13 dq -1.69958 load 1.73205 dq2 0.446146 load2 0.0543517 raw -0.65542 0.233134 spin nan nan
+channel 2464 t 2 k 12 dq -1.65148 load -1.73205 dq2 24.3207 load2 7.49433e-05 raw -4.70221 -0.00865698 spin nan nan
+channel 4398 t 2 k 11 dq -1.72743 load 1.73205 dq2 33.2854 load2 0.00724887 raw -5.75397 0.0851403 spin nan nan
+channel 4476 t 2 k 12 dq -1.69189 load -1.73205 dq2 23.589 load2 5.606e-05 raw -4.74424 -0.00748732 spin nan nan
+channel 3244 t 2 k 10 dq -1.56771 load 1.73205 dq2 12.9358 load2 0.0373059 raw -3.25539 0.193147 spin nan nan
+channel 2506 t 2 k 11 dq -1.72759 load 1.73205 dq2 33.197 load2 0.00732339 raw -5.74684 0.0855768 spin nan nan
+channel 3602 t 2 k 12 dq -1.69656 load -1.73205 dq2 22.7157 load2 3.27835e-05 raw -4.66843 -0.00572569 spin nan nan
+channel 3676 t 2 k 12 dq -1.62692 load -1.73205 dq2 24.9997 load2 8.08999e-05 raw -4.6965 -0.00899444 spin nan nan
+channel 690 t 2 k 11 dq 0.049173 load 0 dq2 0.167528 load2 0 raw 0.0116201 0 spin nan nan
+channel 3796 t 2 k 13 dq -1.70286 load 1.73205 dq2 0.408047 load2 0.0566072 raw -0.62802 0.237923 spin nan nan
+channel 4470 t 2 k 13 dq -1.70098 load 1.73205 dq2 0.419204 load2 0.0589714 raw -0.635846 0.24284 spin nan nan
+channel 1940 t 2 k 14 dq -1.68065 load 0 dq2 3.58585 load2 0 raw -1.83744 0 spin nan nan
+channel 1846 t 2 k 14 dq -1.67244 load 0 dq2 6.96961 load2 0 raw -2.54915 0 spin nan nan
+channel 4472 t 2 k 12 dq -1.56763 load -1.73205 dq2 27.4469 load2 0.000124407 raw -4.74165 -0.0111538 spin nan nan
+channel 1892 t 2 k 12 dq 0.549792 load 0 dq2 1.25771 load2 0 raw 0.355982 0 spin nan nan
+channel 2326 t 2 k 12 dq -1.59973 load -1.73205 dq2 25.7723 load2 8.64314e-05 raw -4.68879 -0.00929685 spin nan nan
+channel 1666 t 2 k 15 dq -1.07708 load 0 dq2 3.57283 load2 0 raw -1.17542 0 spin nan nan
+channel 4172 t 2 k 15 dq -1.71048 load 1.73205 dq2 31.8697 load2 0.00270341 raw -5.57502 0.0519943 spin nan nan
+channel 3500 t 2 k 9 dq -0.460443 load 1.73205 dq2 3.81311 load2 0.0794914 raw -0.519104 0.281942 spin nan nan
+channel 2058 t 2 k 12 dq 0.556211 load 0 dq2 2.95812 load2 0 raw 0.552315 0 spin nan nan
+channel 3476 t 2 k 12 dq -1.64058 load -1.73205 dq2 24.6211 load2 7.77325e-05 raw -4.69992 -0.0088166 spin nan nan
+channel 3664 t 2 k 15 dq -1.70558 load 1.73205 dq2 32.7004 load2 0.00282169 raw -5.63103 0.0531196 spin nan nan
+channel 2888 t 2 k 15 dq -1.67831 load 1.73205 dq2 35.8231 load2 0.00247433 raw -5.79955 0.0497427 spin nan nan
+channel 4406 t 2 k 10 dq -1.50963 load 1.73205 dq2 29.3849 load2 0.0547702 raw -4.72469 0.23403 spin nan nan
+channel 858 t 2 k 14 dq -1.6814 load 0 dq2 3.35638 load2 0 raw -1.77847 0 spin nan nan
+channel 2230 t 2 k 12 dq 0.550318 load 0 dq2 1.39919 load2 0 raw 0.375831 0 spin nan nan
+channel 2240 t 2 k 12 dq 0.558696 load 0 dq2 3.59813 load2 0 raw 0.611862 0 spin nan nan
+channel 4254 t 2 k 13 dq -1.69965 load 1.73205 dq2 0.447451 load2 0.0543291 raw -0.656404 0.233086 spin nan nan
+channel 4520 t 2 k 11 dq -1.7299 load 1.73205 dq2 27.4356 load2 0.00514382 raw -5.23138 0.0717204 spin nan nan
+channel 766 t 2 k 13 dq 1.72583 load 0 dq2 2.24293 load2 0 raw 1.49226 0 spin nan nan
+channel 2454 t 2 k 13 dq -1.70943 load 1.73205 dq2 0.770241 load2 0.0498411 raw -0.866172 0.223251 spin nan nan
+channel 1140 t 2 k 15 dq -1.07534 load 0 dq2 1.47643 load2 0 raw -0.754384 0 spin nan nan
+channel 3508 t 2 k 8 dq -1.69453 load -1.73205 dq2 24.9516 load2 0.000605418 raw -4.88695 -0.0246052 spin nan nan
+channel 1882 t 2 k 9 dq 0.930413 load 0 dq2 7.87553 load2 0 raw 1.50749 0 spin nan nan
+channel 4036 t 2 k 9 dq -0.94122 load 1.73205 dq2 8.07151 load2 0.152094 raw -1.54386 0.389993 spin nan nan
+channel 1700 t 2 k 12 dq 0.556096 load 0 dq2 2.92826 load2 8.67362e-19 raw 0.549407 0 spin nan nan
+channel 2562 t 2 k 11 dq -1.72615 load 1.73205 dq2 34.0648 load2 0.00658041 raw -5.81662 0.0811197 spin nan nan
+channel 2464 t 2 k 13 dq -1.69225 load 1.73205 dq2 0.335194 load2 0.056344 raw -0.565655 0.237369 spin nan nan
+channel 2026 t 2 k 10 dq 0.43251 load 0 dq2 3.8344 load2 0 raw 0.488972 0 spin nan nan
+channel 4476 t 2 k 13 dq -1.69952 load 1.73205 dq2 0.348723 load2 0.0576862 raw -0.579436 0.240179 spin nan nan
+channel 2588 t 2 k 11 dq -1.72559 load 1.73205 dq2 34.4011 load2 0.00630035 raw -5.84337 0.0793747 spin nan nan
+channel 2926 t 2 k 12 dq -1.6617 load -1.73205 dq2 25.6193 load2 0.000104742 raw -4.85595 -0.0102343 spin nan nan
+channel 3084 t 2 k 12 dq -1.66984 load -1.73205 dq2 24.015 load2 9.85957e-05 raw -4.72451 -0.00992954 spin nan nan
+channel 1376 t 2 k 12 dq 0.555831 load -1.73205 dq2 2.8593 load2 3.46945e-18 raw 0.54264 -1.86265e-09 spin nan nan
+channel 4280 t 2 k 13 dq -1.69334 load 1.73205 dq2 0.348435 load2 0.0560992 raw -0.577091 0.236853 spin nan nan
+channel 656 t 2 k 13 dq 1.72463 load 0 dq2 1.77003 load2 0 raw 1.32473 0 spin nan nan
+channel 3676 t 2 k 13 dq -1.69926 load 1.73205 dq2 0.440003 load2 0.0544578 raw -0.650771 0.233362 spin nan nan
+channel 4470 t 2 k 14 dq -1.70249 load 1.73205 dq2 10.1347 load2 0.0188485 raw -3.12917 0.13729 spin nan nan
+channel 1892 t 2 k 13 dq 1.71919 load 0 dq2 0.884442 load2 0 raw 0.933463 0 spin nan nan
+channel 3796 t 2 k 14 dq -1.71275 load 1.73205 dq2 9.98026 load2 0.0182268 raw -3.12395 0.135007 spin nan nan
+channel 3914 t 2 k 10 dq -1.50747 load 1.73205 dq2 22.895 load2 0.0320442 raw -4.16446 0.179009 spin nan nan
+channel 1940 t 2 k 15 dq -1.07522 load 0 dq2 1.20096 load2 2.1684e-19 raw -0.680301 0 spin nan nan
+channel 1846 t 2 k 15 dq -1.07605 load 0 dq2 2.45287 load2 0 raw -0.972989 0 spin nan nan
+channel 3226 t 2 k 14 dq -1.68594 load 1.73205 dq2 10.1179 load2 0.017455 raw -3.09618 0.132117 spin nan nan
+channel 858 t 2 k 15 dq -1.0752 load 0 dq2 1.12035 load2 0 raw -0.657059 0 spin nan nan
+channel 2230 t 2 k 13 dq 1.72035 load 1.71868 dq2 0.992554 load2 8.80914e-19 raw 0.989538 9.31323e-10 spin nan nan
+channel 2240 t 2 k 13 dq 1.72662 load 0 dq2 2.70836 load2 0 raw 1.64055 0 spin nan nan
+channel 4254 t 2 k 14 dq -1.6858 load 1.73205 dq2 10.1212 load2 0.0174475 raw -3.09643 0.132089 spin nan nan
+channel 4472 t 2 k 13 dq -1.709 load 1.73205 dq2 0.745278 load2 0.0501292 raw -0.851807 0.223896 spin nan nan
+channel 140 t 2 k 14 dq -1.66953 load 0 dq2 8.4544 load2 2.1684e-19 raw -2.80269 0 spin nan nan
+channel 3476 t 2 k 13 dq -1.6957 load 1.73205 dq2 0.380363 load2 0.0555158 raw -0.603791 0.235618 spin nan nan
+channel 1860 t 2 k 11 dq 0.0240046 load 0 dq2 0.0840964 load2 0 raw 0.00401904 0 spin nan nan
+channel 3602 t 2 k 13 dq -1.69633 load 1.73205 dq2 0.308752 load2 0.0585569 raw -0.544196 0.241985 spin nan nan
+channel 1356 t 2 k 14 dq -1.67567 load 0 dq2 5.46489 load2 0 raw -2.26162 0 spin nan nan
+channel 3244 t 2 k 11 dq -1.73028 load 1.73205 dq2 27.004 load2 0.00529421 raw -5.19123 0.0727613 spin nan nan
+channel 2506 t 2 k 12 dq -1.6488 load -1.73205 dq2 24.3946 load2 7.56543e-05 raw -4.70169 -0.00869795 spin nan nan
+channel 4398 t 2 k 12 dq -1.64593 load -1.73205 dq2 24.4737 load2 7.63972e-05 raw -4.7011 -0.00874055 spin nan nan
+channel 912 t 2 k 12 dq 0.549875 load 0 dq2 1.28016 load2 0 raw 0.3592 0 spin nan nan
+channel 4476 t 2 k 14 dq -1.71739 load 1.73205 dq2 9.84651 load2 0.0185873 raw -3.11135 0.136335 spin nan nan
+channel 4130 t 2 k 11 dq -1.72803 load 1.73205 dq2 30.6656 load2 0.00467607 raw -5.52479 0.0683818 spin nan nan
+channel 2454 t 2 k 14 dq -1.65106 load 1.73205 dq2 10.9052 load2 0.0158371 raw -3.14788 0.125846 spin nan nan
+channel 3226 t 2 k 15 dq -1.68937 load 1.73205 dq2 34.4459 load2 0.00258343 raw -5.72444 0.0508275 spin nan nan
+channel 2326 t 2 k 13 dq -1.7045 load 1.73205 dq2 0.566492 load2 0.0523735 raw -0.740686 0.228853 spin nan nan
+channel 3068 t 2 k 9 dq -0.952879 load 1.73205 dq2 7.70984 load2 0.154974 raw -1.52757 0.393667 spin nan nan
+channel 2926 t 2 k 13 dq -1.70103 load 1.73205 dq2 0.420255 load2 0.0589545 raw -0.636662 0.242805 spin nan nan
+channel 3084 t 2 k 13 dq -1.70243 load 1.73205 dq2 0.420544 load2 0.0583861 raw -0.637403 0.241632 spin nan nan
+channel 1700 t 2 k 13 dq 1.7257 load 0 dq2 2.18126 load2 1.35525e-20 raw 1.47149 0 spin nan nan
+channel 766 t 2 k 14 dq -1.67239 load 0 dq2 6.9942 load2 2.1684e-19 raw -2.55356 0 spin nan nan
+channel 2058 t 2 k 13 dq 1.72575 load 0 dq2 2.2047 load2 0 raw 1.47942 0 spin nan nan
+channel 3796 t 2 k 15 dq -1.71087 load 1.73205 dq2 31.8138 load2 0.00270829 raw -5.57141 0.0520412 spin nan nan
+channel 4470 t 2 k 15 dq -1.70216 load 1.73205 dq2 33.1836 load2 0.00276151 raw -5.66112 0.05255 spin nan nan
+channel 2464 t 2 k 14 dq -1.69845 load 1.73205 dq2 9.82391 load2 0.0181205 raw -3.0735 0.134613 spin nan nan
+channel 3676 t 2 k 14 dq -1.68661 load 1.73205 dq2 10.102 load2 0.0174903 raw -3.09499 0.132251 spin nan nan
+channel 1892 t 2 k 14 dq -1.68232 load 0 dq2 3.09102 load2 5.42101e-20 raw -1.70765 0 spin nan nan
+channel 4280 t 2 k 14 dq -1.6969 load 1.73205 dq2 9.85985 load2 0.0180383 raw -3.07632 0.134307 spin nan nan
+channel 3326 t 2 k 9 dq 0.0473306 load 1.73205 dq2 1.51651 load2 0.106662 raw 0.0336515 0.326592 spin nan nan
+channel 1386 t 2 k 9 dq 0.940797 load 0 dq2 10.1338 load2 1.38778e-17 raw 1.72911 0 spin nan nan
+channel 3500 t 2 k 10 dq -1.4964 load 1.73205 dq2 19.8791 load2 0.0289809 raw -3.852 0.170238 spin nan nan
+channel 4472 t 2 k 14 dq -1.65407 load 1.73205 dq2 10.8395 load2 0.0159583 raw -3.14412 0.126326 spin nan nan
+channel 4406 t 2 k 11 dq -1.72734 load 1.73205 dq2 33.3386 load2 0.00720375 raw -5.75826 0.0848749 spin nan nan
+channel 3476 t 2 k 14 dq -1.69324 load 1.73205 dq2 9.94555 load2 0.017843 raw -3.08299 0.133578 spin nan nan
+channel 4254 t 2 k 15 dq -1.68926 load 1.73205 dq2 34.4602 load2 0.00258229 raw -5.72524 0.0508163 spin nan nan
+channel 1882 t 2 k 10 dq 0.46648 load 0 dq2 8.28286 load2 0 raw 0.775109 0 spin nan nan
+channel 2454 t 2 k 15 dq -1.66294 load 1.73205 dq2 37.7027 load2 0.00230963 raw -5.89524 0.0480587 spin nan nan
+channel 4520 t 2 k 12 dq -1.69727 load -1.73205 dq2 22.691 load2 3.26209e-05 raw -4.66784 -0.00571147 spin nan nan
+channel 690 t 2 k 12 dq 0.554457 load 0 dq2 2.49983 load2 0 raw 0.506131 0 spin nan nan
+channel 2240 t 2 k 14 dq -1.66994 load 0 dq2 8.24118 load2 0 raw -2.7678 0 spin nan nan
+channel 1376 t 2 k 13 dq 1.72558 load 0 dq2 2.12714 load2 0 raw 1.45303 0 spin nan nan
+channel 2230 t 2 k 14 dq -1.68119 load 0 dq2 3.4197 load2 0 raw -1.79494 0 spin nan nan
+channel 2562 t 2 k 12 dq -1.62236 load -1.73205 dq2 25.1273 load2 8.18939e-05 raw -4.69525 -0.00904953 spin nan nan
+channel 4036 t 2 k 10 dq -1.49754 load 1.73205 dq2 30.8546 load2 0.0529878 raw -4.80262 0.230191 spin nan nan
+channel 3602 t 2 k 14 dq -1.71986 load 1.73205 dq2 9.8145 load2 0.0186665 raw -3.11076 0.136625 spin nan nan
+channel 4476 t 2 k 15 dq -1.71519 load 1.73205 dq2 31.1819 load2 0.00276371 raw -5.52972 0.052571 spin nan nan
+channel 656 t 2 k 14 dq -1.67517 load 1.73205 dq2 5.68467 load2 3.46945e-18 raw -2.30596 1.86265e-09 spin nan nan
+channel 912 t 2 k 13 dq 1.71939 load 0 dq2 0.901561 load2 0 raw 0.942564 0 spin nan nan
+channel 2926 t 2 k 14 dq -1.70238 load 1.73205 dq2 10.1376 load2 0.0188411 raw -3.12941 0.137263 spin nan nan
+channel 2588 t 2 k 12 dq -1.61228 load -1.73205 dq2 25.4116 load2 8.39888e-05 raw -4.69242 -0.00916454 spin nan nan
+channel 2026 t 2 k 11 dq 0.0250376 load 0 dq2 0.0861696 load2 0 raw 0.00424336 0 spin nan nan
+channel 3084 t 2 k 14 dq -1.70788 load 1.73205 dq2 10.0532 load2 0.0186702 raw -3.12642 0.136639 spin nan nan
+channel 140 t 2 k 15 dq -1.07657 load 0 dq2 3.04276 load2 0 raw -1.08422 0 spin nan nan
+channel 4472 t 2 k 15 dq -1.66512 load 1.73205 dq2 37.4272 load2 0.00233396 raw -5.88137 0.0483111 spin nan nan
+channel 2326 t 2 k 14 dq -1.67303 load 1.73205 dq2 10.4196 load2 0.0167991 raw -3.11794 0.129611 spin nan nan
+channel 1356 t 2 k 15 dq -1.0756 load 0 dq2 1.88106 load2 0 raw -0.851706 0 spin nan nan
+channel 3476 t 2 k 15 dq -1.69522 load 1.73205 dq2 33.7045 load2 0.00264278 raw -5.6821 0.0514079 spin nan nan
+channel 1860 t 2 k 12 dq 0.549748 load 0 dq2 1.24573 load2 0 raw 0.354254 0 spin nan nan
+channel 4398 t 2 k 13 dq -1.69408 load 1.73205 dq2 0.357917 load2 0.0559251 raw -0.585146 0.236485 spin nan nan
+channel 3508 t 2 k 9 dq -0.61947 load 1.73205 dq2 4.86922 load2 0.0861505 raw -0.789204 0.293514 spin nan nan
+channel 3914 t 2 k 11 dq -1.72814 load 1.73205 dq2 30.5921 load2 0.00472807 raw -5.51854 0.068761 spin nan nan
+channel 4130 t 2 k 12 dq -1.66588 load -1.73205 dq2 25.4809 load2 9.41963e-05 raw -4.85503 -0.00970548 spin nan nan
+channel 2506 t 2 k 13 dq -1.69315 load 1.73205 dq2 0.34609 load2 0.0561426 raw -0.575082 0.236944 spin nan nan
+channel 3244 t 2 k 12 dq -1.70396 load -1.73205 dq2 22.4516 load2 3.14254e-05 raw -4.66145 -0.00560584 spin nan nan
+channel 1700 t 2 k 14 dq -1.67274 load -1.73205 dq2 6.82596 load2 1.38778e-17 raw -2.52318 -3.72529e-09 spin nan nan
+channel 2464 t 2 k 15 dq -1.69947 load 1.73205 dq2 33.1584 load2 0.00268549 raw -5.65001 0.0518217 spin nan nan
+channel 766 t 2 k 15 dq -1.07606 load 0 dq2 2.46242 load2 0 raw -0.97489 0 spin nan nan
+channel 2058 t 2 k 14 dq -1.6726 load 0 dq2 6.88999 load2 0 raw -2.53479 0 spin nan nan
+channel 3068 t 2 k 10 dq -1.50392 load 1.73205 dq2 30.0524 load2 0.0539777 raw -4.75996 0.232331 spin nan nan
+channel 4280 t 2 k 15 dq -1.6982 load 1.73205 dq2 33.3223 load2 0.00267281 raw -5.65972 0.0516992 spin nan nan
+channel 3676 t 2 k 15 dq -1.6899 load 1.73205 dq2 34.3787 load2 0.00258882 raw -5.72066 0.0508805 spin nan nan
+channel 1892 t 2 k 15 dq -1.07518 load 0 dq2 1.02777 load2 0 raw -0.629315 0 spin nan nan
+channel 3326 t 2 k 10 dq -1.56767 load 1.73205 dq2 12.938 load2 0.0373046 raw -3.25558 0.193144 spin nan nan
+channel 4520 t 2 k 13 dq -1.69605 load 1.73205 dq2 0.305177 load2 0.0586225 raw -0.540944 0.242121 spin nan nan
+channel 1376 t 2 k 14 dq -1.67304 load 0 dq2 6.67772 load2 0 raw -2.49609 0 spin nan nan
+channel 690 t 2 k 13 dq 1.72486 load 0 dq2 1.84563 load2 0 raw 1.3529 0 spin nan nan
+channel 1386 t 2 k 10 dq 0.478899 load 0 dq2 10.4075 load2 0 raw 0.891983 0 spin nan nan
+channel 3500 t 2 k 11 dq -1.72831 load 1.73205 dq2 28.7402 load2 0.00433898 raw -5.34942 0.0658709 spin nan nan
+channel 2240 t 2 k 15 dq -1.07649 load 0 dq2 2.95641 load2 8.67362e-19 raw -1.06864 0 spin nan nan
+channel 2230 t 2 k 15 dq -1.0752 load 0 dq2 1.14254 load2 0 raw -0.663538 0 spin nan nan
+channel 656 t 2 k 15 dq -1.07566 load 0 dq2 1.96301 load2 0 raw -0.870111 0 spin nan nan
+channel 4406 t 2 k 12 dq -1.64423 load -1.73205 dq2 24.5205 load2 7.68286e-05 raw -4.70074 -0.00876519 spin nan nan
+channel 2926 t 2 k 15 dq -1.70207 load 1.73205 dq2 33.1966 load2 0.00275996 raw -5.66192 0.0525353 spin nan nan
+channel 3084 t 2 k 15 dq -1.70664 load 1.73205 dq2 32.4699 load2 0.00273955 raw -5.61466 0.0523407 spin nan nan
+channel 3602 t 2 k 15 dq -1.71755 load 1.73205 dq2 30.9293 load2 0.00272704 raw -5.51486 0.0522211 spin nan nan
+channel 2588 t 2 k 13 dq -1.70234 load 1.73205 dq2 0.506924 load2 0.05333 raw -0.699772 0.230933 spin nan nan
+channel 2562 t 2 k 13 dq -1.7003 load 1.73205 dq2 0.460562 load2 0.0541049 raw -0.666205 0.232605 spin nan nan
+channel 1882 t 2 k 11 dq 0.0544624 load -1.73205 dq2 0.199883 load2 2.1684e-19 raw 0.014058 -4.65661e-10 spin nan nan
+channel 2026 t 2 k 12 dq 0.549865 load 0 dq2 1.27733 load2 0 raw 0.358795 0 spin nan nan
+channel 1700 t 2 k 15 dq -1.076 load 0 dq2 2.39718 load2 8.67362e-19 raw -0.961838 0 spin nan nan
+channel 3068 t 2 k 11 dq -1.7271 load 1.73205 dq2 33.4788 load2 0.00708396 raw -5.76956 0.0841663 spin nan nan
+channel 4130 t 2 k 13 dq -1.70007 load 1.73205 dq2 0.401085 load2 0.0592614 raw -0.621619 0.243437 spin nan nan
+channel 2506 t 2 k 14 dq -1.69717 load 1.73205 dq2 9.8535 load2 0.0180529 raw -3.07582 0.134361 spin nan nan
+channel 912 t 2 k 14 dq -1.68214 load 0 dq2 3.14333 load2 0 raw -1.72185 0 spin nan nan
+channel 3508 t 2 k 10 dq -1.49902 load 1.73205 dq2 23.7123 load2 0.0312943 raw -4.21437 0.176902 spin nan nan
+channel 1376 t 2 k 15 dq -1.07595 load 0 dq2 2.33996 load2 8.67362e-19 raw -0.950247 0 spin nan nan
+channel 690 t 2 k 14 dq -1.6747 load -1.73205 dq2 5.8971 load2 3.46945e-18 raw -2.34799 -1.86265e-09 spin nan nan
+channel 4036 t 2 k 11 dq -1.72682 load 1.73205 dq2 33.6505 load2 0.00693629 raw -5.78338 0.0832844 spin nan nan
+channel 3914 t 2 k 12 dq -1.66783 load -1.73205 dq2 25.4141 load2 8.90186e-05 raw -4.85432 -0.00943497 spin nan nan
+channel 4520 t 2 k 14 dq -1.72015 load 1.73205 dq2 9.8059 load2 0.0186894 raw -3.10992 0.136709 spin nan nan
+channel 1860 t 2 k 13 dq 1.71908 load 0 dq2 0.875313 load2 0 raw 0.928573 0 spin nan nan
+channel 4398 t 2 k 14 dq -1.6958 load 1.73205 dq2 9.88544 load2 0.01798 raw -3.07831 0.134089 spin nan nan
+channel 2326 t 2 k 15 dq -1.6793 load 1.73205 dq2 35.7011 load2 0.00248385 raw -5.79307 0.0498383 spin nan nan
+channel 3244 t 2 k 13 dq -1.69308 load 1.73205 dq2 0.271926 load2 0.0592294 raw -0.509731 0.243371 spin nan nan
+channel 1386 t 2 k 11 dq 0.0618496 load 0 dq2 0.262118 load2 0 raw 0.018282 0 spin nan nan
+channel 2058 t 2 k 15 dq -1.07602 load 0 dq2 2.42197 load2 8.67362e-19 raw -0.966818 0 spin nan nan
+channel 3500 t 2 k 12 dq -1.67096 load -1.73205 dq2 23.9837 load2 9.6359e-05 raw -4.72458 -0.00981626 spin nan nan
+channel 4406 t 2 k 13 dq -1.69461 load 1.73205 dq2 0.364989 load2 0.0557957 raw -0.591083 0.236211 spin nan nan
+channel 2562 t 2 k 14 dq -1.68437 load 1.73205 dq2 10.1549 load2 0.017373 raw -3.09895 0.131807 spin nan nan
+channel 1882 t 2 k 12 dq 0.556276 load 0 dq2 2.97487 load2 8.67362e-19 raw 0.553941 0 spin nan nan
+channel 3326 t 2 k 11 dq -1.73028 load 1.73205 dq2 27.0047 load2 0.00529397 raw -5.1913 0.0727597 spin nan nan
+channel 2588 t 2 k 14 dq -1.67937 load 1.73205 dq2 10.2722 load2 0.0171158 raw -3.10755 0.130827 spin nan nan
+channel 2506 t 2 k 15 dq -1.69842 load 1.73205 dq2 33.2935 load2 0.00267505 raw -5.65803 0.0517209 spin nan nan
+channel 2026 t 2 k 13 dq 1.71936 load 0 dq2 0.899398 load2 0 raw 0.941419 0 spin nan nan
+channel 690 t 2 k 15 dq -1.07572 load 0 dq2 2.04273 load2 0 raw -0.887652 0 spin nan nan
+channel 4130 t 2 k 14 dq -1.70439 load 1.73205 dq2 10.0848 load2 0.0189792 raw -3.12494 0.137765 spin nan nan
+channel 4398 t 2 k 15 dq -1.6973 load 1.73205 dq2 33.4377 load2 0.00266381 raw -5.66652 0.0516122 spin nan nan
+channel 912 t 2 k 15 dq -1.07518 load 0 dq2 1.04597 load2 0 raw -0.634863 0 spin nan nan
+channel 4036 t 2 k 12 dq -1.63459 load -1.73205 dq2 24.7867 load2 7.91578e-05 raw -4.69848 -0.00889707 spin nan nan
+channel 4520 t 2 k 15 dq -1.71783 load 1.73205 dq2 30.8847 load2 0.0027308 raw -5.51179 0.052257 spin nan nan
+channel 3914 t 2 k 13 dq -1.6996 load 1.73205 dq2 0.392281 load2 0.0594015 raw -0.614589 0.243724 spin nan nan
+channel 3068 t 2 k 12 dq -1.63983 load -1.73205 dq2 24.6418 load2 7.79154e-05 raw -4.69975 -0.00882697 spin nan nan
+channel 3500 t 2 k 13 dq -1.70218 load 1.73205 dq2 0.41527 load2 0.0584719 raw -0.633302 0.24181 spin nan nan
+channel 4406 t 2 k 14 dq -1.69499 load 1.73205 dq2 9.90445 load2 0.0179366 raw -3.07979 0.133928 spin nan nan
+channel 3508 t 2 k 11 dq -1.72785 load 1.73205 dq2 30.7674 load2 0.00460459 raw -5.5334 0.0678571 spin nan nan
+channel 3244 t 2 k 14 dq -1.72284 load 1.73205 dq2 9.72448 load2 0.0189078 raw -3.10182 0.137506 spin nan nan
+channel 1860 t 2 k 14 dq -1.68243 load 0 dq2 3.06307 load2 0 raw -1.70002 0 spin nan nan
+channel 1386 t 2 k 12 dq 0.559761 load 0 dq2 3.86907 load2 0 raw 0.63569 0 spin nan nan
+channel 2562 t 2 k 15 dq -1.68813 load 1.73205 dq2 34.6023 load2 0.00257093 raw -5.7332 0.0507044 spin nan nan
+channel 1882 t 2 k 13 dq 1.72578 load 0 dq2 2.21785 load2 1.35525e-20 raw 1.48385 0 spin nan nan
+channel 2588 t 2 k 15 dq -1.6842 load 1.73205 dq2 35.0929 load2 0.00253183 raw -5.76028 0.0503173 spin nan nan
+channel 3326 t 2 k 12 dq -1.70395 load -1.73205 dq2 22.452 load2 3.14272e-05 raw -4.66146 -0.005606 spin nan nan
+channel 2026 t 2 k 14 dq -1.68216 load 0 dq2 3.13673 load2 5.42101e-20 raw -1.72007 0 spin nan nan
+channel 4406 t 2 k 15 dq -1.69664 load 1.73205 dq2 33.5227 load2 0.00265715 raw -5.6715 0.0515476 spin nan nan
+channel 4036 t 2 k 13 dq -1.69736 load 1.73205 dq2 0.406191 load2 0.0550507 raw -0.624566 0.234629 spin nan nan
+channel 3068 t 2 k 13 dq -1.69591 load 1.73205 dq2 0.383557 load2 0.0554582 raw -0.606398 0.235496 spin nan nan
+channel 3500 t 2 k 14 dq -1.70837 load 1.73205 dq2 10.0396 load2 0.0187062 raw -3.12522 0.136771 spin nan nan
+channel 4130 t 2 k 15 dq -1.70379 load 1.73205 dq2 32.9551 load2 0.00278926 raw -5.647 0.0528135 spin nan nan
+channel 3914 t 2 k 14 dq -1.70532 load 1.73205 dq2 10.0601 load2 0.0190445 raw -3.12282 0.138002 spin nan nan
+channel 1860 t 2 k 15 dq -1.07518 load 0 dq2 1.01806 load2 0 raw -0.626334 0 spin nan nan
+channel 3244 t 2 k 15 dq -1.72048 load 1.73205 dq2 30.4499 load2 0.00276793 raw -5.48128 0.0526111 spin nan nan
+channel 3508 t 2 k 12 dq -1.66301 load -1.73205 dq2 25.5768 load2 0.00010154 raw -4.85575 -0.0100767 spin nan nan
+channel 1386 t 2 k 13 dq 1.7269 load 0 dq2 2.92216 load2 1.35525e-20 raw 1.70435 0 spin nan nan
+channel 2026 t 2 k 15 dq -1.07518 load 0 dq2 1.04367 load2 0 raw -0.634165 0 spin nan nan
+channel 3326 t 2 k 13 dq -1.69308 load 1.73205 dq2 0.271977 load2 0.0592282 raw -0.50978 0.243368 spin nan nan
+channel 3508 t 2 k 13 dq -1.70074 load 1.73205 dq2 0.414243 load2 0.0590509 raw -0.631982 0.243004 spin nan nan
+channel 3068 t 2 k 14 dq -1.69288 load 1.73205 dq2 9.95405 load2 0.0178238 raw -3.08365 0.133506 spin nan nan
+channel 3914 t 2 k 15 dq -1.7046 load 1.73205 dq2 32.8412 load2 0.00280354 raw -5.63989 0.0529485 spin nan nan
+channel 3500 t 2 k 15 dq -1.70708 load 1.73205 dq2 32.4077 load2 0.00274675 raw -5.61071 0.0524094 spin nan nan
+channel 1882 t 2 k 14 dq -1.67253 load 1.73205 dq2 6.92589 load2 1.38778e-17 raw -2.54127 3.72529e-09 spin nan nan
+channel 4036 t 2 k 14 dq -1.69035 load 1.73205 dq2 10.0139 load2 0.0176878 raw -3.08829 0.132995 spin nan nan
+channel 1386 t 2 k 14 dq -1.66887 load 0 dq2 8.80116 load2 0 raw -2.85846 0 spin nan nan
+channel 3326 t 2 k 14 dq -1.72283 load 1.73205 dq2 9.72459 load2 0.0189074 raw -3.10183 0.137504 spin nan nan
+channel 3508 t 2 k 14 dq -1.70301 load 1.73205 dq2 10.1212 load2 0.0188838 raw -3.12803 0.137418 spin nan nan
+channel 1386 t 2 k 15 dq -1.07671 load 0 dq2 3.18441 load2 0 raw -1.10931 0 spin nan nan
+channel 3068 t 2 k 15 dq -1.69493 load 1.73205 dq2 33.7418 load2 0.00263982 raw -5.68426 0.0513792 spin nan nan
+channel 1882 t 2 k 15 dq -1.07603 load 0 dq2 2.43589 load2 0 raw -0.969603 0 spin nan nan
+channel 4036 t 2 k 15 dq -1.69289 load 1.73205 dq2 34.0014 load2 0.00261899 raw -5.69923 0.051176 spin nan nan
+channel 3326 t 2 k 15 dq -1.72048 load 1.73205 dq2 30.4506 load2 0.00276786 raw -5.48133 0.0526104 spin nan nan
+channel 3508 t 2 k 15 dq -1.70261 load 1.73205 dq2 33.1217 load2 0.00276889 raw -5.65732 0.0526203 spin nan nan
+bad world 2240 dof 16 peak it 5.000000 ne 62.000000 nc 19914.000000
+bad world 1892 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 1666 dof 16 peak it 7.000000 ne 58.000000 nc 19914.000000
+bad world 580 dof 16 peak it 7.000000 ne 58.000000 nc 19914.000000
+bad world 1700 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 4130 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 2888 dof 16 peak it 5.000000 ne 71.000000 nc 19914.000000
+bad world 4036 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 2026 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 2506 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 1356 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 4172 dof 16 peak it 5.000000 ne 66.000000 nc 19914.000000
+bad world 656 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 3244 dof 16 peak it 7.000000 ne 67.000000 nc 19914.000000
+bad world 2926 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 4520 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 690 dof 16 peak it 6.000000 ne 67.000000 nc 19914.000000
+bad world 1940 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 3084 dof 16 peak it 6.000000 ne 58.000000 nc 19914.000000
+bad world 3914 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 2230 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 2058 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 1846 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 3476 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 2454 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 1376 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 1386 dof 16 peak it 5.000000 ne 62.000000 nc 19914.000000
+bad world 454 dof 16 peak it 7.000000 ne 58.000000 nc 19914.000000
+bad world 1860 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 1882 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 1140 dof 16 peak it 5.000000 ne 66.000000 nc 19914.000000
+bad world 140 dof 16 peak it 5.000000 ne 62.000000 nc 19914.000000
+bad world 3500 dof 16 peak it 6.000000 ne 58.000000 nc 19914.000000
+bad world 3508 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 3602 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 766 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 3226 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 3796 dof 16 peak it 5.000000 ne 66.000000 nc 19914.000000
+bad world 4398 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 4406 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 2326 dof 16 peak it 6.000000 ne 71.000000 nc 19914.000000
+bad world 3326 dof 16 peak it 7.000000 ne 67.000000 nc 19914.000000
+bad world 2562 dof 16 peak it 5.000000 ne 71.000000 nc 19914.000000
+bad world 2588 dof 16 peak it 5.000000 ne 71.000000 nc 19914.000000
+bad world 4470 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 4472 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 4476 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 810 dof 16 peak it 5.000000 ne 66.000000 nc 19914.000000
+bad world 3664 dof 16 peak it 5.000000 ne 58.000000 nc 19914.000000
+bad world 3676 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 2464 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 4254 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 858 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 912 dof 16 peak it 6.000000 ne 66.000000 nc 19914.000000
+bad world 3068 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+bad world 4280 dof 16 peak it 5.000000 ne 67.000000 nc 19914.000000
+Traceback (most recent call last):
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/probe.py", line 40, in <module>
+    if __name__=='__main__':resume()
+                            ^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/probe.py", line 29, in resume
+    x=b.evaluate(dna,arms,seeds)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/engine.py", line 56, in evaluate
+    assert np.isfinite(x).all() and not x[:,28].any() and not self.d.overflow.numpy().any() and (x[:,29]==(24000 if self.n>=16 else 12000)).all() and not x[:,30].any(),(x[:,28:].max(0),x[:,28:].min(0),self.d.overflow.numpy().max())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (array([1.0e+00, 2.4e+04, 0.0e+00, 0.0e+00]), array([    0., 24000.,     0.,     0.]), np.int32(0))

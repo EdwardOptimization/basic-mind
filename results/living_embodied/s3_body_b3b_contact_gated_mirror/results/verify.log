@@ -1,0 +1,54 @@
+SHA locks, C++17 rebuild PASS. raw bytes 9218065
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b3b_contact_gated_mirror/.cache/warp/1.20.1
+quad 2 [-1.43540684e-13  3.54829180e-10  1.00000000e+00 -1.16470163e-06
+  1.02527704e-07 -5.74162735e-13 -4.65880650e-06  4.10110814e-07]
+quad 7 [-1.23671806e-04  3.21745267e-10  1.00000000e+00 -4.08808250e-12
+ -1.35434236e-13 -4.94687224e-04 -1.63523300e-11 -5.41736945e-13]
+quad 8 r 0.24424153389065933 surp [1.53748042 1.50026557]
+quad 6 r 0.24424153389065933 surp [1.53748042 1.57373094]
+crawler 2 [3.33425376e-10 2.44621273e-10 1.00000000e+00 7.46623770e-05
+ 5.10122005e-05 1.33370150e-09 8.63610473e-05 2.04048802e-04]
+crawler 7 [ 1.45643240e-04  5.82224442e-10  1.00000000e+00 -4.43512912e-12
+ -9.26944317e-12  5.82535026e-04 -1.77405165e-11 -3.70777727e-11]
+crawler 8 r 0.23590129843922372 surp [1.37282149 2.06868063]
+crawler 6 r 0.23590129843922372 surp [1.37282149 1.53700272]
+Sphere16 2 [-2.08720568e-10  0.00000000e+00  1.00000000e+00 -5.55626816e-04
+  7.83442644e-04 -8.34882272e-10 -2.22250726e-03  3.13377058e-03]
+Sphere16 7 [ 5.84652155e-04  0.00000000e+00  1.00000000e+00 -1.72122367e-04
+ -1.70995816e-04  2.33860862e-03 -6.88489469e-04 -6.83983264e-04]
+Sphere16 8 r 0.18647839152966322 surp [0.97608901 1.00227898]
+Sphere16 6 r 0.18647839152966322 surp [0.97608901 0.96109221]
+RoundedCube20 2 [ 4.67865182e-11  0.00000000e+00  1.00000000e+00 -9.07151209e-05
+  1.46784173e-05  5.10415302e-11 -3.62860484e-04  5.87136694e-05]
+RoundedCube20 7 [-4.51092355e-05  0.00000000e+00  1.00000000e+00 -1.92824209e-04
+  4.41605473e-06 -1.80436942e-04 -7.71296834e-04  5.31805831e-06]
+RoundedCube20 8 r 0.09033794586501137 surp [7.03201984 9.09327014]
+RoundedCube20 6 r 0.09033794586501137 surp [7.03201984 7.66180268]
+quad {'external': 0.0, 'permutation': 0.0, 'units': np.float64(1.356286583042987e-07), 'parity': np.float64(1.2562404390070725e-06)}
+RoundedCube20 {'external': 0.0, 'permutation': 0.0, 'units': np.float64(2.957762949007403e-07), 'parity': np.float64(3.184492623986568e-06)}
+NumPy vs C++ max |du| 2.3869795029440866e-15
+600 independent PGPE-ClipUp updates PASS
+native selection quad 576
+native selection crawler 576
+native selection Sphere16 576
+native selection RoundedCube20 576
+post-freeze quad {'external': 0.0, 'permutation': 0.0, 'units': np.float64(3.289813232942862e-08), 'parity': np.float64(4.4813852187464143e-07)}
+post-freeze RoundedCube20 {'external': 0.0, 'permutation': 0.0, 'units': np.float64(2.674443081440714e-07), 'parity': np.float64(1.4776355608120406e-06)}
+2304 native selection trajectories, champions and locked parity PASS
+quad PASS 1344
+crawler PASS 1344
+hex PASS 1344
+Sphere16 PASS 576
+RoundedCube20 PASS 576
+Sphere24 PASS 576
+RoundedCube24 PASS 576
+UnseenBlock24 PASS 576
+6912 blind trajectories bit-exact, 46080000 blind severed substep-channel assertions PASS
+19 paired exact tests and global Holm PASS
+VERIFY PASS

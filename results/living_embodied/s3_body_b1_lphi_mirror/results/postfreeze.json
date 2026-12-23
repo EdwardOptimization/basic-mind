@@ -1,0 +1,14 @@
+{
+  "quad": {
+    "external": 0.0,
+    "permutation": 0.0,
+    "units": 1.880902971568288e-08,
+    "parity": 2.0818952847778682e-06
+  },
+  "crawler": {
+    "external": 0.0,
+    "permutation": 0.0,
+    "units": 1.1637620069004928e-08,
+    "parity": 2.6740136654934687e-06
+  }
+}

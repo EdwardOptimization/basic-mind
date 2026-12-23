@@ -1,0 +1,14 @@
+{
+  "quad": {
+    "external": 0.0,
+    "permutation": 0.0,
+    "units": 2.523985785166105e-07,
+    "parity": 2.1912270403434686e-06
+  },
+  "RoundedCube20": {
+    "external": 0.0,
+    "permutation": 0.0,
+    "units": 5.538249662762063e-07,
+    "parity": 7.5013515575816925e-06
+  }
+}

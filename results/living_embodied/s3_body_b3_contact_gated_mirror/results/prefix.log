@@ -1,0 +1,4 @@
+quad native full B [0.07059382 0.18908442 0.26851905] both positive > .05 253
+crawler native full B [0.11480529 0.22039271 0.29292595] both positive > .05 331
+Sphere16 native full B [0.09278098 0.1256162  0.16367736] both positive > .05 342
+RoundedCube20 native full B [-0.00677575  0.01344185  0.03571877] both positive > .05 13

@@ -1,0 +1,9 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/.cache/warp/1.20.1
+quad {'external': 0.0, 'permutation': 0.0, 'units': np.float64(9.998440705927258e-08), 'parity': np.float64(2.0208400092341927e-06)}
+RoundedCube20 {'external': 0.0, 'permutation': 0.0, 'units': np.float64(1.5560599353481308e-07), 'parity': np.float64(1.4035047653515598e-06)}

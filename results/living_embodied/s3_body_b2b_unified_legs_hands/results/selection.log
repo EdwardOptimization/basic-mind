@@ -1,0 +1,14 @@
+native selection quad 576
+native selection crawler 576
+native selection Sphere16 576
+native selection RoundedCube20 576
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b2b_unified_legs_hands/.cache/warp/1.20.1
+post-freeze quad {'external': 0.0, 'permutation': 0.0, 'units': np.float64(7.565432047496046e-08), 'parity': np.float64(1.3530827236984955e-06)}
+post-freeze RoundedCube20 {'external': 0.0, 'permutation': 0.0, 'units': np.float64(3.8210894143242413e-07), 'parity': np.float64(1.5524341079320436e-06)}
+RELEASE PASS

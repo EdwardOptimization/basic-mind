@@ -1,0 +1,35 @@
+from host import *
+from engine import Batch
+import sys
+def fixtures():
+ d=np.tile(samples()[:3],(2,1))
+ r={}
+ for body in ['quad','RoundedCube20']:
+    with np.load('raw/'+body+'_fixture.npz') as z:
+        r[body]=check(d,[0]*3+[1]*3,z['a'],z['y'])
+        print(body,r[body],flush=True)
+ return r
+def batch(body,p):
+ w=12*p
+ b=Batch(body,w,2)
+ d=np.tile(np.repeat(ask(opt(777,p))[0],2,0),(6,1))
+ arms=(np.arange(w)//(w//2)).astype('i')
+ t=time.monotonic()
+ x=b.evaluate(d,arms,[8101,8102])
+ sec=time.monotonic()-t
+ print('TIMING',body,w,sec,x[:,[18,19,22,29]].max(0),'max K',x[:,0].reshape(2,-1,2).mean(-1).max(-1),flush=True)
+ np.savez_compressed(f'raw/{body}_batch{p}.npz',x=x.astype('f'),sec=sec)
+def zero(body):
+ b=Batch(body,2,2)
+ r={}
+ for mode in (2,7):
+    x=b.evaluate(samples()[:2],np.ones(2,'i'),[8101,8102],mode)
+    print('zero',body,mode,x[:,:3],x[:,[18,19,22,29]].max(0),flush=True)
+    r['m'+str(mode)]=x
+ np.savez_compressed(f'raw/{body}_zero.npz',**r)
+if __name__=='__main__':
+ if sys.argv[1]=='fixtures':Path('results/parity.json').write_text(json.dumps(fixtures(),indent=2))
+ elif sys.argv[1]=='zero':
+    for body in train:zero(body)
+ else:
+    for body in train:batch(body,int(sys.argv[1]))
