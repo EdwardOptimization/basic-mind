@@ -1,0 +1,756 @@
+LOCK.initial.md: OK
+sealed_blind.sha256: OK
+launch.sh: OK
+build.sh: OK
+runtime.py: OK
+train.py: OK
+pgpe.py: OK
+streams.py: OK
+brain.hpp: OK
+warp_brain.py: OK
+gpu_engine.py: OK
+gpu_gate.py: OK
+tight.py: OK
+gates.py: OK
+tests.cpp: OK
+hands.py: OK
+physics.py: OK
+native_gate.py: OK
+neutral.py: OK
+pre.py: OK
+seal.py: OK
+precision.py: OK
+warp_reference.py: OK
+anchor.py: OK
+raw/H2D.bin: OK
+raw/CapsuleObj16.xml: OK
+raw/CapsuleObj20.xml: OK
+raw/RoundedCube16.xml: OK
+raw/RoundedCube20.xml: OK
+raw/Sphere16.xml: OK
+raw/Sphere20.xml: OK
+raw/fp64_math.npz: OK
+raw/math.npz: OK
+raw/nativeCapsuleObj16_-1.npz: OK
+raw/nativeCapsuleObj16_32.npz: OK
+raw/nativeCapsuleObj16_33.npz: OK
+raw/nativeCapsuleObj20_-1.npz: OK
+raw/nativeCapsuleObj20_32.npz: OK
+raw/nativeCapsuleObj20_33.npz: OK
+raw/nativeRoundedCube16_-1.npz: OK
+raw/nativeRoundedCube16_32.npz: OK
+raw/nativeRoundedCube16_33.npz: OK
+raw/nativeRoundedCube20_-1.npz: OK
+raw/nativeRoundedCube20_32.npz: OK
+raw/nativeRoundedCube20_33.npz: OK
+raw/nativeSphere16_-1.npz: OK
+raw/nativeSphere16_32.npz: OK
+raw/nativeSphere16_33.npz: OK
+raw/nativeSphere20_-1.npz: OK
+raw/nativeSphere20_32.npz: OK
+raw/nativeSphere20_33.npz: OK
+raw/warpCapsuleObj16.npz: OK
+raw/warpCapsuleObj20.npz: OK
+raw/warpRoundedCube16.npz: OK
+raw/warpRoundedCube20.npz: OK
+raw/warpSphere16.npz: OK
+raw/warpSphere20.npz: OK
+results/fp64_math.json: OK
+results/gate0.json: OK
+results/gpu_gate.json: OK
+results/injury.json: OK
+results/math.json: OK
+results/native_gate.json: OK
+results/static.json: OK
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2h3b_phylo_cube_multiobj/cache/warp/1.20.1
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 0.77 ms  (cached)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 0.59 ms  (cached)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 0.57 ms  (cached)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 0.53 ms  (cached)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 0.53 ms  (cached)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _kinematics_lanes__locals__kernel_d508a7b2 f449b63 load on device 'cuda:0' took 0.80 ms  (cached)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 0.59 ms  (cached)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 0.59 ms  (cached)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 0.55 ms  (cached)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 0.99 ms  (cached)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 0.50 ms  (cached)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d 4433a77 load on device 'cuda:0' took 0.68 ms  (cached)
+Module _nxn_broadphase__locals__kernel_4433a77d fb20b32 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 0.94 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 0.61 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 0.88 ms  (cached)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 0.50 ms  (cached)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 0.52 ms  (cached)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 0.50 ms  (cached)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 6.26 ms  (cached)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 1.30 ms  (cached)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 0.65 ms  (cached)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 0.87 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 0.53 ms  (cached)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 0.53 ms  (cached)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 0.54 ms  (cached)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 0.52 ms  (cached)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 0.52 ms  (cached)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 0.53 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.51 ms  (cached)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 0.54 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 0.50 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 0.67 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 1.16 ms  (cached)
+Module warp_brain ba70749 load on device 'cuda:0' took 0.92 ms  (cached)
+Module gpu_engine 1ef9a27 load on device 'cuda:0' took 0.64 ms  (cached)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 0.80 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 0.70 ms  (cached)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 0.95 ms  (cached)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 0.57 ms  (cached)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 0.57 ms  (cached)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 0.60 ms  (cached)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 0.53 ms  (cached)
+Module _kinematics_lanes__locals__kernel_ede801b0 14e3320 load on device 'cuda:0' took 0.88 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 0.83 ms  (cached)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1.50 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_550fc792 550fc79 load on device 'cuda:0' took 1.01 ms  (cached)
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13673, 38, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15362, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18041, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19389, 76, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12996, 45, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14267, 53, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 1 51.46510924398899 51.46617443719879
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13871, 36, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15563, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17936, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19212, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13044, 44, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14228, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 2 51.82844531303272 103.46769659407437
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13838, 36, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15567, 41, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17896, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19198, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13119, 41, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14088, 44, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 3 52.009833538904786 155.6570602050051
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13570, 38, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15218, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17847, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19219, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13139, 42, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13838, 46, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 4 52.02506148163229 207.85494643030688
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13633, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15248, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17875, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19147, 73, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13001, 41, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14063, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 5 51.974503996782005 260.0019148392603
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13679, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15432, 45, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17830, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19168, 68, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13169, 40, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14161, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 6 51.90493028284982 312.0807697940618
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13644, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15384, 53, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17774, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19219, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12978, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14202, 44, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+generation 7 51.69819601206109 363.95162875112146
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13511, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15122, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17763, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19082, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12992, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14076, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 8 51.66050060233101 415.7906974712387
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13610, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15296, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17795, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19144, 68, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12988, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14208, 44, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 9 51.64643879793584 467.6088050091639
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13643, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15526, 48, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17713, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19120, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12976, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14229, 44, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 10 51.613783369772136 519.3986400393769
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13838, 44, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15422, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17730, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19115, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13008, 40, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14107, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 11 51.56168594118208 571.1359063531272
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13681, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15277, 48, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17683, 68, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18921, 60, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12823, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14085, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 12 51.53732779296115 622.846525604371
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13647, 47, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15226, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17628, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19005, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12892, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13989, 44, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 13 51.611461305990815 674.6339117703028
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14036, 52, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15637, 47, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17632, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18975, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12917, 44, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14101, 44, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 14 51.5060203531757 726.3149456572719
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13840, 49, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15509, 51, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17596, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18912, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12873, 40, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13953, 44, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 15 51.590056519024074 778.0835545742884
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14115, 47, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15833, 54, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17626, 60, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18954, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12916, 40, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14079, 44, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 16 51.53245586389676 829.7893143952824
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14087, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15792, 50, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17612, 60, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18999, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12876, 46, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13977, 46, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 17 51.625934249255806 881.5881101139821
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14199, 52, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15753, 57, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17646, 61, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19001, 80, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12909, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13976, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 18 51.64244267810136 933.4044983861968
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14179, 52, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15884, 51, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17620, 64, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19030, 64, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12922, 41, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14141, 48, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 19 51.76355567295104 985.3419368811883
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14127, 46, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15829, 53, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17620, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19004, 73, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13028, 43, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13961, 48, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 20 51.816238162107766 1037.3382580294274
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14192, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15920, 49, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17660, 66, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19079, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13185, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13906, 51, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 21 52.19911034312099 1089.7111322982237
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14120, 48, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15742, 56, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17698, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19042, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12989, 51, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13940, 50, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 22 52.4074561111629 1142.3001328920946
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14088, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15758, 49, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17654, 71, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19127, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13128, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13849, 50, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 23 51.55802899925038 1194.0317446570843
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14333, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16028, 55, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17778, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19048, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12871, 57, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14355, 60, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 24 52.20687434868887 1246.4129046942107
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14125, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15719, 48, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17762, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19110, 75, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13003, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13974, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 25 51.661936450283974 1298.250045217108
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14122, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15846, 53, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17756, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19156, 77, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12828, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14077, 61, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 26 51.71235334081575 1350.1389868692495
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14308, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16014, 46, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17842, 74, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19202, 85, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12987, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14280, 60, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 27 51.56937454408035 1401.8870801613666
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14365, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16142, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17902, 88, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19200, 92, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13018, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14280, 55, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 28 51.70167045108974 1453.775138579309
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14339, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16024, 48, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17893, 77, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19253, 82, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [12988, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14150, 63, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 29 51.6577231711708 1505.6120579694398
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14582, 47, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16355, 49, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17874, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19290, 81, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13080, 61, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14313, 63, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 30 51.54404824785888 1557.330586349126
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14545, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16326, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17928, 75, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19270, 87, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13072, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14076, 63, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 31 51.75644170772284 1609.2611164040864
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14834, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16645, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17948, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19378, 84, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13174, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14304, 67, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 32 51.700006221886724 1661.1337176621892
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14800, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16511, 43, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18013, 75, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19352, 89, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13128, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14199, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 33 51.73151083569974 1713.0402785814367
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15056, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17048, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17942, 75, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19317, 84, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13044, 64, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14312, 55, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 34 51.686120993923396 1764.9024827410467
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15138, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17016, 47, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17942, 76, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19304, 78, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13159, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14209, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 35 52.08170730108395 1817.158889641054
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15137, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17167, 46, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18005, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19442, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13250, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14298, 61, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 36 52.221669340040535 1869.5565272723325
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15210, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17224, 50, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18020, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19408, 78, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13120, 54, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14147, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 37 51.95472826110199 1921.6858988869935
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15199, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17317, 47, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18020, 71, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19369, 75, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13147, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14259, 59, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 38 51.92172236787155 1973.7858894374222
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15177, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17133, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [17987, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19389, 78, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13197, 49, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14145, 55, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 39 51.63451394904405 2025.5956400111318
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15319, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17167, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18078, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19416, 75, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13193, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14325, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 40 51.48938718857244 2077.2579950420186
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15267, 44, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17148, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18032, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19385, 69, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13171, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14523, 54, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 41 51.688087687361985 2129.1205031722784
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15030, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16780, 46, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18045, 70, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19436, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13246, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14292, 53, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 42 51.71616379218176 2181.00859647803
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15072, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16925, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18076, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19459, 75, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13279, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14401, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 43 51.553692715708166 2232.7356143463403
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14724, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16633, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18048, 69, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19420, 73, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13150, 51, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14259, 51, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 44 51.73972090985626 2284.6476276060566
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14561, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16446, 46, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18036, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19408, 69, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13076, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14343, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 45 51.752220696769655 2336.572861168999
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14775, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16415, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18116, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19498, 77, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13106, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14588, 54, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 46 51.64952579000965 2388.3982888231985
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14857, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16586, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18114, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19561, 83, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13427, 50, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14494, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 47 51.93534331256524 2440.5135625130497
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14542, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16229, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18127, 72, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19531, 83, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13206, 50, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14458, 56, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 48 51.94703742908314 2492.634062102996
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14667, 43, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16432, 49, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18104, 70, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19552, 81, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13241, 49, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14523, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 49 52.02917668083683 2544.835376347415
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14510, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16164, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18136, 70, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19480, 76, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13243, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14446, 51, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 50 51.84454490430653 2596.85186983319
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14485, 42, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16145, 57, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18125, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19528, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13248, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14429, 59, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 51 51.796853055246174 2648.821101779118
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14453, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16212, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18146, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19570, 86, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13268, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14641, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 52 51.860446237027645 2700.853171630297
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14367, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15987, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18160, 64, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19647, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13396, 50, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14553, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 53 51.69206028431654 2752.720647971146
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14169, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15873, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18110, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19665, 75, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13372, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14406, 58, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 54 51.81506160926074 2804.707692424301
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [13989, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15683, 45, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18186, 69, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19676, 83, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13449, 48, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14344, 57, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 55 51.748130559921265 2856.629588134121
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14290, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15680, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18179, 77, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19727, 84, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13372, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14719, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 56 51.759978516958654 2908.55933025619
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14293, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15390, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18243, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19731, 82, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13437, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14476, 61, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 57 51.75700270012021 2960.4874581252225
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14194, 41, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15527, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18244, 76, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19711, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13500, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14777, 56, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 58 51.611748405732214 3012.270558904391
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14523, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15806, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18255, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19842, 83, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13490, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14833, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 59 51.82630235608667 3064.274059388321
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14507, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15942, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18248, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19856, 87, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13488, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14695, 58, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 60 51.721106144133955 3116.1725207502022
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14669, 41, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15570, 48, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18299, 71, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19863, 81, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13529, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14828, 60, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 61 51.66966322204098 3168.0140599603765
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14613, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16250, 46, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18313, 74, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19899, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13483, 58, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14660, 55, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 62 51.81893534259871 3220.0060905232094
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14785, 44, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [15956, 46, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18303, 74, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19944, 79, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13622, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14853, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 63 51.81377056892961 3271.996428077109
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14624, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16544, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18307, 71, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19944, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13716, 56, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14944, 56, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 64 51.66241871891543 3323.829327979125
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [14913, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16262, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18323, 71, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19950, 75, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13504, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14722, 55, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 65 51.749003142118454 3375.751836710144
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15001, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16290, 48, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18314, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19945, 79, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13538, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14784, 61, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 66 51.751209672074765 3427.674081966281
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15123, 40, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16584, 44, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18320, 65, 0, 0, 18], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19943, 74, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13713, 51, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14929, 62, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 67 51.730607726145536 3479.578741459176
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15098, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16769, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18320, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19917, 74, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13749, 48, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14883, 59, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 68 51.70363948587328 3531.453228808008
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15214, 41, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16586, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18321, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19953, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13674, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14772, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 69 51.60346801858395 3583.2298480863683
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15177, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16881, 45, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18312, 69, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [20010, 87, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13741, 50, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14877, 57, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 70 51.661615575663745 3635.0614996333607
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15173, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16822, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18294, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19966, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13682, 50, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14954, 55, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 71 51.698963962029666 3686.9289150461555
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15296, 39, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16658, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18326, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19882, 79, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13477, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14949, 60, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 72 51.569705203641206 3738.672429124359
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15224, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17022, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18310, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19916, 77, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13579, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14886, 59, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 73 51.52015100000426 3790.36249031825
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15362, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17010, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18297, 70, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19885, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13659, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14804, 54, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 74 51.72282049013302 3842.2598534519784
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15407, 42, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16739, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18275, 65, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19871, 77, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13557, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14822, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 75 51.55956915067509 3893.9966116701253
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15238, 43, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17304, 43, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18252, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19897, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13601, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14765, 58, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 76 51.833726099226624 3946.003878337331
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15385, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16837, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18304, 72, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19867, 77, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13629, 55, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14930, 58, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 77 51.71802854631096 3997.8927250159904
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15347, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17153, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18294, 66, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19877, 78, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13599, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14799, 56, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+generation 78 51.715533873066306 4049.778853739146
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15500, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16969, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18269, 74, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19821, 78, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13601, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14871, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 79 51.750007105991244 4101.704085596371
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15591, 39, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17154, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18282, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19901, 81, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13665, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14909, 53, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 80 51.748735724017024 4153.624089531135
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15210, 41, 0, 0, 13], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16930, 43, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18266, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19868, 74, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13547, 49, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14826, 55, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 81 51.68748997012153 4205.485318198334
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15418, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16958, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18259, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19936, 81, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13752, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14760, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 82 51.78283810801804 4257.441787536256
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15297, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16632, 48, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18263, 70, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19864, 73, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13568, 52, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14998, 54, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 83 51.76254221983254 4309.376833134331
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15245, 43, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17218, 46, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18288, 68, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19939, 74, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13746, 48, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [15038, 53, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 84 51.74120495002717 4361.290991154034
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15526, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16981, 48, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18281, 67, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19949, 82, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13722, 49, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14979, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 85 51.778306507039815 4413.244443049189
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15326, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16936, 44, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18266, 68, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19901, 81, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13795, 50, 0, 0, 16], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [15060, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 86 51.76411714637652 4465.183933636174
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15561, 42, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17194, 45, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18286, 70, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19935, 76, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13793, 51, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [15206, 54, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 87 51.766837403178215 4517.122547054198
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15694, 41, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16882, 45, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18270, 66, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19960, 78, 0, 0, 17], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13797, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [15040, 52, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 88 51.75775239896029 4569.056082172319
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15663, 40, 0, 0, 12], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [16907, 46, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18320, 66, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19930, 80, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13794, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [15021, 56, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+generation 89 51.7808810393326 4621.008870859165
+{'n': 16, 'obj': 'Sphere', 'W': 4096, 'peaks': [15379, 41, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'Sphere', 'W': 4096, 'peaks': [17130, 45, 0, 0, 11], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [18268, 68, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'RoundedCube', 'W': 2048, 'peaks': [19943, 72, 0, 0, 15], 'ticks': 7500, 'flags': 0}
+{'n': 16, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [13698, 55, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+{'n': 20, 'obj': 'CapsuleObj', 'W': 2048, 'peaks': [14908, 54, 0, 0, 14], 'ticks': 7500, 'flags': 0}
+generation 90 51.69217355502769 4672.872217857279

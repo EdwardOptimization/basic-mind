@@ -1,0 +1,67 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s2h3b_phylo_cube_multiobj/cache/warp/1.20.1
+Module reset_data__locals__reset_xfrc_applied_127b52ef 127b52e load on device 'cuda:0' took 742.94 ms  (compiled)
+Module reset_data__locals__reset_M_7d080cea 7d080ce load on device 'cuda:0' took 86.14 ms  (compiled)
+Module reset_data__locals__reset_mocap_a3a08467 a3a0846 load on device 'cuda:0' took 101.51 ms  (compiled)
+Module reset_data__locals__reset_contact_85730123 8573012 load on device 'cuda:0' took 119.00 ms  (compiled)
+Module reset_data__locals__reset_sleep_1d729bfd 1d729bf load on device 'cuda:0' took 116.23 ms  (compiled)
+Module reset_data__locals__reset_nworld_21b5147a 21b5147 load on device 'cuda:0' took 173.45 ms  (compiled)
+Module _kinematics_lanes__locals__kernel_d508a7b2 f449b63 load on device 'cuda:0' took 547.77 ms  (compiled)
+Module _compute_body_inertial_frames__locals__kernel_e227e5a3 e227e5a load on device 'cuda:0' took 103.68 ms  (compiled)
+Module _geom_local_to_global__locals__kernel_fbe194f7 fbe194f load on device 'cuda:0' took 103.05 ms  (compiled)
+Module _subtree_com__locals__kernel_1ce1ebbb 1ce1ebb load on device 'cuda:0' took 121.86 ms  (compiled)
+Module mujoco_warp._src.smooth 7e515e8 load on device 'cuda:0' took 1591.86 ms  (compiled)
+Module _cinert__locals__kernel_59466fe5 59466fe load on device 'cuda:0' took 119.05 ms  (compiled)
+Module _cdof__locals__kernel_908a8f9f 908a8f9 load on device 'cuda:0' took 142.19 ms  (compiled)
+Module _nxn_broadphase__locals__kernel_4433a77d 4433a77 load on device 'cuda:0' took 1326.16 ms  (compiled)
+Module _nxn_broadphase__locals__kernel_4433a77d fb20b32 load on device 'cuda:0' took 1928.72 ms  (compiled)
+Module _primitive_narrowphase__locals__primitive_narrowphase_4a8da939 4a8da93 load on device 'cuda:0' took 2365.30 ms  (compiled)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 127.08 ms  (compiled)
+Module _friction_dof__locals__kernel_187df13d 187df13 load on device 'cuda:0' took 219.04 ms  (compiled)
+Module _limit_slide_hinge__locals__kernel_4c26247e 4c26247 load on device 'cuda:0' took 204.90 ms  (compiled)
+Module _efc_contact_init__locals__kernel_2131e813 2131e81 load on device 'cuda:0' took 155.09 ms  (compiled)
+Module _efc_contact_jac_dense__locals__kernel_b81cc16a 0644c7a load on device 'cuda:0' took 661.44 ms  (compiled)
+Module _efc_contact_update__locals__kernel_47cb6781 47cb678 load on device 'cuda:0' took 173.72 ms  (compiled)
+Module _check_overflow_builder__locals___check_overflow_62187480 6218748 load on device 'cuda:0' took 78.60 ms  (compiled)
+Module _crb_subtree__locals__kernel_bd9af3f7 bd9af3f load on device 'cuda:0' took 103.30 ms  (compiled)
+Module _M__locals__kernel_b01af9d8 b01af9d load on device 'cuda:0' took 122.06 ms  (compiled)
+Module _transmission__locals__kernel_58867b04 58867b0 load on device 'cuda:0' took 400.73 ms  (compiled)
+Module mujoco_warp._src.forward 5f79e1a load on device 'cuda:0' took 1029.62 ms  (compiled)
+Module _comvel_branch__locals__kernel_dbaeadb0 14c5e24 load on device 'cuda:0' took 187.88 ms  (compiled)
+Module mujoco_warp._src.passive 326255d load on device 'cuda:0' took 800.64 ms  (compiled)
+Module _qfrc_passive_kernel__locals__kernel_06c2416f 06c2416 load on device 'cuda:0' took 81.56 ms  (compiled)
+Module _cacc_branch__locals__kernel_5447e3f6 4833e44 load on device 'cuda:0' took 106.71 ms  (compiled)
+Module _cfrc__locals__kernel_cd7611a5 cd7611a load on device 'cuda:0' took 103.92 ms  (compiled)
+Module _cfrc_subtree__locals__kernel_c8fa68d9 c8fa68d load on device 'cuda:0' took 96.16 ms  (compiled)
+Module _qfrc_bias__locals__kernel_f57e6d3e f57e6d3 load on device 'cuda:0' took 84.48 ms  (compiled)
+Module _actuator_force__locals__kernel_3d8220c5 3d8220c load on device 'cuda:0' took 412.95 ms  (compiled)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 144.13 ms  (compiled)
+Module _qfrc_actuator_gravcomp_limits__locals__kernel_1bf6033f 1bf6033 load on device 'cuda:0' took 94.92 ms  (compiled)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 77.79 ms  (compiled)
+Module _apply_ft_scatter__locals__kernel_a081cbb9 a081cbb load on device 'cuda:0' took 106.59 ms  (compiled)
+Module _small_cholesky_factorize_solve_block__locals__kernel_69743b4f 1615c9b load on device 'cuda:0' took 490.38 ms  (compiled)
+Module _small_cholesky_factorize_solve_block__locals__kernel_68f73b84 8fcf3b3 load on device 'cuda:0' took 248.03 ms  (compiled)
+Module _solve_megakernel_onchip__locals__kernel_e0862475 e086247 load on device 'cuda:0' took 1272.66 ms  (compiled)
+Module gpu_engine 1ef9a27 load on device 'cuda:0' took 320.63 ms  (compiled)
+Module _qderiv_actuator_passive_vel__locals__kernel_7309162f 7309162 load on device 'cuda:0' took 380.56 ms  (compiled)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_3c70d69c 3c70d69 load on device 'cuda:0' took 150.18 ms  (compiled)
+Module _qderiv_actuator_passive__locals__kernel_fd4ba428 fd4ba42 load on device 'cuda:0' took 133.60 ms  (compiled)
+Module _free_body_block__locals__kernel_5822a1fe 5822a1f load on device 'cuda:0' took 327.94 ms  (compiled)
+Module _implicit_free_body_reset_m__locals__kernel_cfb74805 cfb7480 load on device 'cuda:0' took 133.70 ms  (compiled)
+Module _next_velocity__locals__kernel_8f5160b7 8f5160b load on device 'cuda:0' took 88.11 ms  (compiled)
+Module _next_position__locals__kernel_c4c85b25 c4c85b2 load on device 'cuda:0' took 173.98 ms  (compiled)
+Sphere 16 {'peaks': [12, 32, 0, 0, 8], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [2.3483153969462442, 2.181682119046444, 1.4198109962205456], 'covariance': [[5.514585203534797, -0.04349439178538967, 0.17321627613312232], [-0.04349439178538967, 4.759736868566982, 0.009701775760008855], [0.17321627613312232, 0.009701775760008855, 2.0158632649887784]], 'eigenvalues': [2.007257612985278, 4.757377385154326, 5.525550338950954], 'U': 1.0, 'peak_contacts': 12, 'peak_constraints': 32, 'warning_bits': 0}, {'rank': 3, 'std': [2.004850530640245, 2.208385791500341, 1.3791845666045295], 'covariance': [[4.019425650208472, -0.32564795319215684, -0.14391203711802222], [-0.32564795319215684, 4.8769678041005875, -0.05622353747431721], [-0.14391203711802222, -0.05622353747431721, 1.9021500687601236]], 'eigenvalues': [1.8903384408184498, 3.921575175940969, 4.986629906309768], 'U': 1.0, 'peak_contacts': 12, 'peak_constraints': 29, 'warning_bits': 0}]}
+Module _kinematics_lanes__locals__kernel_ede801b0 14e3320 load on device 'cuda:0' took 751.34 ms  (compiled)
+Module _efc_contact_jac_dense__locals__kernel_1e95a761 3a8ecb6 load on device 'cuda:0' took 206.72 ms  (compiled)
+Module _solve_megakernel_onchip__locals__kernel_aaa9d008 aaa9d00 load on device 'cuda:0' took 1320.70 ms  (compiled)
+Sphere 20 {'peaks': [12, 34, 0, 0, 9], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [1.8298533207093128, 1.7144902671749196, 1.9165260822201327], 'covariance': [[3.348363175310899, -0.18007123717422593, 0.5091925288939001], [-0.18007123717422593, 2.9394768762375274, -0.792162702047579], [0.5091925288939001, -0.792162702047579, 3.6730722238300504]], 'eigenvalues': [2.4140367990850904, 3.111346247710105, 4.43552922858328], 'U': 1.0, 'peak_contacts': 12, 'peak_constraints': 32, 'warning_bits': 0}, {'rank': 3, 'std': [1.9673945083109894, 1.961069986064177, 1.6692049513408567], 'covariance': [[3.8706411513322396, 0.056702368358549395, 0.47296913720080647], [0.056702368358549395, 3.845795490241751, -0.6545272206362719], [0.47296913720080647, -0.6545272206362719, 2.7862451695808317]], 'eigenvalues': [2.339799338837792, 3.915876086657812, 4.247006385659219], 'U': 1.0, 'peak_contacts': 12, 'peak_constraints': 34, 'warning_bits': 0}]}
+Module ccd_kernel_builder__locals__ccd_kernel_550fc792 550fc79 load on device 'cuda:0' took 9923.11 ms  (compiled)
+RoundedCube 16 {'peaks': [20, 56, 0, 0, 11], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [1.5223034981923331, 1.3951909947227483, 1.403738334897919], 'covariance': [[2.3174079406086148, 0.026849142547681497, 0.04723011992669547], [0.026849142547681497, 1.946557911755452, 0.042031744153729636], [0.04723011992669547, 0.042031744153729636, 1.9704813128619827]], 'eigenvalues': [1.91468501753939, 1.9932840974756194, 2.326478050211039], 'U': 1.0, 'peak_contacts': 20, 'peak_constraints': 56, 'warning_bits': 0}, {'rank': 3, 'std': [1.1736074000182461, 1.4722382781559553, 1.3792214969913008], 'covariance': [[1.3773543293775874, -0.06755193931833516, -0.015365049890167983], [-0.06755193931833516, 2.1674855476676123, 0.08028651952758051], [-0.015365049890167983, 0.08028651952758051, 1.902251937762925]], 'eigenvalues': [1.3714816965459293, 1.8798642954122937, 2.195745822849904], 'U': 1.0, 'peak_contacts': 20, 'peak_constraints': 52, 'warning_bits': 0}]}
+RoundedCube 20 {'peaks': [24, 57, 0, 0, 12], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [1.794495036780566, 1.732934503145925, 1.6739685115525813], 'covariance': [[3.2202124370300855, 0.45781579772084263, 0.27380880921463197], [0.45781579772084263, 3.0030619921936132, -0.2807234846832324], [0.27380880921463197, -0.2807234846832324, 2.802170577669565]], 'eigenvalues': [2.3228690642196796, 3.117759516160605, 3.584816426512979], 'U': 1.0, 'peak_contacts': 24, 'peak_constraints': 57, 'warning_bits': 0}, {'rank': 3, 'std': [1.7943514178297775, 1.7681130295334613, 1.6213421945852886], 'covariance': [[3.219697010667733, 0.04039274774914563, 0.12958271961459308], [0.04039274774914563, 3.1262236852059946, -0.3164581649214048], [0.12958271961459308, -0.3164581649214048, 2.62875051194264]], 'eigenvalues': [2.4515140002655906, 3.234377458091044, 3.288779749459732], 'U': 1.0, 'peak_contacts': 24, 'peak_constraints': 52, 'warning_bits': 0}]}
+CapsuleObj 16 {'peaks': [15, 40, 0, 0, 12], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [2.002409543993869, 2.4068144071815594, 1.6153477151941742], 'covariance': [[4.009643981877735, -2.6269344013504607, 0.4458018044654355], [-2.6269344013504607, 5.7927555906167205, -0.819829909316761], [0.4458018044654355, -0.819829909316761, 2.609348240983039]], 'eigenvalues': [2.090745824959494, 2.4816494992320726, 7.839352489285929], 'U': 1.0, 'peak_contacts': 15, 'peak_constraints': 36, 'warning_bits': 0}, {'rank': 3, 'std': [1.7367230430609017, 1.7880582549228778, 1.3425223263380188], 'covariance': [[3.016206928298719, -0.578040236477068, 0.5627576856519579], [-0.578040236477068, 3.1971523229978476, -0.2175269958434358], [0.5627576856519579, -0.2175269958434358, 1.802366196716046]], 'eigenvalues': [1.581556736234496, 2.599218939545657, 3.8349497722324615], 'U': 1.0, 'peak_contacts': 15, 'peak_constraints': 40, 'warning_bits': 0}]}
+CapsuleObj 20 {'peaks': [15, 41, 0, 0, 11], 'ticks': 7500, 'streams': [{'rank': 3, 'std': [1.7717938225890804, 2.324693137062469, 1.5005930144179915], 'covariance': [[3.139253349764825, 2.5050332078224398, 0.40211801912078693], [2.5050332078224398, 5.4041981815053415, 0.7369701781096367], [0.40211801912078693, 0.7369701781096367, 2.2517793949200744]], 'eigenvalues': [1.516330590731541, 2.1153110592072575, 7.163589276251441], 'U': 1.0, 'peak_contacts': 15, 'peak_constraints': 37, 'warning_bits': 0}, {'rank': 3, 'std': [1.9139746503273634, 2.0161128812527966, 1.2620107969781003], 'covariance': [[3.663298962095753, 0.4819046655135562, 0.20010429625620793], [0.4819046655135562, 4.064711149953454, -0.6036155744293457], [0.20010429625620793, -0.6036155744293457, 1.5926712516892996]], 'eigenvalues': [1.4110557231011498, 3.4652610924951333, 4.444364548142221], 'U': 1.0, 'peak_contacts': 15, 'peak_constraints': 41, 'warning_bits': 0}]}

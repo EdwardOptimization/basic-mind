@@ -1,0 +1,46 @@
+{
+  "gates": {
+    "math": {
+      "perm": 0.0,
+      "gpu_perm": 0.0,
+      "v_all_state": 0,
+      "max_action": 5.833930109278018e-06,
+      "scale": 5.837404380143121e-06,
+      "spread": 3.552713678800501e-15
+    },
+    "fp64_math": {
+      "perm": 0.0,
+      "gpu_perm": 0.0,
+      "v_all_state": 0,
+      "max_action": 9.992007221626409e-16,
+      "scale": 5.837404380143121e-06,
+      "spread": 3.552713678800501e-15
+    },
+    "champion_math": {
+      "perm": 0.0,
+      "gpu_perm": 0.0,
+      "v_all_state": 0,
+      "max_action": 7.242906605406385e-06,
+      "scale": 5.837404380143121e-06,
+      "spread": 3.552713678800501e-15
+    },
+    "fp64_champion_math": {
+      "perm": 0.0,
+      "gpu_perm": 0.0,
+      "v_all_state": 0,
+      "max_action": 6.8833827526759706e-15,
+      "scale": 5.837404380143121e-06,
+      "spread": 3.552713678800501e-15
+    }
+  },
+  "train_peaks": [
+    20010,
+    92,
+    0,
+    0,
+    18
+  ],
+  "lives": 1474560,
+  "seconds": 4672.872217857279,
+  "anchor_sha256": "cf2a40775481ac5c4e709415aa007f5ff761a581233fb0f82348e8fe89e92b6e"
+}
