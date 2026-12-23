@@ -1,0 +1,27 @@
+<mujoco model="Quad8-3D"><compiler angle="radian" />
+    <option timestep=".005" gravity="1.7034886229125867 0 -9.66096405704976" cone="elliptic" iterations="12" />
+    <default><joint range="-.86 .86" damping=".36" armature=".003" />
+    <geom type="capsule" size=".024" mass=".13" friction=".9 .005 .0001" solref=".009 1" /></default>
+    <worldbody><geom type="plane" size="0 0 .1" />
+    <body pos="0 0 .212"><freejoint /><geom type="box" size=".17 .115 .045" mass="2" /><body pos="0.155 -0.115 0">
+        <joint name="h0" axis="0 1 0" />
+        <geom fromto="0 0 0 0 -0.081 -.065" />
+        <body pos="0 -0.081 -.065"><joint name="k0" axis="1 0 0" />
+        <geom fromto="0 0 0 0 -0.035 -.119" />
+        </body></body><body pos="0.155 0.115 0">
+        <joint name="h1" axis="0 1 0" />
+        <geom fromto="0 0 0 0 0.081 -.065" />
+        <body pos="0 0.081 -.065"><joint name="k1" axis="1 0 0" />
+        <geom fromto="0 0 0 0 0.035 -.119" />
+        </body></body><body pos="-0.155 -0.115 0">
+        <joint name="h2" axis="0 1 0" />
+        <geom fromto="0 0 0 0 -0.081 -.065" />
+        <body pos="0 -0.081 -.065"><joint name="k2" axis="1 0 0" />
+        <geom fromto="0 0 0 0 -0.035 -.119" />
+        </body></body><body pos="-0.155 0.115 0">
+        <joint name="h3" axis="0 1 0" />
+        <geom fromto="0 0 0 0 0.081 -.065" />
+        <body pos="0 0.081 -.065"><joint name="k3" axis="1 0 0" />
+        <geom fromto="0 0 0 0 0.035 -.119" />
+        </body></body></body>
+    </worldbody><actuator><position joint="h0" kp="16" forcerange="-4 4" /><position joint="k0" kp="16" forcerange="-4 4" /><position joint="h1" kp="16" forcerange="-4 4" /><position joint="k1" kp="16" forcerange="-4 4" /><position joint="h2" kp="16" forcerange="-4 4" /><position joint="k2" kp="16" forcerange="-4 4" /><position joint="h3" kp="16" forcerange="-4 4" /><position joint="k3" kp="16" forcerange="-4 4" /></actuator></mujoco>

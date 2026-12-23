@@ -1,0 +1,12 @@
+native selection quad 576
+native selection crawler 576
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b4b_chassis_closure/.cache/warp/1.20.1
+post-freeze quad {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(2.8988180400535413e-07)}
+post-freeze crawler {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(1.412404709855153e-07)}
+RELEASE PASS

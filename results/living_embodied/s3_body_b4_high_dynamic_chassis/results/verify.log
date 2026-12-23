@@ -1,0 +1,60 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.1
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5080" (16 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/quyaonan/workspace/basic_mind/results/living_embodied/s3_body_b4_high_dynamic_chassis/.cache/warp/1.20.1
+quad 2 [-4.90389793e-13  3.30910835e-10  1.00000000e+00 -3.98766124e-07
+  1.63006608e-07 -1.96155917e-12  4.73546872e+00  0.00000000e+00]
+quad 7 [ 1.15281459e-12  4.06021000e-10  1.00000000e+00  1.06074349e-12
+ -1.50031392e-13  4.61125838e-12  1.12954768e+02  0.00000000e+00]
+quad 8 r 0.5150633843339172 surp [0.69836326 0.61655222]
+quad 6 r 0.5150633843339172 surp [0.69836326 0.65287634]
+crawler 2 [-1.98850828e-12  3.04177635e-10  1.00000000e+00  7.05992328e-05
+  5.90650573e-05 -7.95403313e-12  5.49364172e+00  0.00000000e+00]
+crawler 7 [ 2.96278641e-12  1.04283026e-09  1.00000000e+00 -1.73890151e-11
+ -2.65068363e-11  1.18511456e-11  1.16846617e+02  0.00000000e+00]
+crawler 8 r 0.5310048120676734 surp [0.6965897  0.62187418]
+crawler 6 r 0.5310048120676734 surp [0.6965897  0.65205563]
+quad {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(1.4522137308237149e-06)}
+crawler {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(1.3438073735456274e-06)}
+Gate and native controls PASS
+Independent PGPE replay 600/600 PASS
+native selection quad 576
+native selection crawler 576
+post-freeze quad {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(2.3504852206257532e-07)}
+post-freeze crawler {'external': 0.0, 'permutation': 0.0, 'units': 0.0, 'parity': np.float64(2.6704159677981565e-07)}
+Selection replay 1152/1152 PASS
+exam quad plastic (6, 32)
+exam quad noheal (6, 32)
+exam quad heavy (6, 32)
+exam quad slope (6, 32)
+exam quad noplastic (3, 32)
+exam quad wrong (3, 32)
+exam quad double (3, 32)
+exam quad off (3, 32)
+exam quad cut (3, 32)
+exam quad sham (3, 32)
+exam crawler plastic (6, 32)
+exam crawler noheal (6, 32)
+exam crawler heavy (6, 32)
+exam crawler slope (6, 32)
+exam crawler noplastic (3, 32)
+exam crawler wrong (3, 32)
+exam crawler double (3, 32)
+exam crawler off (3, 32)
+exam crawler cut (3, 32)
+exam crawler sham (3, 32)
+exam hex plastic (6, 32)
+exam hex noheal (6, 32)
+exam hex heavy (6, 32)
+exam hex slope (6, 32)
+exam hex noplastic (3, 32)
+exam hex wrong (3, 32)
+exam hex double (3, 32)
+exam hex off (3, 32)
+exam hex cut (3, 32)
+exam hex sham (3, 32)
+Blind replay 4032 PASS, exact signed ranks + Holm 66/66 PASS, raw bytes 6470994
+B4 VERIFY PASS
