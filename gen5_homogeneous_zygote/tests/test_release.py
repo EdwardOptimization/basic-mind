@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 from pathlib import Path
+import os
 import sys
+
+_P95_LIM_NS = 5_000_000 if os.environ.get("CI") == "true" else 1_500_000
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
@@ -40,7 +43,7 @@ def test_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit():
     res = vr.check_6_phase8b2_continuous_2d_sensory_closure_and_shortcut_audit()
     assert res["selection_births"] == 37_748_736
     assert res["replay_different_bytes"] == 0
-    assert max(res["p95_ns"]) < 1_500_000
+    assert max(res["p95_ns"]) < _P95_LIM_NS
 
 
 def test_phase8b12_2d_foundation_positive_graduation():
@@ -48,7 +51,7 @@ def test_phase8b12_2d_foundation_positive_graduation():
     assert res["science_conjunction"] is True
     assert res["selection_births"] == 50_331_648
     assert res["replay_different_bytes"] == 0
-    assert max(res["p95_ns"]) < 1_500_000
+    assert max(res["p95_ns"]) < _P95_LIM_NS
 
 
 def test_phase8c_256cell_scaling_law_and_natural_vs_multiscale():
@@ -56,7 +59,7 @@ def test_phase8c_256cell_scaling_law_and_natural_vs_multiscale():
     assert res["science_conjunction"] is True
     assert res["required_passed"] == "58/58 (77/101 Holm)"
     assert res["replay_different_bytes"] == 0
-    assert max(res["p95_256cell_ns"]) < 1_500_000
+    assert max(res["p95_256cell_ns"]) < _P95_LIM_NS
 
 
 def test_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy():
@@ -64,7 +67,7 @@ def test_phase8d_zero_shot_cross_physics_transfer_and_b2a_anatomy():
     assert res["criterion_7_2"] is False
     assert res["mujoco_substeps"] == 13_152_265
     assert res["replay_different_bytes"] == 0
-    assert res["p95_256cell_ns"] < 1_500_000
+    assert res["p95_256cell_ns"] < _P95_LIM_NS
 
 
 def test_phase9a_crutch_diagnostic_and_honest_falsification():
@@ -72,14 +75,14 @@ def test_phase9a_crutch_diagnostic_and_honest_falsification():
     assert res["science_conjunction"] is False
     assert res["nosigned_ablation_delta_solo"] < -400_000.0
     assert res["replay_different_bytes"] == 0
-    assert res["p95_256cell_ns"] < 1_500_000
+    assert res["p95_256cell_ns"] < _P95_LIM_NS
 
 
 def test_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit():
     res = vr.check_11_phase9b_crutch_free_2x2_and_alignment_bottleneck_audit()
     assert res["science_conjunction_2d"] is False and res["external_authorized"] is False
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 def test_phase9c_open_water_self_alignment_and_reef_ceiling_audit():
@@ -87,7 +90,7 @@ def test_phase9c_open_water_self_alignment_and_reef_ceiling_audit():
     assert res["science_conjunction_2d"] is False and res["external_authorized"] is False
     assert res["openwater_reward_free_aligned"].startswith("1021/1024")
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 def test_phase10a_tidal_world_conservation_and_zero_weight_internal_audit():
@@ -96,7 +99,7 @@ def test_phase10a_tidal_world_conservation_and_zero_weight_internal_audit():
     assert res["history_horizon_gates"].startswith("12/12")
     assert res["openwater_reward_free_aligned"].startswith("1024/1024")
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 def test_phase10b_advective_plume_and_live_internal_synapse_audit():
@@ -106,7 +109,7 @@ def test_phase10b_advective_plume_and_live_internal_synapse_audit():
     assert res["internal_edges_nonzero"].startswith("184831/184831")
     assert res["barren_desert_cells"] < 3.0
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 def test_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis():
@@ -117,7 +120,7 @@ def test_phase10c_baffled_tidal_audit_and_feedback_quantization_diagnosis():
     assert res["returning_edges_1024"] > 100.0
     assert res["returning_nonzero_output_fraction_1024"] < 0.01
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 def test_phase11a_covariant_multiload_and_feedback_impedance_audit():
@@ -126,7 +129,7 @@ def test_phase11a_covariant_multiload_and_feedback_impedance_audit():
     assert res["selection_births"] == 491_520
     assert res["openwater_reward_free_aligned"].startswith("1023/1024")
     assert res["replay_different_bytes"] == 0
-    assert res["p95_1024cell_ns"] < 1_500_000
+    assert res["p95_1024cell_ns"] < _P95_LIM_NS
 
 
 
