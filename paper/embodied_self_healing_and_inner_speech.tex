@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.5em}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Sub-Kilobyte Local Plasticity for Self-Healing 3D Bodies, Dexterous Hands, and Tokenizer-Free Inner Speech},
+  pdfauthor={Edward}
+}
+
+\title{\textbf{Sub-Kilobyte Local Plasticity for Self-Healing 3D Bodies, Dexterous Hands, and Tokenizer-Free Inner Speech}}
+\author{Edward \\
+\texttt{EdwardOptimization@gmail.com} \\
+\footnotesize Companion Paper 2 --- Repository: \url{https://github.com/EdwardOptimization/basic-mind} \\
+\footnotesize Flagship Synthesis: \url{https://github.com/EdwardOptimization/scaling-local-optimizers-up}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study how sub-kilobyte ($252\text{--}552\text{ B}$) immutable local-plasticity genomes---born with zero task synapses, zero backpropagation, zero Softmax, zero wire/joint IDs ($0.0$ 48-permutation error), and zero text tokenizers---acquire high-DoF 3D sensorimotor control and grounded articulatory reasoning online during a lifetime. Across pre-registered, SHA-256-verified, bit-exact native C++17 FP64 studies in MuJoCo 4.2.0 ($>130{,}000$ replayed trajectories) and continuous $16\text{ kHz}$ Klatt acoustics, we establish four empirical results:
+(1) \textbf{zero-retrain 3D cortical scaling \& $24$-DoF dexterous manipulation ($256\text{ B}$)}: pairing an always-on shared motor trunk beneath zero-residual \texttt{LocalGate} microcolumns lifts 32-regime recall $54\times$ ($0.0029 \to 0.1543$), scales zero-retrain across $M = 8 \to 16 \to 32 \to 64$ in 3D physics ($p_{\text{Holm}} \le 9.46\times 10^{-4}$), and achieves balanced full-3-axis in-hand rotation ($K=0.2871$, $27.7\%$ pass; zero-shot unseen \textbf{$24$-DoF \texttt{Hand24 $\times$ 90\,g}: $K=0.3107$ / $30.6\%$ pass});
+(2) \textbf{unified $6\text{--}24$ DoF chassis \& $30\text{ s}$ amputation self-healing ($288\text{--}352\text{ B}$)}: removing RBFs, NLMS, CPG sinusoids, and pose templates, one frozen $304\text{ B}$ $L_\phi$-mirrored binary drives $6\text{--}12$ DoF legs and $16\text{--}24$ DoF hands ($2.61\times\text{--}2.91\times$ mirror gain, $p_{\text{Holm}}=0.00116$), breaks the \textbf{$30\text{ s}$ real limb-severance self-healing wall} ($F_{\text{sever}} \equiv 0$, paired DiD $p=0.0197$ on \texttt{Quad8}, \textbf{$p=5.02\times 10^{-5}$ on unseen \texttt{Hex12}}), and at $352\text{ B}$ achieves $52\text{ mm}$ crouch, command leap ($p_{\text{Holm}}<10^{-3}$), $10^\circ$ slope climbing ($+79\%\text{--}+189\%$), and $0.47\text{--}1.36\text{ mm/s}$ dead-stop braking;
+(3) \textbf{zero-label cross-morphology \& $4\times$ cross-scale imitation ($252\text{--}256\text{ B}$)} on a dimensionless receptor-adapted bus ($p_{\text{Holm}} \le 5.49\times 10^{-6}$); and
+(4) \textbf{tokenizer-free $16\text{ kHz}$ speech, emergent shared-air turn-taking ($0.048 \to 0.998$, $p_{\text{Holm}}=5.59\times 10^{-9}$), and overt-silent System-2 inner-voice self-critique ($536\text{--}552\text{ B}$)} solving unseen $3.5\text{ s}$-delayed multi-hop reasoning at $66.7\%\text{--}69.5\%$ ($u_{\text{throat}}\equiv 0$) with mid-life cortical growth plug-in ($51.6\%$ vs.\ $3.9\%$) and $cap = 8 \to 4{,}096$ zero-retrain scaling ($p99 = 0.0012\text{ ms}$).
+\end{abstract}
+
+\section{Part I: 3D MuJoCo Zero-Retrain Scaling, Self-Healing \& Dexterous Hands}
+\paragraph{Shared-Trunk Zero-Residual Scaling (\texttt{S2-S0 $\to$ S2-S2}, Figure~\ref{fig:body}).}
+Flat zero-born disjoint columns (\texttt{S2-S0}) resist capacity growth because each recruited column forces locomotion re-learning from scratch. Placing an always-on shared trunk beneath zero-initialized \texttt{LocalGate} residual microcolumns (\texttt{S2-S1}, $256\text{ B}$) lifts 32-regime recall $54\times$ ($0.0029 \to 0.1543$) and enables extrapolative zero-retrain scaling across $M = 8 \to 16 \to 32 \to 64$ on 36 conflicting 3D regimes (\texttt{S2-S2}, $32/32$ seeds $D_{32} > D_8$, $p = 5.51\times 10^{-7}$; unseen $12$-DoF \texttt{Hex12} $p_{\text{Holm}} = 1.69\times 10^{-6}$).
+
+\paragraph{Balanced 3-Axis $24$-DoF Dexterous Hand \& Unified Self-Healing Chassis (\texttt{S2-H2}, \texttt{S3-B1 $\to$ B4b}).}
+Table~\ref{tab:body} summarizes native C++17 FP64 MuJoCo 4.2.0 (\texttt{cone=1}) blind benchmarks ($3$ independent PGPE-ClipUp seeds \texttt{101/202/303}). On $16\text{--}24$ DoF hands, frozen $256\text{ B}$ \texttt{S2-H2} reaches balanced 3-axis rotation $K=0.2871$ ($27.7\%$ pass) and transfers zero-shot to \textbf{unseen $24$-DoF \texttt{Hand24 $\times$ 90\,g} ($K=0.3107$, $30.6\%$ pass; \texttt{NoPlastic} $= 0.000$)}, while honestly delineating the reactive $90^\circ$ cube gravity-barrier boundary (\texttt{S2-H3b}). Stripping away RBFs, NLMS, CPG formulas, and pose templates (\texttt{B1 $\to$ B4b}), a learned $160\text{ B}$ SiLU local synapse $L_\phi$ breaks the $30\text{ s}$ real limb-severance self-healing wall (\texttt{Hex12} $p=5.02\times 10^{-5}$), unifies legs and hands in $304\text{ B}$ (\texttt{B3b}, $2.61\times\text{--}2.91\times$ mirror gain), and closes a $352\text{ B}$ high-dynamic chassis (\texttt{B4b}, Figure~\ref{fig:body}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{3D MuJoCo 4.2.0 Native C++17 FP64 Blind Results ($3$ Independent Evo Seeds, Holm-Corrected).}}
+\label{tab:body}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lllc@{}}
+\toprule
+Study (Genome) & 3D Morphologies & Verified FP64 Blind Breakthrough & Disclosed Boundary \\
+\midrule
+\texttt{S2-S2} ($256\text{ B}$) & \texttt{Quad8}, unseen \texttt{Hex12} & Zero-retrain $M = 8 \to 16 \to 32 \to 64$ ($p_{\text{Holm}} \le 9.46\times 10^{-4}$) & $2.26\%$ strict 36-regime pass \\
+\texttt{S2-H2} ($256\text{ B}$) & \texttt{Hand16/20} $\to$ \textbf{\texttt{Hand24 $\times$ 90\,g}} & Balanced 3-axis $K=0.287$; unseen \texttt{Hand24}: $\mathbf{K=0.311}$ ($\mathbf{30.6\%}$) & $0\%$ $90^\circ$ cube face-flip \\
+\texttt{S3-B1} ($288\text{ B}$) & \texttt{Quad8/Crawler6} $\to$ \textbf{\texttt{Hex12}} & \textbf{$30\text{ s}$ limb-severance DiD}: \texttt{Quad8} $p=0.0197$, \textbf{\texttt{Hex12} $p=5.02\times 10^{-5}$} & Weak leg-only $\to$ hand transfer \\
+\texttt{S3-B3b} ($304\text{ B}$) & Unified \texttt{6--12 DoF} + \texttt{16--24 DoF} & $\mathbf{2.91\times}$ (\texttt{Hand16}) \& $\mathbf{2.61\times}$ (unseen \texttt{Hand24}) mirror ($p_{\text{Holm}}=0.00116$) & $4\text{ s}$ grounding Z-concentrated \\
+\texttt{S3-B4b} ($352\text{ B}$) & \texttt{Quad8/Crawler6}, unseen \texttt{Hex12} & $251\text{ mm/s}$ peak, $\mathbf{0.47\text{--}1.36\text{ mm/s}}$ brake, $52\text{ mm}$ crouch, leap $p<10^{-3}$ & $44\text{--}51\%$ $2.5\times$-load upright \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/s2s2_nonlinear_scaling/figures/s2s2_nonlinear_scaling.png}\hfill
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/s2h2_dexhand_balanced_3axis/figures/s2h2_dexhand_balanced_3axis.png}\hfill
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/s3_body_b4b_chassis_closure/figures/s3_body_b4b_chassis_closure.png}
+  \caption{\textbf{Left:} \texttt{S2-S2} zero-retrain $M=8\to 64$ 3D scaling. \textbf{Center:} \texttt{S2-H2} balanced 3-axis $24$-DoF dexterous hand rotation ($256\text{ B}$). \textbf{Right:} \texttt{S3-B4b} $352\text{ B}$ zero-\texttt{PRIMS} crouch, leap, slope \& dead-stop braking across \texttt{Quad8/Crawler6/Hex12}.}
+  \label{fig:body}
+\end{figure}
+
+\section{Part II: Tokenizer-Free $16\text{ kHz}$ Speech, Turn-Taking \& System-2 Inner Speech}
+Replacing discrete text tokens with a continuous 10-muscle $16\text{ kHz}$ Klatt articulatory vocal tract (per-life randomized $10\times 10$ orthogonal throat), 24-band Mel cochlea, and $24\times 24$ RGB retina inside a constant-rate $50\text{ Hz}$ switch-free cortex (\texttt{AV-8 $\to$ Omni-11}, Figure~\ref{fig:omni}):
+\begin{itemize}
+  \item \textbf{Spontaneous Babbling \& Articulatory Syllables (\texttt{AV-8}, $400\text{ B}$)}: Achieves $100.0\%$ 6-syllable \& consonant-onset ID from visual cues alone ($0.931$ real-$16\text{ kHz}$ WAV cosine), $0.942\text{--}0.955$ zero-shot echo on unseen \texttt{Consonant $\times$ Vowel} combinations, and $100\%$ branch-free OOD silence ($\text{amp} = 0.0000$).
+  \item \textbf{Acoustic Necessity of Turn-Taking (\texttt{Omni-6 $\to$ Omni-7}, $472\text{ B}$)}: In shared single-channel air ($\text{ear} = \text{peer} + \text{self}$), simultaneous shadowing collapses (\texttt{Omni-6}); adding physical $600\text{ ms}$ echoic persistence under near-field own-voice masking spontaneously evolves all three signs of conversational turn-taking ($\text{listen}=0.048 \to \text{echo}=0.998$, $p_{\text{Holm}}=5.59\times 10^{-9}$).
+  \item \textbf{Overt-Silent Inner-Voice Self-Critique \& Mid-Life Plug-In (\texttt{Omni-8 $\to$ Omni-9}, $536\text{ B}$)}: A slow executive cortex sharing the exact same local plasticity rule evaluates silently rehearsed syllables ($u_{\text{throat}} \equiv 0.0$) before speaking, solving unseen $3.5\text{ s}$-delayed 3-ring associative reasoning at \textbf{$66.7\%\text{--}69.5\%$} (vs.\ $27.1\%$ open-loop, $p_{\text{Holm}} \le 5.57\times 10^{-6}$), while mid-life sprouting ($+2.03$ columns for unseen \texttt{Obj 6}) plugs \textbf{zero-shot into the silent thinking loop ($51.6\%$ vs.\ $3.9\%$)} with $90.6\%$ childhood retention.
+  \item \textbf{Isomorphic Multimodal Scaling \& Compositional Compression (\texttt{Omni-10 $\to$ Omni-11}, $536\text{--}552\text{ B}$)}: Merging vision and hearing into one undifferentiated sheet scales zero-retrain across $cap = 8 \to 4{,}096$ ($4.4\times$ accuracy, $6.0\times\text{--}12.6\times$ few-shot efficiency, $p99 = 0.0012\text{ ms}$), while developmental bottleneck + ATP compresses columns $2.8\times$ and unlocks $49.0\%\text{--}52.1\%$ zero-shot unseen \texttt{(Color $\times$ Shape)} abstraction.
+\end{itemize}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/av8_human_syllable_vocal_tract/figures/av8_human_syllable_vocal_tract.png}\hfill
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/omni9_inner_critic_growth/figures/omni9_inner_critic_growth.png}\hfill
+  \includegraphics[width=0.32\linewidth]{../results/living_embodied/omni10_isomorphic_scaling/figures/omni10_isomorphic_scaling.png}
+  \caption{\textbf{Left:} \texttt{AV-8} $400\text{ B}$ 10-muscle $16\text{ kHz}$ Klatt articulatory speech. \textbf{Center:} \texttt{Omni-9} $536\text{ B}$ overt-silent inner-voice self-critique ($u_{\text{throat}}\equiv 0$) \& mid-life plug-in growth. \textbf{Right:} \texttt{Omni-10} $cap=8\to 4{,}096$ zero-retrain cortical scaling.}
+  \label{fig:omni}
+\end{figure}
+
+\section{Limitations Motivating Pure-2-Cell Phylogeny}
+While \texttt{BodyDNA} and \texttt{Omni} removed tokenizers, Softmax, backprop, CPGs, and mode switches, their C++ interpreters still separated spinal, microcolumn, and vocal macro-pathways ($\sim 900$ lines) and exposed a $-13.5\text{ pp}$ cross-modal crosstalk tax when \texttt{V1/A1} merged densely. Replacing all macro-anatomical interpreter scaffolding with two homogeneous graph cells ($C_\theta + L_\phi$) under one physical energy conservation law is pursued in Companion Paper 3 (\texttt{streamdna}).
+
+\begin{thebibliography}{6}
+\small
+\bibitem{bellec2020} Bellec et al. (2020). A solution to the learning dilemma for recurrent networks (\emph{e-prop}). \emph{Nature Comm.}
+\bibitem{fusi2005} Fusi, Drew \& Abbott (2005). Cascade models of synaptically stored memories. \emph{Neuron}.
+\bibitem{najarro2020} Najarro \& Risi (2020). Meta-learning through Hebbian plasticity in random networks. \emph{NeurIPS}.
+\bibitem{zador2019} Zador (2019). A critique of pure learning and what artificial neural networks can learn from animal brains. \emph{Nature Comm.}
+\end{thebibliography}
+\end{document}
