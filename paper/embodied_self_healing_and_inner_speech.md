@@ -1,12 +1,12 @@
 # Sub-Kilobyte Local Plasticity for Self-Healing 3D Bodies, Dexterous Hands, and Tokenizer-Free Inner Speech
 
-**Companion Paper 2 (3D Embodied Control & Grounded Articulatory Cognition Wing) — `EdwardOptimization/basic-mind`**
+**Technical Report (3D Embodied Control & Grounded Articulatory Cognition Wing) — `EdwardOptimization/basic-mind`**
 
 > **Part of the 4-Repository Research Program:**
-> - **Flagship Synthesis Paper**: [`scaling-local-optimizers-up`](https://github.com/EdwardOptimization/scaling-local-optimizers-up)
-> - **Companion 1 (Streaming Language)**: [`bilevel-llm`](https://github.com/EdwardOptimization/bilevel-llm)
-> - **Companion 2 (This Paper — 3D Self-Healing Bodies, Dexterous Hands & Tokenizer-Free Speech)**: [`basic-mind`](https://github.com/EdwardOptimization/basic-mind)
-> - **Companion 3 (`Pure-2-Cell` Digital Phylogeny & Zero-Retrain Embodied Scaling)**: [`streamdna`](https://github.com/EdwardOptimization/streamdna)
+> - **Flagship Paper**: [`scaling-local-optimizers-up`](https://github.com/EdwardOptimization/scaling-local-optimizers-up)
+> - **Embodied Phylogeny Paper**: [`streamdna`](https://github.com/EdwardOptimization/streamdna)
+> - **Language Technical Report**: [`bilevel-llm`](https://github.com/EdwardOptimization/bilevel-llm)
+> - **3D Body & Speech Technical Report (This Report)**: [`basic-mind`](https://github.com/EdwardOptimization/basic-mind)
 
 ---
 
