@@ -1,0 +1,9 @@
+<!-- wiki-note {"id":"technical-report-closure","version":"2026-12-25","tags":"BodyDNA Infant-StreamDNA TrunkRes Hand24 AV-8 Omni-9 Omni-10 30s断腿自愈 16kHz内心独白 技术报告","sources":[{"path":"paper/embodied_self_healing_and_inner_speech.md","sha256":"49fe2911b1fd51dc230543644e56697badde600bcb9ffcdbcac1a3d783c86c15"},{"path":"docs/LIVING_EMBODIED_INFANT_STREAMDNA_240B.zh-CN.md","sha256":"c7dafcd6ce2014f7b04fafe67448435e31cb864afa4f651b986e22bb47daedf0"},{"path":"docs/LIVING_EMBODIED_DEEP_DECRUTCH_AND_IMITATION.zh-CN.md","sha256":"acde751472c26b067cc89aa9564169cd17a52ac9814c07fde5fd2849119262da"},{"path":"docs/LIVING_EMBODIED_ZERO_RETRAIN_SCALING.zh-CN.md","sha256":"6e5bcd7b563e0400616a59fba12619ed52a20796bb130ad99b1a0da08c79c133"},{"path":"docs/AV_STREAMDNA_DEVELOPMENTAL_MILESTONE.zh-CN.md","sha256":"64455f5e44bd78a43acb2217d12fc88c3af3580cb164ceaa489e0938a326ca04"},{"path":"docs/LIVING_EMBODIED_STAGE3_BODY_MIRROR.zh-CN.md","sha256":"ffa41279fe0969625b6c9886ef76248e8a3bbec0c9e13e44866ee4862dd71e12"}]} -->
+# basic-mind 技术报告封版卡：亚千字节 3D 自愈身体、24-DoF 灵巧手与无分词器内心独白
+
+**结论**　**汇总结案 `240–552 B` 零反传、零 Softmax、零分词器局部可塑基因在 MuJoCo 4.2.0 FP64（`>130,000` 条重放轨迹）与 `16 kHz` Klatt 声学闭环中的四项实证突破与约 900 行宏通路解释器边界，确立四仓研究体系的 3D 身体与接地语音基线。**
+
+- **主报告**：[`paper/embodied_self_healing_and_inner_speech.md`](../../paper/embodied_self_healing_and_inner_speech.md)
+- **分阶段详档**：[`Infant 240B`](../../docs/LIVING_EMBODIED_INFANT_STREAMDNA_240B.zh-CN.md) · [`去拐杖与跨形态模仿`](../../docs/LIVING_EMBODIED_DEEP_DECRUTCH_AND_IMITATION.zh-CN.md) · [`3D 零重训扩容与 Hand24`](../../docs/LIVING_EMBODIED_ZERO_RETRAIN_SCALING.zh-CN.md) · [`AV/Klatt 发育线`](../../docs/AV_STREAMDNA_DEVELOPMENTAL_MILESTONE.zh-CN.md) · [`Stage 3 统一 BodyDNA`](../../docs/LIVING_EMBODIED_STAGE3_BODY_MIRROR.zh-CN.md)
+
+**主线判断**　封版收口 · 亚千字节局部塑性在领域宏解释器下的 3D 自愈、24-DoF 灵巧手与 16 kHz 静默内心独白已全面证立；去宏解释器纯两胞系统发生转入 `streamdna` 仓。
